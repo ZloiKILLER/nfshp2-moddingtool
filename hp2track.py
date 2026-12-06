@@ -16,6 +16,7 @@ alignment.
 
 import math
 import os
+import re
 import struct
 
 import numpy as np
@@ -339,6 +340,203 @@ class Ground:
                     d = np.array([bx - ax, by - ay])
                     return d / max(1e-9, float(np.linalg.norm(d)))
         return None
+
+
+    def triangles(self):
+        """(positions (m, 3), terrain per triangle (m/3,), kind per triangle (m/3,): 0 ground, 1 wall, 2 under side) of
+        the whole surface, quads as two triangles."""
+        if not self.n:
+            return np.zeros((0, 3), np.float32), np.zeros(0, int), np.zeros(0, int)
+        v = self.v
+        kind = np.where(self.wall, 1, np.where((self.flags & UPSIDE_DOWN) != 0, 2, 0))
+        tri = v[:, [0, 1, 2]]
+        quad = np.nonzero(self.nv == 4)[0]
+        second = v[quad][:, [0, 2, 3]]
+        pos = np.concatenate([tri, second]).reshape(-1, 3).astype(np.float32)
+        terrain = np.concatenate([self.type, self.type[quad]]).astype(int)
+        return pos, terrain, np.concatenate([kind, kind[quad]])
+
+
+# the TerrainType table's order: a collision polygon's terrain number names one of them
+TERRAINS = ("none", "road", "dirt", "dirt road", "puddle", "deep water", "grass", "sand", "snow", "dirt shoulder",
+            "sand shoulder", "snow shoulder", "sidewalk", "snow sidewalk", "rock", "wood wall", "cactus wall",
+            "solid wall", "boardwalk", "cobblestone", "mud puddle", "rough road", "grass shoulder", "autumn leaves",
+            "autumn leaves shoulder", "mulch", "mulch shoulder", "road (autumn)", "plant", "post", "metal grate",
+            "pothole", "car")
+
+ROUTES = 0x00034121                 # TrackRoute records, back to back: the AI's and the traffic's ways round the track
+ROUTE_HEAD, ROUTE_POINT, ROUTE_MAX = 1064, 112, 1024
+
+
+class Route:
+    """One TrackRoute of chunk 0x34121: number (racing below 50, traffic from 50), traffic, and per point the
+    centreline (x, y in the world's metres, z its elevation), the unit direction, the road's width to the left and to
+    the right, the bank (height per metre aside) and the 21 driving lines' offsets aside in metres (right positive,
+    as the game's lateral: (p - centre) . (dir.y, -dir.x)). lines: the numbers of the valid, not made-up lines."""
+
+    def __init__(self, buf, q):
+        ver, self.number, kind, n = struct.unpack_from("<HHII", buf, q + 8)
+        self.traffic = kind == 1
+        self.lines = []
+        for k in range(21):
+            flags = struct.unpack_from("<I", buf, q + 40 + 48 * k)[0]
+            if flags & 1 and not flags & 2:
+                self.lines.append(k)
+        a = np.frombuffer(buf, np.uint8, n * ROUTE_POINT, q + ROUTE_HEAD).reshape(n, ROUTE_POINT)
+
+        def f(o, w=1):
+            return a[:, o:o + 4 * w].copy().view("<f4").reshape(n, w).astype(np.float64)
+        self.xy, self.z, self.dir = f(0, 2), f(8)[:, 0], f(12, 2)
+        self.left, self.right, self.bank = f(24)[:, 0], f(28)[:, 0], f(32)[:, 0]
+        self.offsets = a[:, 48:90].copy().view("<i2").reshape(n, 21).astype(np.float64) / 256.0
+        self.n = n
+
+    def aside(self, lateral):
+        """(n, 3): the points lateral metres right of the centreline (an array per point, or one number)."""
+        side = np.stack([self.dir[:, 1], -self.dir[:, 0]], 1)
+        lat = np.broadcast_to(np.asarray(lateral, np.float64), (self.n,))
+        xy = self.xy + side * lat[:, None]
+        return np.concatenate([xy, (self.z + self.bank * lat)[:, None]], 1)
+
+
+def read_routes(buf):
+    """[Route] of a track file; the records have no count and end where the chunk does."""
+    hit = _leaf(buf, ROUTES)
+    out = []
+    if not hit:
+        return out
+    q, end = hit
+    while q + ROUTE_HEAD <= end:
+        ver, num, kind, n = struct.unpack_from("<HHII", buf, q + 8)
+        if ver != 1 or n > ROUTE_MAX or q + ROUTE_HEAD + n * ROUTE_POINT > end:
+            break
+        out.append(Route(buf, q))
+        q += ROUTE_HEAD + n * ROUTE_POINT          # a record keeps only its own points
+    return out
+
+
+# ---- the replay's cameras ---------------------------------------------------------------------------------------------
+
+HIGHLIGHTS = 0x80034405             # the replay's highlight cameras: one 0x34450 block each
+CAMERA = 0x00034450
+
+
+class Camera:
+    """One replay camera (a 0x34450 block): name, type (0: in the world, looking at the car; 1: riding with the car, its
+    points the car's own; 2: in the world, looking along its own points), eye (n, 3) the spline the eye runs along, look
+    (m, 3) what a type 2 looks at, fov the first field of view, and the area (k, 2) with faces (f, 3) where the car
+    calls it in. The block: type, name (32), the type's figures, a FOV table of 32 x 16 bytes at 160 (type 0) or 112,
+    then the eye's points, their bank, the look's points (16 bytes each), the area's faces (16) and points (8)."""
+
+    def __init__(self, buf, p):
+        self.type = struct.unpack_from("<I", buf, p)[0]
+        self.name = buf[p + 4:p + 36].split(b"\0")[0].decode("latin-1")
+        if self.type == 0:
+            na, nf, ne = struct.unpack_from("<3i", buf, p + 116)
+            nl, start = 0, 160
+        else:
+            na, nf, ne, nl = struct.unpack_from("<4i", buf, p + (72 if self.type == 1 else 76))
+            start = 112
+        self.fov = struct.unpack_from("<f", buf, p + start)[0]
+        q = p + start + 512
+        self.eye = np.frombuffer(buf, "<f4", ne * 4, q).reshape(ne, 4)[:, :3].astype(np.float64)
+        q += ne * 32                    # the eye's points, then their bank
+        self.look = np.frombuffer(buf, "<f4", nl * 4, q).reshape(nl, 4)[:, :3].astype(np.float64)
+        q += nl * 16
+        self.faces = np.frombuffer(buf, "<i4", nf * 4, q).reshape(nf, 4)[:, :3].copy()
+        q += nf * 16
+        self.area = np.frombuffer(buf, "<f4", na * 2, q).reshape(na, 2).astype(np.float64)
+        self.end = q + na * 8
+
+    @property
+    def in_world(self):
+        return self.type != 1
+
+
+def read_cameras(buf):
+    """[Camera] of the track's replay highlights; checked on the 30 tracks: every block ends where its sizes say."""
+    out = []
+
+    def walk(s, e, parent):
+        for c, off, size in core.chunks(buf, s, e):
+            if c == CAMERA and parent == HIGHLIGHTS:
+                p = off + 8
+                while p < off + 8 + size and buf[p] == 0x11 and p % 16:
+                    p += 1
+                try:
+                    cam = Camera(buf, p)
+                except (ValueError, struct.error):
+                    continue
+                if cam.end <= off + 8 + size:
+                    out.append(cam)
+            elif c & 0x80000000:
+                walk(off + 8, off + 8 + size, c)
+    walk(0, len(buf), 0)
+    return out
+
+
+def export_collision_obj(path, ground, routes=(), cameras=(), colours=None, log=print):
+    """The collision surface and the lanes as an OBJ for Blender and the like, in the world's space of
+    <TRACK>_world.obj (x, y, z up, metres): an object per terrain (floors, under-sides and walls apart), each racing
+    route's centreline, its road edges and its AI lines, the traffic lanes, and the replay cameras' eye paths, all as
+    polylines. A .mtl beside it gives the terrains their viewer colours."""
+    base = os.path.splitext(path)[0]
+    mtl = base + ".mtl"
+    colours = colours or {}
+
+    def tname(t):
+        return re.sub(r"[^A-Za-z0-9]+", "_", TERRAINS[t] if 0 <= t < len(TERRAINS) else "terrain%d" % t)
+    out = ["# NFS Hot Pursuit 2 track: the collision surface and the lanes, from the HP2 modding suite",
+           "# the world's x, y, z (z up), metres: the same space as the track's _world.obj",
+           "mtllib %s" % os.path.basename(mtl)]
+    nv = 0
+    used = set()
+    if ground.n:
+        kind = np.where(ground.wall, 1, np.where((ground.flags & UPSIDE_DOWN) != 0, 2, 0))
+        for k, kname in ((0, "ground"), (2, "underside"), (1, "walls")):
+            for t in sorted(set(int(x) for x in ground.type[kind == k])):
+                idx = np.nonzero((kind == k) & (ground.type == t))[0]
+                out.append("o collision_%s_%s" % (kname, tname(t)))
+                out.append("usemtl %s" % tname(t))
+                used.add(t)
+                for i in idx:
+                    m = int(ground.nv[i])
+                    for x, y, z in ground.v[i, :m]:
+                        out.append("v %.4f %.4f %.4f" % (x, y, z))
+                    out.append("f " + " ".join(str(nv + 1 + j) for j in range(m)))
+                    nv += m
+
+    def polyline(name, pts):
+        nonlocal nv
+        if len(pts) < 2:
+            return
+        out.append("o %s" % name)
+        for x, y, z in pts:
+            out.append("v %.4f %.4f %.4f" % (x, y, z))
+        out.append("l " + " ".join(str(nv + 1 + j) for j in range(len(pts))))
+        nv += len(pts)
+    for r in routes:
+        if r.n < 2:
+            continue
+        if r.traffic:
+            polyline("traffic_%d" % r.number, r.aside(0.0))
+            continue
+        polyline("route_%d" % r.number, r.aside(0.0))
+        polyline("route_%d_edge_left" % r.number, r.aside(-r.left))
+        polyline("route_%d_edge_right" % r.number, r.aside(r.right))
+        for k in r.lines:
+            polyline("route_%d_ai_line_%d" % (r.number, k), r.aside(r.offsets[:, k]))
+    for c in cameras:
+        if c.in_world:
+            polyline("camera_%s" % re.sub(r"[^A-Za-z0-9.]+", "_", c.name), c.eye)
+    with open(path, "w", encoding="ascii", errors="replace", newline="\n") as f:
+        f.write("\n".join(out) + "\n")
+    with open(mtl, "w", encoding="ascii", newline="\n") as f:
+        for t in sorted(used):
+            rgb = colours.get(t, (0.7, 0.7, 0.7))
+            f.write("newmtl %s\nKd %.3f %.3f %.3f\n\n" % (tname(t), *rgb))
+    log("%s: %d collision polygons, %d routes, %d cameras" % (path, ground.n, len(routes),
+                                                               sum(c.in_world for c in cameras)))
 
 
 def _segments_cross(ax, ay, bx, by, cx, cy, dx, dy):

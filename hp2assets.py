@@ -64,9 +64,14 @@ def car_file(data, car):
 
 
 def backup(path):
+    """Before a write: the disc's copy kept as <file>.orig the first time, and from then on the version being replaced
+    kept among the file's versions (hp2history)."""
+    import hp2history
     orig = path + ".orig"
     if not os.path.exists(orig):
         shutil.copy2(path, orig)
+    else:
+        hp2history.snapshot(path)
     return orig
 
 
@@ -274,7 +279,7 @@ def rebuild_car(data, car, obj, only=None):
 def write_car(path, out):
     backup(path)
     write_atomic(path, out)
-    print("written %s (the disc's is %s.orig)" % (path, path))
+    print("saved %s (original kept as %s.orig)" % (path, path))
 
 
 def cmd_import_car(a):
@@ -287,11 +292,11 @@ def cmd_import_car(a):
     write_car(path, out)
 
 
-def car_pictures(data, car, override=None):
+def car_pictures(data, car, override=None, known=None):
     """(names {hash: label}, rgba_of(label)): the picture the game shows for a material label of the car, with the slots
     it fills at run time and the textures that borrow another's pixels resolved; None for none. override {file: bytes}
-    shows a pack as it would be after a change."""
-    names, _, packs = texture_names(data)
+    shows a pack as it would be after a change. known: texture_names(data) read before (the window keeps it)."""
+    names, _, packs = known or texture_names(data)
     if override:
         packs = [(rel, override[rel], tex.read_textures(override[rel])) if rel in override else (rel, b, ts)
                  for rel, b, ts in packs]
@@ -316,6 +321,16 @@ def car_pictures(data, car, override=None):
                 break
         cache[label] = img
         return img
+
+    def texture_of(label):
+        """The texture record the game binds for the label (its own, not its parent's: GlossMapInAlpha is the
+        record's), or None."""
+        for cand in _slot_pictures(label, car):
+            hit = by_hash.get(core.bhash(cand))
+            if hit is not None:
+                return hit[0]
+        return None
+    rgba_of.texture_of = texture_of
     return names, rgba_of
 
 
@@ -410,18 +425,22 @@ def cmd_import_textures(a):
 
 def replace_file(path, data):
     """A game file changed: the disc's kept as <file>.orig the first time, the new one written whole and renamed over
-    (the install's files may be hard links: writing into one would change the other too)."""
-    backup(path)
+    (the install's files may be hard links: writing into one would change the other too). A file the game did not
+    have (a converted car's engine bank) is just written."""
+    if os.path.exists(path):
+        backup(path)
     write_atomic(path, data)
 
 
 def restore_file(path):
+    import hp2history
     orig = path + ".orig"
     if not os.path.exists(orig):
         print("%s: never changed" % path)
         return False
+    hp2history.snapshot(path, "restore")
     os.replace(orig, path)
-    print("%s: the disc's version is back" % path)
+    print("%s: original restored" % path)
     return True
 
 
@@ -522,8 +541,10 @@ def cmd_restore(a):
     if not os.path.exists(orig):
         print("%s: never changed" % p)
         return
+    import hp2history
+    hp2history.snapshot(p, "restore")
     os.replace(orig, p)
-    print("%s: the disc's version is back" % p)
+    print("%s: original restored" % p)
 
 
 def cmd_verify(a):

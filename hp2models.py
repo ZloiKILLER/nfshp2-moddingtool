@@ -13,6 +13,7 @@ import os
 import hp2model as model
 import hp2tex as tex
 import hp2track as trk
+from hp2i18n import tr
 
 FIXED = ("FRONTEND/FRONTB.BUN", "GLOBAL/INGAMEB.BUN", "GLOBAL/CHARACTERSA.geo")
 PICTURES = ("CARS/TEXTURES.tex", "GLOBAL/GLOBALB.BUN", "GLOBAL/INGAMEB.BUN", "GLOBAL/DRIVTEX.tex", "FRONTEND/FRONTB.BUN",
@@ -29,7 +30,7 @@ def files(data):
     out = []
     for p in sorted(glob.glob(os.path.join(data, "CARS", "*", "DASHGEOM.geo"))):
         car = os.path.basename(os.path.dirname(p))
-        out.append((os.path.relpath(p, data).replace("\\", "/"), "the %s's dashboard in the cockpit view" % car))
+        out.append((os.path.relpath(p, data).replace("\\", "/"), tr("the %s's dashboard in the cockpit view") % car))
     for rel in FIXED:
         if os.path.isfile(os.path.join(data, rel)):
             out.append((rel, WHAT[rel]))

@@ -287,11 +287,36 @@ def pack_strips(strips, limit=core.MAX_STRIP_VERTS):
 
 # ---- import ------------------------------------------------------------------------------------------------------------------
 
-def _nearest_index(points, ref):
+def _nearest_index(points, ref, k=8):
+    """For each point the index of the nearest ref point; of equal distances the first, as a plain search gives. The k
+    closest by |r|^2 - 2 p.r (one matrix product) are measured exactly; a row whose k candidates all lie within
+    rounding of each other (many points on one spot) is searched in full."""
+    points, ref = np.asarray(points), np.asarray(ref)
     out = np.empty(len(points), np.int64)
-    for i in range(0, len(points), 2048):
-        d = ((points[i:i + 2048, None, :] - ref[None, :, :]) ** 2).sum(-1)
-        out[i:i + 2048] = d.argmin(1)
+    if not len(ref):
+        out[:] = 0
+        return out
+    P64, R64 = points.astype(np.float64), ref.astype(np.float64)
+    rr = (R64 * R64).sum(1)
+    k = min(k, len(ref))
+    for i in range(0, len(points), 4096):
+        p = P64[i:i + 4096]
+        rows = np.arange(len(p))
+        d = rr[None, :] - 2.0 * (p @ R64.T) + (p * p).sum(1)[:, None]
+        if k < len(ref):
+            cand = np.argpartition(d, k - 1, 1)[:, :k]
+        else:
+            cand = np.tile(np.arange(len(ref)), (len(p), 1))
+        cand.sort(1)                        # by index: the first of equal distances wins
+        e = ((points[i:i + 4096, None, :] - ref[cand]) ** 2).sum(-1)
+        res = cand[rows, e.argmin(1)]
+        if k < len(ref):
+            dc = d[rows[:, None], cand]
+            lo, hi = dc.min(1), dc.max(1)
+            loose = np.nonzero(hi - lo <= 1e-6 * (1.0 + np.abs(lo)))[0]
+            for r in loose:
+                res[r] = ((points[i + r][None, :] - ref) ** 2).sum(-1).argmin()
+        out[i:i + 4096] = res
     return out
 
 

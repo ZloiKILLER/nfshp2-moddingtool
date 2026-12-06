@@ -47,6 +47,9 @@ class Texture:
         self.image_at, self.palette_at, self.image_size, self.palette_size = struct.unpack_from("<4I", buf, r + 0x30)
         self.parent, = struct.unpack_from("<I", buf, r + 0x40)
         self.levels = struct.unpack_from("<b", buf, r + 0x6E)[0] + 1
+        self.texture_fx = struct.unpack_from("<b", buf, r + 0x4C)[0]       # TextureFx: the GS's TFX (0 MODULATE, 1 DECAL ...)
+        self.gloss = buf[r + 0x74] != 0                                     # GlossMapInAlpha
+        self.semi = buf[r + 0x4D] != 0          # IsAnySemitransparencyFlag: the game draws it blended (RenderStrips' alpha list)
         self.swizzled = [struct.unpack_from("<b", buf, r + 0x55 + 4 * i)[0] == 1 for i in range(min(7, max(1, self.levels)))]
 
     def mips(self):
@@ -188,9 +191,17 @@ def _nearest(colors, pal):
     return out
 
 
-def _quantize(rgba_gs, entries):
-    """A palette of `entries` colours for an (n, 4) image of GS colours, and each pixel's index."""
+def _quantize(rgba_gs, entries, keep_clear=False):
+    """A palette of `entries` colours for an (n, 4) image of GS colours, and each pixel's index. keep_clear: fully
+    clear texels (alpha 0) keep an entry of their own, the rest share the others."""
     uniq, inv = np.unique(rgba_gs, axis=0, return_inverse=True)
+    clear = rgba_gs[:, 3] == 0
+    if keep_clear and clear.any() and not clear.all() and len(uniq) > entries:
+        pal, idx = _quantize(rgba_gs[~clear], entries - 1)
+        pal = np.vstack([pal[:entries - 1], np.zeros((1, 4), np.uint8)])
+        out = np.full(len(rgba_gs), entries - 1, np.int64)
+        out[~clear] = idx
+        return pal, out
     if len(uniq) <= entries:
         pal = np.zeros((entries, 4), np.uint8)
         pal[:len(uniq)] = uniq
@@ -214,8 +225,9 @@ def _levels(rgba, t):
     return out
 
 
-def encode_into(buf, t, rgba):
+def encode_into(buf, t, rgba, keep_clear=False):
     """Write an (h, w, 4) PNG-alpha picture into texture t of the bytearray buf, its size and format unchanged.
+    keep_clear: a palette keeps an entry for the fully clear texels (a converted car's lamp glass in its skin).
 
     Answers what was done: "unchanged", "palette kept" or "new palette".
     """
@@ -242,7 +254,7 @@ def encode_into(buf, t, rgba):
         pal, how = pal_old, "palette kept"
         idx0 = _nearest(gs[0], pal)
     else:
-        pal, idx0 = _quantize(gs[0], entries)
+        pal, idx0 = _quantize(gs[0], entries, keep_clear)
         how = "new palette"
     idxs = [idx0] + [_nearest(g, pal) for g in gs[1:]]
     _write_indexed(buf, t, pal, idxs)

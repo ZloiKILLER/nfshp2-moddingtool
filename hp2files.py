@@ -17,14 +17,14 @@ import hp2core as core
 
 KIND = {
     ".geo": ("car geometry", "Cars"), ".tex": ("texture pack", "Textures"), ".BUN": ("bundle", "Textures"),
-    ".lang": ("texts", "Texts"), ".AVI": ("movie", "Movies"), ".avi": ("movie", "Movies"), ".MSH": ("sound bank index", "Sound"),
-    ".MSB": ("sound bank", "Sound"), ".JBC": ("music", "Sound"), ".PCK": ("speech", "Sound"), ".pck": ("speech", "Sound"),
+    ".lang": ("texts", "Texts"), ".AVI": ("movie", "Movies"), ".avi": ("movie", "Movies"), ".MSH": ("sound bank index", "Sounds"),
+    ".MSB": ("sound bank", "Sounds"), ".JBC": ("music", "Music"), ".PCK": ("speech", "Sounds"), ".pck": ("speech", "Sounds"),
     ".sndbank": ("sound (unused build file)", ""), ".replay": ("demo replay", ""), ".markers": ("markers", ""),
     ".CAM": ("cut-scene camera", ""), ".nis": ("cut-scene", ""), ".CTB": ("engine sound curves", ""),
     ".LTB": ("engine sound curves", ""), ".EVT": ("speech events", ""), ".IRX": ("PS2 module", ""),
     ".62": ("the game's program", ""), ".TAG": ("disc tag", ""), ".ICO": ("PS2 icon", ""), ".table": ("speech table", ""),
 }
-PORT_FILES = {"index.txt": "the port: the disc's index", "lang": "the port: its translations and text overrides",
+PORT_FILES = {"index.txt": "the port: the game's file index", "lang": "the port: its translations and text overrides",
               "text": "written by the installer for reading; the game does not read it", "ui": "the port: its cursor"}
 
 
@@ -143,6 +143,8 @@ def survey(data, log=None):
         in_index.setdefault(rel.replace("\\", "/").upper(), []).append(h)
     out = []
     for root, dirs, files in os.walk(data):
+        if root == data and "modsuite" in dirs:
+            dirs.remove("modsuite")         # the modding suite's own versions and mods (a game without data\)
         for f in sorted(files):
             p = os.path.join(root, f)
             rel = os.path.relpath(p, data).replace("\\", "/")
@@ -151,24 +153,25 @@ def survey(data, log=None):
             kind, tab = KIND.get(ext, ("", ""))
             top = rel.split("/")[0]
             if f.endswith(".orig"):
-                out.append(Entry(rel, size, "backup: the disc's, kept by the mod manager", "backup", ""))
+                out.append(Entry(rel, size, "backup: the original, kept by the mod tool", "backup", ""))
                 continue
             hs = in_index.get(rel.upper())
             fam = re.sub(r"\d+", "#", rel.upper())
             if hs is None:
-                status = PORT_FILES.get(top) or PORT_FILES.get(f) or "not in the disc's index: the game cannot see it"
+                status = PORT_FILES.get(top) or PORT_FILES.get(f) or ("not in the game's index: the game can't see"
+                                                                      " it")
             elif size == 0:
-                status = "empty on the disc"
+                status = "empty in the original"
             elif any(h in asked for h in hs):
-                status = "used: the program names it"
+                status = "used: the game asks for it by name"
             elif rel.upper() in seen:
-                status = "used: read in the port's runs"
+                status = "used: read in the port's test runs"
             elif fam in seen_families:
                 status = "used: its numbered family is read"
             elif "UNNAMED" in rel.upper() or rel.upper() in DEAD:
-                status = "unused: " + DEAD.get(rel.upper(), "no name the game builds hashes to it")
+                status = "unused: " + DEAD.get(rel.upper(), "no name the game builds matches it")
             else:
-                status = "not seen in the port's runs (may be used: cut-scenes, regions, demos)"
+                status = "not seen in the port's test runs (may still be used: cut-scenes, regions, demos)"
             e = Entry(rel, size, status, kind, tab)
             # a file the install keeps by its hash (no name was known to it), named by what the game asks for
             e.real = next((real_name(rel, h, asked) for h in (hs or ()) if real_name(rel, h, asked)), None)

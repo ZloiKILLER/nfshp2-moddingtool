@@ -227,36 +227,150 @@ def load_bank(data, name):
 
 # ---- music --------------------------------------------------------------------------------------------------------------
 
+# A tune's name is its fields split on '-' (ExtractJukeboxTrackStrings, 0x1aed90): artist, title, album, genre, mode; "--" is an
+# empty field, a '-' at the very end starts none. The mode (digits) is where the tune plays by default, the player's choice after;
+# the game's names for them (a table of menus / races without cops / races with cops, 0x2b6300).
+MODES = ["Off", "World Racing", "Hot Pursuit", "Menu", "Menu/Racing", "Always"]
+MODE_NOTES = ["never", "races without cops", "races with cops", "menus", "menus and races without cops",
+              "menus and every race"]
+NAME_ROOM = 83          # a tune's entry has 84 bytes for the name and its 0
+MAX_TUNES = 128         # cJukeboxPlayer's room (AddTune, 0x27d220)
+GAME_GENRES, GAME_PER_GENRE, GAME_LIST = 6, 20, 32      # the game's own limits; the port has none
+
+
+def name_fields(name):
+    """A tune name's fields as the game splits them (16 at most)."""
+    out = [""]
+    for k, ch in enumerate(name):
+        if ch == "-":
+            if k + 1 < len(name):
+                out.append("")
+        else:
+            out[-1] += ch
+    return out[:16]
+
+
+def mode_of(text):
+    """The game's number of a mode field (bStrToLong: its leading digits), 0 when it is none of the six."""
+    d = ""
+    for ch in text:
+        if not ch.isdigit():
+            break
+        d += ch
+    m = int(d) if d else 0
+    return m if 0 <= m < len(MODES) else 0
+
+
 class Jukebox:
     def __init__(self, buf):
         self.buf = buf
-        self.head = buf[:32]
+        self.head = bytearray(buf[:32])
         isize = struct.unpack_from("<I", buf, 16)[0]
         self.index = bytearray(buf[32:32 + isize])
+        # one category (the game's file: "InGame") can be edited; a file of more is left as it is but for the sounds
+        self.single = struct.unpack_from("<I", buf, 12)[0] == 1
         n = struct.unpack_from("<I", self.index, 0)[0]
-        self.tunes = []
+        self.tunes = []         # [offset, size, data, the index entry's 96 bytes as read]
+        self.names = []
         for i in range(n):
             o = 64 + 96 * i
             off, size = struct.unpack_from("<II", self.index, o)
-            self.tunes.append([off, size, bytes(buf[off:off + size])])
+            self.tunes.append([off, size, bytes(buf[off:off + size]), bytes(self.index[o:o + 96])])
+            self.names.append(bytes(self.index[o + 12:o + 96]).split(b"\0")[0].decode("latin-1"))
+        self.changed = False        # names or the list changed (a sound's own change is in its tune)
 
     def name(self, i):
-        return bytes(self.index[64 + 96 * i + 12:64 + 96 * (i + 1)]).split(b"\0")[0].decode("latin-1")
+        return self.names[i]
 
-    def pcm(self, i):
-        """(n, 2) int16 at 32000."""
-        data = self.tunes[i][2][48:]
-        pairs = len(data) // (2 * mv.BLOCK)
-        L, R = [], []
-        for k in range(pairs):
-            p = k * 2 * mv.BLOCK
-            L.append(data[p:p + mv.BLOCK])
-            R.append(data[p + mv.BLOCK:p + 2 * mv.BLOCK])
-        lpcm, rpcm = decode_mono(b"".join(L)), decode_mono(b"".join(R))
-        n = min(len(lpcm), len(rpcm))
-        return np.stack([lpcm[:n], rpcm[:n]], 1)
+    def info(self, i):
+        """{artist, title, album, genre, mode} of a tune, as the game reads its name."""
+        f = name_fields(self.names[i]) + [""] * 5
+        return {"artist": f[0], "title": f[1], "album": f[2], "genre": f[3], "mode": mode_of(f[4])}
 
-    def replace(self, i, pcm, rate):
+    def genres(self):
+        """The genres in the order the game makes them (the first tune of each)."""
+        out = []
+        for i in range(len(self.names)):
+            g = self.info(i)["genre"]
+            if g and g not in out:
+                out.append(g)
+        return out
+
+    def check_info(self, artist, title, album, genre, mode, skip=None):
+        """The name these fields make, or ValueError saying what is wrong with them."""
+        self._need_single()
+        fields = [artist, title, album, genre]
+        for what, v in zip(("Artist", "Title", "Album", "Genre"), fields):
+            if "-" in v:
+                raise ValueError("%s: no '-' in it (the game splits the name on '-')" % what)
+            try:
+                v.encode("latin-1")
+            except UnicodeEncodeError:
+                raise ValueError("%s: Latin letters only (the game's font has no others)" % what)
+        if not title.strip():
+            raise ValueError("A title is needed")
+        if not genre.strip():
+            raise ValueError("A genre is needed: a tune without one is not on the Jukebox screen")
+        if not 0 <= int(mode) < len(MODES):
+            raise ValueError("The mode is one of the six")
+        name = "-".join(fields + [str(int(mode))])
+        if len(name) > NAME_ROOM:
+            raise ValueError("The whole name is %d letters; the game has room for %d" % (len(name), NAME_ROOM))
+        for k, n in enumerate(self.names):
+            if k != skip and n == name:
+                raise ValueError("Tune %d has this name already (the game takes two tunes of one name for one)" % k)
+        return name
+
+    def fit_info(self, artist, title, album, genre, mode):
+        """The fields made to fit with nothing asked: game_text'd, the genre spelled as a tune of the file spells it,
+        the album then the artist then the title cut to the name's room, and " 2", " 3" put after a title whose name
+        another tune has. Answers the fields; check_info's ValueError when even that is not enough (no title)."""
+        import hp2audio as au
+        artist, title, album, genre = (au.game_text(v) for v in (artist, title, album, genre))
+        for g in self.genres():
+            if g.lower() == genre.lower():
+                genre = g
+                break
+        else:
+            if genre.islower():
+                genre = genre.title()        # "trance" as the game's genres are written
+        genre = genre[:24].strip()
+        base = title
+        for n in range(1, 1000):
+            title = base if n == 1 else "%s %d" % (base, n)
+            a, t, al = artist, title, album
+            over = len("-".join([a, t, al, genre, str(int(mode))])) - NAME_ROOM
+            for which in ("al", "a", "t"):
+                if over <= 0:
+                    break
+                v = {"al": al, "a": a, "t": t}[which]
+                keep = max(0 if which != "t" else 8, len(v) - over)
+                cut = v[:keep].rstrip()
+                over -= len(v) - len(cut)
+                if which == "al":
+                    al = cut
+                elif which == "a":
+                    a = cut
+                else:
+                    t = cut
+            name = "-".join([a, t, al, genre, str(int(mode))])
+            if name not in self.names:
+                break
+        self.check_info(a, t, al, genre, mode)
+        return {"artist": a, "title": t, "album": al, "genre": genre, "mode": int(mode)}
+
+    def set_info(self, i, artist, title, album, genre, mode):
+        name = self.check_info(artist, title, album, genre, mode, skip=i)
+        if name != self.names[i]:
+            self.names[i] = name
+            self.changed = True
+
+    def _need_single(self):
+        if not self.single:
+            raise ValueError("This music file has more than one category: only its sounds can be changed")
+
+    def _encode(self, pcm, rate):
+        """A tune's data (a 48-byte VAG header, then the stereo ADPCM in blocks) of samples at rate."""
         pcm = resample(pcm, rate, MUSIC_RATE)
         if pcm.shape[1] == 1:
             pcm = np.repeat(pcm, 2, 1)
@@ -272,13 +386,87 @@ class Jukebox:
         body = bytearray()
         for k in range(pairs):
             body += chans[0][k * mv.BLOCK:(k + 1) * mv.BLOCK] + chans[1][k * mv.BLOCK:(k + 1) * mv.BLOCK]
-        old = self.tunes[i][2]
-        head = bytearray(old[:48])
+        # a new tune's header is the first tune's (the game's are all alike but for the size), its size set
+        head = bytearray(self.tunes[0][2][:48])
         struct.pack_into(">I", head, 12, 2 * per)
-        self.tunes[i][2] = bytes(head) + bytes(body)
+        return bytes(head) + bytes(body)
+
+    def add(self, pcm, rate, artist, title, album, genre, mode, at=None):
+        """A new tune (at the end, or before tune at); answers its number."""
+        self._need_single()
+        if len(self.tunes) >= MAX_TUNES:
+            raise ValueError("The game has room for %d tunes" % MAX_TUNES)
+        name = self.check_info(artist, title, album, genre, mode)
+        at = len(self.tunes) if at is None else at
+        self.tunes.insert(at, [0, 0, self._encode(pcm, rate), bytes(96)])
+        self.names.insert(at, name)
+        self.changed = True
+        return at
+
+    def remove(self, i):
+        self._need_single()
+        if len(self.tunes) <= 1:
+            raise ValueError("The game needs one tune at least")
+        del self.tunes[i], self.names[i]
+        self.changed = True
+
+    def move(self, i, d):
+        """Tune i one place up (d = -1) or down (1); answers its new number."""
+        self._need_single()
+        j = i + d
+        if not 0 <= j < len(self.tunes):
+            return i
+        self.tunes[i], self.tunes[j] = self.tunes[j], self.tunes[i]
+        self.names[i], self.names[j] = self.names[j], self.names[i]
+        self.changed = True
+        return j
+
+    def pcm(self, i):
+        """(n, 2) int16 at 32000."""
+        data = self.tunes[i][2][48:]
+        pairs = len(data) // (2 * mv.BLOCK)
+        L, R = [], []
+        for k in range(pairs):
+            p = k * 2 * mv.BLOCK
+            L.append(data[p:p + mv.BLOCK])
+            R.append(data[p + mv.BLOCK:p + 2 * mv.BLOCK])
+        lpcm, rpcm = decode_mono(b"".join(L)), decode_mono(b"".join(R))
+        n = min(len(lpcm), len(rpcm))
+        return np.stack([lpcm[:n], rpcm[:n]], 1)
+
+    def replace(self, i, pcm, rate):
+        data = bytearray(self._encode(pcm, rate))
+        old = self.tunes[i][2]
+        data[:12] = old[:12]
+        data[16:48] = old[16:48]                # the tune's own header but for the size
+        self.tunes[i][2] = bytes(data)
+
+    def _index(self):
+        """The index and header for the tunes as they are now: the category's count, then each tune's 96-byte entry
+        (its own as read, its name set). The game reads as many bytes as the header says (LoadCartridge, 0x27dac8),
+        so past 4096 the index grows by 2048."""
+        if not self.changed:
+            return self.index, self.head
+        n = len(self.tunes)
+        size = max(len(self.index), 4096)
+        while size < 64 + 96 * n:
+            size += 2048
+        idx = bytearray(size)
+        idx[:64] = self.index[:64]
+        struct.pack_into("<I", idx, 0, n)
+        for i, t in enumerate(self.tunes):
+            e = bytearray(t[3])
+            if bytes(e[12:]).split(b"\0")[0].decode("latin-1") != self.names[i]:
+                nm = self.names[i].encode("latin-1")[:NAME_ROOM]
+                e[12:] = nm + bytes(84 - len(nm))
+            idx[64 + 96 * i:64 + 96 * (i + 1)] = e
+        head = bytearray(self.head)
+        struct.pack_into("<I", head, 16, size)
+        return idx, head
 
     def build(self):
-        out = bytearray(self.head) + self.index
+        index, head = self._index()
+        out = bytearray(head) + index
         for i, t in enumerate(self.tunes):
             # the audio after the 48-byte header on a 2048-byte boundary, as the disc has it
             while (len(out) + 48) % 2048:

@@ -28,6 +28,7 @@ for i, w in enumerate(("FL", "FR", "RR", "RL")):
     _f(base + 8, "f", "Wheel%s.Z" % w, "Wheels", "up, m")
     _f(base + 12, "f", "Wheel%s.Radius" % w, "Wheels", "m")
     _f(base + 16, "f", "Wheel%s.Width" % w, "Wheels", "m")
+    _f(base + 24, "f", "Wheel%s.DrawY" % w, "Wheels", "the drawn wheel moved sideways, m")
 _f(272, "f", "CenterOfGravity.X", "Body", "m")
 _f(276, "f", "CenterOfGravity.Y", "Body", "m")
 _f(280, "f", "CenterOfGravity.Z", "Body", "m")
