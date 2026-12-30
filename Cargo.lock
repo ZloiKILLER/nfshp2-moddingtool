@@ -1271,7 +1271,7 @@ checksum = "7f24254aa9a54b5c858eaee2f5bccdb46aaf0e486a595ed5fd8f86ba55232a70"
 
 [[package]]
 name = "hp2"
-version = "0.17.0"
+version = "0.18.0"
 dependencies = [
  "cc",
  "chrono",
@@ -1585,7 +1585,7 @@ dependencies = [
 
 [[package]]
 name = "modtool"
-version = "0.17.0"
+version = "0.18.0"
 dependencies = [
  "eframe",
  "hp2",

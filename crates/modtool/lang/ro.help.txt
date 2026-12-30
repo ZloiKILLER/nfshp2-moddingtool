@@ -1,0 +1,69 @@
+NFSHP2 Mod Tool modifică mașinile, pistele, modelele, imaginile, textele, meniurile, sunetele și filmele din Need for Speed: Hot Pursuit 2. Lucrează cu fișierele unui joc instalat: folderul data\ al portului pentru PC sau o imagine de disc pe care o extrage pentru tine.
+
+CUM FUNCȚIONEAZĂ
+Ce modifici așteaptă în bara din partea de jos a ferestrei: „Nesalvat: skinul 2 (BMW M5), fizica (Lotus Elise)”. Nimic nu intră în joc până nu apeși Salvează în joc; atunci se scrie tot, sau nimic, dacă ceva împiedică asta. Renunță la modificări șterge ce așteaptă. Poți trece de la o pagină la alta și poți modifica mai multe lucruri înainte de salvare. Doar instalarea sau scoaterea unui mod și Restaurează toate originalele… au efect imediat, după o întrebare.
+Prima dată când un fișier este modificat, originalul se păstrează lângă el ca <fișier>.orig, iar Restaurează originalul îl pune la loc. Fiecare salvare ulterioară păstrează și versiunea pe care o înlocuiește (cele mai noi 5 ale fiecărui fișier), pe pagina Modificările mele.
+În liste, ● arată ce diferă de original.
+
+JOCUL
+Programul găsește jocul acolo unde l-a instalat programul de instalare al portului. Dacă nu, apasă Schimbă… în partea de jos a meniului lateral și alege folderul cu speed.exe. Reîncarcă citește jocul din nou. Deschide o imagine de disc (Ctrl+K sau prima pagină, când nu este deschis niciun joc) extrage o singură dată un .iso din orice regiune, într-un folder de lângă el.
+
+FEREASTRA
+Meniul lateral conține secțiunile; filele de sub titlu sunt paginile unei secțiuni. Ctrl+PgUp și Ctrl+PgDn trec prin toate, Ctrl+B restrânge meniul.
+    Caută (Ctrl+K) găsește o mașină, o pistă, o imagine, un sunet, un model, un fișier de meniu, un film sau o comandă după o parte din nume. Filtrează (Ctrl+F) scurtează lista paginii.
+    Pe fereastră se pot trage fișiere: un model (OBJ), imagini (PNG), sunete, muzică, un videoclip, valorile unei mașini (JSON), un tabel de texte (TSV), un mod (.hp2mod), o imagine de disc (.iso) sau folderul unui joc. Ele ajung la mașina, pista sau fișierul afișat.
+    Setări (rotița dințată): limba, tema, culoarea de accent, dimensiunea textului, cum sunt desenate previzualizările, editorul de imagini, modul de lucru (PS2 sau port pentru PC) și toate fișierele jocului.
+    Jurnalul arată tot ce a făcut programul.
+
+MAȘINI
+De curse, Poliție și Trafic sunt cele trei liste. Filele unei mașini:
+    Skinuri: dă clic pe un număr de sub mașină ca să vezi acel skin pe ea. Modifică într-un editor îl deschide în programul tău, iar fiecare salvare de acolo ajunge aici de la sine. Importă din fișier… ia orice imagine și o aduce la dimensiunea skinului; Salvează ca PNG… îți dă fișierul. Toate imaginile mașinii… are luminile, siglele și restul.
+    Culoare: vopseaua skinului afișat. Ia una dintre culorile pe care le poate numi radioul poliției sau oricare alta, cu un clic pe pătratul mare. Poliția nu numește o culoare aleasă de tine, ci doar mașina. Siglele, luminile și geamurile rămân cum sunt. Finisaj arată cum strălucește vopseaua; Auto ia ce folosește jocul pentru o astfel de culoare. Semnul + de după skinuri adaugă încă o culoare unei mașini de curse sau versiunii ei NFS Edition, până la 10: o alegi în selecția mașinii, iar adversarii merg și ei cu ea. Ultimele skinuri sunt cele adăugate de portul pentru PC: culori în plus pentru zece mașini și NFS Edition pentru BMW M5 și Z8; și ele pot fi revopsite și modificate. Un astfel de skin, ca și unul care nu este în joc, poate fi copiat în culorile mașinii cu butonul de sub el.
+    Model: Salvează ca OBJ…, modifică-l în Blender sau în alt program 3D, apoi Înlocuiește modelul… cu același fișier. Merge orice formă; piesele ajung la locul lor după nume, așa că păstrează numele obiectelor și ale materialelor. În Blender importă și exportă cu Up Z, Forward Y. Acum și Original le compară pe cele două. De mai departe jocul desenează caroserii mai simple (detaliu B, C, D): pune în OBJ copii mai simple cu aceste nume sau lasă programul să le facă din caroseria ta când te întreabă. Detalii: piesele mașinii le deschide lista.
+    Fizică: greutate, putere, aderență, frâne, trepte și așa mai departe; o valoare se aplică atunci când apeși Enter sau ieși din câmp. Puterea și aderența înmulțesc originalul. Arată toate valorile deschide lista întreagă. Versiunea HP este geamăna mai rapidă a mașinii. Compară cu pune alături valorile altei mașini. Valorile pot fi salvate într-un fișier și luate dintr-unul.
+    Sunet: sunetele motorului, de ascultat, de salvat și de înlocuit. Unele mașini folosesc aceleași sunete: pagina spune asta.
+    În meniuri: numele și cifrele din ecranul de selecție a mașinii, în toate limbile. Sunt doar cuvinte.
+Restaurează toată mașina pune la loc toate acestea pentru acea mașină.
+
+DIN UNDERGROUND
+Pune o mașină din primul Need for Speed Underground (PC) în locul unei mașini din joc. Alege o dată folderul Underground, apoi o mașină din bandă, mașina pe care o înlocuiește și ce vine cu ea: roțile, luminile, sunetul motorului, numele și sigla, fizica, cifrele din meniuri. Pune în joc durează puțin, iar rezultatul așteaptă în bară ca orice modificare. BMW M5 este locul cel mai sigur. Claxonul, ștergătoarele și urmele de lovituri rămân ale mașinii vechi.
+
+PISTE
+Lista are fiecare pistă după nume; harta îi arată rutele.
+    Deschide în 3D arată toată pista în patru vederi deodată; un dublu clic pe o vedere o mărește. De sus este o hartă: trage ca să o muți, rotița face zoom, clic dreapta așază șoferul. Liberă zboară deasupra pistei: butonul stânga rotește, W A S D Q E zboară, cu Shift mai repede. Șofer privește de pe locul șoferului; cu Condu pe coliziuni mergi chiar pe solul pistei (W accelerează, S frânează, A D virează).
+    Scenă, Coliziuni, Benzi și Repere aleg ce arată o vedere: coliziunile după felul solului, rutele și traiectoriile mașinilor conduse de calculator, grilele de start, liniile de start, punctele intermediare și camerele de reluare. Un clic spune ce se află acolo; Măsoară este o riglă. Exportă OBJ salvează de acolo coliziunile, benzile și traseele camerelor.
+    Înlocuiește părți… ia părțile care sunt într-un OBJ. Mașinile merg în continuare pe solul vechi, așa că mută drumul doar puțin.
+    Imagini le are pe cele ale pistei.
+
+OAMENI ȘI OBIECTE
+Celelalte modele: platforma din meniuri, husa mașinii și pistele mici; banda cu țepi, butoiul, racheta și marcajele din cursă; șoferii și polițiștii; bordurile pentru vederea din interior. Privește-le în 3D, salvează-le ca OBJ și importă un OBJ în locul lor.
+
+TEXTE ȘI MENIURI
+    Texte: fiecare rând în cele șase limbi ale jocului; dublu clic ca să-l modifici. Salvează ca tabel… și Importă un tabel… sunt pentru multe rânduri deodată. Se pot afișa doar literele din fontul jocului. Se văd și textele portului, dar ele nu se modifică aici.
+    Ecrane de meniu: fiecare ecran așa cum îl desenează jocul. Trage un obiect sau schimbă-i în dreapta locul, dimensiunea, culoarea, textul sau imaginea. HUD-ul cursei este în INGAMEB.BUN; miniharta este desenată de codul jocului, așa că acolo se vede, dar nu poate fi mutată. Culorile ei sunt în dreapta: drumul și fundalul se schimbă pe toate pistele deodată, și pe PS2, iar marcajele doar în portul pentru PC, începând cu versiunea 0.21. Pătratul de lângă o culoare deschide o paletă.
+    Imagini: toate imaginile din meniuri și din celelalte fișiere comune.
+
+IMAGINI
+Miniaturi sau Listă. Un clic pe previzualizare deschide imaginea mare: rotița face zoom, A arată transparența, iar o imagine modificată poate fi comparată cu originalul.
+    Un PNG înlocuiește imaginea cu același nume. Dacă are altă dimensiune, programul întreabă: imaginea poate lua noua dimensiune, iar una cu 16 culori poate primi 256. În modul de lucru PS2 jocul are puțină memorie (cam 5 MB liberi pentru toate mașinile dintr-o cursă), așa că mărește imaginile doar cât este nevoie. Cea mai mare are 1024 x 1024 la 16 culori sau 1024 x 512 la 256.
+    În modul de lucru pentru port, o imagine mărită din meniuri sau din HUD merge în data\replace: cea a jocului rămâne, iar portul o desenează pe a ta în locul ei, mai clară și la aceeași mărime. Restaurează originalul o scoate.
+
+SUNETE ȘI FILME
+    Muzică: jukeboxul. Adaugă muzică… primește WAV, MP3, OGG, FLAC sau AIFF, mai multe deodată; numele vin din etichetele fișierelor. Numele și unde se aude… stabilește artistul, titlul, albumul, genul și momentul: curse, urmăriri, meniuri sau mereu. Jocul are loc pentru 6 genuri, 20 de melodii pe gen și 32 în total; portul pentru PC nu are o astfel de limită.
+    Sunete: efecte și voci. Redă și Redă originalul le compară; dă clic pe o formă de undă ca să asculți din acel loc. Salvează toate sunetele… și Importă toate sunetele… lucrează cu tot jocul deodată. Rescrie BAN și DAT… reface vocile dintr-un folder cu WAV-uri, fiecare cu durata lui. Un sunet lăsat așa cum a fost salvat este omis.
+    Filme: redă unul, salvează-l ca AVI sau pune în locul lui orice videoclip, cu sunetul lui.
+
+MODIFICĂRI ȘI MODURI
+    Modificările mele: ce așteaptă să fie salvat și fiecare fișier modificat în joc, cu versiunile lui anterioare. Orice versiune poate fi pusă la loc.
+    Moduri: Instalează un mod… pune în joc un fișier .hp2mod și spune mai întâi ce schimbă. Scoate modul… dă înapoi ce era înainte. Două moduri pot modifica același fișier: intră ce a modificat fiecare (skinuri ale unor mașini diferite, valori, texte), iar unde amândouă au modificat același lucru se ia cel instalat ultimul. În dreapta faci un mod din propriile modificări: dă-i un nume și lasă deoparte fișierele care nu trebuie să intre.
+    Imagine de disc: o imagine de disc PS2 cu toate modificările tale salvate, pentru PCSX2, OPL sau un disc inscripționat. Este nevoie de imaginea originală, care este doar citită.
+
+PS2 SAU PORT PENTRU PC
+Modul de lucru din setări spune pentru ce este modul tău. Programul avertizează când fișierele jocului depășesc locul disponibil, iar o bandă de deasupra barei de stare arată cât de plin este.
+    PS2: memoria discului original, imagini de până la 1024 pe latură, cele 32 de melodii ale jukeboxului.
+    Port pentru PC: 128 MB pentru tot jocul (portul 0.20 și mai nou), imagini de până la 2048 pe latură, oricâte melodii. Un mod făcut așa s-ar putea să nu funcționeze pe un PS2.
+Ce nu poate accepta jocul însuși este refuzat în ambele cazuri.
+
+DIN LINIA DE COMANDĂ
+    ModTool.exe [folderul jocului]     fereastra
+    ModTool.exe --help                 aceeași muncă fără fereastră: mașini, imagini, sunete, imagini de disc

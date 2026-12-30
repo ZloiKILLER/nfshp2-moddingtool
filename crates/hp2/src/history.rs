@@ -411,9 +411,14 @@ fn lay(path: &Path, b: &[u8]) -> Res<PathBuf> {
     Ok(tmp)
 }
 
+/// So many bytes for this file say that it is not there: an empty one that the disc never had.
+pub fn none(path: &Path, size: usize) -> bool {
+    size == 0 && !orig(path).exists() && (is_added(path) || !path.exists())
+}
+
 /// These files written as one change: all of them or none. A file the same as it is stays untouched. Each file keeps the
 /// disc's copy the first time and the version it replaces after (the install's files may be hard links, so they are renamed
-/// over, never written into). Answers the paths written.
+/// over, never written into). One that is none() goes. Answers the paths written.
 pub fn write_files<B: Deref<Target = T>, T: AsRef<[u8]> + ?Sized>(
     files: impl IntoIterator<Item = (PathBuf, B)>, why: &'static str,
 ) -> Res<Vec<PathBuf>> {
@@ -429,6 +434,10 @@ pub fn try_write_files<B: Deref<Target = T>, T: AsRef<[u8]> + ?Sized>(
             let (path, b) = f?;
             let b: &[u8] = (*b).as_ref();
             if same(&path, b) {
+                continue;
+            }
+            if none(&path, b.len()) {
+                ops.extend(path.exists().then(|| Op::new(What::Disc, &path, None, why)));
                 continue;
             }
             ops.push(if same(&orig(&path), b) && !is_added(&path) {
@@ -672,14 +681,30 @@ impl State {
     }
 }
 
+/// Where this game has a package's file: at its path, or at the other place of that file, when the package was made on a game
+/// whose installer did not know the names of 32 files yet (disc::hashes_of), or this game was.
+fn places(data: &Path, man: &Manifest) -> Vec<String> {
+    let mut index = None;
+    let place = |e: &Entry| {
+        if under(data, &e.path).exists() {
+            return e.path.clone();
+        }
+        let index = index.get_or_insert_with(|| crate::files::read_index(data).unwrap_or_default());
+        let hashes = if index.is_empty() { Vec::new() } else { crate::disc::hashes_of(&e.path) };
+        let other = index.iter().find(|(h, rel)| hashes.contains(h) && under(data, rel).is_file());
+        other.map_or(e.path.clone(), |x| x.1.clone())
+    };
+    man.files.iter().map(place).collect()
+}
+
 pub fn check_package(data: &Path, man: &Manifest) -> Res<Vec<(String, State)>> {
     let added = upper(added_files(data));
-    let of = |e: &Entry| -> Res<State> {
-        let p = under(data, &e.path);
+    let of = |e: &Entry, rel: &str| -> Res<State> {
+        let p = under(data, rel);
         if !p.exists() {
             return Ok(State::New);
         }
-        let (now, disc, mine) = (sha1(&p)?, orig(&p), added.contains(&e.path.to_uppercase()));
+        let (now, disc, mine) = (sha1(&p)?, orig(&p), added.contains(&rel.to_uppercase()));
         if now == e.sha1 {
             return Ok(State::Same);
         }
@@ -697,7 +722,7 @@ pub fn check_package(data: &Path, man: &Manifest) -> Res<Vec<(String, State)>> {
             State::OverOriginal
         })
     };
-    man.files.iter().map(|e| Ok((e.path.clone(), of(e)?))).collect()
+    man.files.iter().zip(places(data, man)).map(|(e, rel)| of(e, &rel).map(|s| (rel, s))).collect()
 }
 
 /// The game's file with what a package's copy changed, when the file has other changes already and both were made over the
@@ -710,14 +735,44 @@ fn beside(p: &Path, e: &Entry, theirs: &[u8]) -> Res<Option<Merged>> {
     let (base, mine) = (fs::read(&disc)?, fs::read(p)?);
     Ok(if mine == base || mine == theirs { None } else { merge(&base, &mine, theirs, Wins::Theirs) })
 }
+fn is_index(e: &Entry) -> bool {
+    e.path.eq_ignore_ascii_case("index.txt")
+}
+/// data\index.txt for a package made on a game with another one (other places of the same files, another region's disc): this
+/// game's, and the package's lines of files this game had not. A line of a file that is not there would keep the game from
+/// starting. None: the package's was made over the same one.
+fn index_over(data: &Path, man: &Manifest, e: &Entry, theirs: &[u8]) -> Res<Option<Merged>> {
+    let p = under(data, &e.path);
+    let disc = orig(&p);
+    if !is_index(e) || !p.is_file() || e.disc_sha1.as_deref() == Some(&sha1(if disc.is_file() { &disc } else { &p })?[..]) {
+        return Ok(None);
+    }
+    let hash = |l: &str| l.split_once(' ').and_then(|x| u32::from_str_radix(x.0, 16).ok());
+    let mut text = crate::chunk::latin1(&fs::read(&p)?);
+    let mut had: HashSet<u32> = text.lines().filter_map(hash).collect();
+    let brought: HashSet<String> = man.files.iter().map(|f| f.path.to_uppercase()).collect();
+    for l in crate::chunk::latin1(theirs).lines() {
+        let Some((_, rel)) = l.split_once(' ') else { continue };
+        let there = brought.contains(&rel.to_uppercase()) || (refused(rel).is_none() && under(data, rel).is_file());
+        if there && hash(l).is_some_and(|h| had.insert(h)) {
+            if !text.is_empty() && !text.ends_with('\n') {
+                text.push('\n');
+            }
+            text += l;
+            text.push('\n');
+        }
+    }
+    Ok(Some(Merged { bytes: crate::chunk::to_latin1(&text), both: Vec::new() }))
+}
 /// A package's manifest and what each of its files would do here.
 pub fn look_package(data: &Path, path: &Path) -> Res<(Manifest, Vec<(String, State)>)> {
     let (mut z, man) = open_package(path)?;
     let mut plan = check_package(data, &man)?;
-    for (e, s) in man.files.iter().zip(&mut plan).filter(|x| x.1.1 == State::OverChange) {
+    let more = |e: &Entry, s: State| s == State::OverChange || (is_index(e) && s != State::Same);
+    for (e, s) in man.files.iter().zip(&mut plan).filter(|x| more(x.0, x.1.1)) {
         let mut b = Vec::new();
         z.by_name(&format!("files/{}", e.path)).map_err(|x| Fault::from(io::Error::from(x)))?.read_to_end(&mut b)?;
-        if beside(&under(data, &e.path), e, &b)?.is_some() {
+        if index_over(data, &man, e, &b)?.or(beside(&under(data, &s.0), e, &b)?).is_some() {
             s.1 = State::Beside;
         }
     }
@@ -795,8 +850,8 @@ pub fn install(data: &Path, path: &Path, log: &mut dyn FnMut(Line)) -> Res<Insta
     let added = upper(added_files(data));
     let (mut ops, mut said): (Vec<Op>, Vec<Line>) = Default::default();
     let mut put = || -> Res<()> {
-        for e in &man.files {
-            let p = under(data, &e.path);
+        for (e, rel) in man.files.iter().zip(places(data, &man)) {
+            let p = under(data, &rel);
             make_parent(&p).map_err(|x| why_not(x, &p))?;
             let tmp = with(&p, ".new");
             ops.push(Op::new(What::Put, &p, Some(tmp.clone()), "mod"));
@@ -810,21 +865,22 @@ pub fn install(data: &Path, path: &Path, log: &mut dyn FnMut(Line)) -> Res<Insta
                 bail!("%s: the package's copy is damaged", &e.path);
             }
             let mut sum = e.sha1.clone();
-            if had && let Some(m) = beside(&p, e, &fs::read(&tmp)?)? {
+            let theirs = if had { fs::read(&tmp)? } else { Vec::new() };
+            if had && let Some(m) = index_over(data, &man, e, &theirs)?.or(beside(&p, e, &theirs)?) {
                 fs::write(&tmp, &m.bytes).map_err(|x| why_not(x, &p))?;
                 sum = sha1(&tmp)?;
-                said.push(line!("%s: put together with what was changed there already", &e.path));
+                said.push(line!("%s: put together with what was changed there already", &rel));
                 if !m.both.is_empty() {
-                    said.push(line!("%s: changed by both, the mod's is taken: %s", &e.path, m.both.join(", ")).bad());
+                    said.push(line!("%s: changed by both, the mod's is taken: %s", &rel, m.both.join(", ")).bad());
                 }
             }
             let mut was = if had { "disc" } else { "none" };
-            if had && (orig(&p).exists() || added.contains(&e.path.to_uppercase())) {
-                let keep = before(data, &id, &e.path);
+            if had && (orig(&p).exists() || added.contains(&rel.to_uppercase())) {
+                let keep = before(data, &id, &rel);
                 make_parent(&keep).and_then(|()| copy(&p, &keep)).map_err(|x| why_not(x, &p))?;
                 was = "kept";
             }
-            rec.files.push(Placed { path: e.path.clone(), sha1: sum, before: was.into() });
+            rec.files.push(Placed { path: rel, sha1: sum, before: was.into() });
         }
         // written first: a power cut in the next moment can still be undone
         let all: Vec<Installed> = mods.iter().cloned().chain([rec.clone()]).collect();

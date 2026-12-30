@@ -10,7 +10,7 @@ use crate::chunk::{i32_at, put_u32, u32_at};
 use crate::donor::{self, Car};
 use crate::physics::{self, Changes, Values};
 use crate::vec3::V3;
-use crate::{Line, Res, car, line, num, restore, tex, u1engine};
+use crate::{Line, Res, car, colour, line, num, restore, tex, u1engine};
 
 /// The physics the donor's own takes the place of (physics::FIELDS' groups).
 const GROUPS: [&str; 7] = ["Body", "Tyres", "Suspension", "Gearbox", "Engine", "Aero", "Control"];
@@ -112,7 +112,7 @@ pub fn plate(out: &mut Out, car: &str, donor: &Car, log: &mut dyn FnMut(Line)) -
 // ---- the car select's colours ----------------------------------------------------------------------------------------------
 
 /// CIE L*a*b* of an sRGB colour (0..1).
-fn lab(rgb: V3) -> V3 {
+pub(crate) fn lab(rgb: V3) -> V3 {
     let c = rgb.map(|c| if c > 0.04045 { ((c + 0.055) / 1.055).powf(2.4) } else { c / 12.92 });
     let of = |m: V3, white: f64| {
         let x = (c[0] * m[0] + c[1] * m[1] + c[2] * m[2]) / white;
@@ -175,7 +175,14 @@ fn colour_name(swatch: &str) -> String {
 /// paints[k-1]): each skin takes the nearest plain swatch (lightness at half), the paint type and light material the game's
 /// skins with that swatch have (the light material is how CARSKIN is lit), and the swatch's colour as its name.
 pub fn colours(out: &mut Out, car: &str, paints: &[V3], log: &mut dyn FnMut(Line)) -> Res<()> {
-    let mut b = out.now(GLOBALB)?;
+    let was = out.now(GLOBALB)?;
+    // (those added to the car were painted on its own body)
+    let mut b = colour::without(&was, car)?;
+    let gone = colour::added(&was)?.len() - colour::added(&b)?.len();
+    if gone > 0 {
+        log(line!("%s: %d added colours taken away", car, gone));
+        out.put(GLOBALB, b.clone());
+    }
     let all = swatches(&*restore::source(&out.path(GLOBALB))?)?;
     let mut skins: Vec<usize> = restore::skin_records(&b, car)?.into_values().collect();
     skins.sort();

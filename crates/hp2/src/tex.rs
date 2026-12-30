@@ -56,6 +56,12 @@ pub fn find_packs(buf: &[u8]) -> Vec<Chunk> {
     out
 }
 
+/// The name a texture pack says it has.
+pub fn pack_name(buf: &[u8], pack: &Chunk) -> Option<String> {
+    let head = *pack.inside(buf).ok()?.first()?;
+    Some(name_at(buf, head.body(), 16.min(head.size)))
+}
+
 /// A texture's record in its pack.
 #[derive(Clone, Debug, Default, PartialEq)]
 pub struct Texture {
@@ -172,6 +178,13 @@ impl Texture {
     }
 }
 
+impl Texture {
+    /// Where its palette lies in the file.
+    pub fn palette_place(&self) -> Range<usize> {
+        self.at(self.palette_at, self.palette_size)
+    }
+}
+
 /// Every texture of every pack in a file.
 pub fn read_textures(buf: &[u8]) -> Vec<Texture> {
     let mut out = Vec::new();
@@ -256,6 +269,10 @@ fn clut_place(i: usize, entries: usize, bpp: u8) -> usize {
 
 // ---- decode ------------------------------------------------------------------------------------------------------------------
 
+/// A colour of the game's as pictures have it.
+pub fn twice(c: Rgba) -> Rgba {
+    [c[0], c[1], c[2], c[3].saturating_mul(2)]
+}
 /// The CLUT in palette order, GS bytes.
 pub fn palette(t: &Texture, buf: &[u8]) -> Vec<Rgba> {
     let raw: Vec<Rgba> = t.raw(buf).1.chunks_exact(4).map(|c| c.try_into().unwrap()).collect();
@@ -283,7 +300,6 @@ pub fn shown(t: &Texture, buf: &[u8], level: usize) -> Option<Pic> {
     if t.width == 0 || t.height == 0 {
         return None;
     }
-    let twice = |c: Rgba| [c[0], c[1], c[2], c[3].saturating_mul(2)];
     let m = *t.mips().get(level)?;
     let px: Vec<u8> = match t.bpp {
         32 => buf.get(t.at(m.off, m.len))?.chunks_exact(4).flat_map(|c| twice(c.try_into().unwrap())).collect(),
@@ -301,7 +317,8 @@ pub fn shown(t: &Texture, buf: &[u8], level: usize) -> Option<Pic> {
 
 // ---- encode ------------------------------------------------------------------------------------------------------------------
 
-fn gs_alpha(c: Rgba) -> Rgba {
+/// A colour as the game's pictures have it: half of the alpha.
+pub fn gs_alpha(c: Rgba) -> Rgba {
     [c[0], c[1], c[2], if c[3] == 255 { 128 } else { c[3] / 2 }]
 }
 fn gs(p: &Pic) -> Vec<Rgba> {
@@ -373,7 +390,8 @@ fn write_indexed(buf: &mut [u8], t: &Texture, pal: &[Rgba], levels: impl Iterato
     }
     write_palette(buf, t, pal);
 }
-fn write_palette(buf: &mut [u8], t: &Texture, pal: &[Rgba]) {
+/// The CLUT of a texture written, GS bytes in palette order.
+pub fn write_palette(buf: &mut [u8], t: &Texture, pal: &[Rgba]) {
     let n = t.palette_size / 4;
     for (i, c) in pal.iter().enumerate().take(n) {
         let at = t.base + t.palette_at + 4 * clut_place(i, n, t.bpp);
@@ -719,6 +737,81 @@ fn encode_with_kids(
     } else {
         line!("new palette, %d colours kept for the textures that share it", keep.len())
     }
+}
+
+// ---- a pack made anew ----------------------------------------------------------------------------------------------------
+
+const PACK_HEAD: u32 = 0x30300002;
+/// Its payload: the pack's name (16) and its file's.
+const HEAD: usize = 84;
+
+/// A texture by itself, to be put into a pack: its record (the places in it are made anew) and its own pixels and palette.
+#[derive(Clone, Debug, PartialEq)]
+pub struct Loose {
+    pub name: String,
+    record: Vec<u8>,
+    image: Vec<u8>,
+    palette: Vec<u8>,
+}
+impl Loose {
+    /// A retail texture with pixels of its own.
+    pub fn of(buf: &[u8], t: &Texture) -> Loose {
+        let (image, palette) = t.raw(buf);
+        let mut record = buf[t.rec_at..t.rec_at + RECORD].to_vec();
+        // (its places and whose pixels it shows are the pack's)
+        record[0x30..0x38].fill(0);
+        put_u32(&mut record, 0x40, 0);
+        Loose { name: t.name.clone(), record, image: image.to_vec(), palette: palette.to_vec() }
+    }
+    /// The same under another name (23 letters at most).
+    pub fn named(mut self, name: &str) -> Loose {
+        self.record[8..0x20].fill(0);
+        self.record[8..8 + name.len()].copy_from_slice(name.as_bytes());
+        put_u32(&mut self.record, 0x20, bhash(name));
+        self.name = name.into();
+        self
+    }
+    /// The same with another picture of its size.
+    pub fn drawn(&self, p: &Pic) -> Res<Loose> {
+        let blank = Loose { image: vec![0; self.image.len()], palette: vec![0; self.palette.len()], ..self.clone() };
+        let mut b = pack("", "", &[blank], 0);
+        let t = read_textures(&b).remove(0);
+        encode_into(&mut b, &t, p, false)?;
+        let (image, palette) = t.raw(&b);
+        Ok(Loose { image: image.to_vec(), palette: palette.to_vec(), ..self.clone() })
+    }
+    /// Its pixels and its palette.
+    pub fn bytes(&self) -> impl Iterator<Item = u8> + '_ {
+        self.image.iter().chain(&self.palette).copied()
+    }
+}
+
+/// A texture pack for the place `at` of a file: its pixels lie at round places of the file.
+pub fn pack(name: &str, file: &str, all: &[Loose], at: usize) -> Vec<u8> {
+    const ROUND: usize = 128;
+    let mut head = vec![0; HEAD];
+    head[..name.len()].copy_from_slice(name.as_bytes());
+    head[16..16 + file.len()].copy_from_slice(file.as_bytes());
+    let (mut table, mut blob) = (Vec::new(), Vec::new());
+    for t in all {
+        let mut record = t.record.clone();
+        for (field, bytes) in [(0x30, &t.image), (0x34, &t.palette)] {
+            blob.resize(blob.len().next_multiple_of(ROUND), 0);
+            put_u32(&mut record, field, blob.len() as u32);
+            blob.extend_from_slice(bytes);
+        }
+        table.extend(record);
+    }
+    let mut w = Writer::new(at);
+    w.open(PACK);
+    w.leaf(PACK_HEAD, &head);
+    w.leaf(PACK_INFO, &table);
+    w.open(PACK_DATA);
+    w.raw(&vec![FILLER; w.tell().next_multiple_of(ROUND) - w.tell()]);
+    w.raw(&blob);
+    w.close();
+    w.close();
+    w.out
 }
 
 /// How many different colours a picture has.

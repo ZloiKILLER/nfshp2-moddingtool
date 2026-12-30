@@ -11,7 +11,7 @@
 use crate::assets::GLOBALB;
 use crate::chunk::{latin1, name_at};
 use crate::history::{rel_to, under, walk};
-use crate::{Line, Res, car, line, stage};
+use crate::{Line, Res, car, disc, line, stage};
 use rayon::prelude::*;
 use rustc_hash::{FxHashMap, FxHashSet};
 use std::path::Path;
@@ -24,19 +24,25 @@ const KINDS: [(&str, &str, &str); 20] = [
     ("CAM", "cut-scene camera", ""), ("nis", "cut-scene", ""), ("CTB", "engine sound curves", ""), ("LTB", "engine sound curves", ""),
     ("EVT", "speech events", ""), ("IRX", "PS2 module", ""), ("62", "the game's program", ""), ("TAG", "disc tag", ""),
 ];
-const MORE_KINDS: [(&str, &str, &str); 2] = [("ICO", "PS2 icon", ""), ("table", "speech table", "")];
+const MORE_KINDS: [(&str, &str, &str); 3] = [("ICO", "PS2 icon", ""), ("table", "speech table", ""), ("NAM", "speech table", "")];
 const PORT_FILES: [(&str, &str); 4] = [
     ("index.txt", "the port: the game's file index"),
     ("lang", "the port: its translations and text overrides"),
     ("text", "written by the installer for reading; the game does not read it"),
     ("ui", "the port: its cursor"),
 ];
-const DEAD: [(&str, &str); 5] = [
+const NO_NAME: &str = "no name the game builds matches it";
+const DEAD: [(&str, &str); 10] = [
     ("SOUND/JUKEBOX.JBC", "the program opens only JukeboxM.JBC (and the demo disc's)"),
     ("SOUND/SNDHDR.SNDBANK", "a build file, no reference in the program"),
     ("SOUND/SNDDATA.SNDBANK", "a build file, no reference in the program"),
     ("KEY.TXT", "a note of the disc"),
     ("NFS.TAG", "the program asks for PAL.TAG, not this"),
+    ("MOVIES/PANEL.AVI", NO_NAME),
+    ("MOVIES/PANEL2.AVI", NO_NAME),
+    ("MOVIES/LARGEWORLDDEMOEVENT256.AVI", NO_NAME),
+    ("MOVIES/INTRO/CREATION_EN.AVI", NO_NAME),
+    ("SOUND/SPEECH/HOTPURSUIT2PS2.NAM", NO_NAME),
 ];
 
 #[derive(Clone, Copy, PartialEq, Eq, Debug)]
@@ -60,7 +66,7 @@ pub struct Entry {
     pub kind: &'static str,
     /// The page that changes it.
     pub page: &'static str,
-    /// The name the game asks for it, when the install keeps it by its hash.
+    /// Its name on the disc, when the install keeps it by its hash.
     pub real: Option<String>,
 }
 impl Entry {
@@ -238,6 +244,7 @@ pub fn survey(data: &Path) -> Res<Vec<Entry>> {
     // what the port read in its test runs (the five recorded demos, 2026-11-14, HP2_FILELOG)
     let seen: FxHashSet<String> = include_str!("seen_files.txt").lines().map(|l| l.trim().to_uppercase()).filter(|l| !l.is_empty()).collect();
     let families: FxHashSet<String> = seen.iter().map(|s| family(s)).collect();
+    let table = disc::table_names();
     let mut out = Vec::new();
     for p in walk(data) {
         let rel = rel_to(&p, data);
@@ -249,8 +256,8 @@ pub fn survey(data: &Path) -> Res<Vec<Entry>> {
         let (kind, page) = kind(&rel).unwrap_or_default();
         let hs = index.get(&up);
         let real = |h: &u32| {
-            let unnamed = up.contains("UNNAMED") || up.starts_with("UNKNOWN/");
-            asked.get(h).filter(|_| unnamed).map(|n| n.replace('\\', "/"))
+            let unnamed = up.contains("UNNAMED") || up.starts_with("UNKNOWN/") || up.starts_with("REPLAY/DEMO/");
+            asked.get(h).or(table.get(h)).filter(|_| unnamed).map(|n| n.replace('\\', "/"))
         };
         let name = rel.rsplit('/').next().unwrap();
         let port = PORT_FILES.iter().find(|f| f.0 == top).or(PORT_FILES.iter().find(|f| f.0 == name));
@@ -261,8 +268,9 @@ pub fn survey(data: &Path) -> Res<Vec<Entry>> {
             Some(_) if size == 0 => (Class::Empty, "empty in the original"),
             Some(hs) if hs.iter().any(|h| asked.contains_key(h)) => (Class::Used, "used: the game asks for it by name"),
             _ if seen.contains(&up) => (Class::Used, "used: read in the port's test runs"),
-            _ if families.contains(&family(&up)) => (Class::Used, "used: its numbered family is read"),
-            _ if up.contains("UNNAMED") || dead.is_some() => (Class::Unused, dead.map_or("no name the game builds matches it", |d| d.1)),
+            // (a replay's numbers are its day and its track: the program has the names of a few, whole)
+            _ if !up.starts_with("REPLAY/") && families.contains(&family(&up)) => (Class::Used, "used: its numbered family is read"),
+            _ if up.contains("UNNAMED") || dead.is_some() => (Class::Unused, dead.map_or(NO_NAME, |d| d.1)),
             _ => (Class::NotSeen, "not seen in the port's test runs (may still be used: cut-scenes, regions, demos)"),
         };
         let real = hs.filter(|_| class != Class::Backup).and_then(|hs| hs.iter().find_map(real));

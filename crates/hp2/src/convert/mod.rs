@@ -50,10 +50,11 @@ use crate::restore::{self, FRONTB};
 use crate::stage::{self, Bytes, Files};
 use crate::tex::{self, Texture};
 use crate::vec3::{V3, bounds, cross, div, norm, sub, wide};
-use crate::{Line, Res, bail, car, collide, fault, line};
+use crate::{Line, Res, bail, car, collide, colour, fault, line};
 use atlas::{Atlas, Key, SkinParts, Swatch, grey, tiled};
 use badges::Badges;
 pub use menus::content;
+pub(crate) use record::lab;
 use model::{Corner, Faces, Mesh, Obj};
 use wheels::{Wheel, brake_depth};
 
@@ -624,7 +625,7 @@ pub fn carried_over(data: &Path, target: &str, made: &[(PathBuf, Bytes)], before
         out.put(CAR_TEXTURES, buf);
     }
     if let Some(b) = of(GLOBALB) {
-        let mut buf = now(GLOBALB)?;
+        let mut buf = colour::without(&now(GLOBALB)?, car)?;
         restore::record_over(&mut buf, b, before, car)?;
         restore::skins_back(&mut buf, b, car)?;
         restore::plate_back(&mut buf, b, car)?;

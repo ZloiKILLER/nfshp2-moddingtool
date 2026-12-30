@@ -265,7 +265,7 @@ impl DonorPage {
             if skins.is_empty() {
                 skins.push(1);
             }
-            Ok(Bits { geo, pics, ctype: car::car_type(&recs, &car).cloned(), skins })
+            Ok(Bits { geo, pics, ctype: car::car_type(&recs, &car).cloned(), skins, port: 0, editions: vec![] })
         };
         let b = read().inspect_err(|e| core.say(line!("%s: %s", &car, &e.line))).ok().map(Arc::new);
         self.targets.bits.insert(car, b.clone());

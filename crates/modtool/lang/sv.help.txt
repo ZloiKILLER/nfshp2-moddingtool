@@ -1,0 +1,69 @@
+NFSHP2 Mod Tool ändrar bilarna, banorna, modellerna, bilderna, texterna, menyerna, ljuden och filmerna i Need for Speed: Hot Pursuit 2. Det arbetar med filerna i ett installerat spel: PC-portens mapp data\ eller en skivavbildning som det packar upp åt dig.
+
+SÅ FUNGERAR DET
+Det du ändrar väntar i fältet längst ned i fönstret: ”Inte sparat: lackering 2 av BMW M5, fysik för Lotus Elise”. Inget hamnar i spelet förrän du trycker på ”Spara i spelet”; då skrivs allt, eller inget om något är i vägen. ”Förkasta ändringar” släpper det som väntar. Du kan gå från sida till sida och ändra flera saker innan du sparar. Bara att installera eller ta bort en modd och ”Återställ alla original…” sker direkt, efter en fråga.
+Första gången en fil ändras sparas originalet bredvid den som <fil>.orig, och ”Återställ original” hämtar tillbaka det. Varje senare sparning behåller också versionen som den ersätter (de 5 senaste av varje fil), på sidan ”Mina ändringar”.
+I listorna markerar ● det som skiljer sig från originalet.
+
+SPELET
+Programmet hittar spelet där portens installation lade det. Om inte, tryck på ”Ändra…” längst ned i sidomenyn och välj mappen med speed.exe. ”Läs om” läser spelet på nytt. ”Öppna en skivavbildning” (Ctrl+K, eller den första sidan när inget spel är öppet) packar upp en .iso från valfri region en gång, i en mapp bredvid den.
+
+FÖNSTRET
+Sidomenyn har avdelningarna; flikarna under rubriken är en avdelnings sidor. Ctrl+PgUp och Ctrl+PgDn går igenom alla, Ctrl+B fäller ihop menyn.
+    Sök (Ctrl+K) hittar en bil, en bana, en bild, ett ljud, en modell, en menyfil, en film eller ett kommando efter en del av namnet. Filter (Ctrl+F) begränsar sidans lista.
+    Filer kan släppas på fönstret: en modell (OBJ), bilder (PNG), ljud, musik, en video, en bils värden (JSON), en tabell med texter (TSV), en modd (.hp2mod), en skivavbildning (.iso) eller en spelmapp. De går till bilen, banan eller filen som visas.
+    Inställningar (kugghjulet): språk, tema, accentfärg, textstorlek, hur förhandsvisningen ritas, bildredigeraren, läget (PS2 eller PC-port) och alla spelets filer.
+    Loggen visar allt som programmet har gjort.
+
+BILAR
+Tävlingsbilar, Polis och Trafik är de tre listorna. En bils flikar:
+    Lackeringar: klicka på en siffra under bilen för att se den lackeringen på den. ”Redigera i bildredigerare” öppnar den i ditt eget program, och varje sparning där kommer tillbaka av sig själv. ”Hämta från en fil…” tar vilken bild som helst och skalar den till lackeringens storlek; ”Spara som PNG…” ger dig filen. ”Alla bilder för bilen…” har dess lampor, emblem och resten.
+    Färg: lacken i lackeringen som visas. Ta en av färgerna som polisradion kan nämna, eller vilken annan som helst med ett klick på den stora rutan. En egen färg nämner polisen inte, bara bilen. Emblem, lampor och glas förblir som de är. ”Glans” är hur den glittrar; ”Auto” tar det som spelet har för en sådan färg. Tecknet + efter lackeringarna ger en tävlingsbil eller dess NFS Edition en färg till, upp till 10: du väljer den i bilvalet, och motståndarna kör också med den. De sista lackeringarna är de som PC-porten lägger till: fler färger för tio bilar och NFS Edition av BMW M5 och Z8; även de kan lackeras om och redigeras. En sådan lackering, och en som inte är i spelet, kan kopieras till bilens egna färger med knappen under den.
+    Modell: ”Spara som OBJ…”, ändra i Blender eller ett annat 3D-program, sedan ”Ersätt modellen…” med samma fil. Alla former går bra; delarna hittar sin plats efter namnen, så behåll namnen på objekt och material. Importera och exportera i Blender med Up Z, Forward Y. ”Nu” och ”Original” jämför de två. Längre bort ritar spelet enklare karosser (detaljnivå B, C, D): lägg enklare kopior med de namnen i OBJ-filen, eller låt programmet göra dem av din kaross när det frågar. ”Detaljer: bilens delar” öppnar listan över delarna.
+    Fysik: vikt, effekt, grepp, bromsar, växlar och så vidare; ett värde börjar gälla när du trycker på Enter eller lämnar fältet. Effekt och grepp anges som gånger originalet. ”Visa alla värden” öppnar hela listan. HP-versionen är bilens snabbare tvilling. ”Jämför med” visar en annan bils värden bredvid. Värdena kan sparas i en fil och hämtas från en.
+    Ljud: motorns ljud, att lyssna på, spara och ersätta. Vissa bilar delar på en uppsättning: sidan talar om det.
+    I menyerna: namnet och värdena i bilvalet, på alla språk. Det är bara ord.
+”Återställ hela bilen” återställer allt detta för den bilen.
+
+FRÅN UNDERGROUND
+Sätter in en bil från det första Need for Speed Underground (PC) i stället för en bil i spelet. Välj Undergrounds mapp en gång, sedan en bil i remsan, bilen som den ersätter och vad som följer med: hjul, lampor, motorljud, namn och emblem, fysik, värden i menyerna. ”Sätt in i spelet” tar en stund, och resultatet väntar i fältet som alla ändringar. BMW M5 är den säkraste platsen. Tutan, vindrutetorkarna och skadorna förblir den gamla bilens.
+
+BANOR
+Listan har alla banor med namn; kartan visar deras rutter.
+    ”Öppna i 3D” visar hela banan i fyra vyer på en gång; dubbelklicka på en vy för att förstora den. ”Uppifrån” är en karta: dra för att flytta, hjulet zoomar, högerklick placerar föraren. ”Fri” flyger över banan: dra med vänster för att vrida, W A S D Q E flyger, Shift är snabbare. ”Förare” ser från förarplatsen; med ”Kör på kollisionen” kör du på banans egen mark (W gas, S broms, A D styr).
+    Scen, Kollision, Rutter och Markeringar väljer vad en vy visar: kollisionen efter sorts underlag, datorbilarnas rutter och körlinjer, startuppställningarna, startlinjerna, mellantiderna och repriskamerorna. Ett klick talar om vad som finns där; ”Mät” är en linjal. ”Exportera OBJ” sparar där kollisionen, rutterna och kamerornas banor.
+    ”Ersätt delar…” tar delarna som finns i en OBJ. Bilarna kör fortfarande på den gamla marken, så flytta vägen bara lite.
+    ”Bilder” är banans egna.
+
+MÄNNISKOR OCH TING
+De andra modellerna: menyernas podium, bilöverdrag och små banor, loppets spikmatta, tunna, raket och markeringar, förare och poliser samt instrumentbrädorna i förarvyn. Titta på dem i 3D, spara dem som OBJ och hämta tillbaka en OBJ.
+
+TEXTER OCH MENYER
+    Texter: varje rad på spelets sex språk; dubbelklicka för att redigera. ”Spara tabell…” och ”Hämta tabell…” är för många rader på en gång. Bara bokstäverna i spelets typsnitt kan visas. Portens egna texter visas också, men ändras inte här.
+    Menyskärmar: varje skärm som spelet ritar den. Dra ett objekt, eller ändra dess plats, storlek, färg, text eller bild till höger. HUD:en i ett lopp finns i INGAMEB.BUN; spelets egen kod ritar dess minikarta, så den visas där men kan inte flyttas. Dess färger finns till höger: vägen och underlaget ändras på alla banor på en gång, även på PS2, och märkena bara i PC-porten, från version 0.21. Rutan bredvid en färg öppnar en palett.
+    Bilder: alla bilder i menyerna och de andra delade filerna.
+
+BILDER
+Rutor eller Lista. Ett klick på förhandsvisningen öppnar bilden stor: hjulet zoomar, A visar genomskinlighet, och en ändrad bild kan jämföras med originalet.
+    En PNG går till bilden med samma namn. Har den en annan storlek frågar programmet: bilden kan få den nya storleken, och en med 16 färger kan få 256. I PS2-läget har spelet ont om minne (ungefär 5 MB ledigt för alla bilar i ett lopp), så gör bilderna bara så stora som de behöver vara. Störst är 1024 x 1024 med 16 färger eller 1024 x 512 med 256.
+    I PC-portens läge hamnar en större bild för menyerna eller HUD:en i data\replace: spelets egen blir kvar, och porten ritar din på dess plats, skarpare och lika stor. ”Återställ original” tar bort den.
+
+LJUD OCH FILM
+    Musik: jukeboxen. ”Lägg till musik…” tar WAV, MP3, OGG, FLAC eller AIFF, flera på en gång; namnen kommer från filernas taggar. ”Namn och var den spelas…” anger artist, titel, album, genre och läge: lopp, jakter, menyer eller alltid. Spelet har plats för 6 genrer, 20 låtar per genre och 32 totalt; PC-porten har ingen sådan gräns.
+    Ljud: effekter och tal. ”Spela” och ”Spela originalet” jämför dem; klicka i en vågform för att spela därifrån. ”Spara alla ljud…” och ”Hämta alla ljud…” arbetar med hela spelet på en gång. ”Skriv om BAN och DAT…” gör talet på nytt från en mapp med WAV-filer, var och en i sin egen längd. Ett ljud som är likadant som när det sparades hoppas över.
+    Filmer: spela en, spara den som AVI eller sätt in valfri video i dess ställe, med ljud.
+
+ÄNDRINGAR OCH MODDAR
+    Mina ändringar: det som väntar på att sparas, och varje fil som är ändrad i spelet med sina tidigare versioner. Alla versioner kan återställas.
+    Moddar: ”Installera en modd…” sätter in en .hp2mod-fil i spelet och talar först om vad den ändrar. ”Ta bort modden…” ger tillbaka det som fanns där innan. Två moddar får ändra samma fil: det som var och en ändrade kommer in (lackeringar för olika bilar, värden, texter), och där båda ändrade samma sak gäller den senare. Till höger gör du en modd av dina egna ändringar: ge den ett namn och utelämna filerna som inte ska med.
+    Skivavbildning: en PS2-skivavbildning med alla dina sparade ändringar, för PCSX2, OPL eller en bränd skiva. Den behöver originalavbildningen, som bara läses.
+
+PS2 ELLER PC-PORT
+Läget i Inställningar säger vad din modd är till för. Programmet varnar när spelets filer tar mer plats än det finns, och en remsa ovanför statusraden visar hur fullt det är.
+    PS2: konsolens eget minne, bilder upp till 1024 pixlar per sida, jukeboxens 32 låtar.
+    PC-port: 128 MB för hela spelet (porten 0.20 och senare), bilder upp till 2048 pixlar per sida, hur många låtar som helst. En modd som görs så fungerar kanske inte på en PS2.
+Det som spelet självt inte klarar avvisas i båda fallen.
+
+FRÅN KOMMANDORADEN
+    ModTool.exe [spelmapp]        fönstret
+    ModTool.exe --help            samma arbete utan fönster: bilar, bilder, ljud, skivavbildningar

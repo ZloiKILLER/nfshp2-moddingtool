@@ -1,0 +1,69 @@
+De NFSHP2 Mod Tool wijzigt de auto's, circuits, modellen, afbeeldingen, teksten, menu's, geluiden en films van Need for Speed: Hot Pursuit 2. Hij werkt met de bestanden van een geïnstalleerd spel: de map data\ van de PC-port, of een schijfkopie die hij voor je uitpakt.
+
+ZO WERKT HET
+Wat je wijzigt, wacht in de balk onder in het venster: ‘Niet opgeslagen: skin 2 van BMW M5, fysica van Lotus Elise’. Er gaat niets naar het spel tot je op ‘Opslaan in spel’ drukt; dan wordt alles geschreven, of niets als er iets in de weg zit. ‘Wijzigingen verwerpen’ laat vallen wat er wacht. Je kunt van pagina naar pagina gaan en meerdere dingen wijzigen voordat je opslaat. Alleen een mod installeren of verwijderen en ‘Alle originelen terugzetten…’ werken meteen, na een vraag.
+De eerste keer dat een bestand wordt gewijzigd, blijft het origineel ernaast staan als <bestand>.orig, en ‘Origineel terugzetten’ haalt het terug. Bij elke volgende keer opslaan blijft ook de vervangen versie bewaard (de nieuwste 5 van elk bestand), op de pagina ‘Mijn wijzigingen’.
+In de lijsten geeft ● aan wat afwijkt van het origineel.
+
+HET SPEL
+Het programma vindt het spel waar de installatie van de port het heeft gezet. Zo niet, druk dan op ‘Wijzigen…’ onder in het zijmenu en kies de map met speed.exe. ‘Herladen’ leest het spel opnieuw. ‘Schijfkopie openen’ (Ctrl+K, of de eerste pagina als er geen spel open is) pakt een .iso van elke regio één keer uit in een map ernaast.
+
+HET VENSTER
+In het zijmenu staan de onderdelen van het programma; de tabbladen onder de titel zijn de pagina's daarvan. Met Ctrl+PgUp en Ctrl+PgDn loop je ze allemaal langs, met Ctrl+B klap je het menu in.
+    Zoeken (Ctrl+K) vindt een auto, een circuit, een afbeelding, een geluid, een model, een menubestand, een film of een opdracht aan de hand van een deel van de naam. Filter (Ctrl+F) beperkt de lijst van de pagina.
+    Je kunt bestanden naar het venster slepen: een model (OBJ), afbeeldingen (PNG), geluiden, muziek, een video, waarden van een auto (JSON), een tabel met teksten (TSV), een mod (.hp2mod), een schijfkopie (.iso) of een spelmap. Ze gaan naar de auto, het circuit of het bestand dat je voor je hebt.
+    Instellingen (het tandwiel): taal, thema, accentkleur, tekstgrootte, hoe de voorbeelden worden getekend, de beeldbewerker, de modus (PS2 of PC-port) en alle bestanden van het spel.
+    Log toont alles wat het programma heeft gedaan.
+
+AUTO'S
+Raceauto's, Politie en Verkeer zijn de drie lijsten. De tabbladen van een auto:
+    Skins: klik op een nummer onder de auto om die skin erop te zien. ‘Bewerken in beeldbewerker’ opent hem in je eigen programma, en elke keer dat je daar opslaat, komt het vanzelf terug. ‘Uit een bestand halen…’ neemt elke afbeelding en schaalt die naar de grootte van de skin; ‘Opslaan als PNG…’ geeft je het bestand. In ‘Alle afbeeldingen van deze auto…’ vind je de lichten, emblemen en de rest.
+    Kleur: de lak van de getoonde skin. Neem een van de kleuren die de politieradio kan noemen, of een willekeurige andere met een klik op het grote vierkant. Een eigen kleur noemt de politie niet, alleen de auto. Emblemen, lichten en ramen blijven zoals ze zijn. ‘Glans’ is hoe de lak glinstert; ‘Standaard’ neemt wat het spel voor zo'n kleur heeft. De + achter de skins geeft een raceauto of zijn NFS Edition nog een kleur, tot 10: je kiest die in de autokeuze, en de tegenstanders rijden er ook mee. De laatste skins zijn wat de PC-port toevoegt: extra kleuren voor tien auto's en de NFS Editions van de BMW M5 en Z8; ook die kun je overspuiten en bewerken. Zo'n skin, en een skin die niet in het spel zit, kun je met de knop eronder naar de eigen kleuren van de auto kopiëren.
+    Model: ‘Opslaan als OBJ…’, aanpassen in Blender of een ander 3D-programma, en dan ‘Model vervangen…’ met hetzelfde bestand. Elke vorm mag; onderdelen vinden hun plaats aan de hand van hun naam, dus behoud de namen van objecten en materialen. Importeer en exporteer in Blender met Up Z, Forward Y. ‘Nu’ en ‘Origineel’ vergelijken de twee. Van verder weg tekent het spel eenvoudigere carrosserieën (detail B, C, D): zet eenvoudigere kopieën met die namen in de OBJ, of laat het programma ze van jouw carrosserie maken als het daarom vraagt. ‘Details: onderdelen van de auto’ opent de lijst met onderdelen.
+    Fysica: gewicht, vermogen, grip, remmen, versnellingen enzovoort; een waarde wordt overgenomen als je op Enter drukt of het veld verlaat. Vermogen en grip zijn een veelvoud van het origineel. ‘Alle waarden tonen’ opent de hele lijst. De HP-versie is de snellere tweeling van de auto. ‘Vergelijken met’ zet de waarden van een andere auto ernaast. Je kunt de waarden in een bestand opslaan en uit een bestand halen.
+    Geluid: de geluiden van de motor, om te beluisteren, op te slaan en te vervangen. Sommige auto's delen één set: de pagina zegt dat erbij.
+    In menu's: de naam en de waarden op het autokeuzescherm, in elke taal. Dit zijn alleen woorden.
+‘Hele auto terugzetten’ zet dit alles voor die ene auto terug.
+
+UIT UNDERGROUND
+Zet een auto uit het eerste Need for Speed Underground (PC) op de plaats van een auto van het spel. Kies één keer de map van Underground, dan een auto in de strook, de auto die hij vervangt en wat er meegaat: wielen, lichten, motorgeluid, naam en embleem, fysica, waarden in de menu's. ‘In het spel zetten’ duurt even, en het resultaat wacht in de balk zoals elke wijziging. De BMW M5 is de veiligste plaats. De claxon, de ruitenwissers en de schadesporen blijven die van de oude auto.
+
+CIRCUITS
+In de lijst staat elk circuit met zijn naam; de kaart toont de routes.
+    ‘In 3D openen’ toont het hele circuit in vier weergaven tegelijk; dubbelklik op een weergave om die te vergroten. ‘Boven’ is een kaart: slepen verschuift, het wiel zoomt, rechtsklikken plaatst de bestuurder. ‘Vrij’ vliegt over het circuit: links slepen draait, W A S D Q E vliegen, Shift is sneller. ‘Bestuurder’ kijkt vanaf de bestuurdersstoel; met ‘Over botsvlak rijden’ rijd je op de eigen grond van het circuit (W gas, S remmen, A D sturen).
+    Scène, Botsvlakken, Routes en Markeringen bepalen wat een weergave toont: de botsvlakken per soort ondergrond, de routes en rijlijnen van de computerauto's, de startopstellingen, startlijnen, tussentijden en herhalingscamera's. Een klik vertelt wat er is; ‘Meten’ is een liniaal. ‘OBJ exporteren’ slaat daar de botsvlakken, de routes en de camerapaden op.
+    ‘Delen vervangen…’ neemt de delen over die in een OBJ zitten. De auto's rijden nog steeds op de oude grond, dus verplaats de weg maar een klein beetje.
+    ‘Afbeeldingen’ zijn die van het circuit zelf.
+
+MENSEN EN DINGEN
+De andere modellen: het podium, de autohoes en de kleine circuits van de menu's, de spijkermat, ton, raket en markeringen van de race, bestuurders en agenten, en de dashboards van de cockpitweergave. Bekijk ze in 3D, sla ze op als OBJ en haal een OBJ terug.
+
+TEKSTEN EN MENU'S
+    Teksten: elke regel in de zes talen van het spel; dubbelklik om te bewerken. ‘Tabel opslaan…’ en ‘Tabel overnemen…’ zijn voor veel regels tegelijk. Alleen de letters in het lettertype van het spel kunnen worden getoond. De eigen teksten van de port zijn ook te zien, maar hier niet te wijzigen.
+    Menuschermen: elk scherm zoals het spel het tekent. Sleep een object, of wijzig rechts de plaats, grootte, kleur, tekst of afbeelding ervan. Het HUD van een race staat in INGAMEB.BUN; de minikaart erin wordt getekend door de code van het spel, dus je ziet hem daar wel maar kunt hem niet verplaatsen. Zijn kleuren staan rechts: de weg en de ondergrond veranderen op elk circuit tegelijk, ook op de PS2, en de markeringen alleen in de PC-port, vanaf versie 0.21. Het vierkant naast een kleur opent een palet.
+    Afbeeldingen: elke afbeelding van de menu's en de andere gedeelde bestanden.
+
+AFBEELDINGEN
+Tegels of Lijst. Een klik op het voorbeeld opent de afbeelding groot: het wiel zoomt, A toont de transparantie, en een gewijzigde afbeelding is te vergelijken met het origineel.
+    Een PNG gaat naar de afbeelding met dezelfde naam. Is de grootte anders, dan vraagt het programma wat je wilt: de afbeelding kan de nieuwe grootte krijgen, en een met 16 kleuren kan er 256 krijgen. In de PS2-modus heeft het spel weinig geheugen (ongeveer 5 MB vrij voor alle auto's van een race), dus maak afbeeldingen niet groter dan nodig. De grootste is 1024 x 1024 in 16 kleuren of 1024 x 512 in 256.
+    In de PC-portmodus gaat een grotere afbeelding van de menu's of het HUD naar data\replace: die van het spel blijft, en de port tekent de jouwe op die plaats, scherper en even groot. ‘Origineel terugzetten’ haalt hem er weer uit.
+
+GELUID EN FILMS
+    Muziek: de jukebox. ‘Muziek toevoegen…’ neemt WAV, MP3, OGG, FLAC of AIFF, ook meerdere tegelijk; de namen komen uit de tags van de bestanden. ‘Naam en waar het speelt…’ bepaalt artiest, titel, album, genre en de modus: races, achtervolgingen, menu's of altijd. Het spel heeft plaats voor 6 genres, 20 nummers per genre en 32 in totaal; de PC-port heeft die limiet niet.
+    Geluiden: effecten en spraak. ‘Afspelen’ en ‘Origineel afspelen’ vergelijken ze; klik op een golfvorm om vanaf die plaats af te spelen. ‘Alle geluiden opslaan…’ en ‘Alle geluiden overnemen…’ werken met het hele spel tegelijk. ‘BAN & DAT herschrijven…’ maakt de spraak opnieuw uit een map met WAV's, elk op zijn eigen lengte. Een geluid dat na het opslaan niet is veranderd, wordt overgeslagen.
+    Films: speel er een af, sla hem op als AVI of zet er een willekeurige video voor in de plaats, met geluid.
+
+WIJZIGINGEN EN MODS
+    Mijn wijzigingen: wat nog moet worden opgeslagen, en elk bestand dat in het spel is gewijzigd met zijn eerdere versies. Elke versie is terug te zetten.
+    Mods: ‘Mod installeren…’ zet een .hp2mod-bestand in het spel en zegt eerst wat het wijzigt. ‘Mod verwijderen…’ geeft terug wat er ervoor zat. Twee mods mogen hetzelfde bestand wijzigen: wat elk heeft gewijzigd gaat erin (skins van verschillende auto's, waarden, teksten), en waar beide hetzelfde wijzigden, geldt de laatste. Rechts maak je een mod van je eigen wijzigingen: geef hem een naam en laat de bestanden weg die er niet in horen.
+    Schijfkopie: een PS2-schijfkopie met al je opgeslagen wijzigingen, voor PCSX2, OPL of een gebrande schijf. Daarvoor is de originele schijfkopie nodig, die alleen wordt gelezen.
+
+PS2 OF PC-PORT
+De modus in Instellingen zegt waar je mod voor is. Het programma waarschuwt als de bestanden van het spel meer ruimte nodig hebben dan er is, en een strook boven de statusregel toont hoe vol het is.
+    PS2: het geheugen van de console zelf, afbeeldingen tot 1024 pixels per zijde, de 32 nummers van de jukebox.
+    PC-port: 128 MB voor het hele spel (port 0.20 en nieuwer), afbeeldingen tot 2048 pixels per zijde, zoveel nummers als je wilt. Een mod die zo is gemaakt, werkt misschien niet op een PS2.
+Wat het spel zelf niet aankan, wordt in beide gevallen geweigerd.
+
+VANAF DE OPDRACHTREGEL
+    ModTool.exe [spelmap]         het venster
+    ModTool.exe --help            hetzelfde werk zonder venster: auto's, afbeeldingen, geluiden, schijfkopieën

@@ -1,5 +1,6 @@
 //! One page for a car: found by its name, its skins, model, physics, sound and menu names on tabs beside the 3D view.
 
+use super::colours::Colours;
 use super::figures::{self, Physics};
 use super::pictures::{Panel, Row, number};
 use super::sounds::Engine;
@@ -19,7 +20,7 @@ use hp2::names::{self, Group};
 use hp2::pic::Pic;
 use hp2::scene;
 use hp2::stats::Spec;
-use hp2::{Line, Res, car, line, stage, tex};
+use hp2::{Line, Res, car, colour, line, stage, tex};
 use std::collections::BTreeSet;
 use std::path::PathBuf;
 use std::sync::Arc;
@@ -81,6 +82,7 @@ pub struct CarsPage {
     panel_of: u64,
     asked: Option<Export>,
     viewer: Option<carview::Viewer>,
+    colours: Colours,
     physics: Physics,
     engine: Engine,
 }
@@ -89,7 +91,7 @@ impl Default for CarsPage {
         CarsPage {
             group: Group::Race, tab: Tab::Skins, was: String::new(), view: View::new("car"), built: None, lod: 'A', original: false,
             before: None, note: None, parts_open: false, parts: Chosen::default(), thumbs: Thumbs::default(), all: false,
-            panel: Panel::new("car pictures"), panel_of: 0, asked: None, viewer: None, physics: Physics::default(), engine: Engine::default(),
+            panel: Panel::new("car pictures"), panel_of: 0, asked: None, viewer: None, colours: Colours::default(), physics: Physics::default(), engine: Engine::default(),
         }
     }
 }
@@ -152,6 +154,8 @@ impl CarsPage {
                 Tab::Skins | Tab::Model => match core.bits(&info.folder) {
                     Ok(b) => {
                         if self.tab == Tab::Skins {
+                            let n = core.skin(&info.folder, &b);
+                            self.colours.follow(core, ui.ctx(), &info.folder, n);
                             ui::side(ui, "skins", foot, |ui| self.skins_side(core, ui, &info, &b));
                         } else {
                             ui::side(ui, "model", foot, |ui| self.model_side(core, ui, &info, &b));
@@ -240,7 +244,10 @@ impl CarsPage {
         let geo = self.geometry(core, info, b);
         let (skin, lod) = (core.skin(&info.folder, b), self.lod);
         let built = build(&mut self.built, core, &info.folder, &geo, b, lod, skin);
-        let (drawn, triangles) = (built.drawn.clone(), built.triangles);
+        let (mut drawn, triangles) = (built.drawn.clone(), built.triangles);
+        if !model {
+            drawn = self.colours.over(drawn);
+        }
         if model {
             ui.horizontal(|ui| {
                 ui.label(RichText::new(tr("Detail")).color(p().muted));
@@ -277,51 +284,119 @@ impl CarsPage {
         }
         self.before.as_ref().unwrap().1.clone()
     }
-    /// The car's skins as small pictures; the one in the view has the accent round it.
+    /// The car's skins as small pictures, those of its HP version, those no car has and those the port adds apart; the one
+    /// in the view has the accent round it. After the last of a car type, one more.
     fn strip(&mut self, core: &mut Core, ui: &mut Ui, info: &names::Car, b: &Bits, now: i32) {
         let p = p();
-        let n = b.skins.len() as f32;
-        let w = ((ui.available_width() - 5.0 * (n - 1.0)) / n - 4.0).min(64.0).max(24.0);
-        let room = vec2(w, w * 0.625);
-        ui.allocate_ui_with_layout(vec2(ui.available_width(), room.y + 4.0), Layout::left_to_right(Align::Min), |ui| {
-            ui.spacing_mut().item_spacing.x = 5.0;
-            for &k in &b.skins {
-                let (r, resp) = ui.allocate_exact_size(room + vec2(4.0, 4.0), Sense::click());
-                resp.widget_info(|| WidgetInfo::selected(Role::RadioButton, true, k == now, t!("skin %d", k)));
-                let line = if k == now { p.accent } else if resp.hovered() { p.muted } else { p.border };
-                ui.painter().rect(r, 0.0, p.panel, Stroke::new(2.0, line), StrokeKind::Inside);
-                let (pics, car) = (b.pics.clone(), info.folder.clone());
-                let make = || move || skin_picture(&pics, &car, k);
-                if let Some(im) = self.thumbs.get(ui.ctx(), number((&info.folder, k)), core.turn, vec2(64.0, 40.0), make) {
-                    let size = thumbs::points(ui, &im);
-                    let at = Rect::from_center_size(r.center(), size * (room.x / size.x).min(room.y / size.y).min(1.0));
-                    ui.painter().rect_filled(at, 0.0, Color32::from_gray(128));
-                    ui.painter().image(im.id(), at, WHOLE, Color32::WHITE);
+        let shelves = self.colours.shelves(core, &info.folder);
+        let racing = shelves.iter().filter(|s| s.racing).count();
+        let mut rows: Vec<(String, Vec<i32>, Option<(String, usize)>)> = Vec::new();
+        let (game, port) = b.skins.split_at(b.skins.len() - b.port);
+        let mut left = game.to_vec();
+        for s in shelves.iter() {
+            let here: Vec<i32> = s.skins.iter().copied().filter(|k| game.contains(k)).collect();
+            left.retain(|k| !here.contains(k));
+            let mut said = if s.racing { t!("%d of %d", s.skins.len(), colour::MOST) } else { String::new() };
+            if racing > 1 {
+                said = format!("{} · {said}", tr(if rows.is_empty() { "Normal" } else { "HP version" }));
+            } else if s.racing {
+                said = format!("{} · {said}", tr("Colours"));
+            }
+            rows.push((said, here, (s.free > 0).then(|| (s.ctype.clone(), s.free))));
+        }
+        if !left.is_empty() {
+            // (a car with no type has nothing to be told)
+            rows.push((if racing > 0 { tr("Not in the game").into() } else { String::new() }, left, None));
+        }
+        let (editions, more): (Vec<i32>, Vec<i32>) = port.iter().partition(|k| b.editions.contains(k));
+        for (name, skins) in [("Extra (PC)", more), ("NFS Edition (PC)", editions)] {
+            if !skins.is_empty() {
+                rows.push((tr(name).into(), skins, None));
+            }
+        }
+        let (gap, apart) = (5.0, 16.0);
+        let small = font(SMALL - 0.5);
+        let words: Vec<_> = rows.iter().map(|r| ui.painter().layout_no_wrap(r.0.clone(), small.clone(), p.muted)).collect();
+        // a shelf is as wide as its tiles, or its words when they are wider: but no more than a tile past them
+        let wide = |i: usize, w: f32| {
+            let own = (rows[i].1.len() + rows[i].2.is_some() as usize) as f32 * (w + 4.0 + gap) - gap;
+            own.max(words[i].size().x.min(own + w + 4.0))
+        };
+        let room = ui.available_width() - apart * (rows.len() as f32 - 1.0);
+        let w = (20..=64).rev().map(|w| w as f32).find(|w| (0..rows.len()).map(|i| wide(i, *w)).sum::<f32>() <= room).unwrap_or(20.0);
+        let wides: Vec<f32> = (0..rows.len()).map(|i| wide(i, w)).collect();
+        let tile = vec2(w, w * 0.625) + vec2(4.0, 4.0);
+        let high = if words.iter().any(|g| g.size().x > 0.0) { words[0].size().y + 2.0 } else { 0.0 };
+        ui.allocate_ui_with_layout(vec2(ui.available_width(), tile.y + high), Layout::left_to_right(Align::Min), |ui| {
+            ui.spacing_mut().item_spacing.x = apart;
+            for (i, ((_, skins, more), said)) in rows.iter().zip(words).enumerate() {
+                let (r, _) = ui.allocate_exact_size(vec2(wides[i], tile.y + high), Sense::hover());
+                ui.painter().galley(r.min, said, p.muted);
+                let place = |k: usize| Rect::from_min_size(r.min + vec2(k as f32 * (tile.x + gap), high), tile);
+                for (at, &k) in skins.iter().enumerate() {
+                    if self.tile(core, ui, info, b, place(at), k, k == now, i) {
+                        core.skin_of.insert(info.folder.clone(), k);
+                    }
                 }
-                let g = ui.painter().layout_no_wrap(k.to_string(), font(SMALL - 0.5), if k == now { p.accentfg } else { p.fg });
-                let tag = Rect::from_min_max(r.max - g.size() - vec2(6.0, 2.0), r.max);
-                ui.painter().rect_filled(tag, 0.0, if k == now { p.accent } else { p.border });
-                ui.painter().galley(Align2::CENTER_CENTER.align_size_within_rect(g.size(), tag).min, g, p.fg);
-                if resp.on_hover_cursor(CursorIcon::PointingHand).clicked() {
-                    core.skin_of.insert(info.folder.clone(), k);
+                let Some((ctype, free)) = more else { continue };
+                let r = place(skins.len());
+                let resp = ui.interact(r, ui.scope_id().with(("one more", i)), Sense::click());
+                resp.widget_info(|| WidgetInfo::labeled(Role::Button, true, tr("Add a colour")));
+                let on = self.tab == Tab::Skins && self.colours.adds() == Some(ctype);
+                let line = if on { p.accent } else if resp.hovered() || resp.has_focus() { p.fg } else { p.border };
+                ui.painter().rect(r, 0.0, if resp.hovered() { p.active } else { p.button }, Stroke::new(2.0, line), StrokeKind::Inside);
+                let arm = (tile.y * 0.22).max(4.0);
+                let pen = Stroke::new(2.0, p.fg);
+                ui.painter().hline(r.center().x - arm..=r.center().x + arm, r.center().y, pen);
+                ui.painter().vline(r.center().x, r.center().y - arm..=r.center().y + arm, pen);
+                if resp.on_hover_cursor(CursorIcon::PointingHand).on_hover_text(t!("Add a colour: %d more fit", *free)).clicked() {
+                    self.tab = Tab::Skins;
+                    self.colours.add(ctype.clone());
                 }
             }
         });
+    }
+    /// One skin of the strip; true: it was pressed.
+    #[allow(clippy::too_many_arguments)]
+    fn tile(&mut self, core: &Core, ui: &mut Ui, info: &names::Car, b: &Bits, r: Rect, k: i32, on: bool, shelf: usize) -> bool {
+        let p = p();
+        let resp = ui.interact(r, ui.scope_id().with(("skin", shelf, k)), Sense::click());
+        resp.widget_info(|| WidgetInfo::selected(Role::RadioButton, true, on, t!("skin %d", k)));
+        let line = if on { p.accent } else if resp.hovered() { p.muted } else { p.border };
+        ui.painter().rect(r, 0.0, p.panel, Stroke::new(2.0, line), StrokeKind::Inside);
+        let (pics, car) = (b.pics.clone(), info.folder.clone());
+        let make = || move || skin_picture(&pics, &car, k);
+        if let Some(im) = self.thumbs.get(ui.ctx(), number((&info.folder, k)), core.turn, vec2(64.0, 40.0), make) {
+            let (size, room) = (thumbs::points(ui, &im), r.size() - vec2(4.0, 4.0));
+            let at = Rect::from_center_size(r.center(), size * (room.x / size.x).min(room.y / size.y).min(1.0));
+            ui.painter().rect_filled(at, 0.0, Color32::from_gray(128));
+            ui.painter().image(im.id(), at, WHOLE, Color32::WHITE);
+        }
+        let g = ui.painter().layout_no_wrap(k.to_string(), font(SMALL - 0.5), if on { p.accentfg } else { p.fg });
+        let tag = Rect::from_min_max(r.max - g.size() - vec2(6.0, 2.0), r.max);
+        ui.painter().rect_filled(tag, 0.0, if on { p.accent } else { p.border });
+        ui.painter().galley(Align2::CENTER_CENTER.align_size_within_rect(g.size(), tag).min, g, p.fg);
+        resp.on_hover_cursor(CursorIcon::PointingHand).clicked()
     }
 
     // ---- skins ---------------------------------------------------------------------------------------------------------------
 
     fn skins_side(&mut self, core: &mut Core, ui: &mut Ui, info: &names::Car, b: &Bits) {
+        if self.colours.adds().is_some() {
+            return self.colours.new_ui(core, ui, info);
+        }
         let n = core.skin(&info.folder, b);
         let wide = ui.available_width() - 6.0;
-        let size = skin_texture(b, &info.folder, n).map(|t| (t.width, t.height));
+        let own = b.skins[b.skins.len() - b.port..].contains(&n);
+        // (the port's own can be larger than the game's picture of it)
+        let size = if own { skin_shown(&b.pics, &info.folder, n).map(|p| (p.w, p.h)) } else { skin_texture(b, &info.folder, n).map(|t| (t.width, t.height)) };
         if let Some((w, h)) = size {
             let room = ui::fit(w, h, vec2(wide, wide), false);
             let (r, _) = ui.allocate_exact_size(room, Sense::hover());
             ui.painter().rect_filled(r, 0.0, Color32::from_gray(128));
-            let (pics, car) = (b.pics.clone(), info.folder.clone());
-            let make = || move || skin_picture(&pics, &car, n);
-            if let Some(im) = self.thumbs.get(ui.ctx(), number(("big", &info.folder, n)), core.turn, room, make) {
+            let (pics, car, draft) = (b.pics.clone(), info.folder.clone(), self.colours.picture().cloned());
+            let make = || move || draft.map(|p| (*p).clone()).or_else(|| skin_picture(&pics, &car, n));
+            if let Some(im) = self.thumbs.get(ui.ctx(), number(("big", &info.folder, n)), self.colours.stamp(core.turn), room, make) {
                 ui.painter().image(im.id(), r, WHOLE, Color32::WHITE);
             }
         } else {
@@ -330,6 +405,14 @@ impl CarsPage {
         let place = b.skins.iter().position(|k| *k == n).unwrap_or(0) + 1;
         let size = size.map_or(String::new(), |(w, h)| format!(" · {w} x {h}"));
         ui::muted(ui, t!("Skin %d of %d", place, b.skins.len()) + &size);
+        if b.editions.contains(&n) {
+            ui::note(ui, "This is the NFS Edition that the PC port adds: turn on Options > Extras > Extra Cars & Liveries in the game. A picture you change goes into data/replace.");
+        } else if own {
+            ui::note(ui, "The PC port adds this colour: turn on Options > Extras > Extra Cars & Liveries in the game. A picture you change goes into data/replace.");
+        }
+        self.colours.copy_ui(core, ui, info, own);
+        self.colours.ui(core, ui, info);
+        ui::head(ui, "Picture");
         if ui::accent(ui, "Edit in an image editor") {
             match skin_picture(&b.pics, &info.folder, n) {
                 Some(pic) => {
@@ -506,8 +589,11 @@ fn original_geometry(core: &Core, car: &str) -> Res<Geometry> {
 fn skin_texture<'a>(b: &'a Bits, car: &str, n: i32) -> Option<&'a tex::Texture> {
     b.pics.get(*b.pics.hashes.get(&format!("{}_SKIN{n}", car.to_uppercase()))?).map(|t| t.0)
 }
+fn skin_shown(pics: &assets::Pictures, car: &str, n: i32) -> Option<Arc<Pic>> {
+    pics.shared(*pics.hashes.get(&format!("{}_SKIN{n}", car.to_uppercase()))?)
+}
 pub fn skin_picture(pics: &assets::Pictures, car: &str, n: i32) -> Option<Pic> {
-    pics.shared(*pics.hashes.get(&format!("{}_SKIN{n}", car.to_uppercase()))?).map(|p| (*p).clone())
+    skin_shown(pics, car, n).map(|p| (*p).clone())
 }
 fn lay_skin(core: &mut Core, car: &str, n: i32, file: PathBuf) {
     let Some(info) = core.car_info(car) else { return };
@@ -585,6 +671,7 @@ struct Export {
     info: names::Car,
     only: Option<Vec<String>>,
     skins: Vec<i32>,
+    port: Vec<i32>,
     in_game: Vec<i8>,
     own: i32,
     bare: bool,
@@ -596,7 +683,8 @@ impl Export {
     fn new(info: &names::Car, b: &Bits, only: Option<Vec<String>>) -> Export {
         let own = b.ctype.as_ref().map_or(b.skins[0], |c| c.default_skin());
         let in_game = b.ctype.as_ref().map_or(Vec::new(), |c| c.available_skins());
-        Export { info: info.clone(), only, skins: b.skins.clone(), in_game, own, bare: false, which: Which::Default, chosen: [own].into(), lod: 'A' }
+        let port = b.skins[b.skins.len() - b.port..].to_vec();
+        Export { info: info.clone(), only, skins: b.skins.clone(), port, in_game, own, bare: false, which: Which::Default, chosen: [own].into(), lod: 'A' }
     }
     /// Some(true): Export was pressed.
     fn ask(&mut self, ctx: &Context) -> Option<bool> {
@@ -619,7 +707,7 @@ impl Export {
                     ui.add_space(40.0);
                     for &k in &self.skins {
                         let mut on = self.chosen.contains(&k);
-                        let known = self.in_game.is_empty() || self.in_game.contains(&(k as i8));
+                        let known = self.in_game.is_empty() || self.in_game.contains(&(k as i8)) || self.port.contains(&k);
                         if ui.checkbox(&mut on, format!("{k}{}", if known { "" } else { tr(" (not in game)") })).changed() {
                             if on { self.chosen.insert(k); } else { self.chosen.remove(&k); }
                         }
@@ -650,7 +738,7 @@ impl Export {
     }
     fn run(self, core: &mut Core) {
         let skins = match self.which {
-            Which::All => Skins::All,
+            Which::All => Skins::These(self.skins.clone()),
             Which::Chosen if !self.bare && !self.chosen.is_empty() => Skins::These(self.chosen.iter().copied().collect()),
             _ => Skins::Default,
         };

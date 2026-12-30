@@ -613,7 +613,8 @@ pub fn size(path: &Path) -> Res<u64> {
 pub fn exists(path: &Path) -> bool {
     match given_original(path) {
         Some(b) => b.is_some(),
-        None => edited(path) || path.is_file(),
+        None if edited(path) => !edited_value(path).is_some_and(|h| history::none(path, h.len())),
+        None => path.is_file(),
     }
 }
 /// The file is not the original: saved so before, or edited now.

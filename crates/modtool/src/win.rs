@@ -84,6 +84,22 @@ pub fn attach_console() {
         AttachConsole(ATTACH_PARENT_PROCESS);
     }
 }
+/// The languages Windows speaks to its user, the first the most wanted: "de-DE".
+pub fn languages() -> Vec<String> {
+    use windows_sys::Win32::Globalization::{GetUserPreferredUILanguages, MUI_LANGUAGE_NAME};
+    let (mut n, mut size) = (0, 0);
+    // SAFETY: the first call says how much the second writes, names each with a zero and one more at the end
+    unsafe {
+        if GetUserPreferredUILanguages(MUI_LANGUAGE_NAME, &mut n, std::ptr::null_mut(), &mut size) == 0 {
+            return Vec::new();
+        }
+        let mut names = vec![0u16; size as usize];
+        if GetUserPreferredUILanguages(MUI_LANGUAGE_NAME, &mut n, names.as_mut_ptr(), &mut size) == 0 {
+            return Vec::new();
+        }
+        String::from_utf16_lossy(&names).split('\0').filter(|s| !s.is_empty()).map(String::from).collect()
+    }
+}
 pub fn message(title: &str, text: &str) {
     use windows_sys::Win32::UI::WindowsAndMessaging::{MB_ICONERROR, MessageBoxW};
     #[cfg(feature = "check")]

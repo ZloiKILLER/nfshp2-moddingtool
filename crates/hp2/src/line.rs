@@ -123,13 +123,23 @@ impl fmt::Display for Line {
     }
 }
 
-/// printf as Python's % does it: %s %d %i %x %X %f %g %% with flags, width and precision.
+/// printf as Python's % does it: %s %d %i %x %X %f %g %% with flags, width and precision. %2$s takes the second value: another
+/// language may want them in another order.
 pub fn sprintf(f: &str, args: &[Arg], tr: &dyn Fn(&str) -> Option<&'static str>) -> String {
-    let (mut out, mut it, mut next) = (String::new(), f.chars().peekable(), args.iter());
+    let (mut out, mut it, mut next) = (String::new(), f.chars().peekable(), 0);
     while let Some(c) = it.next() {
         if c != '%' {
             out.push(c);
             continue;
+        }
+        let mut ahead = it.clone();
+        let mut which = 0;
+        while let Some(d) = ahead.peek().and_then(|c| c.to_digit(10)) {
+            which = which * 10 + d as usize;
+            ahead.next();
+        }
+        if which > 0 && ahead.next() == Some('$') {
+            (it, next) = (ahead, which - 1);
         }
         let (mut left, mut zero, mut plus) = (false, false, false);
         while let Some(&k) = it.peek() {
@@ -161,10 +171,11 @@ pub fn sprintf(f: &str, args: &[Arg], tr: &dyn Fn(&str) -> Option<&'static str>)
             out.push('%');
             continue;
         }
-        let Some(a) = next.next() else {
+        let Some(a) = args.get(next) else {
             out.push_str("%?");
             continue;
         };
+        next += 1;
         let int = || match a {
             Arg::Int(i) => *i,
             Arg::Float(x) => *x as i64,
@@ -326,5 +337,8 @@ mod tests {
         }
         assert_eq!(sprintf("%-5s|%5d|%05.1f|%+d|%08X|100%%", &["ab".into(), 42.into(), 3.14159.into(), 7.into(),
                                                               255.into()], &|_| None), "ab   |   42|003.1|+7|000000FF|100%");
+        let two = ["BMW".into(), 7.into()];
+        assert_eq!([sprintf("%2$03d. %1$s", &two, &|_| None), sprintf("%2$d, %s", &two, &|_| None), sprintf("%s %3$s", &two, &|_| None)],
+                   ["007. BMW", "7, %?", "BMW %?"]);
     }
 }

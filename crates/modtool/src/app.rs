@@ -177,7 +177,10 @@ pub struct Bits {
     pub geo: Arc<Geometry>,
     pub pics: Arc<assets::Pictures>,
     pub ctype: Option<car::CarType>,
+    /// Its skins, and the last `port` of them: those the PC port adds. Of these, the ones of its NFS Edition.
     pub skins: Vec<i32>,
+    pub port: usize,
+    pub editions: Vec<i32>,
 }
 /// What the window keeps of the game as it will be, read again after every edit.
 #[derive(Default)]
@@ -572,7 +575,11 @@ impl Core {
         if skins.is_empty() {
             skins.push(1);
         }
-        let b = Arc::new(Bits { geo: Arc::new(geo), pics, ctype: assets::car_type_of(&self.data, car)?, skins });
+        let own = pics.port_skins(car);
+        skins.extend(&own);
+        let port = hp2::extra::of(&self.data);
+        let editions = own.iter().copied().filter(|k| port.colour(car, *k).is_some_and(|c| c.edition)).collect();
+        let b = Arc::new(Bits { geo: Arc::new(geo), pics, ctype: assets::car_type_of(&self.data, car)?, skins, port: own.len(), editions });
         self.known.bits.insert(car.into(), b.clone());
         Ok(b)
     }

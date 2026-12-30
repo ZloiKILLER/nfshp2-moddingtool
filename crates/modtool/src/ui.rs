@@ -8,7 +8,7 @@ use eframe::egui::{self, Align, Align2, Color32, CornerRadius, CursorIcon, FontI
 /// A page's right-hand column.
 pub const SIDE: f32 = 226.0;
 /// A page's list on the left.
-pub const LIST: f32 = 206.0;
+pub const LIST: f32 = 236.0;
 const ROW: f32 = 21.0;
 
 #[derive(Clone, Copy, PartialEq)]

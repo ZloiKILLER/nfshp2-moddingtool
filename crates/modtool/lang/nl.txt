@@ -1,0 +1,1357 @@
+Cars	Auto's
+Textures	Texturen
+Physics	Fysica
+Tracks	Circuits
+Models	Modellen
+Texts & menus	Teksten en menu's
+Texts	Teksten
+Menu screens	Menuschermen
+Sound & movies	Geluid en films
+Music	Muziek
+Sounds	Geluiden
+Movies	Films
+Underground car	Underground-auto
+Disc image	Schijfkopie
+All files	Alle bestanden
+Changes & mods	Wijzigingen en mods
+Changes	Wijzigingen
+Mod packages	Modpakketten
+Collapse menu (Ctrl+B)	Menu inklappen (Ctrl+B)
+Expand menu (Ctrl+B)	Menu uitklappen (Ctrl+B)
+Game	Spel
+(none)	(geen)
+Change…	Wijzigen…
+Reload	Herladen
+Settings	Instellingen
+Help	Help
+About	Info
+Filter	Filter
+Log ▴	Log ▴
+Log ▾	Log ▾
+ · %d of %d	 · %d van %d
+%s%s · %d s	%s%s · %d s
+● changed	● gewijzigd
+Save to game	Opslaan in spel
+Discard changes	Wijzigingen verwerpen
+Restore original	Origineel terugzetten
+ · PS2 only, the port takes more	 · alleen PS2, de port kan meer aan
+   … and %d more	   … en nog %d
+PS2 only: the PC port lifts this limit.	Alleen PS2: de PC-port heft deze limiet op.
+THEME	THEMA
+ACCENT COLOUR	ACCENTKLEUR
+Amber	Amber
+Blue	Blauw
+Green	Groen
+Red	Rood
+Purple	Paars
+Teal	Blauwgroen
+UI SCALE	SCHAAL
+LANGUAGE	TAAL
+GRAPHICS	GRAPHICS
+Basic	Eenvoudig
+Advanced	Geavanceerd
+Previews draw as the game does: its lighting, materials and reflections.	Voorbeelden worden getekend zoals in het spel: met de belichting, materialen en reflecties ervan.
+Previews use simple lighting.	Voorbeelden gebruiken eenvoudige belichting.
+Off	Uit
+Check now	Nu controleren
+Warns when the game's files pass the PS2's memory: picture sizes, sound memory, the jukebox, the cars' memory in a race.	Waarschuwt als de bestanden van het spel niet meer in het geheugen van de PS2 passen: grootte van afbeeldingen, geluidsgeheugen, jukebox, geheugen van de auto's in een race.
+Close	Sluiten
+Limits PS2	Limieten PS2
+Nothing is over the PS2's limits.	Niets gaat over de limieten van de PS2.
+\n• … and %d more (in the log)	\n• … en nog %d (in het log)
+These are	In totaal
+Now	Nu
+ (PS2 only; the port takes it)	 (alleen PS2; de port kan het aan)
+%s is %dx%d; the PS2's GS draws at most %d a side	%s is %dx%d; de GS van de PS2 tekent hooguit %d pixels per zijde
+%s (%dx%d, %d-bit) is over the game's texture memory for one picture (%d blocks)	%s (%dx%d, %d-bits) past niet in het textuurgeheugen van het spel voor één afbeelding (%d blokken)
+engine bank of %d KB, a race's sound memory has room for %d KB (two players on the largest track)	de geluidsbank van de motor is %d KB, in het geluidsgeheugen van een race is plaats voor %d KB (twee spelers op het grootste circuit)
+grew by %d KB; the 2 MB of sound memory holds the disc's banks with little to spare	%d KB gegroeid; de geluidsbanken van de schijf vullen de 2 MB geluidsgeheugen al bijna helemaal
+%d genres; the game has room for %d	genres: %d; het spel heeft plaats voor %d
+%d tracks in %s; the game has room for %d a genre	nummers: %d in %s; het spel heeft plaats voor %d per genre
+%d tracks; the game has room for %d in all	nummers: %d; het spel heeft plaats voor %d in totaal
+the car files grew by %.1f MB, a race has about %d MB free for all the cars (most: %s)	de autobestanden zijn %.1f MB gegroeid, een race heeft ongeveer %d MB vrij voor alle auto's (meeste: %s)
+not checked (%s)	niet gecontroleerd (%s)
+%.2f MB	%.2f MB
+%d KB	%d KB
+%s of %s%s	%s van %s%s
+system	systeem
+track %s	circuit %s
+engine %s	motor %s
+Sound memory	Geluidsgeheugen
+largest track, two players on the two largest engines	grootste circuit, twee spelers met de twee grootste motoren
+Jukebox	Jukebox
+tracks	nummers
+blocks	blokken
+%d of %d genres, at most %d of %d in a genre	genres: %d van %d, hooguit %d van %d per genre
+Car files grown	Groei van autobestanden
+a race's free memory, about	vrij geheugen in een race, ongeveer
+PS2 only: over the GS's %d a side	alleen PS2: meer dan de %d pixels per zijde van de GS
+sides up to %d	zijden tot %d
+largest %s %dx%d, %s	grootste: %s %dx%d, %s
+Pictures of %s	Afbeeldingen van %s
+Pictures	Afbeeldingen
+Menu pictures	Menuafbeeldingen
+Select the game folder (the one with speed.exe)	Kies de spelmap (die met speed.exe)
+SKIN	SKIN
+MODEL	MODEL
+Export OBJ…	OBJ exporteren…
+Engine sound	Motorgeluid
+PART	ONDERDEEL
+TRIANGLES	DRIEHOEKEN
+in the game	in het spel
+OBJ for %s	OBJ voor %s
+Cancel	Annuleren
+Export %s	%s exporteren
+Each part is saved to %s.obj (the file to edit and import back),\nand the assembled car to %s_whole.obj.	Elk onderdeel wordt opgeslagen in %s.obj (dit bestand bewerken en weer importeren),\nen de samengestelde auto in %s_whole.obj.
+Mesh only (UVs, normals, material names; no textures)	Alleen het mesh (UV's, normalen, materiaalnamen; geen texturen)
+With textures	Met texturen
+Default skin (%d)	Standaardskin (%d)
+Selected skins:	Gekozen skins:
+All skins (%d), one folder each	Alle skins (%d), elk in een eigen map
+ (not in game)	 (niet in het spel)
+Level of detail for the whole car	Detailniveau voor de hele auto
+Export…	Exporteren…
+File	Bestand
+List	Lijst
+Tiles	Tegels
+SIZE	GROOTTE
+BITS	BITS
+(no pixels of its own)	(geen eigen pixels)
+%s · %d x %d · %d bits	%s · %d x %d · %d bits
+same as original	zoals het origineel
+  (too big for the game: skipped)	  (te groot voor het spel: overgeslagen)
+  (over the PS2's 1024 a side)	  (meer dan de 1024 pixels per zijde van de PS2)
+Colours	Kleuren
+model of %s	model van %s
+texts: %s	teksten: %s
+menus	menu's
+bytes	bytes
+KB	KB
+MB	MB
+GB	GB
+Restore all originals…	Alle originelen terugzetten…
+CHANGED	GEWIJZIGD
+ORIGINAL	ORIGINEEL
+MOD	MOD
+FILE	BESTAND
+before a save	voor het opslaan
+before a restore	voor het terugzetten
+before a mod	voor een mod
+Restore all originals	Alle originelen terugzetten
+Name	Naam
+Author	Auteur
+Version	Versie
+Description	Beschrijving
+NAME	NAAM
+VERSION	VERSIE
+AUTHOR	AUTEUR
+INSTALLED	GEÏNSTALLEERD
+  by 	  door 
+\n… and %d more	\n… en nog %d
+\n\nInstall it?	\n\nInstalleren?
+over a change	over een wijziging heen
+over the original	over het origineel heen
+Power, bhp	Vermogen, pk
+0-60 mph, s	0-60 mph, s
+Top speed, mph	Topsnelheid, mph
+Wheels and tyres	Wielen en banden
+Lights	Lichten
+Discard	Verwerpen
+%s in %s: reading its cars…	%s in %s: auto's worden gelezen…
+in the menus: 	in de menu's: 
+model	model
+physics	fysica
+ and 	 en 
+collision	botsvorm
+Brakes	Remmen
+Steering	Besturing
+Final drive	Eindoverbrenging
+Drag	Luchtweerstand
+Builds a PS2 disc image with all your changes, for PCSX2, OPL or a burned disc. The boot files, the PS2 logo and the system modules come from the original image; the game's archive is rebuilt from the installed game.	Maakt een PS2-schijfkopie met al je wijzigingen, voor PCSX2, OPL of een gebrande schijf. De opstartbestanden, het PS2-logo en de systeemmodules komen uit de originele schijfkopie; het archief van het spel wordt opnieuw opgebouwd uit het geïnstalleerde spel.
+Original image (.iso)	Originele schijfkopie (.iso)
+New image	Nieuwe schijfkopie
+Browse…	Bladeren…
+Build disc image	Schijfkopie maken
+The original must be the disc the game was installed from; it is only read. Only the game's own files go in: the port's translations, menu pages and settings stay in the port. Resized textures are not recommended on a disc yet (they are listed before the image is built); models much denser than the originals may lose parts of a frame on a PS2. The image is read back and checked after it is built. Try it in PCSX2 before you burn a disc.	Het origineel moet de schijf zijn waarvan het spel is geïnstalleerd; die wordt alleen gelezen. Alleen de bestanden van het spel zelf gaan erin: de vertalingen, menupagina's en instellingen van de port blijven in de port. Texturen met een andere grootte zijn op een schijf nog niet aan te raden (je krijgt er vooraf een lijst van); modellen die veel fijner zijn dan de originelen kunnen op een PS2 delen van het beeld verliezen. Na het maken wordt de schijfkopie teruggelezen en gecontroleerd. Probeer hem in PCSX2 voordat je een schijf brandt.
+The original disc image	De originele schijfkopie
+The new disc image	De nieuwe schijfkopie
+%s already exists. Replace it?	%s bestaat al. Vervangen?
+0-60 mph (s)	0-60 mph (s)
+Top speed (mph)	Topsnelheid (mph)
+Top speed (km/h)	Topsnelheid (km/u)
+Power (BHP)	Vermogen (pk)
+Full name	Volledige naam
+Short name	Korte naam
+car geometry	autogeometrie
+texture pack	textuurpakket
+bundle	bundel
+texts	teksten
+movie	film
+sound bank index	index van geluidsbank
+sound bank	geluidsbank
+music	muziek
+speech	spraak
+sound (unused build file)	geluid (ongebruikt bouwbestand)
+demo replay	demo-herhaling
+markers	markeringen
+cut-scene camera	camera tussenfilmpje
+cut-scene	tussenfilmpje
+engine sound curves	curven van motorgeluid
+speech events	spraakevents
+PS2 module	PS2-module
+the game's program	het programma van het spel
+disc tag	schijflabel
+PS2 icon	PS2-pictogram
+speech table	spraaktabel
+the port: the game's file index	de port: bestandsindex van het spel
+the port: its translations and text overrides	de port: vertalingen en vervangende teksten
+the port: its cursor	de port: muisaanwijzer
+written by the installer for reading; the game does not read it	geschreven door het installatieprogramma, om na te lezen; het spel leest dit niet
+the program opens only JukeboxM.JBC (and the demo disc's)	het programma opent alleen JukeboxM.JBC (en die van de demoschijf)
+a build file, no reference in the program	een bouwbestand, het programma verwijst er niet naar
+a note of the disc	een notitie op de schijf
+the program asks for PAL.TAG, not this	het programma vraagt om PAL.TAG, niet om dit
+backup: the original, kept by the mod tool	back-up: het origineel, bewaard door de modtool
+not in the game's index: the game can't see it	niet in de index van het spel: het spel ziet dit niet
+empty in the original	leeg in het origineel
+used: the game asks for it by name	gebruikt: het spel vraagt erom bij naam
+used: read in the port's test runs	gebruikt: gelezen in de testruns van de port
+used: its numbered family is read	gebruikt: de genummerde reeks ervan wordt gelezen
+not seen in the port's test runs (may still be used: cut-scenes, regions, demos)	niet gezien in de testruns van de port (misschien toch gebruikt: tussenfilmpjes, regio's, demo's)
+Show	Tonen
+all	alle
+used	gebruikt
+unused or not seen	ongebruikt of niet gezien
+port files and backups	portbestanden en back-ups
+empty	leeg
+TYPE	TYPE
+PAGE	PAGINA
+STATUS	STATUS
+Used: the game asks for the file by name, or the port read it in its test runs (the five recorded demos), or a file of the same numbered family was read. Unused: no name the game builds matches it. Files outside the index belong to the port.	Gebruikt: het spel vraagt bij naam om het bestand, de port las het in zijn testruns (de vijf opgenomen demo's), of een bestand uit dezelfde genummerde reeks werd gelezen. Ongebruikt: geen enkele naam die het spel vormt, past erbij. Bestanden buiten de index horen bij de port.
+%d files: %d used, %d unused or not seen	bestanden: %d, gebruikt: %d, ongebruikt of niet gezien: %d
+s	s
+mph	mph
+bhp	pk
+Model	Model
+ENGINE TORQUE	MOTORKOPPEL
+Play	Afspelen
+Stop	Stop
+SOUND	GELUID
+SECONDS	SECONDEN
+Normal	Normaal
+HP version	HP-versie
+idle %g · red line %g · max %g rpm	stationair %g · rode zone %g · max. %g tpm
+no body	geen carrosserie
+no windscreen	geen voorruit
+no hood (foot %.2f m up, roof %.2f m)	geen motorkap (onderrand %.2f m hoog, dak %.2f m)
+foot %.2f m ahead, %.2f m up	onderrand %.2f m vooruit, %.2f m hoog
+the menus: platform, car cover, the track select's tracks	de menu's: podium, autohoes, circuits van de circuitkeuze
+the race: spikes, smoke bomb, rocket, barrel, bushes, ticket book, markers, drivers	de race: spijkermat, rookbom, raket, ton, struiken, bonnenboekje, markeringen, bestuurders
+the cut-scenes' drivers and cops	bestuurders en agenten van de tussenfilmpjes
+the %s's dashboard in the cockpit view	dashboard voor de cockpitweergave: %s
+texture file	textuurbestand
+menu file	menubestand
+command	opdracht
+page	pagina
+car	auto
+track	circuit
+texture	textuur
+sound	geluid
+Open a disc image…	Schijfkopie openen…
+.iso of any region, or the A0.98 prototype	.iso van elke regio, of het prototype A0.98
+Select a disc image of the game	Kies een schijfkopie van het spel
+PS2 disc image	PS2-schijfkopie
+Not the game's disc	Niet de schijf van het spel
+%s is not a disc image of Hot Pursuit 2 (no NFSHP2\\ZZDATA.BIN, nor DATA.BIN at its root).	%s is geen schijfkopie van Hot Pursuit 2 (geen NFSHP2\\ZZDATA.BIN en geen DATA.BIN in de hoofdmap).
+Open the disc image	Schijfkopie openen
+The pages read the game's files from a folder: the image is unpacked once (about %.1f GB) into\n\n%s\n\nYour changes are saved there. Yes: unpack there. No: choose another folder.	De bestanden van het spel worden uit een map gelezen: de schijfkopie wordt één keer uitgepakt (ongeveer %.1f GB) naar\n\n%s\n\nJe wijzigingen worden daar opgeslagen. Ja: daar uitpakken. Nee: een andere map kiezen.
+Select an empty folder for the disc's files (about %.1f GB)	Kies een lege map voor de bestanden van de schijf (ongeveer %.1f GB)
+Folder not empty	Map niet leeg
+%s already has a data folder: choose an empty one.	%s heeft al een map data: kies een lege map.
+%s cannot be made: %s	%s kan niet worden gemaakt: %s
+Unpacking %s	%s uitpakken
+Settings…	Instellingen…
+Show log	Log tonen
+↑ ↓ select    Enter open    Esc close	↑ ↓ kiezen    Enter openen    Esc sluiten
+changed	gewijzigd
+original	origineel
+Wheels	Wielen
+Body	Carrosserie
+Tyres	Banden
+Suspension	Vering
+Gearbox	Versnellingsbak
+Engine	Motor
+Aero	Aerodynamica
+Control	Rijgedrag
+General	Algemeen
+forward, m	naar voren, m
+left, m	naar links, m
+up, m	omhoog, m
+the drawn wheel moved sideways, m	getekend wiel zijwaarts verplaatst, m
+m, the box the physics uses	m, de afmetingen voor de fysica
+grip when sliding	grip tijdens het glijden
+m, the wheel drawn	m, het getekende wiel
+part of the red line	deel van de rode zone
+rear's share: 1 rear drive, 0 front, between: four wheel	aandeel achter: 1 achterwiel-, 0 voorwiel-, daartussen vierwielaandrijving
+the limiter starts 100 below	de begrenzer begint 100 lager
+torque curve, idle to max RPM evenly	koppelcurve, gelijkmatig van stationair tot maximumtoerental
+hand brake	handrem
+front's share	aandeel voor
+top speed, mph	topsnelheid, mph
+1 on the HP versions	1 bij de HP-versies
+class 0..9	klasse 0..9
+ port	 port
+Text %d	Tekst %d
+Text	Tekst
+SCREENS	SCHERMEN
+OBJECT	OBJECT
+Layer (0–28)	Laag (0–28)
+Show hidden objects	Verborgen objecten tonen
+ [port: %s]	 [port: %s]
+text	tekst
+picture	afbeelding
+ (hidden)	 (verborgen)
+The port's menus	De menu's van de port
+The game will start for a few seconds to load its menus, then close by itself. Continue?	Het spel start een paar seconden om zijn menu's te laden en sluit dan vanzelf. Doorgaan?
+Play original	Origineel afspelen
+TRACKS	NUMMERS
+Move up	Omhoog
+Move down	Omlaag
+SOUND OF A TRACK	GELUID VAN EEN NUMMER
+ALL GAME SOUND	ALLE SPELGELUIDEN
+TRACK	NUMMER
+genre	genre
+kind	soort
+size	grootte
+stereo	stereo
+mono	mono
+, loops	, lus
+bank %d  %s	bank %d  %s
+%d clips	%d clips
+clip %d	clip %d
+Artist	Artiest
+Title	Titel
+Album	Album
+Genre	Genre
+Plays	Speelt
+Track %d	Nummer %d
+New track: %s	Nieuw nummer: %s
+ (%d of %d)	 (%d van %d)
+reading %s…	%s lezen…
+a track of its own: not in the original	eigen nummer: zit niet in het origineel
+replaced: click a waveform to play it from there, or use Play / Play original	vervangen: klik op een golfvorm om vanaf daar af te spelen, of gebruik ‘Afspelen’ / ‘Origineel afspelen’
+can't read it: %s	niet te lezen: %s
+Select a movie	Kies een film
+MOVIE	FILM
+Video for %s	Video voor %s
+Sound	Geluid
+Quality	Kwaliteit
+end (%d frames)	einde (%d frames)
+frame %d of %d, %.1f s	frame %d van %d, %.1f s
+Select a sound to see its waveform	Kies een geluid om de golfvorm te zien
+Current	Huidig
+Original	Origineel
+Side by side	Naast elkaar
+Space: switch	Spatie: wisselen
+Show transparency (A)	Transparantie tonen (A)
+Wheel: zoom   Drag: pan	Wiel: zoomen   Slepen: verschuiven
+ · original %d x %d	 · origineel %d x %d
+%s — viewer	%s — weergave
+Detail	Detail
+Skin	Skin
+Wireframe	Draadmodel
+Hood camera	Motorkapcamera
+Behind the windscreen (m)	Achter de voorruit (m)
+Higher (m)	Hoger (m)
+Looking down (deg)	Omlaag kijken (°)
+Lens across 16:9 (deg)	Beeldhoek bij 16:9 (°)
+The port's	Zoals de port
+Left drag: rotate   Right drag or wheel: zoom   Middle drag: pan	Links slepen: draaien   Rechts slepen of wiel: zoomen   Midden slepen: verschuiven
+No hood view for this car (%s)	Geen motorkapweergave voor deze auto (%s)
+eye %.2f m %s the middle, %.2f m up; lens %d (%s)	oog %.2f m %s het midden, %.2f m hoog; lens %d (%s)
+ahead of	vóór
+behind	achter
+%s: %d triangles (body %d)	%s: %d driehoeken (carrosserie %d)
+%d triangles	%d driehoeken
+%s: %d triangles	%s: %d driehoeken
+Racing routes	Raceroutes
+Road edges	Wegranden
+AI lines	AI-lijnen
+Traffic lanes	Verkeersroutes
+Top	Boven
+Free	Vrij
+Driver	Bestuurder
+Scene	Scène
+Collision	Botsvlakken
+Lanes	Routes
+Marks	Markeringen
+Starting grids	Startopstellingen
+Start lines and split points	Startlijnen en tussentijden
+Replay cameras	Herhalingscamera's
+Camera trigger zones (map views)	Schakelzones van de camera's (op de kaart)
+%s  —  %s triangles  ·  %s collision polygons  ·  %d routes, %d of them traffic	%s  —  driehoeken: %s  ·  botsvlakken: %s  ·  routes: %d, waarvan verkeer: %d
+1 view	1 weergave
+4 views	4 weergaven
+Direction	Richting
+Forward	Vooruit
+Backward	Achteruit
+Grid position	Startplaats
+Go there	Ga erheen
+Drive on collision	Over botsvlak rijden
+Lanes layer	Laag Routes
+Marks layer	Laag Markeringen
+Overview	Overzicht
+Measure	Meten
+LANES	ROUTES
+COLLISION	BOTSVLAKKEN
+Map: drag to pan   Wheel: zoom   W A S D: move   Right-click: place the driver	Kaart: slepen verschuift   Wiel: zoomen   W A S D: bewegen   Rechtsklik: bestuurder plaatsen
+Left drag: rotate   Wheel or right drag: zoom   Middle drag: pan   W A S D Q E: fly (Shift: faster)	Links slepen: draaien   Wiel of rechts slepen: zoomen   Midden slepen: verschuiven   W A S D Q E: vliegen (Shift: sneller)
+Driver: W accelerate   S brake/reverse   A D steer   Shift: more power   Left drag: look around	Bestuurder: W gas   S remmen/achteruit   A D sturen   Shift: meer vermogen   Links slepen: rondkijken
+Driver: W A S D move   Q E down/up   Shift: faster   Left drag: look around	Bestuurder: W A S D bewegen   Q E omlaag/omhoog   Shift: sneller   Links slepen: rondkijken
+Measuring: click to add a point   Backspace: remove the last point   Esc: clear	Meten: klik om een punt toe te voegen   Backspace: laatste punt weghalen   Esc: wissen
+   ·   Click: inspect	   ·   Klik: bekijken
+   ·   Double-click: one view / four views	   ·   Dubbelklik: één weergave / vier weergaven
+no collision surface there	daar is geen botsvlak
+x %.1f  y %.1f: no collision polygon there	x %.1f  y %.1f: daar is geen botsvlak
+wall	muur
+underside	onderkant
+infinitely high	oneindig hoog
+tall (heights x4)	hoog (hoogten x4)
+polygon %d · %s (terrain %d) · flags 0x%02x%s · %d corners · slope %.0f° · x %.1f  y %.1f  z %.2f	veelhoek %d · %s (ondergrond %d) · vlaggen 0x%02x%s · %d hoeken · helling %.0f° · x %.1f  y %.1f  z %.2f
+ruler: x %.1f  y %.1f  z %.2f — click the next point	liniaal: x %.1f  y %.1f  z %.2f — klik op het volgende punt
+ruler: %d points · last %.1f m · total %.1f m (%.1f m on the map) · height %+.1f m	liniaal: %d punten · laatste %.1f m · totaal %.1f m (%.1f m op de kaart) · hoogte %+.1f m
+Collision and lanes of %s	Botsvlakken en routes van %s
+can't save %s: %s	kan %s niet opslaan: %s
+saved %s (and %s.mtl), in the same space as the track's _world.obj	%s opgeslagen (en %s.mtl), in hetzelfde coördinatenstelsel als de _world.obj van het circuit
+this track has no %s starting grid	dit circuit heeft geen startopstelling (%s)
+no road under the driver: collision driving is off	geen weg onder de bestuurder: rijden over botsvlakken is uit
+the end of the road surface	het einde van het wegdek
+%d km/h   x %.0f  y %.0f  z %.1f   %s	%d km/u   x %.0f  y %.0f  z %.1f   %s
+none	geen
+road	weg
+dirt	aarde
+dirt road	zandweg
+puddle	plas
+deep water	diep water
+grass	gras
+sand	zand
+snow	sneeuw
+dirt shoulder	berm van aarde
+sand shoulder	berm van zand
+snow shoulder	berm met sneeuw
+sidewalk	stoep
+snow sidewalk	besneeuwde stoep
+rock	rots
+wood wall	houten wand
+cactus wall	cactuswand
+solid wall	massieve muur
+boardwalk	houten vlonder
+cobblestone	kinderkopjes
+mud puddle	modderplas
+rough road	hobbelige weg
+grass shoulder	berm van gras
+autumn leaves	herfstbladeren
+autumn leaves shoulder	berm met herfstbladeren
+mulch	mulch
+mulch shoulder	berm met mulch
+road (autumn)	weg (herfst)
+plant	plant
+post	paal
+metal grate	metalen rooster
+pothole	kuil
+How to use the modding suite	Zo werkt de modtool
+OK	OK
+About - %s	Info over %s
+Version %s\nMade by %s, %s	Versie %s\nGemaakt door %s, %s
+Home	Start
+What would you like to change?	Wat wil je veranderen?
+The game: %s	Het spel: %s
+Repaint a car	Een auto overspuiten
+Its skins, as pictures for any image editor	De skins als afbeeldingen voor elke beeldbewerker
+Replace a model	Een model vervangen
+A car's shape from Blender or any 3D program	De vorm van een auto uit Blender of een ander 3D-programma
+Speed and handling	Snelheid en rijgedrag
+Power, grip, brakes, gears, top speed	Vermogen, grip, remmen, versnellingen, topsnelheid
+Add music	Muziek toevoegen
+Your own tracks in the jukebox	Je eigen nummers in de jukebox
+Install a mod	Een mod installeren
+A .hp2mod file; it can be taken out again	Een .hp2mod-bestand; je kunt het er weer uithalen
+Make your own mod	Je eigen mod maken
+Your changes as one file to share	Je wijzigingen als één bestand om te delen
+Changes wait at the bottom of the window until you press Save to game. The original files are always kept, so anything can be put back.	Wijzigingen wachten onder in het venster tot je op ‘Opslaan in spel’ drukt. De originele bestanden blijven altijd bewaard, dus alles is terug te zetten.
+Which game do you want to change?	Welk spel wil je aanpassen?
+Choose the game's folder…	Spelmap kiezen…
+Open a disc image (.iso)…	Schijfkopie openen (.iso)…
+The folder is the PC port's, the one with speed.exe. A disc image of the PS2 game of any region is unpacked once into a folder beside it.	Dit is de map van de PC-port, die met speed.exe. Een schijfkopie van het PS2-spel, van elke regio, wordt één keer uitgepakt in een map ernaast.
+There is no game in %s any more.	Er staat geen spel meer in %s.
+No game is open yet.	Er is nog geen spel geopend.
+People & things	Mensen en dingen
+My changes	Mijn wijzigingen
+Mods	Mods
+From Underground	Uit Underground
+Racing	Raceauto's
+Police	Politie
+Traffic	Verkeer
++ From Underground…	+ Uit Underground…
+Skins	Skins
+In menus	In menu's
+%s mph	%s mph
+folder %s	map %s
+%s BHP	%s pk
+0-60 in %s s	0-60 in %s s
+Restore the whole car	Hele auto terugzetten
+Put the original %s back: its model, skins, physics, engine and names in the menus?\n\nThe other cars stay as they are.	Het origineel van %s terugzetten: model, skins, fysica, motorgeluid en namen in de menu's?\n\nDe andere auto's blijven zoals ze zijn.
+It is the original already.	Dit is het origineel al.
+it is the original already	dit is het origineel al
+the original %s	het origineel van %s
+Edit in an image editor	Bewerken in beeldbewerker
+Take from a file…	Uit een bestand halen…
+Save as PNG…	Opslaan als PNG…
+Every save in the image editor comes here by itself. A picture of another size is scaled to the skin's.	Elke keer dat je in de beeldbewerker opslaat, komt het vanzelf hier terecht. Een afbeelding van een andere grootte wordt geschaald naar die van de skin.
+All pictures of this car…	Alle afbeeldingen van deze auto…
+← Back to the skins	← Terug naar de skins
+(no picture)	(geen afbeelding)
+Skin %d of %d	Skin %d van %d
+This skin has no picture of its own.	Deze skin heeft geen eigen afbeelding.
+A picture for skin %d of %s	Een afbeelding voor skin %d van %s
+skin %d of %s	skin %d van %s
+Save the skin as	Skin opslaan als
+save %s	%s opslaan
+saved %s	%s opgeslagen
+Replace the model…	Model vervangen…
+Save as OBJ…	Opslaan als OBJ…
+Original model	Origineel model
+Open in a window	In een venster openen
+Save the car as OBJ, change it in Blender or another 3D program, and take the same OBJ back: parts go to the parts of their names.	Sla de auto op als OBJ, pas hem aan in Blender of een ander 3D-programma en haal dezelfde OBJ terug: de onderdelen vinden hun plaats aan de hand van hun naam.
+Details: the car's parts ▾	Details: onderdelen van de auto ▾
+Details: the car's parts ▴	Details: onderdelen van de auto ▴
+Save selected parts…	Gekozen onderdelen opslaan…
+Changed parts: %d	Gewijzigde onderdelen: %d
+read %s	%s lezen
+Select parts first.	Kies eerst onderdelen.
+Folder for the model	Map voor het model
+save the model of %s	model van %s opslaan
+saved in %s	opgeslagen in %s
+Put the original model of %s back? Its skins and physics stay.	Het originele model van %s terugzetten? De skins en de fysica blijven.
+the original model of %s	het originele model van %s
+Weight	Gewicht
+kg	kg
+Engine power	Motorvermogen
+× original	× origineel
+Tyre grip	Grip van de banden
+Speed limiter	Snelheidsbegrenzer
+Gears	Versnellingen
+Air drag	Luchtweerstand
+NOW	NU
+COMPARE WITH	VERGELIJKEN MET
+Its original	Het origineel
+ALL NUMBERS	ALLE WAARDEN
+Show every number	Alle waarden tonen
+Hide them	Verbergen
+Original numbers	Originele waarden
+Save to a file…	Opslaan in een bestand…
+Enter, or leaving the field, takes the number.	Met Enter, of als je het veld verlaat, wordt de waarde overgenomen.
+The game has no physics of this car.	Het spel heeft geen fysica voor deze auto.
+%s: a number is needed, not %s	%s: hier hoort een getal, niet %s
+%s: from %g to %g	%s: van %g tot %g
+%s: a whole number	%s: een geheel getal
+%s (HP version)	%s (HP-versie)
+Save the numbers as	Waarden opslaan als
+A file of car numbers	Een bestand met autowaarden
+%s is not a file of car numbers	%s is geen bestand met autowaarden
+%s: no such car type, skipped	%s: dit autotype bestaat niet, overgeslagen
+%s: no field %s, skipped	%s: geen veld %s, overgeslagen
+take %s	%s overnemen
+ENGINE SOUND	MOTORGELUID
+Replace with a file…	Vervangen door een bestand…
+Save selected as WAV…	Selectie opslaan als WAV…
+Save all as WAV…	Alles opslaan als WAV…
+Take a folder of WAVs…	Map met WAV's overnemen…
+Original sound	Origineel geluid
+Double-click a sound to hear it.	Dubbelklik op een geluid om het te horen.
+This car has no engine sound of its own.	Deze auto heeft geen eigen motorgeluid.
+The same sound is in: %s. A change is heard in all of them.	Hetzelfde geluid zit in: %s. Een wijziging hoor je bij allemaal.
+Only this car has this sound.	Alleen deze auto heeft dit geluid.
+Put the original sounds back: %s?	De originele geluiden terugzetten: %s?
+What the car select screen shows, in every language of the game. These are only words: the car itself is on the Physics tab.	Wat het autokeuzescherm toont, in elke taal van het spel. Dit zijn alleen woorden: de auto zelf pas je aan op het tabblad ‘Fysica’.
+The menus have no line for this car: the player never chooses it.	De menu's hebben geen regel voor deze auto: de speler kiest hem nooit.
+Sedan	Sedan
+Sedan 2	Sedan 2
+Ambulance	Ambulance
+Bus	Bus
+Coupe	Coupé
+Fire engine	Brandweerwagen
+Hatchback	Hatchback
+Hatchback 2	Hatchback 2
+Minivan	Minibusje
+Panel van	Bestelwagen
+Parcel van	Pakketbus
+Pickup	Pick-up
+Taxi	Taxi
+Taxi 2	Taxi 2
+%s (overcast)	%s (bewolkt)
+%s (sunset)	%s (avond)
+%s (dawn)	%s (ochtend)
+%s (sunrise)	%s (zonsopgang)
+Track %s	Circuit %s
+pictures	afbeeldingen
+Not saved:	Niet opgeslagen:
+ and %d more	 en nog %d
+%d changes	wijzigingen: %d
+Another job is still running:\n%s\n\nTry again when it is done.	Er loopt nog een andere taak:\n%s\n\nProbeer het opnieuw als die klaar is.
+One moment	Een ogenblik
+%s cannot be written: the game is running. Close it and try again.	Kan %s niet schrijven: het spel draait. Sluit het en probeer het opnieuw.
+%s cannot be written: Windows does not let this program write into the game's folder. Start the program as administrator, or move the game out of Program Files.	Kan %s niet schrijven: Windows laat dit programma niet in de spelmap schrijven. Start het programma als administrator of verplaats het spel uit Program Files.
+%s cannot be written: it is read-only, or another program has it open.	Kan %s niet schrijven: het bestand is alleen-lezen of is geopend in een ander programma.
+The disk is full.	De schijf is vol.
+Not done	Niet uitgevoerd
+Nothing changed	Niets gewijzigd
+\n\nKeep the change?	\n\nDe wijziging behouden?
+Look at this first	Kijk hier eerst naar
+The game has it so already.	In het spel is het al zo.
+Not as typed	Niet zoals getypt
+Discard everything that is not saved?\n\n%s	Alles verwerpen wat niet is opgeslagen?\n\n%s
+saved to the game: %d files	opgeslagen in het spel, bestanden: %d
+Saved	Opgeslagen
+The game is running: it shows the changes after you start it again.	Het spel draait: de wijzigingen zie je pas als je het opnieuw start.
+save to the game	opslaan in het spel
+Not saved	Niet opgeslagen
+Save the changes to the game before closing?	De wijzigingen in het spel opslaan voordat je afsluit?
+Save the changes to the game open now, before the other one is opened?	De wijzigingen opslaan in het spel dat nu open is, voordat het andere wordt geopend?
+open the game in %s	het spel in %s openen
+%s: opened as unpacked before, %s	%s: geopend zoals eerder uitgepakt, %s
+game: %s (%d cars)	spel: %s (auto's: %d)
+choose the game's folder first	kies eerst de spelmap
+the game has no car type %s	het spel heeft geen autotype %s
+physics of %s	fysica van %s
+%s %d: no such text id, skipped (new ids are not possible)	%s %d: dit tekstnummer bestaat niet, overgeslagen (nieuwe nummers zijn niet mogelijk)
+%d texts	%d teksten
+1 text	1 tekst
+menu texts of %s	menuteksten van %s
+%d skins of %s	%d skins van %s
+picture %s	afbeelding %s
+%d pictures of %s	%d afbeeldingen van %s
+no PNG files there	daar zijn geen PNG's
+%s: cannot be read (%s)	%s: niet te lezen (%s)
+%s has no skin %d	%s heeft geen skin %d
+the layer is a number from %d to %d	de laag is een getal van %d tot %d
+menu screens in %s	menuschermen in %s
+models of %s	modellen van %s
+%s as the original	%s zoals het origineel
+The program to edit pictures with	Het programma om afbeeldingen mee te bewerken
+Programs	Programma's
+%s is open in the image editor: every save there comes here by itself	%s is open in de beeldbewerker: elke keer dat je daar opslaat, komt het vanzelf hier terecht
+Select a picture	Kies een afbeelding
+Take from PNG files…	Uit PNG-bestanden halen…
+Save selected as PNG…	Selectie opslaan als PNG…
+Save all as PNG…	Alles opslaan als PNG…
+A PNG goes to the picture of its own name. One of another size gives the picture that size.	Een PNG gaat naar de afbeelding met dezelfde naam. Is de PNG anders van grootte, dan krijgt de afbeelding die grootte.
+PICTURE	AFBEELDING
+shares another picture's pixels	deelt de pixels van een andere afbeelding
+changed (original: %d x %d); click it to see both	gewijzigd (origineel: %d x %d); klik erop om beide te zien
+Select one picture first.	Kies eerst één afbeelding.
+%s shows another picture's pixels: edit that one.	%s toont de pixels van een andere afbeelding: bewerk die.
+take %d pictures	%d afbeeldingen overnemen
+PNGs to take (each goes to the picture of its name)	PNG's om over te nemen (elk gaat naar de afbeelding met die naam)
+Not taken	Niet overgenomen
+There are no pictures of these names here:\n%s\n\nA PNG must have the picture's name, as Save as PNG gives it.	Hier zijn geen afbeeldingen met deze namen:\n%s\n\nEen PNG moet de naam van de afbeelding hebben, zoals ‘Opslaan als PNG’ die geeft.
+Another size	Andere grootte
+These PNGs are not the size of their pictures:\n\n%s%s\n\nYes: the pictures take the new size (sharper, and the file grows; the game has about 5 MB of memory free for all the cars of a race).\nNo: leave these out.	Deze PNG's hebben niet de grootte van hun afbeeldingen:\n\n%s%s\n\nJa: de afbeeldingen krijgen de nieuwe grootte (scherper, en het bestand groeit; het spel heeft ongeveer 5 MB geheugen vrij voor alle auto's van een race).\nNee: deze weglaten.
+%d of them have 16 colours in the game. Give them 256? They keep more detail and take twice the memory.	Afbeeldingen met 16 kleuren in het spel: %d. Wil je ze 256 geven? Ze houden dan meer detail en gebruiken twee keer zoveel geheugen.
+Save as PNG	Opslaan als PNG
+Select pictures first.	Kies eerst afbeeldingen.
+Folder for the PNG files	Map voor de PNG-bestanden
+save %d pictures	%d afbeeldingen opslaan
+%d pictures saved in %s	afbeeldingen opgeslagen: %d, in %s
+Put the original %s back?\n\nIt holds: %s. Everything changed in it goes back, on other pages too.	Het origineel van %s terugzetten?\n\nInhoud: %s. Alles wat daarin is gewijzigd gaat terug, ook op andere pagina's.
+The PC port shows its own text instead in: %s.	De PC-port toont in plaats daarvan zijn eigen tekst in: %s.
+Edit…	Bewerken…
+Double-click a line does the same.	Dubbelklikken op een regel doet hetzelfde.
+AS A TABLE	ALS TABEL
+Save as a table…	Tabel opslaan…
+Take a table…	Tabel overnemen…
+For Excel, LibreOffice or any text editor (tab-separated, UTF-8). Only the letters the game has can be shown.	Voor Excel, LibreOffice of elke teksteditor (tab als scheidingsteken, UTF-8). Alleen letters die het spel heeft, kunnen worden getoond.
+PC PORT	PC-PORT
+Show the port's texts	Teksten van de port tonen
+The PC port has texts of its own in data\\lang. They are only shown here, and they win over the game's.	De PC-port heeft eigen teksten in data\\lang. Die worden hier alleen getoond, en ze gaan vóór die van het spel.
+ID	ID
+port	port
+Select a line first.	Kies eerst een regel.
+This text is the PC port's own: it is in data\\lang, one file for each language.	Deze tekst is van de PC-port zelf: hij staat in data\\lang, één bestand per taal.
+Save the table as	Tabel opslaan als
+Table	Tabel
+%d texts saved in %s	teksten opgeslagen: %d, in %s
+A table of texts	Een tabel met teksten
+%s is not a table of texts	%s is geen tabel met teksten
+Put the original texts back in every language? The cars' names and figures in the menus are texts too.	De originele teksten in elke taal terugzetten? De namen en waarden van de auto's in de menu's zijn ook teksten.
+the original texts	de originele teksten
+ON THE SCREEN	OP HET SCHERM
+Height ×	Hoogte ×
+Width ×	Breedte ×
+Colour (RGBA)	Kleur (RGBA)
+Number of its text (0: the text above)	Nummer van de tekst (0: de tekst hierboven)
+Picture	Afbeelding
+Visible	Zichtbaar
+Save the picture of it…	Afbeelding ervan opslaan…
+THE PORT'S MENUS	DE MENU'S VAN DE PORT
+As the port draws them	Zoals de port ze tekent
+The game's files	De spelbestanden
+Take them from the port…	Uit de port halen…
+The PC port moves some of these in its own code. This starts the game for a few seconds to see where; that view is only to look at.	De PC-port verplaatst sommige hiervan met zijn eigen code. Om te zien waarheen, wordt het spel een paar seconden gestart; die weergave is alleen om te bekijken.
+Drag an object to move it. The game's own code still moves some of them (slides, the scrolling text, the car list) and fills in the texts it prints.	Sleep een object om het te verplaatsen. De code van het spel verplaatst er zelf ook een paar (inschuivende delen, de lopende tekst, de autolijst) en vult de teksten in die het toont.
+The port's menus are not taken yet: press Take them from the port first.	De menu's van de port zijn nog niet opgehaald: druk eerst op ‘Uit de port halen’.
+(no name)	(geen naam)
+The number does not fit.	Het getal past niet.
+The game's letters have no %s here.	Het lettertype van het spel heeft hier geen %s.
+A colour is eight signs, RRGGBBAA: FF000080 is a full red.	Een kleur bestaat uit acht tekens, RRGGBBAA: FF000080 is puur rood.
+There is no picture %s.	Er is geen afbeelding %s.
+A number is needed, not %s.	Hier hoort een getal, niet %s.
+There is no speed.exe in this game's folder.	Er staat geen speed.exe in deze spelmap.
+the game gave nothing: this needs the port 0.11 or newer	het spel gaf niets terug: hiervoor is port 0.11 of nieuwer nodig
+the port's menus: %d screens	de menu's van de port, schermen: %d
+take the port's menus	menu's van de port ophalen
+Save the picture as	Afbeelding opslaan als
+New video for %s	Nieuwe video voor %s
+Small file	Klein bestand
+Good	Goed
+Best	Beste
+Choose a WAV…	WAV kiezen…
+None: the movie is silent.	Geen: de film is stil.
+Sound for the movie	Geluid voor de film
+MOVIES	FILMS
+Replace with a video…	Vervangen door een video…
+Save as AVI…	Opslaan als AVI…
+Save all…	Alles opslaan…
+Any video will do (MP4, AVI, MKV…): it is made the movie's size at 30 frames a second. A movie saved as AVI plays in any player.	Elke video is goed (MP4, AVI, MKV…): die krijgt de grootte van de film en 30 frames per seconde. Een film die als AVI is opgeslagen, speelt in elke speler.
+yes	ja
+Select one movie first.	Kies eerst één film.
+Select movies first.	Kies eerst films.
+Folder for the movies	Map voor de films
+%d movies saved in %s	films opgeslagen: %d, in %s
+save %d movies	%d films opslaan
+Video	Video
+movie %s	film %s
+new video for %s	nieuwe video voor %s
+Put the original %s back?	Het origineel van %s terugzetten?
+sound: %s	geluid: %s
+Look in 3D	In 3D bekijken
+The chosen models, or all of them when none is chosen. A changed file shows the original beside it.	De gekozen modellen, of allemaal als er geen is gekozen. Bij een gewijzigd bestand staat het origineel ernaast.
+Replace from an OBJ…	Vervangen uit een OBJ…
+POINTS	PUNTEN
+PICTURES	AFBEELDINGEN
+Only the models that are in the OBJ change, in any shape. Their pictures are on the Pictures page.	Alleen de modellen die in de OBJ zitten, veranderen, in elke vorm. Hun afbeeldingen staan op de pagina ‘Afbeeldingen’.
+Folder for the models	Map voor de modellen
+save the models of %s	modellen van %s opslaan
+backup	back-up
+look through the files	bestanden doorzoeken
+track viewer: double-click a view to enlarge it, right-click the map to place the driver	circuitweergave: dubbelklik op een weergave om die te vergroten, rechtsklik op de kaart om de bestuurder te plaatsen
+build the view of %s	weergave van %s opbouwen
+Track	Circuit
+Open in 3D	In 3D openen
+Four views with the collision, the computer cars' lanes, the starting grids and the replay cameras. It takes some seconds.	Vier weergaven met de botsvlakken, de routes van de computerauto's, de startopstellingen en de herhalingscamera's. Het duurt een paar seconden.
+Replace parts…	Delen vervangen…
+Save as OBJ, no pictures…	Als OBJ, zonder afbeeldingen…
+Only the parts that are in the OBJ change. The ground the cars drive on, the computer cars' lanes and the cameras stay, so move the road only a little.	Alleen de delen die in de OBJ zitten, veranderen. De grond waarop de auto's rijden, de routes van de computerauto's en de camera's blijven, dus verplaats de weg maar een klein beetje.
+TRACKS/%s · %.1f MB	TRACKS/%s · %.1f MB
+Put the original %s back, its model and its pictures?	Het origineel van %s terugzetten, het model en de afbeeldingen?
+IMAGE EDITOR	BEELDBEWERKER
+Choose…	Kiezen…
+As in Windows	Zoals in Windows
+All files of the game…	Alle bestanden van het spel…
+advanced	geavanceerd
+Edit in an image editor opens %s.	‘Bewerken in beeldbewerker’ opent %s.
+Edit in an image editor opens the program Windows edits PNGs with.	‘Bewerken in beeldbewerker’ opent het programma waarmee Windows PNG's bewerkt.
+%s: physics	%s: fysica
+Read the game again	Spel opnieuw lezen
+Another game folder…	Andere spelmap…
+Light or dark window	Licht of donker venster
+Fold the menu	Menu inklappen
+Install a mod…	Mod installeren…
+Open the car, the track or the model the OBJ is for, and drop it there.	Open de auto, het circuit of het model waar de OBJ voor is en sleep hem daarheen.
+%s has no place here. What can be dropped: a model (OBJ), pictures (PNG), sounds, music, a video, a car's numbers (JSON), a table of texts (TSV), a mod (.hp2mod), a disc image (.iso) or a game's folder.	Voor %s is hier geen plaats. Wat je hierheen kunt slepen: een model (OBJ), afbeeldingen (PNG), geluiden, muziek, een video, waarden van een auto (JSON), een tabel met teksten (TSV), een mod (.hp2mod), een schijfkopie (.iso) of een spelmap.
+Another folder…	Andere map…
+Choose the folder…	Map kiezen…
+INSTEAD OF	IN PLAATS VAN
+WHAT COMES WITH IT	WAT GAAT ER MEE
+Name and badge in the menus	Naam en embleem in de menu's
+Figures in the menus:	Waarden in de menu's:
+figures in the menus	waarden in de menu's
+Put it into the game	In het spel zetten
+Put it in again	Opnieuw erin zetten
+In Underground	In Underground
+In your game now	Nu in je spel
+The car it replaces	De vervangen auto
+%s instead of %s	%s in plaats van %s
+The folder of Need for Speed Underground (the one with speed.exe)	De map van Need for Speed Underground (die met speed.exe)
+Cars come from the first Need for Speed Underground for PC.\nChoose its folder, the one with speed.exe.	De auto's komen uit het eerste Need for Speed Underground voor PC.\nKies de map ervan, die met speed.exe.
+There is no Need for Speed Underground in %s	Er staat geen Need for Speed Underground in %s
+That folder holds %s: only the first Underground can be read.	Die map bevat %s: alleen het eerste Underground kan worden gelezen.
+%s in %s · %d cars	%s in %s · auto's: %d
+%s: a number from %g to %g	%s: een getal van %g tot %g
+%s, paint %d	%s, kleur %d
+as the original has it	zoals in het origineel
+instead of %s, not saved yet	in plaats van %s, nog niet opgeslagen
+One moment…	Een ogenblik…
+The horn, the wipers and the marks of blows stay %s's.	De claxon, de ruitenwissers en de schadesporen blijven die van %s.
+The engine sound, the wipers and the marks of blows stay %s's.	Het motorgeluid, de ruitenwissers en de schadesporen blijven die van %s.
+The safest place: nothing in the game asks for this car by name.	De veiligste plaats: niets in het spel vraagt om deze auto bij naam.
+Its HP version has the same model and changes too.	De HP-versie heeft hetzelfde model en verandert mee.
+Its own (the wheels move)	De eigen maat (wielen verschuiven)
+On the wheels of %s	Op de wielen van %s
+Physics (only in its own size)	Fysica (alleen in de eigen maat)
+put %s in place of %s	%s in plaats van %s zetten
+Put the original %s back?\n\nIts model, its skins and lights, its wheels, physics and sound, and its name and figures in the menus go back. The other cars stay.	Het origineel van %s terugzetten?\n\nHet model, de skins en lichten, de wielen, de fysica en het geluid, en de naam en waarden in de menu's gaan terug. De andere auto's blijven.
+before a mod was removed	voor het verwijderen van een mod
+skins of all the cars	skins van alle auto's
+physics of all the cars, shared pictures	fysica van alle auto's, gedeelde afbeeldingen
+the race's screens and models	schermen en modellen van de race
+NOT SAVED	NIET OPGESLAGEN
+Open	Openen
+open	openen
+Put this version back	Deze versie terugzetten
+Show in the folder	In de map tonen
+EARLIER VERSIONS	EERDERE VERSIES
+Every save keeps the file it replaces, the newest %d of each, and the original apart, so any save can be undone.	Bij elke keer opslaan blijft het vervangen bestand bewaard: de nieuwste %d van elk, en het origineel apart. Zo is elke keer ongedaan te maken.
+Delete the earlier versions…	Eerdere versies verwijderen…
+Delete the earlier versions	Eerdere versies verwijderen
+FILE IN THE GAME	BESTAND IN HET SPEL
+the original	het origineel
+earlier: %s	eerder: %s
+CHANGED IN THE GAME: %d	GEWIJZIGD IN HET SPEL: %d
+NOTHING IS CHANGED IN THE GAME	ER IS NIETS GEWIJZIGD IN HET SPEL
+They take %s now.	Ze nemen nu %s in.
+Choose a file, or open its row to see its earlier versions.	Kies een bestand, of klap de regel uit om de eerdere versies te zien.
+The disc never had this file: it goes with the car or the mod that brought it.	Dit bestand stond nooit op de schijf: het verdwijnt samen met de auto of de mod die het meebracht.
+Earlier versions: %d	Eerdere versies: %d
+an earlier %s	een eerdere %s
+Nothing is changed in the game.	Er is niets gewijzigd in het spel.
+Put the originals of all %d changed files back, and drop what is not saved?\n\nThe installed mods go too. The files as they are now stay among the earlier versions.	De originelen van alle gewijzigde bestanden (%d) terugzetten en verwerpen wat niet is opgeslagen?\n\nDe geïnstalleerde mods verdwijnen ook. De bestanden zoals ze nu zijn blijven bij de eerdere versies.
+all the originals	alle originelen
+There are no earlier versions.	Er zijn geen eerdere versies.
+Delete %s of earlier versions in %s?\n\nThis cannot be undone. The originals stay.	%s aan eerdere versies in %s verwijderen?\n\nDit kan niet ongedaan worden gemaakt. De originelen blijven.
+history	eerdere versies
+Remove the mod…	Mod verwijderen…
+Remove a mod	Een mod verwijderen
+MAKE A MOD OF YOUR CHANGES	MAAK EEN MOD VAN JE WIJZIGINGEN
+Save as a mod…	Opslaan als mod…
+The files that go in: click one to leave it out or take it back.	De bestanden die erin gaan: klik er een aan om het weg te laten of terug te nemen.
+WHAT IT IS	INHOUD
+A removed mod gives back what was in the game before it.	Een verwijderde mod geeft terug wat er vóór die mod in het spel zat.
+Give the mod a name first.	Geef de mod eerst een naam.
+Make a mod	Mod maken
+A mod is made of what is saved in the game. Save the changes now?	Een mod wordt gemaakt van wat in het spel is opgeslagen. De wijzigingen nu opslaan?
+Nothing is changed in the game, or every file is left out.	Er is niets gewijzigd in het spel, of elk bestand is weggelaten.
+Save the mod as	Mod opslaan als
+Modding suite package	Modpakket
+make the mod %s	mod %s maken
+mod saved: %s (%d files, %s)	mod opgeslagen: %s (bestanden: %d, %s)
+Mod to install	Mod om te installeren
+another version of the game	een andere versie van het spel
+\n\nChanged by you or by another mod already: %d. The mod replaces them; removing it brings them back as they are now.	\n\nAl gewijzigd door jou of door een andere mod: %d. De mod vervangt ze; als je hem verwijdert, komen ze terug zoals ze nu zijn.
+\n\nMade for another version of the game: %d. They may not work here.	\n\nGemaakt voor een andere versie van het spel: %d. Ze werken hier misschien niet.
+\n\nWhat is not saved stays, over the mod.	\n\nWat niet is opgeslagen blijft, boven op de mod.
+install %s	%s installeren
+Remove %s? Its %d files go back to what they were before it.	%s verwijderen? De bestanden ervan (%d) worden weer wat ze ervoor waren.
+\n\nChanged after it was installed, and those changes go too: %s. They stay among the earlier versions.	\n\nGewijzigd na de installatie, en die wijzigingen gaan ook weg: %s. Ze blijven bij de eerdere versies.
+remove %s	%s verwijderen
+%s can't be written: close the game and other programs that use it, or allow writing to its folder. Nothing was changed.	Kan %s niet schrijven: sluit het spel en andere programma's die het bestand gebruiken, of sta schrijven in de map toe. Er is niets gewijzigd.
+Not enough room on the disk for %s. Nothing was changed.	Er is niet genoeg ruimte op de schijf voor %s. Er is niets gewijzigd.
+a file outside the game	een bestand buiten het spel
+not a file a mod may change	geen bestand dat een mod mag wijzigen
+%s is not a mod package, or it is damaged.	%s is geen modpakket, of het is beschadigd.
+%s is of a newer format (%s): update the modding suite	%s heeft een nieuwere indeling (%s): werk de modtool bij
+%s is damaged (%s).	%s is beschadigd (%s).
+%s: the package's copy is damaged	%s: de kopie in het pakket is beschadigd
+%s is damaged: nothing was installed.	%s is beschadigd: er is niets geïnstalleerd.
+installed %s	%s geïnstalleerd
+no installed package %s	geen geïnstalleerd pakket %s
+%s: stays as %s has it	%s: blijft zoals in %s
+%s: its original is back already	%s: het origineel staat er al weer
+restored %s	%s teruggezet
+INSTALLED MODS	GEÏNSTALLEERDE MODS
+RATE (HZ)	FREQUENTIE (HZ)
+Choose the original disc image first.	Kies eerst de originele schijfkopie.
+Choose where to save the new image.	Kies waar de nieuwe schijfkopie moet komen.
+The new image must be another file than the original.	De nieuwe schijfkopie moet een ander bestand zijn dan het origineel.
+The image is made of the game's saved files. Save your changes to the game first?\n\nNo: the image without them.	De schijfkopie wordt gemaakt van de opgeslagen bestanden van het spel. Je wijzigingen eerst in het spel opslaan?\n\nNee: de schijfkopie zonder die wijzigingen.
+%d files of the new image do not read back as they are in the game: do not use it. The log names them.	Bestanden van de nieuwe schijfkopie die anders worden teruggelezen dan ze in het spel zijn: %d. Gebruik deze schijfkopie niet. In het log staat welke bestanden het zijn.
+The image is built and checked:\n%s	De schijfkopie is gemaakt en gecontroleerd:\n%s
+\n\nIt is larger than a single-layer DVD (4.38 GB): fine for PCSX2 and OPL, but burning it needs a dual-layer disc.	\n\nHij is groter dan een enkellaags dvd (4,38 GB): prima voor PCSX2 en OPL, maar om te branden is een dubbellaags schijf nodig.
+\n\nMay not work on a PS2:\n%s	\n\nWerkt misschien niet op een PS2:\n%s
+disc image built: %s	schijfkopie gemaakt: %s
+build the disc image	schijfkopie maken
+Every race	Elke race
+Effects of a race	Effecten van een race
+The menus	De menu's
+Alpine tracks	Alpencircuits
+Desert tracks	Woestijncircuits
+Mediterranean tracks	Mediterrane circuits
+Parkland tracks	Boscircuits
+Tropical tracks	Tropische circuits
+Speech: %s	Spraak: %s
+Engine: %s	Motor: %s
+the music	de muziek
+Select one sound first.	Kies eerst één geluid.
+Select one track first.	Kies eerst één nummer.
+Select sounds first.	Kies eerst geluiden.
+Select tracks first.	Kies eerst nummers.
+Folder for the WAV files	Map voor de WAV-bestanden
+save sounds as WAV	geluiden opslaan als WAV
+%d WAV files saved in %s	WAV-bestanden opgeslagen: %d, in %s
+Sound file for %s	Geluidsbestand voor %s
+replace with %s	vervangen door %s
+Folder with the WAV files	Map met de WAV-bestanden
+%s: there is no sound of that name here	%s: hier is geen geluid met die naam
+%d replaced, %d are the same as they were.	Vervangen: %d, ongewijzigd: %d.
+Not taken:	Niet overgenomen:
+WAV files	WAV-bestanden
+take the WAV files of a folder	WAV-bestanden van een map overnemen
+LISTEN	LUISTEREN
+WHOLE LIST	HELE LIJST
+CHANNELS	KANALEN
+GENRE	GENRE
+PLAYS	SPEELT
+A WAV goes to the sound of its own name, as saving them names the files.	Een WAV gaat naar het geluid met dezelfde naam, zoals de bestanden bij het opslaan worden genoemd.
+Save every sound…	Alle geluiden opslaan…
+Take every sound…	Alle geluiden overnemen…
+BAN & DAT Rewrite…	BAN & DAT herschrijven…
+Sounds of	Geluiden van
+Folder for all the game's sounds	Map voor alle geluiden van het spel
+save every sound of the game	alle geluiden van het spel opslaan
+Folder with Effects, Music and Speech	Map met Effects, Music en Speech
+sounds from %s	geluiden uit %s
+Folder with speech WAVs, or with Speech\\<LANGUAGE> in it	Map met WAV's van spraak, of met Speech\\<TAAL> erin
+BAN & DAT Rewrite	BAN & DAT herschrijven
+There are no speech WAVs in %s.\n\nThey need the names saving them gives (bank0003_19AddPrime_clip00.wav), right in the folder with a speech chosen on this page, or in Speech\\<LANGUAGE> folders.	Er staan geen WAV's met spraak in %s.\n\nZe moeten de namen hebben die ze bij het opslaan krijgen (bank0003_19AddPrime_clip00.wav), direct in de map als op deze pagina spraak is gekozen, of in mappen Speech\\<TAAL>.
+%s\n\nThe original speech is made again with these WAVs, each at its own length. What was replaced in it before goes: a clip that is not in the folder is the original one.	%s\n\nDe originele spraak wordt opnieuw gemaakt met deze WAV's, elk op zijn eigen lengte. Wat er eerder in was vervangen verdwijnt: een clip die niet in de map zit, wordt weer de originele.
+speech from %s	spraak uit %s
+%d sounds taken	geluiden overgenomen: %d
+the original sounds: %s	de originele geluiden: %s
+Add music…	Muziek toevoegen…
+Name and where it plays…	Naam en waar het speelt…
+Remove from the jukebox	Uit de jukebox halen
+This game has no JUKEBOXM.JBC.	Dit spel heeft geen JUKEBOXM.JBC.
+This game's jukebox is of another form: its tracks can be heard and saved, not changed.	De jukebox van dit spel heeft een andere vorm: de nummers kun je beluisteren en opslaan, maar niet wijzigen.
+Put the original music back? Your tracks leave the jukebox.	De originele muziek terugzetten? Je eigen nummers verdwijnen uit de jukebox.
+Plays: %s (each player can change it on the Jukebox screen).\nThe game has room for %d letters of all the fields together, these take %d.	Speelt: %s (elke speler kan dit wijzigen op het Jukebox-scherm).\nHet spel heeft plaats voor %d letters in alle velden samen, deze nemen er %d in.
+The jukebox is full: the game has room for %d tracks.	De jukebox is vol: het spel heeft plaats voor %d nummers.
+Music files for new tracks	Muziekbestanden voor nieuwe nummers
+The game has room for %d more tracks: the first %d files are taken.	Vrije plaatsen voor nummers in het spel: %d. Alleen de eerste bestanden worden overgenomen: %d.
+track %d: %s (%s)	nummer %d: %s (%s)
+Not added:\n\n%s	Niet toegevoegd:\n\n%s
+add %s	%s toevoegen
+add %d tracks	%d nummers toevoegen
+The jukebox needs at least one track.	De jukebox heeft minstens één nummer nodig.
+%s: not an installed game (no data\\index.txt with CARS\\ beside it)	%s: geen geïnstalleerd spel (geen data\\index.txt met CARS\\ ernaast)
+Only the near body (%s) took the new shape: from further away the game draws %s, still the old ones. Name copies of your body so in the OBJ, simpler ones if you like	Alleen de nabije carrosserie (%s) kreeg de nieuwe vorm: van verder weg tekent het spel %s, nog steeds de oude. Geef kopieën van je carrosserie die namen in de OBJ, eenvoudigere mogen ook
+%s is the whole track put together (export only); import %s.obj, the parts	%s is het hele circuit in elkaar gezet (alleen om te exporteren); importeer %s.obj, de delen
+the car is %.1f MB larger; a race keeps about 5 MB of the game's memory free for everything	de auto is %.1f MB groter; in een race blijft ongeveer 5 MB van het geheugen van het spel vrij voor alles
+the collision, the AI's routes and the cameras stay as they were: cars drive on the old ground	de botsvlakken, de routes van de AI en de camera's blijven zoals ze waren: auto's rijden op de oude grond
+the shape the car is hit by went with its body: %.2f x %.2f x %.2f m	de botsvorm van de auto is met de carrosserie mee veranderd: %.2f x %.2f x %.2f m
+%s: %d faces have no picture coordinates (UV); the picture cannot lie on them right	%s: vlakken zonder afbeeldingscoördinaten (UV): %d; de afbeelding kan er niet goed op liggen
+%s lies on its side: export it with Z up and Y forward, as the tool's own OBJ is	%s ligt op zijn kant: exporteer met Z omhoog en Y vooruit, zoals de OBJ van de modtool
+%s: %d faces have no material; they take the part's main picture	%s: vlakken zonder materiaal: %d; ze krijgen de hoofdafbeelding van het onderdeel
+%s: the material %s is no picture of the game; its %d faces take the part's main picture	%s: het materiaal %s is geen afbeelding van het spel; de vlakken ervan (%d) krijgen de hoofdafbeelding van het onderdeel
+the model is in %s: brought back to the game's metres	het model is in %s: omgerekend naar de meters van het spel
+the model is %.3g times the size of what it replaces	het model is %.3g keer zo groot als wat het vervangt
+%s went into %s with the object before it	%s is samen met het object ervoor in %s terechtgekomen
+%s: the game has no part of that name here, left out	%s: het spel heeft hier geen onderdeel met die naam, weggelaten
+%s: %d strips, more than a solid holds	%s: %d stroken, meer dan er in een onderdeel passen
+%s: %d vertices, more than a solid's count holds	%s: %d hoekpunten, meer dan er in een onderdeel passen
+no field %s	geen veld %s
+Mass: from %g to %g tonnes (1.35 is a car of 1350 kg)	Mass: van %g tot %g ton (1.35 is een auto van 1350 kg)
+Gear%d: from %g to %g (the car has %d gears)	Gear%d: van %g tot %g (versnellingen van de auto: %d)
+IdleRPM, RedLineRPM and MaxRPM: each larger than the one before	IdleRPM, RedLineRPM en MaxRPM: elk groter dan de vorige
+%s: left as it was: %s	%s: ongewijzigd gelaten: %s
+%s %d: the game's letters have no %s; left as it was	%s %d: het lettertype van het spel heeft geen %s; ongewijzigd gelaten
+%s %d: the game puts %s in there, in that order; left as it was	%s %d: het spel zet daar %s in, in die volgorde; ongewijzigd gelaten
+nothing	niets
+%s %d: %d letters, the game has room for %d; left as it was	%s %d: %d letters, het spel heeft plaats voor %d; ongewijzigd gelaten
+%s %d: %s is left out: the game will not show it	%s %d: %s is weggelaten: het spel toont dit niet
+%s: no such language file, skipped	%s: dit taalbestand bestaat niet, overgeslagen
+%s: %s is not the number of a text	%s: %s is geen tekstnummer
+%s holds %d characters	%s heeft plaats voor %d tekens
+%s: can't read it (%s)	%s: niet te lezen (%s)
+%s: no sound in it	%s: er zit geen geluid in
+%s: this video cannot be opened	%s: deze video kan niet worden geopend
+%s: no frames	%s: geen frames
+%s: no '-' in it (the game splits the name on '-')	%s: er mag geen ‘-’ in staan (het spel splitst de naam daarop)
+%s: Latin letters only (the game's font has no others)	%s: alleen Latijnse letters (het lettertype van het spel heeft geen andere)
+A title is needed	Er is een titel nodig
+A genre is needed: a tune without one is not on the Jukebox screen	Er is een genre nodig: een nummer zonder genre staat niet op het Jukebox-scherm
+The whole name is %d letters; the game has room for %d	De hele naam is %d letters; het spel heeft plaats voor %d
+Track %d has this name already (the game takes two tracks of one name for one)	Nummer %d heeft deze naam al (het spel ziet twee nummers met één naam als hetzelfde)
+The game has room for %d tracks	Het spel heeft plaats voor %d nummers
+%s borrows its pixels from another texture (hash %08x): change that one	%s leent zijn pixels van een andere textuur (hash %08x): wijzig die
+%dx%d: a side from 8 to %d, the width even	%dx%d: een zijde van 8 tot %d, de breedte even
+%s at %dx%d, %d-bit takes %d blocks of the GS's memory; the game copes with %d at most (the disc's largest texture). Make the picture smaller.	%s van %dx%d, %d-bits neemt %d blokken in van het geheugen van de GS; het spel kan er hooguit %d aan (de grootste textuur van de schijf). Maak de afbeelding kleiner.
+%s at %dx%d, %d-bit takes %d blocks of the GS's memory; the game copes with %d at most (the disc's largest texture). Make the picture smaller or keep 16 colours.	%s van %dx%d, %d-bits neemt %d blokken in van het geheugen van de GS; het spel kan er hooguit %d aan (de grootste textuur van de schijf). Maak de afbeelding kleiner of houd het bij 16 kleuren.
+%s is not a disc image	%s is geen schijfkopie
+%s: not the game's disc (no NFSHP2\\ZZDATA.BIN, nor DATA.BIN at its root)	%s: niet de schijf van het spel (geen NFSHP2\\ZZDATA.BIN en geen DATA.BIN in de hoofdmap)
+%s already holds a game (data\\index.txt): choose an empty folder	%s bevat al een spel (data\\index.txt): kies een lege map
+the game would be %.1f GB, more than its disc can hold (4 GB)	het spel zou %.1f GB worden, meer dan er op de schijf past (4 GB)
+%s has no skin of its own to paint	%s heeft geen eigen skin om te schilderen
+; the window
+Yes	Ja
+No	Nee
+System	Systeem
+Light	Licht
+Dark	Donker
+error	fout
+skin %d	skin %d
+forward	vooruit
+backward	achteruit
+The window cannot be opened: this program needs OpenGL 3.3.	Het venster kan niet worden geopend: dit programma heeft OpenGL 3.3 nodig.
+An error in the program: it has to close. The game's files are as they were last saved.	Er is een fout in het programma opgetreden: het moet worden gesloten. De bestanden van het spel zijn zoals ze het laatst zijn opgeslagen.
+cars: what is changed was not found (%s)	auto's: niet gevonden wat er is gewijzigd (%s)
+; the files
+%s: no such file	%s: dit bestand bestaat niet
+no car %s (looked for %s)	geen auto %s (gezocht naar %s)
+no track %s	geen circuit %s
+not a picture	geen afbeelding
+%s is not there.	%s is er niet.
+Stopped.	Gestopt.
+The file is damaged, or not what it should be (%s).	Het bestand is beschadigd of is niet wat het moet zijn (%s).
+damaged file	beschadigd bestand
+no texts in this game	geen teksten in dit spel
+the file is not a table of cars	het bestand is geen tabel met auto's
+not a language file (chunk %08x)	geen taalbestand (blok %08x)
+chunk %08x at 0x%x runs past its parent	blok %08x op 0x%x loopt voorbij het einde van het bovenliggende blok
+chunk %08x in a solid list	blok %08x in een lijst met modellen
+line %d of the OBJ cannot be read: %s	regel %d van de OBJ is niet te lezen: %s
+; a car out and in
+note: %s has no car type record in GLOBALB; the whole car has no wheels	let op: %s heeft geen autotyperecord in GLOBALB; de hele auto heeft geen wielen
+no pictures	geen afbeeldingen
+%d textures, skin %s	%d texturen, skin %s
+%d textures	%d texturen
+%s: %d parts, whole car of %d pieces, %s -> %s	%s: %d onderdelen, hele auto uit %d stukken, %s -> %s
+%s: %d solids, %d placed, %d materials -> %s	%s: %d modellen, %d geplaatst, %d materialen -> %s
+made just now	zojuist gemaakt
+%s grows by %d KB (the game keeps the PS2's memory: a race has about 5 MB free for all the cars)	%s groeit met %d KB (het spel heeft het geheugen van de PS2: in een race is ongeveer 5 MB vrij voor alle auto's)
+  %s: light material %d past its table of %d, none used	  %s: lichtmateriaal %d valt buiten de tabel van %d, geen gebruikt
+  %s: texture %08x added to its table	  %s: textuur %08x aan de tabel toegevoegd
+%s: %d pictures, more than a solid holds	%s: %d afbeeldingen, meer dan er in een onderdeel passen
+%s: %d triangles in %d strips, %d strip vertices (was %d)	%s: %d driehoeken in %d stroken, %d hoekpunten in stroken (was %d)
+object %s: a placed copy from the whole car (edit the part itself), skipped	object %s: een geplaatste kopie uit de hele auto (bewerk het onderdeel zelf), overgeslagen
+object %s: no faces, skipped	object %s: geen vlakken, overgeslagen
+  %s: its damage info does not match its old vertices, left as it was (dents off)	  %s: de schadegegevens passen niet bij de oude hoekpunten, gelaten zoals ze waren (geen deuken)
+  %s: damage keys moved over to %d vertices	  %s: schadegegevens overgezet naar %d hoekpunten
+nothing imported	niets geïmporteerd
+section %d: %d instance boxes grown	sectie %d: vergrote objectkaders: %d
+light material %d does not fit a strip	lichtmateriaal %d past niet in een strook
+; pictures
+%s: no texture of that name in %s	%s: geen textuur met die naam in %s
+%s: %s is %dx%d, the picture %dx%d (without --keep-size the texture takes the picture's size)	%s: %s is %dx%d, de afbeelding %dx%d (zonder --keep-size krijgt de textuur de grootte van de afbeelding)
+%s: the game draws it at its size in pixels, so it stays %dx%d (yours is %dx%d)	%s: het spel tekent deze pixel voor pixel, dus het blijft %dx%d (de jouwe is %dx%d)
+%s: the file has no transparency; the texture's own was kept	%s: het bestand heeft geen transparantie; die van de textuur zelf is behouden
+%s: 256 colours at %dx%d would pass what the game's texture memory takes; kept at 16	%s: 256 kleuren bij %dx%d is te veel voor het textuurgeheugen van het spel; het blijft bij 16
+%s is %dx%d, the picture %dx%d	%s is %dx%d, de afbeelding %dx%d
+%s is in no texture pack	%s zit in geen enkel textuurpakket
+%s: %d bits a texel	%s: %d bits per texel
+%s: %d bits a texel cannot become %d	%s: %d bits per texel kan geen %d worden
+textures of more than one pack	texturen uit meer dan één pakket
+unchanged	ongewijzigd
+palette kept	palet behouden
+new palette	nieuw palet
+new pixels	nieuwe pixels
+now %dx%d, %d-bit: %s	nu %dx%d, %d-bits: %s
+%s; %d textures sharing its pixels keep their colours (%d with colours of their own)	%s; %d texturen met dezelfde pixels houden hun kleuren (%d met eigen kleuren)
+%s; %d textures sharing its pixels keep their colours	%s; %d texturen met dezelfde pixels houden hun kleuren
+new palette, %d colours kept for the textures that share it	nieuw palet, %d kleuren behouden voor de texturen die het delen
+; the original back
+%s: number plate back to the game's own	%s: kentekenplaat weer die van het spel
+put back as the game has them: %s	weer zoals in het spel: %s
+menus: %s put back	menu's: %s teruggezet
+%s: an earlier version of this tool gave it %s's wheels, physics and sound; it is a converted car itself: convert it again	%s: een eerdere versie van dit programma gaf deze auto de wielen, fysica en het geluid van %s; het is zelf een omgezette auto: zet hem opnieuw om
+%s: an earlier version of this tool changed it with %s; it goes back to the game's own	%s: een eerdere versie van dit programma wijzigde deze auto samen met %s; het origineel van het spel komt terug
+%s: the game's font has no %s	%s: het lettertype van het spel heeft geen %s
+%s: the table is empty	%s: de tabel is leeg
+; texts and menus
+@ is a line break, \\x80.. are pad buttons, %s and %d are filled in by the game.	@ is een nieuwe regel, \\x80.. zijn knoppen van de controller, %s en %d vult het spel in.
+added	toegevoegd
+moved	verplaatst
+; people and things
+%s: %d models changed, %d -> %d bytes	%s: %d modellen gewijzigd, %d -> %d bytes
+%s: %d models, %d pictures -> %s	%s: %d modellen, %d afbeeldingen -> %s
+; sounds
+Music files	Muziekbestanden
+There is no sound bank %s.	Er is geen geluidsbank %s.
+current	huidig
+%s · %.2f s	%s · %.2f s
+World Racing	World Racing
+Hot Pursuit	Hot Pursuit
+Menu	Menu
+Menu/Racing	Menu en races
+Always	Altijd
+never	nooit
+races without cops	in races zonder politie
+races with cops	in races met politie
+the menus	in de menu's
+menus and races without cops	in de menu's en in races zonder politie
+menus and every race	in de menu's en in elke race
+cut short	afgekapt
+%s: %d-byte samples are not supported	%s: samples van %d bytes worden niet ondersteund
+it is not an effects bank	het is geen effectenbank
+it is not the jukebox's file	het is niet het bestand van de jukebox
+This music file has more than one category: only its sounds can be changed	Dit muziekbestand heeft meer dan één categorie: alleen de geluiden ervan zijn te wijzigen
+The mode is one of the six	De modus is een van de zes
+it is not a speech file	het is geen spraakbestand
+the speech's two files do not go together	de twee bestanden van de spraak horen niet bij elkaar
+bank at %d: a clip of it stands for another one (not supported)	bank op %d: een clip daarvan staat voor een andere (niet ondersteund)
+bank at %d would be too long	bank op %d zou te lang worden
+%s: %d WAVs	%s: %d WAV's
+%d WAVs -> %s	%d WAV's -> %s
+no speech WAVs in %s (bankNNNN_..._clipNN.wav, or Speech\\<LANGUAGE> folders)	geen WAV's met spraak in %s (bankNNNN_..._clipNN.wav, of mappen Speech\\<TAAL>)
+%s: %s is no clip of it	%s: %s is geen clip hiervan
+%s: %d clips put in, %d as on the disc; from the disc's %s; %s	%s: clips erin gezet: %d, zoals op de schijf: %d; van de schijf komt: %s; %s
+copy (.orig)	kopie (.orig)
+files	bestanden
+the files were that already	de bestanden waren al zo
+written %s	%s geschreven
+%s: %s is no sound of it	%s: %s is geen geluid hiervan
+%s: nothing changed (%d as they were)	%s: niets gewijzigd (ongewijzigd: %d)
+; the bank %s by %d KB (the sound chip has 2 MB for every bank loaded at once, and a race leaves about 270 KB of it free)	; de bank %s met %d KB (de geluidschip heeft 2 MB voor alle banken die tegelijk zijn geladen, en in een race blijft daarvan ongeveer 270 KB vrij)
+grows	groeit
+shrinks	krimpt
+%s: %d changed, %d as they were%s	%s: gewijzigd: %d, ongewijzigd: %d%s
+%d sounds changed	geluiden gewijzigd: %d
+; movies
+%s: not an AVI	%s: geen AVI
+%s: frame %d does not decode	%s: frame %d is niet te decoderen
+%dx%d is not in macroblocks	%dx%d is geen veelvoud van 16
+%s: %dx%d is not in macroblocks	%s: %dx%d is geen veelvoud van 16
+a frame does not fit (%d bytes)	een frame past niet (%d bytes)
+, sound %.1f s	, geluid %.1f s
+%s: %d frames %dx%d at %.3f fps%s -> %s	%s: %d frames %dx%d met %.3f fps%s -> %s
+%s has no %s	%s heeft geen %s
+%s: %d frames at %.2f fps -> %d frames at %g fps, %dx%d	%s: %d frames met %.2f fps -> %d frames met %g fps, %dx%d
+no WAV given: the movie's sound is silence	geen WAV gekozen: de film heeft geen geluid
+%s: %d key frames, %.1f MB of picture%s	%s: %d keyframes, %.1f MB beeld%s
+%s is damaged in the program	%s is beschadigd in het programma zelf
+%s does not load: %s	%s kan niet worden geladen: %s
+Whole, with black bars	Heel, met zwarte balken
+Fill, edges cut	Vullen, randen eraf
+Stretch	Uitrekken
+FRAMES	FRAMES
+; cars from Underground
+position markers the target has not, added: %s	positiemarkeringen die de doelauto niet heeft, toegevoegd: %s
+%d position markers moved (%d light sprites onto the donor's lamps)	positiemarkeringen verplaatst: %d (waarvan lichtpunten naar de lichten van de donorauto: %d)
+middle brake light: its light sprite on %s's high centre brake lamp (%.2f, %.2f, %.2f)	middelste remlicht: het lichtpunt zit op het hoge middelste remlicht van %s (%.2f, %.2f, %.2f)
+middle brake light: %s has no centre brake lamp, its light sprite left out	middelste remlicht: %s heeft er geen, het lichtpunt is weggelaten
+menus: no %s, the name pictures stay	menu's: geen %s, de naamafbeeldingen blijven
+%s show it too	%s tonen het ook
+%s shows it too	%s toont het ook
+menus: %s has no name picture in its game, %s stays	menu's: %s heeft geen naamafbeelding in zijn eigen spel, %s blijft
+menus: %s's maker (%s) has no badge in its game, %s stays	menu's: het merk van %s (%s) heeft geen embleem in zijn eigen spel, %s blijft
+menus: the badge %s stays: %s	menu's: het embleem %s blijft: %s
+menus: the strip icon %s stays: %s	menu's: het pictogram %s in de strook blijft: %s
+menus: %s from %s's	menu's: %s van %s
+it shows another car's	het toont die van een andere auto
+menus: %s has no texts of its own (%s), they stay	menu's: %s heeft geen eigen teksten (%s), ze blijven
+menus: %s now: %s, in %d languages	menu's: %s nu: %s, talen: %d
+%s has no car type record	%s heeft geen autotyperecord
+%s has no car record	%s heeft geen autorecord
+%s has no skin of its own	%s heeft geen eigen skin
+donor %s: wheels from its car record: x %.3f and %.3f, half track %.3f, z %.3f, radius %.3f	donorauto %s: wielen uit het autorecord: x %.3f en %.3f, halve spoorbreedte %.3f, z %.3f, straal %.3f
+skins: the donor's first %d paints	skins: de eerste %d kleuren van de donorauto
+fit: the donor scaled %.3f to the target's wheelbase %.2f m	maat: de donorauto %.3f keer geschaald naar de wielbasis van de doelauto, %.2f m
+; the paint slot as U1 composes it (door lines, trim, grilles) at %dx%d	; de lak zoals Underground die samenstelt (deurnaden, sierdelen, grilles), %dx%d
+skin atlas %dx%d: %d pictures, %d swatches%s	skinblad %dx%d: %d afbeeldingen, %d kleurvlakken%s
+lamps: brake lights at the vertex level %d of 31, as %s's own	lichten: remlichten op helderheid %d van 31, zoals bij %s
+brake: the donor's stock disc and calliper where U1 puts them (its wheel's brake marker, %.1f cm in from the outer face), the disc a solid circle	remmen: de standaardschijf en remklauw van de donorauto waar Underground ze zet (de remmarkering van het wiel, %.1f cm naar binnen vanaf de buitenkant), de schijf als volle cirkel
+ (%s has one tyre model: the rear ones drawn %.0f mm wide too)	 (%s heeft één bandmodel: de achterbanden zijn ook %.0f mm breed getekend)
+tyres: as U1 draws them: %.3f m radius, %.0f / %.0f mm wide, the outer faces at %.3f / %.3f m%s	banden: zoals in Underground: straal %.3f m, %.0f / %.0f mm breed, de buitenkanten op %.3f / %.3f m%s
+collision: %s from %.2f x %.2f x %.2f m to %.2f x %.2f x %.2f m, with the body's box	botsvorm: %s van %.2f x %.2f x %.2f m naar %.2f x %.2f x %.2f m, naar de maten van de carrosserie
+collision: %s has no collision volume, nothing to fit	botsvorm: %s heeft er geen, niets aan te passen
+wheels: the donor's stock wheel in the skin; its see-through inner disc drawn as a solid circle	wielen: het standaardwiel van de donorauto in de skin; de doorzichtige binnenschijf ervan als volle cirkel getekend
+pictures changed: %s	gewijzigde afbeeldingen: %s
+plate: %s's own plate (%.2f x %.2f m) on the marker, tilted %.0f degrees back	kenteken: de eigen plaat van %s (%.2f x %.2f m) op de markering, %.0f graden achterover
+headlights	koplampen
+brake lights	remlichten
+lamps: %s's %s are part of its body's picture, they do not change	lichten: bij %s horen de %s bij de afbeelding van de carrosserie, ze veranderen niet
+lamps: %s's brake lights OFF and broken at %.2f, so they are as much darker than ON as %s's own	lichten: de gedoofde en kapotte remlichten van %s op %.2f, zodat ze net zoveel donkerder zijn dan de brandende als bij %s
+lamps: no picture of broken %s for %s, its OFF one at %.2f	lichten: geen afbeelding van kapotte %s voor %s, de gedoofde op %.2f gebruikt
+%s: the wheels back to the game's own (%d values)	%s: de wielen weer zoals in het spel (waarden: %d)
+physics: only with the original size, not taken	fysica: alleen met de originele maat, niet overgenomen
+physics: %s has no car record, %s's stays	fysica: %s heeft geen autorecord, die van %s blijft
+physics: %s's own, as U1 has it: tyres, mass, size, centre of gravity, suspension, gearbox (%s, %d gears), engine (%d-%d rpm, peak torque %.3f), drag and downforce, steering %.2f, brakes %.2f, %s	fysica van %s zoals in Underground: banden, gewicht, afmetingen, zwaartepunt, vering, versnellingsbak (%s, %d versnellingen), motor (%d-%d tpm, hoogste koppel %.3f), luchtweerstand en neerwaartse druk, besturing %.2f, remmen %.2f, %s
+rear drive	achterwielaandrijving
+front drive	voorwielaandrijving
+four-wheel drive	vierwielaandrijving
+no speed limiter	geen snelheidsbegrenzer
+speed limiter %.0f mph	snelheidsbegrenzer %.0f mph
+%s: %d values changed (the wheels moved to the donor's%s)	%s: gewijzigde waarden: %d (de wielen verplaatst naar die van de donorauto%s)
+plate: %s has no plate picture of its own, it stays	kenteken: %s heeft geen eigen kentekenafbeelding, het blijft
+plate: %s's number plate on %s (%s)	kenteken: de plaat van %s op %s (%s)
+swatches: no SkinInfo for %s, the car select's colours stay	kleurvlakken: geen SkinInfo voor %s, de kleuren van de autokeuze blijven
+swatches: %s	kleurvlakken: %s
+engine sound: no %s record, not taken	motorgeluid: geen record %s, niet overgenomen
+engine sound: not taken (%s)	motorgeluid: niet overgenomen (%s)
+engine sound: %s has no Underground engine bank, %s's stays	motorgeluid: %s heeft geen geluidsbank van de motor in Underground, dat van %s blijft
+engine sound: %s's bank has fewer than four loops, not taken	motorgeluid: de geluidsbank van %s heeft minder dan vier lussen, niet overgenomen
+engine sound: the middle bands play %s	motorgeluid: in het middengebied spelen %s
+%s: vertices of %d bytes	%s: hoekpunten van %d bytes
+%s: not an engine table	%s: geen motortabel
+%s: no voice plays sample %d	%s: geen stem speelt sample %d
+no bank %s	geen geluidsbank %s
+%s has no %s%s	%s heeft geen %s%s
+%s: no pitch for %s	%s: geen toonhoogte voor %s
+names %s / %s	namen %s / %s
+specs %g bhp, 0-60 %s s, %g mph	waarden %g pk, 0-60 in %s s, %g mph
+%s has no body	%s heeft geen carrosserie
+at their own rate (%s Hz)	op hun eigen frequentie (%s Hz)
+resampled to %d..%d Hz to fit the sound memory	omgezet naar %d..%d Hz om in het geluidsgeheugen te passen
+%s the low loop	%s de lage lus
+%s the high loop	%s de hoge lus
+engine sound: %s's (C%dU%d, %s and %s), %d loops, %d bytes of %d room, %s	motorgeluid: dat van %s (C%dU%d, %s en %s), %d lussen, %d bytes van de %d, %s
+engine sound: the port plays Underground's own pitch (SOUND\\%s.PIT); the PS2's line in cents is off it by %.0f cents on average (worst voice %s %.0f): scale %d, detunes %s; gains %s	motorgeluid: de port speelt de toonhoogte van Underground zelf (SOUND\\%s.PIT); de lijn van de PS2 in cents wijkt daar gemiddeld %.0f cent van af (slechtste stem %s %.0f): schaal %d, verstemmingen %s; volumes %s
+engine sound: %s -> SOUND\\%s for %s	motorgeluid: %s -> SOUND\\%s voor %s
+%s: the file %08x lies past the archive's end	%s: het bestand %08x ligt voorbij het einde van het archief
+car records not read (%s): names from the program only	autorecords niet gelezen (%s): alleen namen uit het programma
+%s: %d files, %d named, %d by what they hold	%s: %d bestanden, %d met naam, %d op inhoud
+it cannot be unpacked, it is damaged	het is niet uit te pakken, het is beschadigd
+unpacked to %s	uitgepakt naar %s
+unused: %s	ongebruikt: %s
+%s is cut short	%s is afgekapt
+%s: its list of files is damaged	%s: de bestandslijst is beschadigd
+the image's archive names other files than data\\index.txt: it is not the disc the game was installed from (%d entries against %d)	het archief van de schijfkopie noemt andere bestanden dan data\\index.txt: het is niet de schijf waarvan het spel is geïnstalleerd (%d vermeldingen tegen %d)
+%s is missing from data	%s ontbreekt in data
+… and %d more	… en nog %d
+the disc's list of files would be of another size (%d instead of %d)	de bestandslijst van de schijf zou een andere grootte krijgen (%d in plaats van %d)
+; more than a single-layer DVD holds (%d)	; meer dan er op een enkellaags dvd past (%d)
+archive: %d files, %d sectors (was %d); the image %d sectors (was %d)%s	archief: %d bestanden, %d sectoren (was %d); de schijfkopie %d sectoren (was %d)%s
+differs: %08x %s	verschilt: %08x %s
+read back: %d archive entries, %d differ; boot files %s	teruggelezen: %d archiefvermeldingen, %d verschillen; opstartbestanden %s
+%s: %s is %dx%d; a PS2 draws at most %d a side	%s: %s is %dx%d; een PS2 tekent hooguit %d pixels per zijde
+%s +%d KB	%s +%d KB
+%d of %s's pictures showed another's: they have pixels of their own now	afbeeldingen van %2$s die andermans pixels toonden: %1$d; ze hebben nu eigen pixels
+%d pictures of other cars showed %s's: they have pixels of their own now and look as they did	afbeeldingen van andere auto's die de pixels van %2$s toonden: %1$d; ze hebben nu eigen pixels en zien er hetzelfde uit
+warning: %s	waarschuwing: %s
+Files: %d of %d	Bestanden: %d van %d
+Search	Zoeken
+Nothing of that name	Niets met die naam
+; the PS2 and the PC port
+MODE	MODUS
+PC port	PC-port
+Port	Port
+The game has 128 MB of memory (port 0.20 and later), pictures go up to 2048 a side, the jukebox takes any number of tracks. Larger pictures of the menus and the HUD go into data\\replace: the port draws them sharper.	Het spel heeft 128 MB geheugen (port 0.20 en nieuwer), afbeeldingen mogen tot 2048 pixels per zijde zijn, in de jukebox passen zoveel nummers als je wilt. Grotere afbeeldingen van de menu's en het HUD gaan naar data\\replace: de port tekent ze scherper.
+check the limits	limieten controleren
+Limits of the port	Limieten van de port
+Everything fits the PC port.	Alles past in de PC-port.
+limits: %s	limieten: %s
+limits: not checked (%s)	limieten: niet gecontroleerd (%s)
+memory bar: not counted (%s)	geheugenbalk: niet berekend (%s)
+%s over the limits of the PC port:\n\n%s%s	%s boven de limieten van de PC-port:\n\n%s%s
+%s over the PS2's limits:\n\n%s%s\n\nFor the PC port choose its mode in Settings: it has more room.	%s boven de limieten van de PS2:\n\n%s%s\n\nKies voor de PC-port die modus in Instellingen: daar is meer ruimte.
+%s is %dx%d; the port draws at most %d a side	%s is %dx%d; de port tekent hooguit %d pixels per zijde
+the car files grew by %.1f MB, the game has %d MB of memory in the port and takes about %d MB itself (most: %s)	de autobestanden zijn %.1f MB gegroeid, het spel heeft in de port %d MB geheugen en gebruikt zelf ongeveer %d MB (meeste: %s)
+the game itself, about	het spel zelf, ongeveer
+Game memory	Spelgeheugen
+the game itself and what the car files grew by	het spel zelf en de groei van de autobestanden
+the car is %.1f MB larger; in the port the game has %d MB of memory	de auto is %.1f MB groter; in de port heeft het spel %d MB geheugen
+%s grows by %d KB (in the port the game has %d MB of memory)	%s groeit met %d KB (in de port heeft het spel %d MB geheugen)
+; the bodies drawn from further away
+%s: made of the near body, %d triangles	%s: gemaakt van de nabije carrosserie, %d driehoeken
+Far bodies	Verre carrosserieën
+Your body is in the near view only. From further away the game still draws the old one: %s.\n\nMake the far bodies of yours? They get about as many triangles as the old ones had.	Je carrosserie is alleen van dichtbij te zien. Van verder weg tekent het spel nog de oude: %s.\n\nVerre carrosserieën maken van de jouwe? Ze krijgen ongeveer evenveel driehoeken als de oude hadden.
+; mods put together with what is there
+%s: put together with what was changed there already	%s: samengevoegd met wat daar al was gewijzigd
+%s: changed by both, the mod's is taken: %s	%s: door beide gewijzigd, dat van de mod is genomen: %s
+%s: this mod's changes are out, the later ones stay	%s: de wijzigingen van deze mod zijn eruit, de latere blijven
+together with a change	samen met een wijziging
+\n\nChanged already, and put together with the mod: %d. What the mod changed goes in, the rest of your changes and of the other mods stays.	\n\nAl gewijzigd en samengevoegd met de mod: %d. Wat de mod heeft gewijzigd gaat erin, je andere wijzigingen en die van de andere mods blijven.
+; sharper pictures for the port
+sharper picture %s	scherpere afbeelding %s
+%s: %dx%d in the port, the game's picture stays %dx%d (%s)	%s: %dx%d in de port, de afbeelding van het spel blijft %dx%d (%s)
+the port draws a sharper one: %d x %d (data\\%s); click it to see both	de port tekent een scherpere: %d x %d (data\\%s); klik erop om beide te zien
+These PNGs are not the size of their pictures:\n\n%s%s\n\nYes: the pictures take the new size (sharper, and the file grows; the game has %d MB of memory in the port).\nNo: leave these out.	Deze PNG's hebben niet de grootte van hun afbeeldingen:\n\n%s%s\n\nJa: de afbeeldingen krijgen de nieuwe grootte (scherper, en het bestand groeit; het spel heeft in de port %d MB geheugen).\nNee: deze weglaten.
+take %d sharper pictures for the port	%d scherpere afbeeldingen voor de port overnemen
+The port draws these pictures sharper; they lie in data\\replace. The PS2 does not see them.	De port tekent deze afbeeldingen scherper; ze staan in data\\replace. De PS2 ziet ze niet.
+Take out the sharper pictures of %s, %d of them? The port draws the game's own again. This is done at once, without Save to game.	De scherpere afbeeldingen van %s verwijderen (aantal: %d)? De port tekent dan weer die van het spel. Dit gebeurt meteen, zonder ‘Opslaan in spel’.
+; a car's colours
+Black	Zwart
+White	Wit
+Silver	Zilver
+Orange	Oranje
+Yellow	Geel
+Gold	Goud
+Brown	Bruin
+Light Green	Lichtgroen
+Light Blue	Lichtblauw
+%d of %d	%d van %d
+Not in the game	Niet in het spel
+NFS Edition (PC)	NFS Edition (PC)
+Extra (PC)	Extra (PC)
+Minimap:	Minikaart:
+3D	3D
+2D	2D
+Fixed	Vast
+On	Aan
+At the bottom (PC port)	Onderaan (PC-port)
+The game's own code draws the minimap: it cannot be moved, its colours are on the right. The marks on it are an example. In the PC port it goes to the bottom by Options > HUD > Minimap Position.	De minikaart wordt getekend door de code van het spel: je kunt hem niet verplaatsen, zijn kleuren staan rechts. De markeringen erop zijn een voorbeeld. In de PC-port gaat hij naar onderen met Options > HUD > Minimap Position.
+MINIMAP COLOURS	MINIKAARTKLEUREN
+Choose the colour	Kleur kiezen
+Road	Weg
+Ground	Grond
+You	Jij
+Rivals	Tegenstanders
+Roadblocks	Wegversperringen
+Start	Start
+Ghost	Spook
+Player 2	Speler 2
+You (cop)	Jij (agent)
+Chased car	Vluchtende auto
+Original colours	Originele kleuren
+The road and the ground change on all tracks at once, on the PS2 too. The marks change in the PC port only, from version 0.21.	De weg en de ondergrond veranderen op elk circuit, ook op de PS2. De markeringen veranderen alleen in de PC-port, vanaf versie 0.21.
+They change on all tracks at once. The colours of the cars and the other marks are in the game's code: only the PC port can have others, and they are here when the mods are for the port.	Ze veranderen op elk circuit. De kleuren van de auto's en de andere markeringen zitten in de code van het spel: alleen de PC-port kan andere hebben, en je vindt ze hier als de mods voor de port zijn.
+colour of the minimap	kleur van de minikaart
+the minimap in the game's own colours	de minikaart in de originele kleuren
+colour of the minimap's road	kleur van de weg op de minikaart
+colour of the minimap's ground	kleur van de ondergrond van de minikaart
+colours of the minimap's marks	kleuren van de markeringen op de minikaart
+This game has no pictures of the minimap.	Dit spel heeft geen afbeeldingen van de minikaart.
+ (PC)	 (PC)
+The PC port adds this colour: turn on Options > Extras > Extra Cars & Liveries in the game. A picture you change goes into data/replace.	De PC-port voegt deze kleur toe: zet in het spel Options > Extras > Extra Cars & Liveries aan. Een afbeelding die je wijzigt, gaat naar data/replace.
+This skin is in the game's files, but no car shows it.	Deze skin zit in de bestanden van het spel, maar geen enkele auto toont hem.
+This car has %d colours already, the most the game takes.	Deze auto heeft al %d kleuren, meer kan het spel niet aan.
+Copy to the car's colours	Naar de kleuren van de auto kopiëren
+Copy to the normal colours	Naar de gewone kleuren kopiëren
+Copy to the HP version	Naar de HP-versie kopiëren
+You choose a copy in the car select, on the PS2 too, and the rivals drive in it.	Een kopie kies je in de autokeuze, ook op de PS2, en de tegenstanders rijden ermee.
+This is the NFS Edition that the PC port adds: turn on Options > Extras > Extra Cars & Liveries in the game. A picture you change goes into data/replace.	Dit is de NFS Edition die de PC-port toevoegt: zet in het spel Options > Extras > Extra Cars & Liveries aan. Een afbeelding die je wijzigt, gaat naar data/replace.
+The NFS Edition that the PC port adds drives by these numbers too, with a little more power at high revs.	De NFS Edition die de PC-port toevoegt, rijdt ook met deze waarden, met iets meer vermogen bij hoge toeren.
+Add a colour	Kleur toevoegen
+Add a colour: %d more fit	Kleur toevoegen: nog plaats voor %d
+Auto	Standaard
+Gloss	Hoogglans
+Metallic	Metallic
+Pearl	Parelmoer
+Colour	Kleur
+Colour %d	Kleur %d
+The colours of this skin cannot be told apart.	De kleuren van deze skin zijn niet uit elkaar te houden.
+No paint was found on this skin.	Er is geen lak gevonden op deze skin.
+Colours the police radio names:	Kleuren die de politieradio noemt:
+Shine	Glans
+Police radio: %s	Politieradio: %s
+The police will not name this colour	De politie noemt deze kleur niet
+shine: %s	glans: %s
+The port shows its own sharper picture of this skin instead: data/%s	De port toont in plaats hiervan zijn eigen scherpere afbeelding van deze skin: data/%s
+Delete this colour	Deze kleur verwijderen
+Original colour	Originele kleur
+New colour	Nieuwe kleur
+Copy of the skin in view	Kopie van de getoonde skin
+It is made from the skin in view and can be changed afterwards. You choose it in the car select, and the rivals drive in it too.	Hij wordt gemaakt van de getoonde skin en is daarna aan te passen. Je kiest hem in de autokeuze, en de tegenstanders rijden er ook mee.
+On the PS2 a game for two shows the first 8 colours of a car.	Op de PS2 toont een spel voor twee alleen de eerste 8 kleuren van een auto.
+colour %d of %s	kleur %d van %s
+new colour %d of %s	nieuwe kleur %d van %s
+one more colour of %s	nog een kleur van %s
+colour %d of %s taken away	kleur %d van %s verwijderd
+colour %d of %s as the original	kleur %d van %s zoals het origineel
+%s: %d added colours taken away	%s: toegevoegde kleuren verwijderd: %d
+%s has %d colours, the most the game takes	%s heeft %d kleuren, meer kan het spel niet aan
+%s takes no more colours	%s kan geen kleuren meer krijgen
+%s has a colour %d	%s heeft al een kleur %d
+%s: colour %d is the game's own	%s: kleur %d hoort bij het spel zelf
+%s: no free number for one more colour	%s: geen vrij nummer voor nog een kleur
+%s: no colours of cars in it	%s: er zitten geen autokleuren in
+%s: no such picture	%s: onbekende afbeelding

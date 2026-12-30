@@ -48,7 +48,7 @@ fn job(data: &Path, job: &Value, want: &Value) -> Option<String> {
             json!([got.len(), sha(&got.iter().map(|p| &p.px[..]).collect::<Vec<_>>()), said])
         }
         kind => {
-            let p = under(data, s(1));
+            let p = under(data, &place(data, s(1)));
             let p = if orig(&p).is_file() { orig(&p) } else { p };
             let m = Arc::new(Avi::file(&p).unwrap());
             match kind {
@@ -63,6 +63,8 @@ fn job(data: &Path, job: &Value, want: &Value) -> Option<String> {
                     let d = tempfile::tempdir().unwrap();
                     let out = d.path().join("OUT.AVI");
                     movie::export(&m, &out, &mut |_, _| (), &mut log).unwrap();
+                    let base = |rel: &str| hp2::history::base_name(rel.as_ref());
+                    let said: Vec<String> = said.iter().map(|l| l.replace(&base(&place(data, s(1))), &base(s(1)))).collect();
                     return exported(&out, &said, want);
                 }
             }
@@ -104,7 +106,7 @@ fn a_file_that_is_no_video_is_refused() {
 fn the_movies_stand_a_folders_own_first() {
     let Some(data) = data() else { return };
     let want: Vec<(Value, Value)> = golden("movies");
-    let want: Vec<String> = want.iter().filter(|(j, _)| j[0] == "look").map(|(j, _)| j[1].as_str().unwrap().into()).collect();
+    let want: Vec<String> = want.iter().filter(|(j, _)| j[0] == "look").map(|(j, _)| place(&data, j[1].as_str().unwrap())).collect();
     let got = movie::list(&data);
     assert_eq!(got.iter().collect::<std::collections::BTreeSet<_>>(), want.iter().collect());
     let deep = |r: &String| r.matches('/').count();

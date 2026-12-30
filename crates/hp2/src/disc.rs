@@ -16,11 +16,11 @@
 //! kinds of .BIN named by what they are (.tex .geo .lang .replay .nis .markers .sndbank). The program goes into data\ as
 //! SLUS_203.62.
 //!
-//! The names: the discs keep only hashes (bStringHash). disc_names.txt has the USA disc's (the installer's table) and
-//! A1.56's; the rest are found by hashing what the disc's own program and its car records can ask for (files::names_from),
-//! and an engine's sound bank by the engine's name in its .MSH. A file none of them names goes by what it holds, as the
-//! installer's unnamed files do. data\disc.txt says which disc the folder was made from: the pages that read the retail
-//! program's tables go by it.
+//! The names: the discs keep only hashes (bStringHash). disc_names.txt has those of every file of the retail discs and of
+//! A0.98. What a disc built anew adds is found by hashing what its own program and its car records can ask for
+//! (files::names_from), and an engine's sound bank by the engine's name in its .MSH. A file none of them names goes by what
+//! it holds, as the installer's unnamed files do. data\disc.txt says which disc the folder was made from: the pages that
+//! read the retail program's tables go by it.
 
 use crate::chunk::{bhash, latin1, to_latin1};
 use crate::history::{base_name, make_parent, under, write_whole};
@@ -37,15 +37,8 @@ const LAYOUTS: [(&str, &str, &str); 2] = [(ARCHIVE, DIRECTORY, "retail"), ("/DAT
 /// PAL.TAG, the European discs' empty file: the installer leaves it out (the port draws NTSC).
 pub(crate) const PAL_TAG: u32 = 0xbf0a_6606;
 const REPLAY_HEAD: [u8; 12] = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0x91, 3, 0];
-/// The installer's names besides its table (install.cpp, load_names).
-const EXTRA: [&str; 6] = ["SOUND\\JUKEBOX.JBC", "SOUND\\SNDDATA.BIN", "SOUND\\SNDHDR.BIN", "REPLAY\\JUL23\\T22REDCORVETTE.BIN", "NFS.TAG",
-                          "HOTCHUNK.TAG"];
-/// The installer's places of three unnamed files (unnamed_place).
-const UNNAMED: [(u32, &str); 3] = [(0x38aa_e9f9, "SOUND/unnamed_38aae9f9.MSB"), (0x38aa_e9ff, "SOUND/unnamed_38aae9f9.MSH"),
-                                   (0xcea9_f930, "SOUND/SPEECH/unnamed_cea9f930.table")];
-fn fixed_place(h: u32) -> Option<&'static str> {
-    UNNAMED.iter().find(|u| u.0 == h).map(|u| u.1)
-}
+/// The program's place in data\.
+const PROGRAM: &str = "SLUS_203.62";
 
 fn layout(img: &Image) -> Option<(&'static str, &'static str, &'static str)> {
     LAYOUTS.into_iter().find(|l| img.find(l.0).is_some() && img.find(l.1).is_some())
@@ -81,9 +74,20 @@ pub fn unpacked(iso: &Path, root: &Path) -> bool {
 // ---- the names ---------------------------------------------------------------------------------------------------------------
 
 /// The names of disc_names.txt by their hashes.
-fn table_names() -> FxHashMap<u32, String> {
+pub(crate) fn table_names() -> FxHashMap<u32, String> {
     let lines = include_str!("disc_names.txt").lines().filter(|l| !l.starts_with('#'));
     lines.filter_map(|l| l.split_once(' ').and_then(|(h, n)| Some((u32::from_str_radix(h, 16).ok()?, n.to_string())))).collect()
+}
+/// The hashes of the file that lies at rel in a game's folder, by either of its places: the one of its name, and the one made
+/// of its hash, where the port's installer up to 0.20 and this program up to 0.17 put the files whose names were not known.
+pub(crate) fn hashes_of(rel: &str) -> Vec<u32> {
+    let (stem, end) = rel.rsplit('/').next().unwrap().rsplit_once('.').unwrap_or_default();
+    let by_hash = stem.rsplit('_').next().filter(|h| h.len() == 8).and_then(|h| u32::from_str_radix(h, 16).ok());
+    if let Some(h) = by_hash {
+        return vec![if end.eq_ignore_ascii_case("MSH") { h.wrapping_add(6) } else { h }];   // (a bank goes by its .MSB's)
+    }
+    let none = FxHashSet::default();
+    table_names().into_iter().filter(|(_, n)| place(&n.replace('\\', "/"), &none).0.eq_ignore_ascii_case(rel)).map(|x| x.0).collect()
 }
 /// Whether s is `head`, something, `tail`; what lies between them.
 fn between<'a>(s: &'a str, head: &str, tail: &str) -> Option<&'a str> {
@@ -119,9 +123,6 @@ fn bank_tag(head: &[u8]) -> Option<String> {
 }
 /// Where a file nothing names goes: by what it holds.
 fn unnamed_place(h: u32, heads: &FxHashMap<u32, Vec<u8>>, named: &dyn Fn(u32) -> bool) -> String {
-    if let Some(p) = fixed_place(h) {
-        return p.into();
-    }
     let head = &heads[&h][..];
     if head.starts_with(b"RIFF") {
         return format!("MOVIES/unnamed/{h:08x}.avi");
@@ -177,7 +178,7 @@ impl Plan {
         };
         let cnf = img.read("/SYSTEM.CNF").unwrap_or_default();
         let boot = latin1(&cnf).split_once("cdrom0:\\").map(|x| x.1.split([';', '\r', '\n']).next().unwrap().to_uppercase());
-        let boot = boot.filter(|b| img.find(&format!("/{b}")).is_some()).unwrap_or("SLUS_203.62".into());
+        let boot = boot.filter(|b| img.find(&format!("/{b}")).is_some()).unwrap_or(PROGRAM.into());
         let program = img.read(&format!("/{boot}"))?;
         let archive = img.find(archive).unwrap();
         let mut found = directory(&img.read(list)?);
@@ -189,14 +190,13 @@ impl Plan {
         let heads = found.iter().map(|e| Ok((e.0, read(e.1, e.2.min(64))?))).collect::<Res<FxHashMap<u32, Vec<u8>>>>()?;
         let mut said = Vec::new();
 
-        // the names: the table, the installer's extra ones, then the program's and GLOBALB's strings (the prototype's car
-        // records are laid out otherwise, but their geometry paths and names are there as text)
-        let mut names = table_names();
-        for n in EXTRA {
-            names.entry(bhash(n)).or_insert(n.into());
-        }
+        // the names: the table's, those of this disc's files alone (it names .LZC files that are on no retail disc, TRACKA*, and a
+        // file is another's plain copy only where that one is there); then the program's and GLOBALB's strings (the prototype's
+        // car records are laid out otherwise, but their geometry paths and names are there as text)
         let hashes: FxHashSet<u32> = found.iter().map(|e| e.0).collect();
         let wanted = |h: u32| hashes.contains(&h);
+        let mut names = table_names();
+        names.retain(|h, _| wanted(*h));
         let globalb = found.iter().find(|e| names.get(&e.0).is_some_and(|n| n.eq_ignore_ascii_case("GLOBAL\\GLOBALB.LZC")));
         let plain = globalb.map(|e| plain(read(e.1, e.2)?)).transpose().unwrap_or_else(|e| {
             said.push(line!("car records not read (%s): names from the program only", e));
@@ -206,23 +206,18 @@ impl Plan {
         for (h, n) in files::names_from(&strings, plain.as_deref(), &wanted) {
             names.entry(h).or_insert(n);
         }
-        // where the installer puts them, whatever name the strings give
-        names.retain(|h, _| fixed_place(*h).is_none());
         // an engine's sound bank: its .MSH begins c0 01 00 00 with the engine's name at +12 ("ECorvetteOnGI"), and the disc
         // names it by that name's head in capitals (SOUND\ECORVETTE.MSH), its .MSB 6 below (B and H)
         for (h, _, _) in &found {
             let head = &heads[h];
-            if names.contains_key(h) || fixed_place(*h).is_some() || head.len() < 44 || !head.starts_with(&[0xc0, 1, 0, 0]) {
+            if names.contains_key(h) || head.len() < 44 || !head.starts_with(&[0xc0, 1, 0, 0]) {
                 continue;
             }
             let word = latin1(head[12..44].split(|c| *c == 0).next().unwrap()).to_uppercase();
             let ends = (2..=word.len()).rev().filter(|k| word.is_char_boundary(*k));
             if let Some(bank) = ends.map(|k| format!("SOUND\\{}", &word[..k])).find(|b| bhash(&format!("{b}.MSH")) == *h) {
                 names.insert(*h, format!("{bank}.MSH"));
-                let msb = h.wrapping_sub(6);
-                if fixed_place(msb).is_none() {
-                    names.entry(msb).or_insert(format!("{bank}.MSB"));
-                }
+                names.entry(h.wrapping_sub(6)).or_insert(format!("{bank}.MSB"));
             }
         }
         let known = hashes.iter().filter(|h| names.contains_key(h)).count();
@@ -233,6 +228,8 @@ impl Plan {
                 None => (unnamed_place(hash, &heads, &|h| names.contains_key(&h)), false, false),
                 Some(name) => place(&name.replace('\\', "/"), &all),
             };
+            // (the prototype has its program in the archive as well: data\ has the disc's own there)
+            let rel = if rel == PROGRAM { format!("ARCHIVE/{rel}") } else { rel };
             Entry { hash, sector, size, rel, packed, twin }
         }).collect();
         let archive = archive.sector;
@@ -253,7 +250,7 @@ impl Plan {
         let (done, total) = (AtomicU64::new(0), self.size());
         // (a file of two entries is their last one's)
         let last: FxHashMap<&str, u32> = self.entries.iter().filter(|e| !e.twin).map(|e| (&e.rel[..], e.hash)).collect();
-        write("SLUS_203.62", &self.program)?;
+        write(PROGRAM, &self.program)?;
         self.entries.par_iter().try_for_each(|e| {
             if !e.twin && last[&e.rel[..]] == e.hash {
                 let b = self.img.read_at((self.archive + e.sector) * SECTOR as u64, e.size as usize)?;

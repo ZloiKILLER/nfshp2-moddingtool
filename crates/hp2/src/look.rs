@@ -13,13 +13,13 @@
 //!   and an ambient in the view's own space, so they turn with the camera.
 //! - The reflection: CARSELECTENVMAP (FRONTEND/FRONTB.BUN) as a sphere map (vuiSphericalEnvMapper) added as Cs As + Cd.
 
-use crate::assets::{self, GLOBALB};
+use crate::assets::GLOBALB;
 use crate::chunk::{all_chunks, f32_at, i32_at, name_at, u32_at, Chunk};
 use crate::history::under;
 use crate::pic::Pic;
-use crate::{Res, restore, stage, tex};
+use crate::{Res, car, extra, restore, stage, tex};
 use rustc_hash::FxHashMap;
-use std::path::{Path, PathBuf};
+use std::path::Path;
 use std::sync::Arc;
 
 const MATERIALS: u32 = 0x3401E;
@@ -62,9 +62,9 @@ fn each_leaf(buf: &[u8], list: Vec<Chunk>, f: &mut dyn FnMut(&Chunk)) -> Res<()>
 /// What the views read of a game.
 #[derive(Default)]
 pub struct Look {
-    data: PathBuf,
     materials: FxHashMap<u32, (String, [f32; 16])>,
     skins: FxHashMap<(i32, i32), u32>,
+    types: Vec<car::CarType>,
     first_skin: Option<u32>,
     /// The showroom's reflection.
     pub reflection: Option<Arc<Pic>>,
@@ -72,9 +72,14 @@ pub struct Look {
 impl Look {
     /// What does not read is not there: the views then keep the tool's own light.
     pub fn read(data: &Path) -> Look {
-        let mut out = Look { data: data.into(), ..Look::default() };
+        let mut out = Look::default();
         if let Ok(b) = stage::read(&under(data, GLOBALB)) {
             let _ = out.tables(&b);
+            for c in &extra::of(data).colours {
+                for t in car::types_of(&out.types, &c.model) {
+                    out.skins.entry((t.number(), c.number)).or_insert(c.light);
+                }
+            }
         }
         out.reflection = stage::read(&under(data, restore::FRONTB)).ok().and_then(|b| {
             let t = tex::read_textures(&b).into_iter().find(|t| t.name.eq_ignore_ascii_case("CARSELECTENVMAP"))?;
@@ -84,6 +89,7 @@ impl Look {
     }
     fn tables(&mut self, b: &[u8]) -> Res<()> {
         let list = all_chunks(b)?;
+        self.types = car::records(b)?;
         each_leaf(b, list, &mut |c| match c.id {
             MATERIALS => {
                 let start = c.body().next_multiple_of(16);
@@ -115,8 +121,9 @@ impl Look {
     /// The four quads of each material of a scene; `paint`: whose skin CARSKIN takes.
     pub fn table(&self, materials: &[Option<u32>], paint: Option<&(String, i32)>) -> Vec<[f32; 16]> {
         let skin = paint.map(|(car, skin)| {
-            let number = assets::car_type_of(&self.data, car).ok().flatten().map_or(-1, |t| t.number());
-            self.skins.get(&(number, if *skin == 0 { 1 } else { *skin })).copied().or(self.first_skin)
+            // (a colour of its NFS Edition is that type's)
+            let number = if *skin == 0 { 1 } else { *skin };
+            car::types_of(&self.types, car).iter().find_map(|t| self.skins.get(&(t.number(), number))).copied().or(self.first_skin)
         });
         let of = |h: Option<u32>| {
             let h = if h == Some(CARSKIN) { skin.flatten().filter(|h| *h != 0).or(h) } else { h };

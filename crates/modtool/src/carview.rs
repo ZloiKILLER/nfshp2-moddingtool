@@ -81,7 +81,8 @@ impl Viewer {
             ui.add_space(8.0);
             ui.label(tr("Skin"));
             let known = b.ctype.as_ref().map_or(Vec::new(), |c| c.available_skins());
-            let of = |k: i32| format!("{k}{}", if known.is_empty() || known.contains(&(k as i8)) { "" } else { tr(" (not in game)") });
+            let port = &b.skins[b.skins.len() - b.port..];
+            let of = |k: i32| format!("{k}{}", if known.is_empty() || known.contains(&(k as i8)) { "" } else if port.contains(&k) { tr(" (PC)") } else { tr(" (not in game)") });
             ComboBox::from_id_salt("skin").width(90.0).selected_text(of(self.skin)).show_ui(ui, |ui| for &k in &b.skins {
                 ui.selectable_value(&mut self.skin, k, of(k));
             });

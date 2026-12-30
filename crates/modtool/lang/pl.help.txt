@@ -1,0 +1,69 @@
+NFSHP2 Mod Tool zmienia auta, trasy, modele, obrazki, teksty, menu, dźwięk i filmy w Need for Speed: Hot Pursuit 2. Pracuje na plikach zainstalowanej gry: na folderze data\ portu na PC albo na obrazie płyty, który dla Ciebie rozpakuje.
+
+JAK TO DZIAŁA
+To, co zmienisz, czeka na pasku na dole okna: „Niezapisane: skórka 2 auta BMW M5, fizyka: Lotus Elise”. Nic nie trafia do gry, dopóki nie naciśniesz „Zapisz do gry”; wtedy zapisuje się wszystko naraz albo nic, jeśli coś stoi na przeszkodzie. „Odrzuć zmiany” usuwa to, co czeka. Możesz przechodzić między stronami i zmienić kilka rzeczy przed zapisem. Od razu, po pytaniu, działają tylko instalowanie i usuwanie modów oraz „Przywróć wszystkie oryginały…”.
+Przy pierwszej zmianie pliku oryginał zostaje obok niego jako <plik>.orig, a „Przywróć oryginał” go przywraca. Każdy kolejny zapis zachowuje też zastępowaną wersję (5 najnowszych dla każdego pliku) na stronie Moje zmiany.
+Na listach znak ● oznacza to, co różni się od oryginału.
+
+GRA
+Program znajduje grę tam, gdzie zainstalował ją instalator portu. Jeśli nie znajdzie, naciśnij „Zmień…” na dole menu bocznego i wybierz folder z plikiem speed.exe. „Odśwież” wczytuje grę ponownie. „Otwórz obraz płyty” (Ctrl+K albo pierwsza strona, gdy żadna gra nie jest otwarta) raz rozpakowuje plik .iso z dowolnego regionu do folderu obok niego.
+
+OKNO
+W menu bocznym są działy, a karty pod tytułem to strony działu. Ctrl+PgUp i Ctrl+PgDn przechodzą po nich wszystkich, Ctrl+B zwija menu.
+    Szukaj (Ctrl+K) znajduje auto, trasę, obrazek, dźwięk, model, plik menu, film lub polecenie po fragmencie nazwy. Filtr (Ctrl+F) zawęża listę na stronie.
+    Pliki można upuszczać na okno: model (OBJ), obrazki (PNG), dźwięki, muzykę, wideo, liczby auta (JSON), tabelę tekstów (TSV), mod (.hp2mod), obraz płyty (.iso) albo folder gry. Trafiają do auta, trasy lub pliku, który właśnie oglądasz.
+    Ustawienia (koło zębate): język, motyw, kolor akcentu, wielkość tekstu, sposób rysowania podglądu, edytor graficzny, tryb (PS2 lub port na PC) i wszystkie pliki gry.
+    Log pokazuje wszystko, co zrobił program.
+
+AUTA
+Trzy listy to Wyścigowe, Policja i Ruch uliczny. Karty auta:
+    Skórki: kliknij numer pod autem, aby zobaczyć na nim tę skórkę. „Edytuj w edytorze graficznym” otwiera ją w Twoim programie, a każdy zapis w nim sam wraca tutaj. „Wczytaj z pliku…” bierze dowolny obrazek i skaluje go do rozmiaru skórki; „Zapisz jako PNG…” daje Ci plik. „Wszystkie obrazki auta…” zawiera światła, znaczki i całą resztę.
+    Kolor: lakier widocznej skórki. Weź jeden z kolorów, które potrafi nazwać policyjne radio, albo dowolny inny po kliknięciu dużego kwadratu. Policja nie nazwie Twojego własnego koloru, tylko samo auto. Znaczki, lampy i szyby zostają bez zmian. „Połysk” określa, jak lakier błyszczy; „Autom.” bierze to, co gra ma dla takiego koloru. Przycisk + za skórkami dodaje kolejny kolor do auta wyścigowego lub jego wersji NFS Edition, łącznie do 10: wybierasz go w wyborze auta, a rywale też nim jeżdżą. Ostatnie skórki to te, które dodaje port na PC: dodatkowe kolory dziesięciu aut oraz NFS Edition aut BMW M5 i Z8; je też można przemalować i edytować. Taką skórkę, a także tę, której nie ma w grze, można skopiować do własnych kolorów auta przyciskiem pod nią.
+    Model: „Zapisz jako OBJ…”, zmień go w Blenderze lub innym programie 3D, a potem „Podmień model…” z tym samym plikiem. Kształt może być dowolny; części trafiają na miejsca według nazw, więc zachowaj nazwy obiektów i materiałów. W Blenderze importuj i eksportuj z Up Z, Forward Y. „Teraz” i „Oryginał” pozwalają porównać oba modele. Z większej odległości gra rysuje prostsze nadwozia (szczegółowość B, C, D): umieść w OBJ prostsze kopie o tych nazwach albo pozwól programowi zrobić je z Twojego nadwozia, gdy o to zapyta. „Szczegóły: części auta” otwiera ich listę.
+    Fizyka: masa, moc, przyczepność, hamulce, biegi i tak dalej; liczba zostaje przyjęta, gdy naciśniesz Enter lub wyjdziesz z pola. Moc i przyczepność to krotność oryginału. „Pokaż wszystkie liczby” otwiera całą listę. Wersja HP to szybszy bliźniak auta. „Porównaj z” stawia obok liczby innego auta. Liczby można zapisać do pliku i wczytać z pliku.
+    Dźwięk: dźwięki silnika do słuchania, zapisywania i podmiany. Niektóre auta mają wspólny zestaw: strona o tym informuje.
+    W menu: nazwa i dane z ekranu wyboru auta, w każdym języku. To tylko napisy.
+„Przywróć całe auto” przywraca to wszystko dla jednego auta.
+
+Z UNDERGROUND
+Wstawia auto z pierwszej części Need for Speed Underground (PC) w miejsce auta z gry. Raz wybierz folder Underground, potem auto na pasku, auto, które ma zastąpić, i to, co ma z nim przejść: koła, światła, dźwięk silnika, nazwę i znaczek, fizykę, dane w menu. „Wstaw do gry” trwa chwilę, a wynik czeka na pasku jak każda inna zmiana. Najbezpieczniejsze miejsce to BMW M5. Klakson, wycieraczki i ślady uderzeń zostają ze starego auta.
+
+TRASY
+Na liście są wszystkie trasy z nazwami; mapa pokazuje ich przebieg.
+    „Otwórz w 3D” pokazuje całą trasę w czterech widokach naraz; dwukrotne kliknięcie powiększa widok. „Z góry” to mapa: przeciągnij, aby ją przesunąć, kółko powiększa, prawy przycisk ustawia kierowcę. „Swobodny” lata nad trasą: przeciąganie lewym przyciskiem obraca, W A S D Q E to lot, Shift przyspiesza. „Kierowca” patrzy z fotela kierowcy; przy włączonej jeździe po siatce kolizji jeździsz po prawdziwym podłożu trasy (W gaz, S hamulec, A D skręt).
+    Scena, Kolizje, Tory jazdy i Znaczniki wybierają, co pokazuje widok: kolizje według rodzaju podłoża, drogi i linie jazdy aut komputera, pola startowe, linie startu, międzyczasy i kamery powtórek. Kliknięcie mówi, co jest w danym miejscu; „Zmierz” to miarka. „Eksportuj OBJ” zapisuje tam kolizje, tory jazdy i ścieżki kamer.
+    „Podmień części…” bierze te części, które są w OBJ. Auta nadal jeżdżą po starym podłożu, więc drogę przesuwaj tylko nieznacznie.
+    Obrazki to własne obrazki trasy.
+
+LUDZIE I OBIEKTY
+Pozostałe modele: podest, pokrowiec auta i małe trasy z menu, kolczatka, beczka, rakieta i znaczniki z wyścigu, kierowcy i policjanci oraz deski rozdzielcze z widoku z kabiny. Obejrzyj je w 3D, zapisz jako OBJ i wczytaj OBJ z powrotem.
+
+TEKSTY I MENU
+    Teksty: każdy wiersz w sześciu językach gry; kliknij dwukrotnie, aby edytować. „Zapisz jako tabelę…” i „Wczytaj tabelę…” przydają się, gdy wierszy jest dużo. Pokazać można tylko litery z czcionki gry. Widać też własne teksty portu, ale tutaj się ich nie zmienia.
+    Ekrany menu: każdy ekran tak, jak rysuje go gra. Przeciągnij obiekt albo zmień po prawej jego miejsce, rozmiar, kolor, tekst lub obrazek. HUD wyścigu jest w INGAMEB.BUN; minimapę rysuje kod samej gry, więc jest tam pokazana, ale nie można jej przesunąć. Jej kolory są po prawej: droga i tło zmieniają się na wszystkich trasach naraz, także na PS2, a znaczniki tylko w porcie na PC, od wersji 0.21. Kwadrat obok koloru otwiera paletę.
+    Obrazki: wszystkie obrazki menu i innych wspólnych plików.
+
+OBRAZKI
+Kafelki albo Lista. Kliknięcie podglądu otwiera duży obrazek: kółko powiększa, A pokazuje przezroczystość, a zmieniony obrazek można porównać z oryginałem.
+    PNG trafia do obrazka o tej samej nazwie. Jeśli ma inny rozmiar, program zapyta: obrazek może przyjąć nowy rozmiar, a obrazek w 16 kolorach może dostać 256. W trybie PS2 gra ma mało pamięci (około 5 MB wolnego na wszystkie auta w wyścigu), więc rób obrazki tylko tak duże, jak trzeba. Największy to 1024 x 1024 w 16 kolorach albo 1024 x 512 w 256.
+    W trybie portu na PC większy obrazek menu lub HUD-u trafia do data\replace: obrazek gry zostaje, a port rysuje w jego miejscu Twój, ostrzejszy, w tej samej wielkości. „Przywróć oryginał” go usuwa.
+
+DŹWIĘK I FILMY
+    Muzyka: szafa grająca (Jukebox). „Dodaj muzykę…” przyjmuje WAV, MP3, OGG, FLAC i AIFF, także kilka naraz; nazwy pochodzą z tagów plików. „Nazwa i kiedy gra…” ustawia wykonawcę, tytuł, album, gatunek i tryb: wyścigi, pościgi, menu albo zawsze. W grze jest miejsce na 6 gatunków, 20 utworów w gatunku i 32 łącznie; port na PC nie ma takiego limitu.
+    Dźwięki: efekty i mowa. „Odtwórz” i „Odtwórz oryginał” pozwalają je porównać; kliknij przebieg, aby odtworzyć od tego miejsca. „Zapisz wszystkie dźwięki…” i „Wczytaj wszystkie dźwięki…” działają na całej grze naraz. „Przebuduj BAN i DAT…” tworzy mowę na nowo z folderu plików WAV, każdy we własnej długości. Dźwięk pozostawiony tak, jak został zapisany, jest pomijany.
+    Filmy: odtwórz film, zapisz go jako AVI albo wstaw w jego miejsce dowolne wideo razem z dźwiękiem.
+
+ZMIANY I MODY
+    Moje zmiany: to, co czeka na zapis, i każdy plik zmieniony w grze z jego wcześniejszymi wersjami. Każdą wersję można przywrócić.
+    Mody: „Zainstaluj mod…” wstawia do gry plik .hp2mod, a najpierw mówi, co on zmienia. „Usuń mod…” oddaje to, co było przed nim. Dwa mody mogą zmieniać ten sam plik: wchodzi to, co zmienił każdy z nich (skórki różnych aut, liczby, teksty), a gdy oba zmieniły to samo, liczy się późniejszy. Po prawej robisz mod z własnych zmian: nadaj mu nazwę i pomiń pliki, które nie powinny się w nim znaleźć.
+    Obraz płyty: obraz płyty PS2 ze wszystkimi zapisanymi zmianami, do PCSX2, OPL albo do nagrania na płytę. Potrzebny jest oryginalny obraz, który jest tylko odczytywany.
+
+PS2 CZY PORT NA PC
+Tryb w Ustawieniach mówi, na co robisz mod. Program ostrzega, gdy pliki gry przekraczają dostępne miejsce, a pasek nad wierszem stanu pokazuje, jak bardzo jest zapełnione.
+    PS2: własna pamięć konsoli, obrazki o boku do 1024, 32 utwory w szafie grającej.
+    Port na PC: 128 MB na całą grę (port 0.20 i nowsze), obrazki o boku do 2048, dowolna liczba utworów. Mod zrobiony w ten sposób może nie działać na PS2.
+To, czego nie przyjmie sama gra, jest odrzucane w obu trybach.
+
+Z WIERSZA POLECEŃ
+    ModTool.exe [folder gry]      okno
+    ModTool.exe --help            te same zadania bez okna: auta, obrazki, dźwięki, obrazy płyt

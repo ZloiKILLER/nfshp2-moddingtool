@@ -1,0 +1,69 @@
+NFSHP2 Mod Tool modifica le auto, i tracciati, i modelli, le immagini, i testi, i menu, i suoni e i filmati di Need for Speed: Hot Pursuit 2. Lavora sui file di un gioco installato: la cartella data\ del port per PC, o un'immagine disco che estrae per te.
+
+COME FUNZIONA
+Ciò che modifichi aspetta nella barra in fondo alla finestra: «Non salvato: livrea 2 (BMW M5), fisica (Lotus Elise)». Nulla entra nel gioco finché non premi Salva nel gioco; a quel punto viene scritto tutto, o niente se qualcosa lo impedisce. Scarta modifiche elimina ciò che aspetta. Puoi passare da una pagina all'altra e modificare più cose prima di salvare. Solo l'installazione o la rimozione di una mod e Ripristina tutti gli originali… agiscono subito, dopo una domanda.
+La prima volta che un file viene modificato, l'originale viene conservato accanto come <file>.orig, e Ripristina originale lo rimette al suo posto. Ogni salvataggio successivo conserva anche la versione che sostituisce (le 5 più recenti di ogni file), nella pagina Le mie modifiche.
+Negli elenchi ● segna ciò che è diverso dall'originale.
+
+IL GIOCO
+Il programma trova il gioco dove lo ha installato il programma di installazione del port. Altrimenti premi Cambia… in fondo al menu laterale e scegli la cartella con speed.exe. Ricarica rilegge il gioco. Apri un'immagine disco (Ctrl+K, o la prima pagina quando nessun gioco è aperto) estrae una sola volta un .iso di qualsiasi regione, in una cartella accanto.
+
+LA FINESTRA
+Il menu laterale contiene le sezioni; le schede sotto il titolo sono le pagine di una sezione. Ctrl+PgUp e Ctrl+PgDn le scorrono tutte, Ctrl+B comprime il menu.
+    Cerca (Ctrl+K) trova un'auto, un tracciato, un'immagine, un suono, un modello, un file di menu, un filmato o un comando da una parte del nome. Filtra (Ctrl+F) restringe l'elenco della pagina.
+    I file si possono rilasciare sulla finestra: un modello (OBJ), immagini (PNG), suoni, musica, un video, i valori di un'auto (JSON), una tabella di testi (TSV), una mod (.hp2mod), un'immagine disco (.iso) o la cartella di un gioco. Vanno all'auto, al tracciato o al file mostrato.
+    Impostazioni (l'ingranaggio): lingua, tema, colore principale, dimensione del testo, come vengono disegnate le anteprime, l'editor di immagini, la modalità (PS2 o port per PC) e tutti i file del gioco.
+    Il log mostra tutto ciò che il programma ha fatto.
+
+AUTO
+Da corsa, Polizia e Traffico sono i tre elenchi. Le schede di un'auto:
+    Livree: fai clic su un numero sotto l'auto per vedere quella livrea. Modifica in un editor la apre nel tuo programma, e ogni salvataggio fatto lì torna qui da solo. Importa da file… prende qualsiasi immagine e la adatta alle dimensioni della livrea; Salva come PNG… ti dà il file. Tutte le immagini dell'auto… contiene le luci, gli stemmi e il resto.
+    Colore: la vernice della livrea mostrata. Prendi uno dei colori che la radio della polizia sa nominare, o uno qualsiasi con un clic sul quadrato grande. La polizia non nomina un colore scelto da te, solo l'auto. Stemmi, luci e vetri restano come sono. Finitura è il modo in cui brilla la vernice; Auto prende quella che il gioco usa per un colore simile. Il + dopo le livree aggiunge un colore a un'auto da corsa o alla sua NFS Edition, fino a 10: lo scegli nella selezione auto, e lo usano anche gli avversari. Le ultime livree sono quelle aggiunte dal port per PC: altri colori per dieci auto, e le NFS Edition della BMW M5 e della Z8; anche queste si possono ridipingere e modificare. Una livrea di questo tipo, o una che non è nel gioco, si può copiare nei colori dell'auto con il pulsante che sta sotto.
+    Modello: Salva come OBJ…, modificalo in Blender o in un altro programma 3D, poi Sostituisci il modello… con lo stesso file. Va bene qualsiasi forma; le parti tornano al loro posto in base al nome, quindi conserva i nomi degli oggetti e dei materiali. In Blender importa ed esporta con Up Z, Forward Y. Adesso e Originale mettono a confronto i due modelli. Da più lontano il gioco disegna carrozzerie più semplici (dettaglio B, C, D): metti nell'OBJ copie più semplici con quei nomi, o lascia che il programma le crei dalla tua carrozzeria quando lo propone. Dettagli: le parti dell'auto apre il loro elenco.
+    Fisica: peso, potenza, aderenza, freni, marce e così via; un valore viene accettato quando premi Enter o esci dal campo. Potenza e aderenza moltiplicano l'originale. Mostra tutti i valori apre l'elenco completo. La versione HP è la gemella più veloce dell'auto. Confronta con mette accanto i valori di un'altra auto. I valori si possono salvare in un file e riprendere da un file.
+    Suono: i suoni del motore, da ascoltare, salvare e sostituire. Alcune auto usano gli stessi suoni: la pagina lo dice.
+    Nei menu: il nome e le cifre della schermata di selezione auto, in ogni lingua. Sono solo parole.
+Ripristina tutta l'auto rimette a posto tutto questo per quella sola auto.
+
+DA UNDERGROUND
+Mette un'auto del primo Need for Speed Underground (PC) al posto di un'auto del gioco. Scegli una volta la cartella di Underground, poi un'auto nella striscia, l'auto da sostituire e che cosa portare con sé: ruote, luci, suono del motore, nome e stemma, fisica, cifre nei menu. Metti nel gioco richiede qualche istante, e il risultato aspetta nella barra come ogni modifica. La BMW M5 è il posto più sicuro. Il clacson, i tergicristalli e i segni degli urti restano quelli della vecchia auto.
+
+TRACCIATI
+L'elenco contiene ogni tracciato con il suo nome; la mappa ne mostra i percorsi.
+    Apri in 3D mostra l'intero tracciato in quattro viste insieme; un doppio clic su una vista la ingrandisce. Dall'alto è una mappa: trascina per spostarla, rotellina per lo zoom, clic destro per posizionare il pilota. Libera sorvola il tracciato: il tasto sinistro ruota, W A S D Q E volano, Shift va più veloce. Pilota guarda dal posto di guida; con Guida sulle collisioni guidi sul terreno vero del tracciato (W accelera, S frena, A D sterzano).
+    Scena, Collisioni, Corsie e Riferimenti scelgono che cosa mostra una vista: le collisioni per tipo di terreno, i percorsi e le traiettorie delle auto del computer, le griglie di partenza, le linee di partenza, gli intermedi e le telecamere dei replay. Un clic dice che cosa c'è in quel punto; Misura è un righello. Esporta OBJ salva lì le collisioni, le corsie e i percorsi delle telecamere.
+    Sostituisci parti… prende le parti presenti in un OBJ. Le auto corrono ancora sul vecchio terreno, quindi sposta la strada solo di poco.
+    Immagini contiene quelle del tracciato.
+
+PERSONE E OGGETTI
+Gli altri modelli: la piattaforma dei menu, il telo dell'auto e i tracciati in miniatura; le strisce chiodate, il barile, il razzo e gli indicatori della gara; i piloti e i poliziotti; i cruscotti della visuale abitacolo. Guardali in 3D, salvali come OBJ e reimporta un OBJ al loro posto.
+
+TESTI E MENU
+    Testi: ogni riga nelle sei lingue del gioco; doppio clic per modificarla. Salva come tabella… e Importa una tabella… servono per molte righe insieme. Si possono mostrare solo le lettere presenti nei caratteri del gioco. Si vedono anche i testi del port, ma qui non si modificano.
+    Schermate menu: ogni schermata come la disegna il gioco. Trascina un oggetto, o cambiane posizione, dimensioni, colore, testo o immagine a destra. L'HUD della gara è in INGAMEB.BUN; la minimappa è disegnata dal codice del gioco, quindi lì si vede ma non si può spostare. I suoi colori sono a destra: la strada e lo sfondo cambiano su tutti i tracciati insieme, anche su PS2, e i segni solo nel port per PC, dalla versione 0.21. Il quadrato accanto a un colore apre una tavolozza.
+    Immagini: tutte le immagini dei menu e degli altri file condivisi.
+
+IMMAGINI
+Riquadri o Elenco. Un clic sull'anteprima apre l'immagine in grande: la rotellina fa lo zoom, A mostra la trasparenza, e un'immagine modificata si può confrontare con l'originale.
+    Un PNG sostituisce l'immagine con lo stesso nome. Se le dimensioni sono diverse, il programma chiede: l'immagine può prendere le nuove dimensioni, e una da 16 colori può averne 256. Nella modalità PS2 il gioco ha poca memoria (circa 5 MB liberi per tutte le auto di una gara), quindi ingrandisci le immagini solo quanto serve. Il massimo è 1024 x 1024 a 16 colori o 1024 x 512 a 256.
+    Nella modalità port per PC un'immagine ingrandita dei menu o dell'HUD va in data\replace: quella del gioco resta, e il port disegna la tua al suo posto, più nitida e della stessa misura. Ripristina originale la toglie.
+
+SUONI E FILMATI
+    Musica: il jukebox. Aggiungi musica… accetta WAV, MP3, OGG, FLAC o AIFF, anche più file insieme; i nomi vengono dai tag dei file. Nome e dove suona… imposta artista, titolo, album, genere e modalità: gare, inseguimenti, menu o sempre. Il gioco ha posto per 6 generi, 20 brani per genere e 32 in tutto; il port per PC non ha questo limite.
+    Suoni: effetti e voci. Riproduci e Riproduci originale li mettono a confronto; fai clic su una forma d'onda per ascoltare da quel punto. Salva tutti i suoni… e Importa tutti i suoni… lavorano su tutto il gioco in una volta. Riscrivi BAN e DAT… rifà le voci da una cartella di WAV, ognuno con la propria durata. Un suono lasciato com'era stato salvato viene ignorato.
+    Filmati: guardane uno, salvalo come AVI, o metti al suo posto un video qualsiasi, con il suo suono.
+
+MODIFICHE E MOD
+    Le mie modifiche: ciò che aspetta di essere salvato, e ogni file modificato nel gioco con le sue versioni precedenti. Si può rimettere qualsiasi versione.
+    Mod: Installa una mod… mette un file .hp2mod nel gioco e prima dice che cosa cambia. Togli la mod… restituisce ciò che c'era prima. Due mod possono modificare lo stesso file: entra ciò che ciascuna ha modificato (livree di auto diverse, valori, testi), e dove entrambe hanno modificato la stessa cosa vale l'ultima installata. A destra crei una mod dalle tue modifiche: dalle un nome ed escludi i file che non devono farne parte.
+    Immagine disco: un'immagine disco PS2 con tutte le tue modifiche salvate, per PCSX2, OPL o un disco masterizzato. Serve l'immagine originale, che viene solo letta.
+
+PS2 O PORT PER PC
+La modalità nelle impostazioni dice a che cosa è destinata la tua mod. Il programma avvisa quando i file del gioco superano lo spazio disponibile, e una striscia sopra la barra di stato mostra quanto è pieno.
+    PS2: la memoria del disco originale, immagini fino a 1024 per lato, i 32 brani del jukebox.
+    Port per PC: 128 MB per tutto il gioco (port 0.20 e successivi), immagini fino a 2048 per lato, quanti brani vuoi. Una mod creata così potrebbe non funzionare su una PS2.
+Ciò che il gioco stesso non può accettare viene rifiutato in entrambi i casi.
+
+DALLA RIGA DI COMANDO
+    ModTool.exe [cartella del gioco]     la finestra
+    ModTool.exe --help                   lo stesso lavoro senza la finestra: auto, immagini, suoni, immagini disco

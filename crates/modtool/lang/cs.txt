@@ -1,0 +1,1357 @@
+Cars	Auta
+Textures	Textury
+Physics	Fyzika
+Tracks	Tratě
+Models	Modely
+Texts & menus	Texty a menu
+Texts	Texty
+Menu screens	Obrazovky menu
+Sound & movies	Zvuk a filmy
+Music	Hudba
+Sounds	Zvuky
+Movies	Filmy
+Underground car	Auto z Undergroundu
+Disc image	Obraz disku
+All files	Všechny soubory
+Changes & mods	Změny a mody
+Changes	Změny
+Mod packages	Balíčky modů
+Collapse menu (Ctrl+B)	Sbalit menu (Ctrl+B)
+Expand menu (Ctrl+B)	Rozbalit menu (Ctrl+B)
+Game	Hra
+(none)	(žádná)
+Change…	Změnit…
+Reload	Načíst znovu
+Settings	Nastavení
+Help	Nápověda
+About	O programu
+Filter	Filtr
+Log ▴	Log ▴
+Log ▾	Log ▾
+ · %d of %d	 · %d z %d
+%s%s · %d s	%s%s · %d s
+● changed	● změněno
+Save to game	Uložit do hry
+Discard changes	Zahodit změny
+Restore original	Obnovit originál
+ · PS2 only, the port takes more	 · jen PS2, port unese víc
+   … and %d more	   … a ještě %d
+PS2 only: the PC port lifts this limit.	Jen PS2: port pro PC tento limit nemá.
+THEME	MOTIV
+ACCENT COLOUR	BARVA ZVÝRAZNĚNÍ
+Amber	Jantarová
+Blue	Modrá
+Green	Zelená
+Red	Červená
+Purple	Fialová
+Teal	Tyrkysová
+UI SCALE	MĚŘÍTKO
+LANGUAGE	JAZYK
+GRAPHICS	GRAFIKA
+Basic	Jednoduchá
+Advanced	Jako ve hře
+Previews draw as the game does: its lighting, materials and reflections.	Náhledy se kreslí stejně jako ve hře: s jejím osvětlením, materiály a odrazy.
+Previews use simple lighting.	Náhledy používají jednoduché osvětlení.
+Off	Vyp.
+Check now	Zkontrolovat
+Warns when the game's files pass the PS2's memory: picture sizes, sound memory, the jukebox, the cars' memory in a race.	Upozorní, když se soubory hry nevejdou do paměti PS2: velikosti obrázků, zvuková paměť, jukebox, paměť aut v závodě.
+Close	Zavřít
+Limits PS2	Limity PS2
+Nothing is over the PS2's limits.	Všechno se vejde do limitů PS2.
+\n• … and %d more (in the log)	\n• … a ještě %d (v logu)
+These are	Toto je
+Now	Nyní
+ (PS2 only; the port takes it)	 (jen PS2; port to unese)
+%s is %dx%d; the PS2's GS draws at most %d a side	%s má %dx%d; čip GS v PS2 kreslí strany nejvýš do %d
+%s (%dx%d, %d-bit) is over the game's texture memory for one picture (%d blocks)	%s (%dx%d, %d bitů) se nevejde do paměti textur hry pro jeden obrázek (bloky: %d)
+engine bank of %d KB, a race's sound memory has room for %d KB (two players on the largest track)	banka motoru má %d KB, ale zvuková paměť závodu má místo pro %d KB (dva hráči na největší trati)
+grew by %d KB; the 2 MB of sound memory holds the disc's banks with little to spare	narostla o %d KB; do 2 MB zvukové paměti se banky z disku vejdou jen taktak
+%d genres; the game has room for %d	žánry: %d; hra má místo pro %d
+%d tracks in %s; the game has room for %d a genre	skladby: %d v žánru %s; hra má v jednom žánru místo pro %d
+%d tracks; the game has room for %d in all	skladby: %d; hra má celkem místo pro %d
+the car files grew by %.1f MB, a race has about %d MB free for all the cars (most: %s)	soubory aut narostly o %.1f MB, v závodě je pro všechna auta volných asi %d MB (nejvíc: %s)
+not checked (%s)	nezkontrolováno (%s)
+%.2f MB	%.2f MB
+%d KB	%d KB
+%s of %s%s	%s z %s%s
+system	systém
+track %s	trať %s
+engine %s	motor %s
+Sound memory	Zvuková paměť
+largest track, two players on the two largest engines	největší trať, dva hráči a dva největší motory
+Jukebox	Jukebox
+tracks	skladeb
+blocks	bloků
+%d of %d genres, at most %d of %d in a genre	žánry: %d z %d, v jednom nejvýš %d z %d
+Car files grown	Nárůst souborů aut
+a race's free memory, about	volná paměť v závodě, přibližně
+PS2 only: over the GS's %d a side	jen PS2: strana přes %d pro čip GS
+sides up to %d	strany do %d
+largest %s %dx%d, %s	největší: %s %dx%d, %s
+Pictures of %s	Obrázky: %s
+Pictures	Obrázky
+Menu pictures	Obrázky menu
+Select the game folder (the one with speed.exe)	Vyberte složku hry (tu, ve které je speed.exe)
+SKIN	SKIN
+MODEL	MODEL
+Export OBJ…	Exportovat OBJ…
+Engine sound	Zvuk motoru
+PART	DÍL
+TRIANGLES	TROJÚHELNÍKY
+in the game	ve hře
+OBJ for %s	OBJ pro: %s
+Cancel	Zrušit
+Export %s	Export: %s
+Each part is saved to %s.obj (the file to edit and import back),\nand the assembled car to %s_whole.obj.	Každý díl se uloží do souboru %s.obj (ten se upravuje a importuje zpět)\na sestavené auto do souboru %s_whole.obj.
+Mesh only (UVs, normals, material names; no textures)	Jen síť (UV, normály, názvy materiálů; bez textur)
+With textures	S texturami
+Default skin (%d)	Výchozí skin (%d)
+Selected skins:	Vybrané skiny:
+All skins (%d), one folder each	Všechny skiny (%d), každý ve své složce
+ (not in game)	 (není ve hře)
+Level of detail for the whole car	Úroveň detailů celého auta
+Export…	Exportovat…
+File	Soubor
+List	Seznam
+Tiles	Dlaždice
+SIZE	VELIKOST
+BITS	BITY
+(no pixels of its own)	(bez vlastních pixelů)
+%s · %d x %d · %d bits	%s · %d x %d · %d bitů
+same as original	stejné jako originál
+  (too big for the game: skipped)	  (příliš velký pro hru: vynechán)
+  (over the PS2's 1024 a side)	  (strana přes 1024 pro PS2)
+Colours	Barvy
+model of %s	model: %s
+texts: %s	texty: %s
+menus	menu
+bytes	bajtů
+KB	KB
+MB	MB
+GB	GB
+Restore all originals…	Obnovit všechny originály…
+CHANGED	ZMĚNĚNO
+ORIGINAL	ORIGINÁL
+MOD	MOD
+FILE	SOUBOR
+before a save	před uložením
+before a restore	před obnovením
+before a mod	před modem
+Restore all originals	Obnovení všech originálů
+Name	Název
+Author	Autor
+Version	Verze
+Description	Popis
+NAME	NÁZEV
+VERSION	VERZE
+AUTHOR	AUTOR
+INSTALLED	NAINSTALOVÁNO
+  by 	  autor: 
+\n… and %d more	\n… a ještě %d
+\n\nInstall it?	\n\nNainstalovat?
+over a change	nahradí změnu
+over the original	nahradí originál
+Power, bhp	Výkon, k
+0-60 mph, s	0-60 mph, s
+Top speed, mph	Nejvyšší rychlost, mph
+Wheels and tyres	Kola a pneumatiky
+Lights	Světla
+Discard	Zahodit
+%s in %s: reading its cars…	%s v %s: čtení seznamu aut…
+in the menus: 	v menu: 
+model	model
+physics	fyzika
+ and 	 a 
+collision	kolize
+Brakes	Brzdy
+Steering	Řízení
+Final drive	Stálý převod
+Drag	Odpor vzduchu
+Builds a PS2 disc image with all your changes, for PCSX2, OPL or a burned disc. The boot files, the PS2 logo and the system modules come from the original image; the game's archive is rebuilt from the installed game.	Vytvoří obraz disku PS2 se všemi vašimi změnami, pro PCSX2, OPL nebo k vypálení. Zaváděcí soubory, logo PS2 a systémové moduly pocházejí z původního obrazu; archiv hry se sestaví znovu z nainstalované hry.
+Original image (.iso)	Původní obraz (.iso)
+New image	Nový obraz
+Browse…	Procházet…
+Build disc image	Vytvořit obraz disku
+The original must be the disc the game was installed from; it is only read. Only the game's own files go in: the port's translations, menu pages and settings stay in the port. Resized textures are not recommended on a disc yet (they are listed before the image is built); models much denser than the originals may lose parts of a frame on a PS2. The image is read back and checked after it is built. Try it in PCSX2 before you burn a disc.	Původní obraz musí být z disku, ze kterého byla hra nainstalována; jen se z něj čte. Do nového obrazu jdou jen soubory samotné hry: překlady, stránky menu a nastavení portu zůstávají v portu. Textury se změněnou velikostí se na disk zatím nedoporučují (jejich seznam se ukáže před vytvořením obrazu); u modelů mnohem hustších než původní mohou na PS2 chybět části snímku. Hotový obraz se znovu přečte a zkontroluje. Než disk vypálíte, vyzkoušejte obraz v PCSX2.
+The original disc image	Původní obraz disku
+The new disc image	Nový obraz disku
+%s already exists. Replace it?	%s už existuje. Nahradit?
+0-60 mph (s)	0-60 mph (s)
+Top speed (mph)	Nejvyšší rychlost (mph)
+Top speed (km/h)	Nejvyšší rychlost (km/h)
+Power (BHP)	Výkon (k)
+Full name	Celý název
+Short name	Krátký název
+car geometry	geometrie auta
+texture pack	sada textur
+bundle	balík
+texts	texty
+movie	film
+sound bank index	index zvukové banky
+sound bank	zvuková banka
+music	hudba
+speech	řeč
+sound (unused build file)	zvuk (nepoužitý pracovní soubor)
+demo replay	záznam dema
+markers	značky
+cut-scene camera	kamera mezihry
+cut-scene	mezihra
+engine sound curves	křivky zvuku motoru
+speech events	události řeči
+PS2 module	modul PS2
+the game's program	program hry
+disc tag	značka disku
+PS2 icon	ikona PS2
+speech table	tabulka řeči
+the port: the game's file index	port: index souborů hry
+the port: its translations and text overrides	port: jeho překlady a náhrady textů
+the port: its cursor	port: jeho kurzor
+written by the installer for reading; the game does not read it	zapsal ho instalátor k přečtení; hra ho nečte
+the program opens only JukeboxM.JBC (and the demo disc's)	program otevírá jen JukeboxM.JBC (a ten z demo disku)
+a build file, no reference in the program	pracovní soubor, program se na něj neodkazuje
+a note of the disc	poznámka na disku
+the program asks for PAL.TAG, not this	program hledá PAL.TAG, ne tento soubor
+backup: the original, kept by the mod tool	záloha: originál uschovaný tímto programem
+not in the game's index: the game can't see it	není v indexu hry: hra ho nevidí
+empty in the original	prázdný i v originálu
+used: the game asks for it by name	používá se: hra ho otevírá podle názvu
+used: read in the port's test runs	používá se: četl se při zkušebních jízdách portu
+used: its numbered family is read	používá se: čte se jeho číslovaná řada
+not seen in the port's test runs (may still be used: cut-scenes, regions, demos)	při zkušebních jízdách portu se neobjevil (přesto se může používat: mezihry, regiony, dema)
+Show	Zobrazit
+all	všechny
+used	používané
+unused or not seen	nepoužívané nebo nezachycené
+port files and backups	soubory portu a zálohy
+empty	prázdné
+TYPE	TYP
+PAGE	STRÁNKA
+STATUS	STAV
+Used: the game asks for the file by name, or the port read it in its test runs (the five recorded demos), or a file of the same numbered family was read. Unused: no name the game builds matches it. Files outside the index belong to the port.	Používaný: hra soubor otevírá podle názvu, nebo ho port četl při zkušebních jízdách (pět nahraných dem), nebo se četl soubor ze stejné číslované řady. Nepoužívaný: neodpovídá mu žádný název, který hra skládá. Soubory mimo index patří portu.
+%d files: %d used, %d unused or not seen	soubory: %d; používané: %d, nepoužívané nebo nezachycené: %d
+s	s
+mph	mph
+bhp	k
+Model	Model
+ENGINE TORQUE	TOČIVÝ MOMENT
+Play	Přehrát
+Stop	Zastavit
+SOUND	ZVUK
+SECONDS	SEKUNDY
+Normal	Běžná
+HP version	Verze HP
+idle %g · red line %g · max %g rpm	volnoběh %g · červené pole %g · max. %g ot./min
+no body	chybí karoserie
+no windscreen	chybí čelní sklo
+no hood (foot %.2f m up, roof %.2f m)	chybí kapota (spodek skla ve výšce %.2f m, střecha %.2f m)
+foot %.2f m ahead, %.2f m up	spodek skla %.2f m vpředu, ve výšce %.2f m
+the menus: platform, car cover, the track select's tracks	menu: plošina, plachta auta, tratě z výběru trati
+the race: spikes, smoke bomb, rocket, barrel, bushes, ticket book, markers, drivers	závod: zastavovací pás, dýmovnice, raketa, sud, keře, blok na pokuty, značky, řidiči
+the cut-scenes' drivers and cops	řidiči a policisté z meziher
+the %s's dashboard in the cockpit view	palubní deska auta %s v pohledu z kabiny
+texture file	soubor textur
+menu file	soubor menu
+command	příkaz
+page	stránka
+car	auto
+track	trať
+texture	textura
+sound	zvuk
+Open a disc image…	Otevřít obraz disku…
+.iso of any region, or the A0.98 prototype	.iso z libovolného regionu nebo prototyp A0.98
+Select a disc image of the game	Vyberte obraz disku s hrou
+PS2 disc image	Obraz disku PS2
+Not the game's disc	Není to disk hry
+%s is not a disc image of Hot Pursuit 2 (no NFSHP2\\ZZDATA.BIN, nor DATA.BIN at its root).	%s není obraz disku Hot Pursuit 2 (chybí NFSHP2\\ZZDATA.BIN i DATA.BIN v kořenové složce).
+Open the disc image	Otevření obrazu disku
+The pages read the game's files from a folder: the image is unpacked once (about %.1f GB) into\n\n%s\n\nYour changes are saved there. Yes: unpack there. No: choose another folder.	Program čte soubory hry ze složky, proto se obraz jednou rozbalí (asi %.1f GB) do\n\n%s\n\nTam se také ukládají vaše změny. Ano: rozbalit tam. Ne: vybrat jinou složku.
+Select an empty folder for the disc's files (about %.1f GB)	Vyberte prázdnou složku pro soubory z disku (asi %.1f GB)
+Folder not empty	Složka není prázdná
+%s already has a data folder: choose an empty one.	%s už obsahuje složku data: vyberte prázdnou.
+%s cannot be made: %s	%s nelze vytvořit: %s
+Unpacking %s	Rozbalování: %s
+Settings…	Nastavení…
+Show log	Zobrazit log
+↑ ↓ select    Enter open    Esc close	↑ ↓ vybrat    Enter otevřít    Esc zavřít
+changed	změněno
+original	originál
+Wheels	Kola
+Body	Karoserie
+Tyres	Pneumatiky
+Suspension	Zavěšení
+Gearbox	Převodovka
+Engine	Motor
+Aero	Aerodynamika
+Control	Ovládání
+General	Obecné
+forward, m	dopředu, m
+left, m	doleva, m
+up, m	nahoru, m
+the drawn wheel moved sideways, m	posun kresleného kola do strany, m
+m, the box the physics uses	m, kvádr, se kterým počítá fyzika
+grip when sliding	přilnavost ve smyku
+m, the wheel drawn	m, kreslené kolo
+part of the red line	podíl z červeného pole
+rear's share: 1 rear drive, 0 front, between: four wheel	podíl zadku: 1 pohon zadních kol, 0 předních, mezi tím: všech kol
+the limiter starts 100 below	omezovač začíná o 100 níž
+torque curve, idle to max RPM evenly	křivka momentu, rovnoměrně od volnoběhu do maximálních otáček
+hand brake	ruční brzda
+front's share	podíl předku
+top speed, mph	nejvyšší rychlost, mph
+1 on the HP versions	1 u verzí HP
+class 0..9	třída 0..9
+ port	 port
+Text %d	Text %d
+Text	Text
+SCREENS	OBRAZOVKY
+OBJECT	OBJEKT
+Layer (0–28)	Vrstva (0–28)
+Show hidden objects	Zobrazit skryté objekty
+ [port: %s]	 [port: %s]
+text	text
+picture	obrázek
+ (hidden)	 (skrytý)
+The port's menus	Menu portu
+The game will start for a few seconds to load its menus, then close by itself. Continue?	Hra se na několik sekund spustí, aby načetla svá menu, a pak se sama zavře. Pokračovat?
+Play original	Přehrát originál
+TRACKS	SKLADBY
+Move up	Výš
+Move down	Níž
+SOUND OF A TRACK	ZVUK SKLADBY
+ALL GAME SOUND	VŠECHEN ZVUK HRY
+TRACK	SKLADBA
+genre	žánr
+kind	druh
+size	velikost
+stereo	stereo
+mono	mono
+, loops	, smyčka
+bank %d  %s	banka %d  %s
+%d clips	klipy: %d
+clip %d	klip %d
+Artist	Interpret
+Title	Název
+Album	Album
+Genre	Žánr
+Plays	Kdy hraje
+Track %d	Skladba %d
+New track: %s	Nová skladba: %s
+ (%d of %d)	 (%d z %d)
+reading %s…	čtení: %s…
+a track of its own: not in the original	vlastní skladba: v originálu není
+replaced: click a waveform to play it from there, or use Play / Play original	nahrazeno: kliknutím do křivky přehrajete od daného místa, nebo použijte „Přehrát“ / „Přehrát originál“
+can't read it: %s	nelze přečíst: %s
+Select a movie	Vyberte film
+MOVIE	FILM
+Video for %s	Video pro: %s
+Sound	Zvuk
+Quality	Kvalita
+end (%d frames)	konec (snímky: %d)
+frame %d of %d, %.1f s	snímek %d z %d, %.1f s
+Select a sound to see its waveform	Vyberte zvuk a uvidíte jeho křivku
+Current	Současný
+Original	Originál
+Side by side	Vedle sebe
+Space: switch	Mezerník: přepnout
+Show transparency (A)	Zobrazit průhlednost (A)
+Wheel: zoom   Drag: pan	Kolečko: přiblížení   Tažení: posun
+ · original %d x %d	 · originál %d x %d
+%s — viewer	%s – náhled
+Detail	Detaily
+Skin	Skin
+Wireframe	Drátový model
+Hood camera	Kamera na kapotě
+Behind the windscreen (m)	Za čelním sklem (m)
+Higher (m)	Výš (m)
+Looking down (deg)	Sklon dolů (°)
+Lens across 16:9 (deg)	Objektiv na šířku 16:9 (°)
+The port's	Jako v portu
+Left drag: rotate   Right drag or wheel: zoom   Middle drag: pan	Levé tlačítko: otáčení   Pravé tlačítko nebo kolečko: přiblížení   Prostřední tlačítko: posun
+No hood view for this car (%s)	Toto auto nemá pohled z kapoty (%s)
+eye %.2f m %s the middle, %.2f m up; lens %d (%s)	kamera %.2f m %s středem, ve výšce %.2f m; objektiv %d (%s)
+ahead of	před
+behind	za
+%s: %d triangles (body %d)	%s: trojúhelníky: %d (karoserie: %d)
+%d triangles	trojúhelníky: %d
+%s: %d triangles	%s: trojúhelníky: %d
+Racing routes	Závodní dráhy
+Road edges	Okraje silnice
+AI lines	Stopy AI
+Traffic lanes	Pruhy provozu
+Top	Shora
+Free	Volný
+Driver	Řidič
+Scene	Scéna
+Collision	Kolize
+Lanes	Dráhy
+Marks	Značky
+Starting grids	Startovní rošty
+Start lines and split points	Startovní čáry a mezičasy
+Replay cameras	Kamery záznamu
+Camera trigger zones (map views)	Zóny přepínání kamer (na mapě)
+%s  —  %s triangles  ·  %s collision polygons  ·  %d routes, %d of them traffic	%s  —  trojúhelníky: %s  ·  kolizní polygony: %s  ·  dráhy: %d, z toho provoz: %d
+1 view	1 pohled
+4 views	4 pohledy
+Direction	Směr
+Forward	Běžný
+Backward	Opačný
+Grid position	Místo na startu
+Go there	Přejít tam
+Drive on collision	Jízda po kolizích
+Lanes layer	Vrstva drah
+Marks layer	Vrstva značek
+Overview	Přehled
+Measure	Měřit
+LANES	DRÁHY
+COLLISION	KOLIZE
+Map: drag to pan   Wheel: zoom   W A S D: move   Right-click: place the driver	Mapa: tažením posunete   Kolečko: přiblížení   W A S D: pohyb   Pravé tlačítko: umístit řidiče
+Left drag: rotate   Wheel or right drag: zoom   Middle drag: pan   W A S D Q E: fly (Shift: faster)	Levé tlačítko: otáčení   Kolečko nebo pravé tlačítko: přiblížení   Prostřední tlačítko: posun   W A S D Q E: let (Shift: rychleji)
+Driver: W accelerate   S brake/reverse   A D steer   Shift: more power   Left drag: look around	Řidič: W plyn   S brzda/zpátečka   A D řízení   Shift: větší výkon   Levé tlačítko: rozhlížení
+Driver: W A S D move   Q E down/up   Shift: faster   Left drag: look around	Řidič: W A S D pohyb   Q E dolů/nahoru   Shift: rychleji   Levé tlačítko: rozhlížení
+Measuring: click to add a point   Backspace: remove the last point   Esc: clear	Měření: kliknutím přidáte bod   Backspace: odebrat poslední bod   Esc: vymazat
+   ·   Click: inspect	   ·   Kliknutí: prozkoumat
+   ·   Double-click: one view / four views	   ·   Dvojklik: jeden pohled / čtyři pohledy
+no collision surface there	není tam žádná kolizní plocha
+x %.1f  y %.1f: no collision polygon there	x %.1f  y %.1f: není tam žádný kolizní polygon
+wall	stěna
+underside	spodní strana
+infinitely high	nekonečně vysoká
+tall (heights x4)	vysoká (výšky x4)
+polygon %d · %s (terrain %d) · flags 0x%02x%s · %d corners · slope %.0f° · x %.1f  y %.1f  z %.2f	polygon %d · %s (povrch %d) · příznaky 0x%02x%s · rohy: %d · sklon %.0f° · x %.1f  y %.1f  z %.2f
+ruler: x %.1f  y %.1f  z %.2f — click the next point	pravítko: x %.1f  y %.1f  z %.2f – klikněte na další bod
+ruler: %d points · last %.1f m · total %.1f m (%.1f m on the map) · height %+.1f m	pravítko: body: %d · poslední úsek %.1f m · celkem %.1f m (%.1f m na mapě) · výška %+.1f m
+Collision and lanes of %s	Kolize a dráhy: %s
+can't save %s: %s	%s nelze uložit: %s
+saved %s (and %s.mtl), in the same space as the track's _world.obj	uloženo %s (a %s.mtl), ve stejném prostoru jako _world.obj trati
+this track has no %s starting grid	tato trať nemá startovní rošt (%s)
+no road under the driver: collision driving is off	pod řidičem není silnice: jízda po kolizích je vypnutá
+the end of the road surface	konec povrchu silnice
+%d km/h   x %.0f  y %.0f  z %.1f   %s	%d km/h   x %.0f  y %.0f  z %.1f   %s
+none	nic
+road	silnice
+dirt	hlína
+dirt road	polní cesta
+puddle	kaluž
+deep water	hluboká voda
+grass	tráva
+sand	písek
+snow	sníh
+dirt shoulder	hliněná krajnice
+sand shoulder	písčitá krajnice
+snow shoulder	zasněžená krajnice
+sidewalk	chodník
+snow sidewalk	zasněžený chodník
+rock	skála
+wood wall	dřevěná stěna
+cactus wall	stěna z kaktusů
+solid wall	pevná stěna
+boardwalk	dřevěná lávka
+cobblestone	dlažba
+mud puddle	bahnitá kaluž
+rough road	hrbolatá silnice
+grass shoulder	travnatá krajnice
+autumn leaves	podzimní listí
+autumn leaves shoulder	krajnice s listím
+mulch	mulč
+mulch shoulder	krajnice s mulčem
+road (autumn)	silnice (podzim)
+plant	rostlina
+post	sloupek
+metal grate	kovová mříž
+pothole	výmol
+How to use the modding suite	Jak s programem pracovat
+OK	OK
+About - %s	O programu – %s
+Version %s\nMade by %s, %s	Verze %s\nAutor: %s, %s
+Home	Úvod
+What would you like to change?	Co chcete změnit?
+The game: %s	Hra: %s
+Repaint a car	Přelakovat auto
+Its skins, as pictures for any image editor	Jeho skiny jako obrázky pro libovolný grafický editor
+Replace a model	Vyměnit model
+A car's shape from Blender or any 3D program	Tvar auta z Blenderu nebo jiného 3D programu
+Speed and handling	Rychlost a ovladatelnost
+Power, grip, brakes, gears, top speed	Výkon, přilnavost, brzdy, převody, nejvyšší rychlost
+Add music	Přidat hudbu
+Your own tracks in the jukebox	Vlastní skladby v jukeboxu
+Install a mod	Nainstalovat mod
+A .hp2mod file; it can be taken out again	Soubor .hp2mod; dá se zase odebrat
+Make your own mod	Vytvořit vlastní mod
+Your changes as one file to share	Vaše změny v jednom souboru ke sdílení
+Changes wait at the bottom of the window until you press Save to game. The original files are always kept, so anything can be put back.	Změny čekají dole v okně, dokud nestisknete „Uložit do hry“. Původní soubory se vždy uschovají, takže se dá všechno vrátit.
+Which game do you want to change?	Kterou hru chcete upravovat?
+Choose the game's folder…	Vybrat složku hry…
+Open a disc image (.iso)…	Otevřít obraz disku (.iso)…
+The folder is the PC port's, the one with speed.exe. A disc image of the PS2 game of any region is unpacked once into a folder beside it.	Jde o složku portu pro PC, tu s programem speed.exe. Obraz disku hry pro PS2 z libovolného regionu se jednou rozbalí do složky vedle něj.
+There is no game in %s any more.	V %s už žádná hra není.
+No game is open yet.	Zatím není otevřená žádná hra.
+People & things	Lidé a předměty
+My changes	Moje změny
+Mods	Mody
+From Underground	Z Undergroundu
+Racing	Závodní
+Police	Policie
+Traffic	Provoz
++ From Underground…	+ Z Undergroundu…
+Skins	Skiny
+In menus	V menu
+%s mph	%s mph
+folder %s	složka %s
+%s BHP	%s k
+0-60 in %s s	0-60 za %s s
+Restore the whole car	Obnovit celé auto
+Put the original %s back: its model, skins, physics, engine and names in the menus?\n\nThe other cars stay as they are.	Obnovit originál auta %s: model, skiny, fyziku, zvuk motoru a názvy v menu?\n\nOstatní auta zůstanou, jak jsou.
+It is the original already.	Toto už je originál.
+it is the original already	toto už je originál
+the original %s	originál: %s
+Edit in an image editor	Upravit v grafickém editoru
+Take from a file…	Načíst ze souboru…
+Save as PNG…	Uložit jako PNG…
+Every save in the image editor comes here by itself. A picture of another size is scaled to the skin's.	Každé uložení v grafickém editoru se sem dostane samo. Obrázek jiné velikosti se přizpůsobí velikosti skinu.
+All pictures of this car…	Všechny obrázky auta…
+← Back to the skins	← Zpět na skiny
+(no picture)	(žádný obrázek)
+Skin %d of %d	Skin %d z %d
+This skin has no picture of its own.	Tento skin nemá vlastní obrázek.
+A picture for skin %d of %s	Obrázek pro skin %d auta %s
+skin %d of %s	skin %d auta %s
+Save the skin as	Uložit skin jako
+save %s	uložení: %s
+saved %s	uloženo: %s
+Replace the model…	Vyměnit model…
+Save as OBJ…	Uložit jako OBJ…
+Original model	Původní model
+Open in a window	Otevřít v okně
+Save the car as OBJ, change it in Blender or another 3D program, and take the same OBJ back: parts go to the parts of their names.	Uložte auto jako OBJ, změňte ho v Blenderu nebo jiném 3D programu a stejný OBJ načtěte zpět: díly se zařadí podle svých názvů.
+Details: the car's parts ▾	Podrobně: díly auta ▾
+Details: the car's parts ▴	Podrobně: díly auta ▴
+Save selected parts…	Uložit vybrané díly…
+Changed parts: %d	Změněné díly: %d
+read %s	čtení: %s
+Select parts first.	Nejdřív vyberte díly.
+Folder for the model	Složka pro model
+save the model of %s	uložení modelu: %s
+saved in %s	uloženo do %s
+Put the original model of %s back? Its skins and physics stay.	Vrátit původní model auta %s? Skiny a fyzika zůstanou.
+the original model of %s	původní model: %s
+Weight	Hmotnost
+kg	kg
+Engine power	Výkon motoru
+× original	× originál
+Tyre grip	Přilnavost pneu
+Speed limiter	Omezovač rychlosti
+Gears	Převody
+Air drag	Odpor vzduchu
+NOW	NYNÍ
+COMPARE WITH	POROVNAT S
+Its original	Originál auta
+ALL NUMBERS	VŠECHNA ČÍSLA
+Show every number	Zobrazit všechna čísla
+Hide them	Skrýt je
+Original numbers	Původní čísla
+Save to a file…	Uložit do souboru…
+Enter, or leaving the field, takes the number.	Číslo se přijme klávesou Enter nebo opuštěním pole.
+The game has no physics of this car.	Hra nemá fyziku tohoto auta.
+%s: a number is needed, not %s	%s: je potřeba číslo, ne %s
+%s: from %g to %g	%s: od %g do %g
+%s: a whole number	%s: celé číslo
+%s (HP version)	%s (verze HP)
+Save the numbers as	Uložit čísla jako
+A file of car numbers	Soubor s čísly aut
+%s is not a file of car numbers	%s není soubor s čísly aut
+%s: no such car type, skipped	%s: takové auto ve hře není, vynecháno
+%s: no field %s, skipped	%s: pole %s neexistuje, vynecháno
+take %s	načtení: %s
+ENGINE SOUND	ZVUK MOTORU
+Replace with a file…	Nahradit souborem…
+Save selected as WAV…	Vybrané jako WAV…
+Save all as WAV…	Všechny jako WAV…
+Take a folder of WAVs…	Načíst složku s WAV…
+Original sound	Původní zvuk
+Double-click a sound to hear it.	Zvuk si poslechnete dvojklikem.
+This car has no engine sound of its own.	Toto auto nemá vlastní zvuk motoru.
+The same sound is in: %s. A change is heard in all of them.	Stejný zvuk mají: %s. Změna bude slyšet u všech.
+Only this car has this sound.	Tento zvuk má jen toto auto.
+Put the original sounds back: %s?	Vrátit původní zvuky: %s?
+What the car select screen shows, in every language of the game. These are only words: the car itself is on the Physics tab.	To, co ukazuje obrazovka výběru auta, ve všech jazycích hry. Jsou to jen nápisy: samotné auto se mění na kartě Fyzika.
+The menus have no line for this car: the player never chooses it.	Menu nemá pro toto auto žádný řádek: hráč si ho nikdy nevybírá.
+Sedan	Sedan
+Sedan 2	Sedan 2
+Ambulance	Sanitka
+Bus	Autobus
+Coupe	Kupé
+Fire engine	Hasičský vůz
+Hatchback	Hatchback
+Hatchback 2	Hatchback 2
+Minivan	Minivan
+Panel van	Dodávka
+Parcel van	Poštovní dodávka
+Pickup	Pickup
+Taxi	Taxi
+Taxi 2	Taxi 2
+%s (overcast)	%s (zataženo)
+%s (sunset)	%s (západ slunce)
+%s (dawn)	%s (svítání)
+%s (sunrise)	%s (východ slunce)
+Track %s	Trať %s
+pictures	obrázky
+Not saved:	Neuloženo:
+ and %d more	 a ještě %d
+%d changes	změny: %d
+Another job is still running:\n%s\n\nTry again when it is done.	Ještě běží jiná úloha:\n%s\n\nZkuste to znovu, až skončí.
+One moment	Okamžik
+%s cannot be written: the game is running. Close it and try again.	%s nelze zapsat: hra je spuštěná. Zavřete ji a zkuste to znovu.
+%s cannot be written: Windows does not let this program write into the game's folder. Start the program as administrator, or move the game out of Program Files.	%s nelze zapsat: systém Windows nedovolí tomuto programu zapisovat do složky hry. Spusťte program jako správce, nebo přesuňte hru mimo Program Files.
+%s cannot be written: it is read-only, or another program has it open.	%s nelze zapsat: soubor je jen pro čtení, nebo ho má otevřený jiný program.
+The disk is full.	Disk je plný.
+Not done	Neprovedeno
+Nothing changed	Nic se nezměnilo
+\n\nKeep the change?	\n\nPonechat změnu?
+Look at this first	Nejdřív si to prohlédněte
+The game has it so already.	Hra už to tak má.
+Not as typed	Jinak, než je napsáno
+Discard everything that is not saved?\n\n%s	Zahodit všechno, co není uložené?\n\n%s
+saved to the game: %d files	uloženo do hry, soubory: %d
+Saved	Uloženo
+The game is running: it shows the changes after you start it again.	Hra je spuštěná: změny ukáže po novém spuštění.
+save to the game	uložení do hry
+Not saved	Neuloženo
+Save the changes to the game before closing?	Uložit před zavřením změny do hry?
+Save the changes to the game open now, before the other one is opened?	Uložit změny do právě otevřené hry, než se otevře jiná?
+open the game in %s	otevření hry: %s
+%s: opened as unpacked before, %s	%s: otevřeno z dřívějšího rozbalení, %s
+game: %s (%d cars)	hra: %s (auta: %d)
+choose the game's folder first	nejdřív vyberte složku hry
+the game has no car type %s	ve hře není auto %s
+physics of %s	fyzika: %s
+%s %d: no such text id, skipped (new ids are not possible)	%s %d: text s tímto číslem neexistuje, vynecháno (nová čísla nelze přidat)
+%d texts	texty: %d
+1 text	1 text
+menu texts of %s	texty v menu: %s
+%d skins of %s	skiny (%d): %s
+picture %s	obrázek %s
+%d pictures of %s	obrázky (%d): %s
+no PNG files there	nejsou tam žádné soubory PNG
+%s: cannot be read (%s)	%s: nelze přečíst (%s)
+%s has no skin %d	%s nemá skin %d
+the layer is a number from %d to %d	vrstva je číslo od %d do %d
+menu screens in %s	obrazovky menu v %s
+models of %s	modely: %s
+%s as the original	%s jako v originálu
+The program to edit pictures with	Program na úpravu obrázků
+Programs	Programy
+%s is open in the image editor: every save there comes here by itself	%s: otevřeno v grafickém editoru, každé uložení se sem dostane samo
+Select a picture	Vyberte obrázek
+Take from PNG files…	Načíst ze souborů PNG…
+Save selected as PNG…	Vybrané jako PNG…
+Save all as PNG…	Všechny jako PNG…
+A PNG goes to the picture of its own name. One of another size gives the picture that size.	PNG patří obrázku se stejným názvem. Má-li jinou velikost, převezme ji i obrázek.
+PICTURE	OBRÁZEK
+shares another picture's pixels	sdílí pixely s jiným obrázkem
+changed (original: %d x %d); click it to see both	změněno (originál: %d x %d); kliknutím oba porovnáte
+Select one picture first.	Nejdřív vyberte jeden obrázek.
+%s shows another picture's pixels: edit that one.	%s ukazuje pixely jiného obrázku: upravte ten.
+take %d pictures	načtení obrázků: %d
+PNGs to take (each goes to the picture of its name)	Soubory PNG (každý patří obrázku se stejným názvem)
+Not taken	Nenačteno
+There are no pictures of these names here:\n%s\n\nA PNG must have the picture's name, as Save as PNG gives it.	Obrázky s těmito názvy tu nejsou:\n%s\n\nPNG musí mít název obrázku, takový, jaký mu dává „Uložit jako PNG“.
+Another size	Jiná velikost
+These PNGs are not the size of their pictures:\n\n%s%s\n\nYes: the pictures take the new size (sharper, and the file grows; the game has about 5 MB of memory free for all the cars of a race).\nNo: leave these out.	Tyto soubory PNG mají jinou velikost než jejich obrázky:\n\n%s%s\n\nAno: obrázky převezmou novou velikost (budou ostřejší a soubor naroste; hra má pro všechna auta v závodě volných asi 5 MB paměti).\nNe: tyto soubory vynechat.
+%d of them have 16 colours in the game. Give them 256? They keep more detail and take twice the memory.	Některé z nich mají ve hře 16 barev (obrázky: %d). Dát jim 256? Zachovají víc detailů a zaberou dvakrát tolik paměti.
+Save as PNG	Uložení jako PNG
+Select pictures first.	Nejdřív vyberte obrázky.
+Folder for the PNG files	Složka pro soubory PNG
+save %d pictures	uložení obrázků: %d
+%d pictures saved in %s	uložené obrázky: %d, složka: %s
+Put the original %s back?\n\nIt holds: %s. Everything changed in it goes back, on other pages too.	Obnovit originál souboru %s?\n\nObsahuje: %s. Vrátí se všechno, co je v něm změněné, i na ostatních stránkách.
+The PC port shows its own text instead in: %s.	Port pro PC místo toho ukazuje vlastní text v jazycích: %s.
+Edit…	Upravit…
+Double-click a line does the same.	Totéž udělá dvojklik na řádek.
+AS A TABLE	JAKO TABULKA
+Save as a table…	Uložit jako tabulku…
+Take a table…	Načíst tabulku…
+For Excel, LibreOffice or any text editor (tab-separated, UTF-8). Only the letters the game has can be shown.	Pro Excel, LibreOffice nebo libovolný textový editor (oddělená tabulátory, UTF-8). Hra ukáže jen písmena, která má ve svém písmu.
+PC PORT	PORT PRO PC
+Show the port's texts	Zobrazit texty portu
+The PC port has texts of its own in data\\lang. They are only shown here, and they win over the game's.	Port pro PC má vlastní texty v data\\lang. Tady se jen zobrazují a ve hře mají přednost před jejími.
+ID	ID
+port	port
+Select a line first.	Nejdřív vyberte řádek.
+This text is the PC port's own: it is in data\\lang, one file for each language.	Tento text patří portu pro PC: je v data\\lang, pro každý jazyk jeden soubor.
+Save the table as	Uložit tabulku jako
+Table	Tabulka
+%d texts saved in %s	uložené texty: %d, soubor: %s
+A table of texts	Tabulka textů
+%s is not a table of texts	%s není tabulka textů
+Put the original texts back in every language? The cars' names and figures in the menus are texts too.	Vrátit původní texty ve všech jazycích? Názvy a údaje aut v menu jsou také texty.
+the original texts	původní texty
+ON THE SCREEN	NA OBRAZOVCE
+Height ×	Výška ×
+Width ×	Šířka ×
+Colour (RGBA)	Barva (RGBA)
+Number of its text (0: the text above)	Číslo jeho textu (0: text výše)
+Picture	Obrázek
+Visible	Viditelný
+Save the picture of it…	Uložit obrázek obrazovky…
+THE PORT'S MENUS	MENU PORTU
+As the port draws them	Tak, jak je kreslí port
+The game's files	Soubory hry
+Take them from the port…	Převzít z portu…
+The PC port moves some of these in its own code. This starts the game for a few seconds to see where; that view is only to look at.	Port pro PC některé z nich posouvá vlastním kódem. Tento příkaz na několik sekund spustí hru, aby se zjistilo kam; ten pohled je jen k prohlížení.
+Drag an object to move it. The game's own code still moves some of them (slides, the scrolling text, the car list) and fills in the texts it prints.	Objekt přesunete tažením. Některé objekty dál posouvá kód samotné hry (vyjíždění, běžící text, seznam aut) a také doplňuje texty, které vypisuje.
+The port's menus are not taken yet: press Take them from the port first.	Menu portu ještě nejsou převzatá: nejdřív stiskněte „Převzít z portu“.
+(no name)	(bez názvu)
+The number does not fit.	Číslo se nevejde.
+The game's letters have no %s here.	Písmo hry tu nemá znak %s.
+A colour is eight signs, RRGGBBAA: FF000080 is a full red.	Barva je osm znaků, RRGGBBAA: FF000080 je plná červená.
+There is no picture %s.	Obrázek %s neexistuje.
+A number is needed, not %s.	Je potřeba číslo, ne %s.
+There is no speed.exe in this game's folder.	Ve složce této hry není speed.exe.
+the game gave nothing: this needs the port 0.11 or newer	hra nic nevrátila: je potřeba port 0.11 nebo novější
+the port's menus: %d screens	menu portu, obrazovky: %d
+take the port's menus	převzetí menu portu
+Save the picture as	Uložit obrázek jako
+New video for %s	Nové video pro: %s
+Small file	Malý soubor
+Good	Dobrá
+Best	Nejlepší
+Choose a WAV…	Vybrat WAV…
+None: the movie is silent.	Žádný: film bude bez zvuku.
+Sound for the movie	Zvuk k filmu
+MOVIES	FILMY
+Replace with a video…	Nahradit videem…
+Save as AVI…	Uložit jako AVI…
+Save all…	Uložit všechny…
+Any video will do (MP4, AVI, MKV…): it is made the movie's size at 30 frames a second. A movie saved as AVI plays in any player.	Hodí se jakékoli video (MP4, AVI, MKV…): převede se na velikost filmu, 30 snímků za sekundu. Film uložený jako AVI přehraje každý přehrávač.
+yes	ano
+Select one movie first.	Nejdřív vyberte jeden film.
+Select movies first.	Nejdřív vyberte filmy.
+Folder for the movies	Složka pro filmy
+%d movies saved in %s	uložené filmy: %d, složka: %s
+save %d movies	uložení filmů: %d
+Video	Video
+movie %s	film %s
+new video for %s	nové video pro: %s
+Put the original %s back?	Obnovit originál: %s?
+sound: %s	zvuk: %s
+Look in 3D	Prohlédnout ve 3D
+The chosen models, or all of them when none is chosen. A changed file shows the original beside it.	Vybrané modely, a když není vybraný žádný, tak všechny. U změněného souboru je vedle vidět originál.
+Replace from an OBJ…	Nahradit ze souboru OBJ…
+POINTS	BODY
+PICTURES	OBRÁZKY
+Only the models that are in the OBJ change, in any shape. Their pictures are on the Pictures page.	Změní se jen ty modely, které jsou v OBJ, tvar může být jakýkoli. Jejich obrázky jsou na stránce Obrázky.
+Folder for the models	Složka pro modely
+save the models of %s	uložení modelů: %s
+backup	záloha
+look through the files	prohlížení souborů
+track viewer: double-click a view to enlarge it, right-click the map to place the driver	náhled trati: dvojklik pohled zvětší, pravé tlačítko na mapě umístí řidiče
+build the view of %s	příprava pohledu: %s
+Track	Trať
+Open in 3D	Otevřít ve 3D
+Four views with the collision, the computer cars' lanes, the starting grids and the replay cameras. It takes some seconds.	Čtyři pohledy s kolizemi, dráhami aut počítače, startovními rošty a kamerami záznamu. Trvá to několik sekund.
+Replace parts…	Vyměnit díly…
+Save as OBJ, no pictures…	Uložit OBJ bez obrázků…
+Only the parts that are in the OBJ change. The ground the cars drive on, the computer cars' lanes and the cameras stay, so move the road only a little.	Změní se jen ty díly, které jsou v OBJ. Povrch, po kterém auta jezdí, dráhy aut počítače a kamery zůstanou, proto silnici posouvejte jen málo.
+TRACKS/%s · %.1f MB	TRACKS/%s · %.1f MB
+Put the original %s back, its model and its pictures?	Obnovit originál %s, model i obrázky?
+IMAGE EDITOR	GRAFICKÝ EDITOR
+Choose…	Vybrat…
+As in Windows	Jako ve Windows
+All files of the game…	Všechny soubory hry…
+advanced	jako ve hře
+Edit in an image editor opens %s.	„Upravit v grafickém editoru“ otevírá %s.
+Edit in an image editor opens the program Windows edits PNGs with.	„Upravit v grafickém editoru“ otevírá program, ve kterém Windows upravuje soubory PNG.
+%s: physics	%s: fyzika
+Read the game again	Načíst hru znovu
+Another game folder…	Jiná složka hry…
+Light or dark window	Světlé nebo tmavé okno
+Fold the menu	Sbalit menu
+Install a mod…	Nainstalovat mod…
+Open the car, the track or the model the OBJ is for, and drop it there.	Otevřete auto, trať nebo model, ke kterému tento OBJ patří, a přetáhněte ho tam.
+%s has no place here. What can be dropped: a model (OBJ), pictures (PNG), sounds, music, a video, a car's numbers (JSON), a table of texts (TSV), a mod (.hp2mod), a disc image (.iso) or a game's folder.	Pro %s tu není místo. Přetáhnout lze: model (OBJ), obrázky (PNG), zvuky, hudbu, video, čísla auta (JSON), tabulku textů (TSV), mod (.hp2mod), obraz disku (.iso) nebo složku hry.
+Another folder…	Jiná složka…
+Choose the folder…	Vybrat složku…
+INSTEAD OF	MÍSTO
+WHAT COMES WITH IT	CO SE PŘENESE
+Name and badge in the menus	Název a znak v menu
+Figures in the menus:	Údaje v menu:
+figures in the menus	údaje v menu
+Put it into the game	Vložit do hry
+Put it in again	Vložit znovu
+In Underground	V Undergroundu
+In your game now	Teď ve vaší hře
+The car it replaces	Nahrazované auto
+%s instead of %s	%s místo %s
+The folder of Need for Speed Underground (the one with speed.exe)	Složka Need for Speed Underground (ta, ve které je speed.exe)
+Cars come from the first Need for Speed Underground for PC.\nChoose its folder, the one with speed.exe.	Auta pocházejí z prvního dílu Need for Speed Underground pro PC.\nVyberte jeho složku, tu s programem speed.exe.
+There is no Need for Speed Underground in %s	V %s není Need for Speed Underground
+That folder holds %s: only the first Underground can be read.	V této složce je %s: číst lze jen první díl Undergroundu.
+%s in %s · %d cars	%s v %s · auta: %d
+%s: a number from %g to %g	%s: číslo od %g do %g
+%s, paint %d	%s, lak %d
+as the original has it	jako v originálu
+instead of %s, not saved yet	místo %s, zatím neuloženo
+One moment…	Okamžik…
+The horn, the wipers and the marks of blows stay %s's.	Klakson, stěrače a stopy nárazů zůstanou z auta %s.
+The engine sound, the wipers and the marks of blows stay %s's.	Zvuk motoru, stěrače a stopy nárazů zůstanou z auta %s.
+The safest place: nothing in the game asks for this car by name.	Nejbezpečnější místo: nic ve hře se na toto auto neodkazuje jménem.
+Its HP version has the same model and changes too.	Verze HP má stejný model, změní se tedy také.
+Its own (the wheels move)	Vlastní (kola se posunou)
+On the wheels of %s	Na kolech %s
+Physics (only in its own size)	Fyzika (jen při vlastní velikosti)
+put %s in place of %s	%s místo %s
+Put the original %s back?\n\nIts model, its skins and lights, its wheels, physics and sound, and its name and figures in the menus go back. The other cars stay.	Obnovit originál %s?\n\nVrátí se model, skiny a světla, kola, fyzika a zvuk i název a údaje v menu. Ostatní auta zůstanou.
+before a mod was removed	před odebráním modu
+skins of all the cars	skiny všech aut
+physics of all the cars, shared pictures	fyzika všech aut, společné obrázky
+the race's screens and models	obrazovky a modely závodu
+NOT SAVED	NEULOŽENO
+Open	Otevřít
+open	otevření
+Put this version back	Vrátit tuto verzi
+Show in the folder	Zobrazit ve složce
+EARLIER VERSIONS	DŘÍVĚJŠÍ VERZE
+Every save keeps the file it replaces, the newest %d of each, and the original apart, so any save can be undone.	Každé uložení uschová soubor, který nahrazuje (nejnovější verze, nejvýš %d na soubor), a zvlášť originál, takže se dá každé uložení vrátit.
+Delete the earlier versions…	Smazat dřívější verze…
+Delete the earlier versions	Smazání dřívějších verzí
+FILE IN THE GAME	SOUBOR VE HŘE
+the original	originál
+earlier: %s	dřívější: %s
+CHANGED IN THE GAME: %d	ZMĚNĚNO VE HŘE: %d
+NOTHING IS CHANGED IN THE GAME	VE HŘE NENÍ NIC ZMĚNĚNO
+They take %s now.	Teď zabírají %s.
+Choose a file, or open its row to see its earlier versions.	Vyberte soubor, nebo rozbalte jeho řádek a uvidíte dřívější verze.
+The disc never had this file: it goes with the car or the mod that brought it.	Na disku tento soubor nikdy nebyl: zmizí spolu s autem nebo modem, se kterým přišel.
+Earlier versions: %d	Dřívější verze: %d
+an earlier %s	dřívější verze: %s
+Nothing is changed in the game.	Ve hře není nic změněno.
+Put the originals of all %d changed files back, and drop what is not saved?\n\nThe installed mods go too. The files as they are now stay among the earlier versions.	Obnovit originály všech změněných souborů (%d) a zahodit to, co není uložené?\n\nZmizí i nainstalované mody. Současné soubory zůstanou mezi dřívějšími verzemi.
+all the originals	všechny originály
+There are no earlier versions.	Žádné dřívější verze nejsou.
+Delete %s of earlier versions in %s?\n\nThis cannot be undone. The originals stay.	Smazat %s dřívějších verzí v %s?\n\nTo se nedá vrátit. Originály zůstanou.
+history	dřívější verze
+Remove the mod…	Odebrat mod…
+Remove a mod	Odebrání modu
+MAKE A MOD OF YOUR CHANGES	VYTVOŘIT MOD Z VLASTNÍCH ZMĚN
+Save as a mod…	Uložit jako mod…
+The files that go in: click one to leave it out or take it back.	Soubory, které do modu půjdou: kliknutím soubor vynecháte nebo vrátíte.
+WHAT IT IS	CO TO JE
+A removed mod gives back what was in the game before it.	Odebraný mod vrátí to, co bylo ve hře před ním.
+Give the mod a name first.	Nejdřív dejte modu název.
+Make a mod	Vytvoření modu
+A mod is made of what is saved in the game. Save the changes now?	Mod se tvoří z toho, co je uložené ve hře. Uložit teď změny?
+Nothing is changed in the game, or every file is left out.	Ve hře není nic změněno, nebo jsou všechny soubory vynechané.
+Save the mod as	Uložit mod jako
+Modding suite package	Mod (.hp2mod)
+make the mod %s	vytvoření modu %s
+mod saved: %s (%d files, %s)	mod uložen: %s (soubory: %d, %s)
+Mod to install	Mod k instalaci
+another version of the game	jiná verze hry
+\n\nChanged by you or by another mod already: %d. The mod replaces them; removing it brings them back as they are now.	\n\nUž změněno vámi nebo jiným modem: %d. Mod je nahradí; po jeho odebrání se vrátí tak, jak jsou teď.
+\n\nMade for another version of the game: %d. They may not work here.	\n\nVytvořeno pro jinou verzi hry: %d. Tady nemusí fungovat.
+\n\nWhat is not saved stays, over the mod.	\n\nCo není uložené, zůstane a má přednost před modem.
+install %s	instalace: %s
+Remove %s? Its %d files go back to what they were before it.	Odebrat %s? Jeho soubory (%d) se vrátí do stavu před instalací.
+\n\nChanged after it was installed, and those changes go too: %s. They stay among the earlier versions.	\n\nZměněno až po instalaci, i tyto změny zmizí: %s. Zůstanou mezi dřívějšími verzemi.
+remove %s	odebrání: %s
+%s can't be written: close the game and other programs that use it, or allow writing to its folder. Nothing was changed.	%s nelze zapsat: zavřete hru a další programy, které soubor používají, nebo povolte zápis do jeho složky. Nic se nezměnilo.
+Not enough room on the disk for %s. Nothing was changed.	Na disku není dost místa pro %s. Nic se nezměnilo.
+a file outside the game	soubor mimo hru
+not a file a mod may change	tento soubor mod měnit nesmí
+%s is not a mod package, or it is damaged.	%s není mod, nebo je poškozený.
+%s is of a newer format (%s): update the modding suite	%s má novější formát (%s): aktualizujte tento program
+%s is damaged (%s).	%s je poškozený (%s).
+%s: the package's copy is damaged	%s: kopie v modu je poškozená
+%s is damaged: nothing was installed.	%s je poškozený: nic se nenainstalovalo.
+installed %s	nainstalováno %s
+no installed package %s	mod %s není nainstalovaný
+%s: stays as %s has it	%s: zůstává tak, jak je v %s
+%s: its original is back already	%s: originál už je zpátky
+restored %s	obnoveno %s
+INSTALLED MODS	NAINSTALOVANÉ MODY
+RATE (HZ)	FREKVENCE (HZ)
+Choose the original disc image first.	Nejdřív vyberte původní obraz disku.
+Choose where to save the new image.	Vyberte, kam uložit nový obraz.
+The new image must be another file than the original.	Nový obraz musí být jiný soubor než původní.
+The image is made of the game's saved files. Save your changes to the game first?\n\nNo: the image without them.	Obraz se tvoří z uložených souborů hry. Uložit nejdřív vaše změny do hry?\n\nNe: obraz bez nich.
+%d files of the new image do not read back as they are in the game: do not use it. The log names them.	Některé soubory nového obrazu se čtou jinak než ve hře (%d): nepoužívejte ho. Jejich názvy jsou v logu.
+The image is built and checked:\n%s	Obraz je vytvořený a zkontrolovaný:\n%s
+\n\nIt is larger than a single-layer DVD (4.38 GB): fine for PCSX2 and OPL, but burning it needs a dual-layer disc.	\n\nJe větší než jednovrstvé DVD (4,38 GB): pro PCSX2 a OPL to nevadí, ale k vypálení je potřeba dvouvrstvý disk.
+\n\nMay not work on a PS2:\n%s	\n\nNa PS2 nemusí fungovat:\n%s
+disc image built: %s	obraz disku vytvořen: %s
+build the disc image	vytvoření obrazu disku
+Every race	Každý závod
+Effects of a race	Efekty závodu
+The menus	Menu
+Alpine tracks	Alpské tratě
+Desert tracks	Pouštní tratě
+Mediterranean tracks	Středomořské tratě
+Parkland tracks	Lesní tratě
+Tropical tracks	Tropické tratě
+Speech: %s	Řeč: %s
+Engine: %s	Motor: %s
+the music	hudba
+Select one sound first.	Nejdřív vyberte jeden zvuk.
+Select one track first.	Nejdřív vyberte jednu skladbu.
+Select sounds first.	Nejdřív vyberte zvuky.
+Select tracks first.	Nejdřív vyberte skladby.
+Folder for the WAV files	Složka pro soubory WAV
+save sounds as WAV	uložení zvuků jako WAV
+%d WAV files saved in %s	uložené soubory WAV: %d, složka: %s
+Sound file for %s	Zvukový soubor pro: %s
+replace with %s	nahrazení souborem %s
+Folder with the WAV files	Složka se soubory WAV
+%s: there is no sound of that name here	%s: zvuk s tímto názvem tu není
+%d replaced, %d are the same as they were.	Nahrazeno: %d, beze změny: %d.
+Not taken:	Nenačteno:
+WAV files	Soubory WAV
+take the WAV files of a folder	načtení souborů WAV ze složky
+LISTEN	POSLECH
+WHOLE LIST	CELÝ SEZNAM
+CHANNELS	KANÁLY
+GENRE	ŽÁNR
+PLAYS	KDY HRAJE
+A WAV goes to the sound of its own name, as saving them names the files.	WAV patří zvuku se stejným názvem; tak se soubory jmenují po uložení.
+Save every sound…	Uložit všechny zvuky…
+Take every sound…	Načíst všechny zvuky…
+BAN & DAT Rewrite…	Přestavět BAN a DAT…
+Sounds of	Zvuky:
+Folder for all the game's sounds	Složka pro všechny zvuky hry
+save every sound of the game	uložení všech zvuků hry
+Folder with Effects, Music and Speech	Složka, ve které jsou Effects, Music a Speech
+sounds from %s	zvuky z %s
+Folder with speech WAVs, or with Speech\\<LANGUAGE> in it	Složka s WAV řeči nebo se složkami Speech\\<JAZYK>
+BAN & DAT Rewrite	Přestavba BAN a DAT
+There are no speech WAVs in %s.\n\nThey need the names saving them gives (bank0003_19AddPrime_clip00.wav), right in the folder with a speech chosen on this page, or in Speech\\<LANGUAGE> folders.	V %s nejsou žádné WAV s řečí.\n\nMusí mít názvy, jaké dostávají při ukládání (bank0003_19AddPrime_clip00.wav), a ležet přímo ve složce, když je na této stránce vybraná řeč, nebo ve složkách Speech\\<JAZYK>.
+%s\n\nThe original speech is made again with these WAVs, each at its own length. What was replaced in it before goes: a clip that is not in the folder is the original one.	%s\n\nPůvodní řeč se sestaví znovu s těmito WAV, každý ve své vlastní délce. Co v ní bylo nahrazeno dřív, zmizí: klip, který ve složce není, bude původní.
+speech from %s	řeč z %s
+%d sounds taken	načtené zvuky: %d
+the original sounds: %s	původní zvuky: %s
+Add music…	Přidat hudbu…
+Name and where it plays…	Název a kdy hraje…
+Remove from the jukebox	Odebrat z jukeboxu
+This game has no JUKEBOXM.JBC.	Tato hra nemá JUKEBOXM.JBC.
+This game's jukebox is of another form: its tracks can be heard and saved, not changed.	Jukebox této hry má jinou podobu: skladby se dají poslouchat a ukládat, ale ne měnit.
+Put the original music back? Your tracks leave the jukebox.	Vrátit původní hudbu? Vaše skladby z jukeboxu zmizí.
+Plays: %s (each player can change it on the Jukebox screen).\nThe game has room for %d letters of all the fields together, these take %d.	Hraje: %s (každý hráč to může změnit na obrazovce Jukebox).\nLimit znaků ve všech polích dohromady: %d, teď obsazeno: %d.
+The jukebox is full: the game has room for %d tracks.	Jukebox je plný: limit skladeb ve hře je %d.
+Music files for new tracks	Hudební soubory pro nové skladby
+The game has room for %d more tracks: the first %d files are taken.	Volná místa pro skladby ve hře: %d. Načtou se jen první soubory (%d).
+track %d: %s (%s)	skladba %d: %s (%s)
+Not added:\n\n%s	Nepřidáno:\n\n%s
+add %s	přidání: %s
+add %d tracks	přidání skladeb: %d
+The jukebox needs at least one track.	V jukeboxu musí být aspoň jedna skladba.
+%s: not an installed game (no data\\index.txt with CARS\\ beside it)	%s: není to nainstalovaná hra (chybí data\\index.txt a vedle něj CARS\\)
+Only the near body (%s) took the new shape: from further away the game draws %s, still the old ones. Name copies of your body so in the OBJ, simpler ones if you like	Nový tvar dostala jen blízká karoserie (%s): z větší dálky hra kreslí %s, a ty jsou pořád staré. Přidejte do OBJ kopie své karoserie s těmito názvy, klidně jednodušší
+%s is the whole track put together (export only); import %s.obj, the parts	%s je celá sestavená trať (jen k prohlížení); importujte %s.obj, tedy díly
+the car is %.1f MB larger; a race keeps about 5 MB of the game's memory free for everything	auto je o %.1f MB větší; v závodě má hra na všechno volných asi 5 MB paměti
+the collision, the AI's routes and the cameras stay as they were: cars drive on the old ground	kolize, dráhy aut počítače a kamery zůstaly, jak byly: auta jezdí po starém povrchu
+the shape the car is hit by went with its body: %.2f x %.2f x %.2f m	tvar pro nárazy se změnil spolu s karoserií: %.2f x %.2f x %.2f m
+%s: %d faces have no picture coordinates (UV); the picture cannot lie on them right	%s: plochy bez souřadnic obrázku (UV): %d; obrázek na nich nebude ležet správně
+%s lies on its side: export it with Z up and Y forward, as the tool's own OBJ is	%s leží na boku: exportujte model s osou Z nahoru a Y dopředu, jako je v OBJ z tohoto programu
+%s: %d faces have no material; they take the part's main picture	%s: plochy bez materiálu: %d; dostanou hlavní obrázek dílu
+%s: the material %s is no picture of the game; its %d faces take the part's main picture	%s: materiál %s není obrázek ze hry; jeho plochy (%d) dostanou hlavní obrázek dílu
+the model is in %s: brought back to the game's metres	model je v jednotkách %s: převedeno na metry hry
+the model is %.3g times the size of what it replaces	velikost modelu je %.3g × velikost toho, co nahrazuje
+%s went into %s with the object before it	%s se vložil do %s spolu s předchozím objektem
+%s: the game has no part of that name here, left out	%s: hra tu díl s tímto názvem nemá, vynecháno
+%s: %d strips, more than a solid holds	%s: pásy: %d, víc, než se vejde do jednoho tělesa
+%s: %d vertices, more than a solid's count holds	%s: vrcholy: %d, víc, než se vejde do jednoho tělesa
+no field %s	pole %s neexistuje
+Mass: from %g to %g tonnes (1.35 is a car of 1350 kg)	Mass: od %g do %g tun (1.35 je auto o hmotnosti 1350 kg)
+Gear%d: from %g to %g (the car has %d gears)	Gear%d: od %g do %g (počet převodů auta: %d)
+IdleRPM, RedLineRPM and MaxRPM: each larger than the one before	IdleRPM, RedLineRPM a MaxRPM: každé větší než předchozí
+%s: left as it was: %s	%s: ponecháno beze změny: %s
+%s %d: the game's letters have no %s; left as it was	%s %d: písmo hry nemá znak %s; ponecháno beze změny
+%s %d: the game puts %s in there, in that order; left as it was	%s %d: hra sem dosazuje %s, v tomto pořadí; ponecháno beze změny
+nothing	nic
+%s %d: %d letters, the game has room for %d; left as it was	%s %d: písmena: %d, ale hra má místo pro %d; ponecháno beze změny
+%s %d: %s is left out: the game will not show it	%s %d: vynecháno %s: hra to neukáže
+%s: no such language file, skipped	%s: takový soubor jazyka není, vynecháno
+%s: %s is not the number of a text	%s: %s není číslo textu
+%s holds %d characters	%s: limit znaků: %d
+%s: can't read it (%s)	%s: nelze přečíst (%s)
+%s: no sound in it	%s: není v něm zvuk
+%s: this video cannot be opened	%s: toto video nelze otevřít
+%s: no frames	%s: žádné snímky
+%s: no '-' in it (the game splits the name on '-')	%s: bez znaku „-“ (hra podle něj název dělí)
+%s: Latin letters only (the game's font has no others)	%s: jen písmena latinky (jiná písmo hry nemá)
+A title is needed	Je potřeba název
+A genre is needed: a tune without one is not on the Jukebox screen	Je potřeba žánr: skladba bez žánru není na obrazovce Jukebox
+The whole name is %d letters; the game has room for %d	Celý název je příliš dlouhý (znaky: %d); limit hry je %d
+Track %d has this name already (the game takes two tracks of one name for one)	Tento název už má skladba %d (dvě skladby se stejným názvem bere hra jako jednu)
+The game has room for %d tracks	Limit skladeb ve hře: %d
+%s borrows its pixels from another texture (hash %08x): change that one	%s používá pixely jiné textury (hash %08x): změňte tu
+%dx%d: a side from 8 to %d, the width even	%dx%d: strana od 8 do %d, šířka sudá
+%s at %dx%d, %d-bit takes %d blocks of the GS's memory; the game copes with %d at most (the disc's largest texture). Make the picture smaller.	%s ve velikosti %dx%d, %d bitů, zabere v paměti GS tolik bloků: %d; hra zvládne nejvýš %d (největší textura na disku). Zmenšete obrázek.
+%s at %dx%d, %d-bit takes %d blocks of the GS's memory; the game copes with %d at most (the disc's largest texture). Make the picture smaller or keep 16 colours.	%s ve velikosti %dx%d, %d bitů, zabere v paměti GS tolik bloků: %d; hra zvládne nejvýš %d (největší textura na disku). Zmenšete obrázek, nebo ponechte 16 barev.
+%s is not a disc image	%s není obraz disku
+%s: not the game's disc (no NFSHP2\\ZZDATA.BIN, nor DATA.BIN at its root)	%s: není to disk hry (chybí NFSHP2\\ZZDATA.BIN i DATA.BIN v kořenové složce)
+%s already holds a game (data\\index.txt): choose an empty folder	%s už obsahuje hru (data\\index.txt): vyberte prázdnou složku
+the game would be %.1f GB, more than its disc can hold (4 GB)	hra by měla %.1f GB, víc, než se vejde na její disk (4 GB)
+%s has no skin of its own to paint	%s nemá vlastní skin, který by šel lakovat
+; the window
+Yes	Ano
+No	Ne
+System	Podle systému
+Light	Světlý
+Dark	Tmavý
+error	chyba
+skin %d	skin %d
+forward	běžný směr
+backward	opačný směr
+The window cannot be opened: this program needs OpenGL 3.3.	Okno nelze otevřít: tento program potřebuje OpenGL 3.3.
+An error in the program: it has to close. The game's files are as they were last saved.	Chyba v programu: musí se zavřít. Soubory hry jsou ve stavu z posledního uložení.
+cars: what is changed was not found (%s)	auta: nepodařilo se zjistit, co je změněno (%s)
+; the files
+%s: no such file	%s: takový soubor neexistuje
+no car %s (looked for %s)	auto %s neexistuje (hledáno %s)
+no track %s	trať %s neexistuje
+not a picture	není to obrázek
+%s is not there.	Soubor %s neexistuje.
+Stopped.	Zastaveno.
+The file is damaged, or not what it should be (%s).	Soubor je poškozený, nebo to není ten správný (%s).
+damaged file	poškozený soubor
+no texts in this game	v této hře nejsou žádné texty
+the file is not a table of cars	soubor není tabulka aut
+not a language file (chunk %08x)	není to soubor jazyka (blok %08x)
+chunk %08x at 0x%x runs past its parent	blok %08x na adrese 0x%x přesahuje nadřazený blok
+chunk %08x in a solid list	blok %08x v seznamu těles
+line %d of the OBJ cannot be read: %s	řádek %d v OBJ nelze přečíst: %s
+; a car out and in
+note: %s has no car type record in GLOBALB; the whole car has no wheels	poznámka: %s nemá v GLOBALB záznam o typu auta; sestavené auto je bez kol
+no pictures	bez obrázků
+%d textures, skin %s	textury: %d, skin %s
+%d textures	textury: %d
+%s: %d parts, whole car of %d pieces, %s -> %s	%s: díly: %d, sestavené auto z částí: %d, %s -> %s
+%s: %d solids, %d placed, %d materials -> %s	%s: tělesa: %d, rozmístěná: %d, materiály: %d -> %s
+made just now	právě vytvořeno
+%s grows by %d KB (the game keeps the PS2's memory: a race has about 5 MB free for all the cars)	%s naroste o %d KB (hra má paměť jako PS2: v závodě je pro všechna auta volných asi 5 MB)
+  %s: light material %d past its table of %d, none used	  %s: materiál světla %d není v tabulce (%d), použit prázdný
+  %s: texture %08x added to its table	  %s: textura %08x přidána do tabulky
+%s: %d pictures, more than a solid holds	%s: obrázky: %d, víc, než se vejde do jednoho tělesa
+%s: %d triangles in %d strips, %d strip vertices (was %d)	%s: trojúhelníky: %d, pásy: %d, vrcholy v pásech: %d (bylo %d)
+object %s: a placed copy from the whole car (edit the part itself), skipped	objekt %s: kopie ze sestaveného auta, vynecháno (upravte samotný díl)
+object %s: no faces, skipped	objekt %s: žádné plochy, vynecháno
+  %s: its damage info does not match its old vertices, left as it was (dents off)	  %s: údaje o poškození neodpovídají původním vrcholům, ponechány beze změny (promáčkliny nebudou)
+  %s: damage keys moved over to %d vertices	  %s: poškození přenesena na vrcholy: %d
+nothing imported	nic nebylo importováno
+section %d: %d instance boxes grown	úsek %d: zvětšené rámečky objektů: %d
+light material %d does not fit a strip	materiál světla %d se nevejde do pásu
+; pictures
+%s: no texture of that name in %s	%s: v %s textura s tímto názvem není
+%s: %s is %dx%d, the picture %dx%d (without --keep-size the texture takes the picture's size)	%s: %s má %dx%d, obrázek %dx%d (bez --keep-size textura převezme velikost obrázku)
+%s: the game draws it at its size in pixels, so it stays %dx%d (yours is %dx%d)	%s: hra ho kreslí pixel na pixel, proto zůstává %dx%d (váš má %dx%d)
+%s: the file has no transparency; the texture's own was kept	%s: soubor nemá průhlednost; ponechána ta z textury
+%s: 256 colours at %dx%d would pass what the game's texture memory takes; kept at 16	%s: 256 barev při %dx%d se nevejde do paměti textur hry; ponecháno 16
+%s is %dx%d, the picture %dx%d	%s má %dx%d, obrázek %dx%d
+%s is in no texture pack	%s není v žádné sadě textur
+%s: %d bits a texel	%s: bity na pixel: %d
+%s: %d bits a texel cannot become %d	%s: bitů na pixel je %d a na %d je změnit nelze
+textures of more than one pack	textury z více než jedné sady
+unchanged	beze změny
+palette kept	paleta ponechána
+new palette	nová paleta
+new pixels	nové pixely
+now %dx%d, %d-bit: %s	teď %dx%d, %d bitů: %s
+%s; %d textures sharing its pixels keep their colours (%d with colours of their own)	%s; textury se stejnými pixely (%d) si nechávají své barvy (s vlastními barvami: %d)
+%s; %d textures sharing its pixels keep their colours	%s; textury se stejnými pixely (%d) si nechávají své barvy
+new palette, %d colours kept for the textures that share it	nová paleta, barvy ponechané pro textury, které ji sdílejí: %d
+; the original back
+%s: number plate back to the game's own	%s: SPZ je zase původní ze hry
+put back as the game has them: %s	vráceno na originál: %s
+menus: %s put back	menu: vráceno %s
+%s: an earlier version of this tool gave it %s's wheels, physics and sound; it is a converted car itself: convert it again	%s: starší verze tohoto programu mu dala kola, fyziku a zvuk auta %s; samo je přenesené z Undergroundu: přeneste ho znovu
+%s: an earlier version of this tool changed it with %s; it goes back to the game's own	%s: starší verze tohoto programu ho změnila spolu s %s; vrací se k originálu ze hry
+%s: the game's font has no %s	%s: písmo hry nemá %s
+%s: the table is empty	%s: tabulka je prázdná
+; texts and menus
+@ is a line break, \\x80.. are pad buttons, %s and %d are filled in by the game.	@ je zalomení řádku, \\x80.. jsou tlačítka ovladače, %s a %d doplní hra.
+added	přidáno
+moved	přesunuto
+; people and things
+%s: %d models changed, %d -> %d bytes	%s: změněné modely: %d, %d -> %d bajtů
+%s: %d models, %d pictures -> %s	%s: modely: %d, obrázky: %d -> %s
+; sounds
+Music files	Hudební soubory
+There is no sound bank %s.	Zvuková banka %s neexistuje.
+current	současný
+%s · %.2f s	%s · %.2f s
+World Racing	World Racing
+Hot Pursuit	Hot Pursuit
+Menu	Menu
+Menu/Racing	Menu a závody
+Always	Vždy
+never	nikde
+races without cops	závody bez policie
+races with cops	závody s policií
+the menus	menu
+menus and races without cops	menu a závody bez policie
+menus and every race	menu a všechny závody
+cut short	soubor je neúplný
+%s: %d-byte samples are not supported	%s: vzorky po %d B nejsou podporované
+it is not an effects bank	není to banka efektů
+it is not the jukebox's file	není to soubor jukeboxu
+This music file has more than one category: only its sounds can be changed	Tento soubor hudby má víc než jednu kategorii: měnit se dají jen jeho zvuky
+The mode is one of the six	Režim musí být jeden ze šesti
+it is not a speech file	není to soubor řeči
+the speech's two files do not go together	dva soubory řeči k sobě nepatří
+bank at %d: a clip of it stands for another one (not supported)	banka na %d: jeden z jejích klipů zastupuje jiný (není podporováno)
+bank at %d would be too long	banka na %d by byla příliš dlouhá
+%s: %d WAVs	%s: soubory WAV: %d
+%d WAVs -> %s	soubory WAV: %d -> %s
+no speech WAVs in %s (bankNNNN_..._clipNN.wav, or Speech\\<LANGUAGE> folders)	v %s nejsou žádné WAV s řečí (bankNNNN_..._clipNN.wav ani složky Speech\\<JAZYK>)
+%s: %s is no clip of it	%s: klip %s tu není
+%s: %d clips put in, %d as on the disc; from the disc's %s; %s	%s: vložené klipy: %d, stejné jako na disku: %d; z disku: %s; %s
+copy (.orig)	kopie (.orig)
+files	soubory
+the files were that already	soubory už takové byly
+written %s	zapsáno %s
+%s: %s is no sound of it	%s: zvuk %s tu není
+%s: nothing changed (%d as they were)	%s: nic se nezměnilo (beze změny: %d)
+; the bank %s by %d KB (the sound chip has 2 MB for every bank loaded at once, and a race leaves about 270 KB of it free)	; banka %s o %d KB (zvukový čip má 2 MB pro všechny načtené banky najednou a v závodě z toho zbývá volných asi 270 KB)
+grows	naroste
+shrinks	se zmenší
+%s: %d changed, %d as they were%s	%s: změněno: %d, beze změny: %d%s
+%d sounds changed	změněné zvuky: %d
+; movies
+%s: not an AVI	%s: není to AVI
+%s: frame %d does not decode	%s: snímek %d nelze dekódovat
+%dx%d is not in macroblocks	%dx%d se nedá rozdělit na makrobloky
+%s: %dx%d is not in macroblocks	%s: %dx%d se nedá rozdělit na makrobloky
+a frame does not fit (%d bytes)	snímek se nevejde (bajty: %d)
+, sound %.1f s	, zvuk %.1f s
+%s: %d frames %dx%d at %.3f fps%s -> %s	%s: snímky: %d, %dx%d, %.3f sn./s%s -> %s
+%s has no %s	%s: chybí %s
+%s: %d frames at %.2f fps -> %d frames at %g fps, %dx%d	%s: snímky: %d při %.2f sn./s -> snímky: %d při %g sn./s, %dx%d
+no WAV given: the movie's sound is silence	není zadán WAV: film bude bez zvuku
+%s: %d key frames, %.1f MB of picture%s	%s: klíčové snímky: %d, obraz %.1f MB%s
+%s is damaged in the program	%s je poškozený přímo v programu
+%s does not load: %s	%s se nedá načíst: %s
+Whole, with black bars	Celé, s černými pruhy
+Fill, edges cut	Vyplnit, okraje oříznout
+Stretch	Roztáhnout
+FRAMES	SNÍMKY
+; cars from Underground
+position markers the target has not, added: %s	přidány polohové značky, které nahrazované auto nemá: %s
+%d position markers moved (%d light sprites onto the donor's lamps)	přesunuté polohové značky: %d (z toho světla na lampách nového auta: %d)
+middle brake light: its light sprite on %s's high centre brake lamp (%.2f, %.2f, %.2f)	prostřední brzdové světlo: jeho záře je na horní lampě auta %s (%.2f, %.2f, %.2f)
+middle brake light: %s has no centre brake lamp, its light sprite left out	prostřední brzdové světlo: %s ho nemá, záře vynechána
+menus: no %s, the name pictures stay	menu: chybí %s, obrázky s názvem zůstávají
+%s show it too	používají ho i %s
+%s shows it too	používá ho i %s
+menus: %s has no name picture in its game, %s stays	menu: %s nemá ve své hře obrázek s názvem, %s zůstává
+menus: %s's maker (%s) has no badge in its game, %s stays	menu: značka auta %s (%s) nemá ve své hře znak, %s zůstává
+menus: the badge %s stays: %s	menu: znak %s zůstává: %s
+menus: the strip icon %s stays: %s	menu: ikona v pásu %s zůstává: %s
+menus: %s from %s's	menu: %s z auta %s
+it shows another car's	ukazuje texty jiného auta
+menus: %s has no texts of its own (%s), they stay	menu: %s nemá vlastní texty (%s), zůstávají stávající
+menus: %s now: %s, in %d languages	menu: nově %s: %s, jazyky: %d
+%s has no car type record	%s nemá záznam o typu auta
+%s has no car record	%s nemá záznam auta
+%s has no skin of its own	%s nemá vlastní skin
+donor %s: wheels from its car record: x %.3f and %.3f, half track %.3f, z %.3f, radius %.3f	nové auto %s: kola podle záznamu auta: x %.3f a %.3f, polovina rozchodu %.3f, z %.3f, poloměr %.3f
+skins: the donor's first %d paints	skiny: první laky nového auta: %d
+fit: the donor scaled %.3f to the target's wheelbase %.2f m	přizpůsobení: velikost nového auta × %.3f, podle rozvoru nahrazovaného auta %.2f m
+; the paint slot as U1 composes it (door lines, trim, grilles) at %dx%d	; lak složený tak, jak to dělá Underground (spáry dveří, lišty, mřížky), %dx%d
+skin atlas %dx%d: %d pictures, %d swatches%s	arch skinu %dx%d: obrázky: %d, vzorky barev: %d%s
+lamps: brake lights at the vertex level %d of 31, as %s's own	světla: jas brzdových světel %d z 31, jako u auta %s
+brake: the donor's stock disc and calliper where U1 puts them (its wheel's brake marker, %.1f cm in from the outer face), the disc a solid circle	brzdy: sériový kotouč a třmen nového auta tam, kam je dává Underground (značka brzdy kola, %.1f cm dovnitř od vnějšího okraje), kotouč jako plný kruh
+ (%s has one tyre model: the rear ones drawn %.0f mm wide too)	 (%s má jeden model pneumatiky: i zadní se kreslí v šířce %.0f mm)
+tyres: as U1 draws them: %.3f m radius, %.0f / %.0f mm wide, the outer faces at %.3f / %.3f m%s	pneumatiky: jako v Undergroundu: poloměr %.3f m, šířka %.0f / %.0f mm, vnější okraje na %.3f / %.3f m%s
+collision: %s from %.2f x %.2f x %.2f m to %.2f x %.2f x %.2f m, with the body's box	kolize: %s z %.2f x %.2f x %.2f m na %.2f x %.2f x %.2f m, podle rozměrů karoserie
+collision: %s has no collision volume, nothing to fit	kolize: %s nemá kolizní těleso, není co přizpůsobit
+wheels: the donor's stock wheel in the skin; its see-through inner disc drawn as a solid circle	kola: sériové kolo nového auta ve skinu; jeho průhledný střed je nakreslený jako plný kruh
+pictures changed: %s	změněné obrázky: %s
+plate: %s's own plate (%.2f x %.2f m) on the marker, tilted %.0f degrees back	SPZ: vlastní SPZ auta %s (%.2f x %.2f m) na značce, sklon dozadu %.0f stupňů
+headlights	světlomety
+brake lights	brzdová světla
+lamps: %s's %s are part of its body's picture, they do not change	světla: %s: %s jsou součástí obrázku karoserie, nemění se
+lamps: %s's brake lights OFF and broken at %.2f, so they are as much darker than ON as %s's own	světla: brzdová světla auta %s zhasnutá a rozbitá na úrovni %.2f, aby byla o tolik tmavší než rozsvícená jako u auta %s
+lamps: no picture of broken %s for %s, its OFF one at %.2f	světla: chybí obrázek rozbitých světel (%s) auta %s, použit obrázek zhasnutých na úrovni %.2f
+%s: the wheels back to the game's own (%d values)	%s: kola jsou zase původní ze hry (hodnoty: %d)
+physics: only with the original size, not taken	fyzika: jen s původní velikostí, nepřenesena
+physics: %s has no car record, %s's stays	fyzika: %s nemá záznam auta, zůstává fyzika auta %s
+physics: %s's own, as U1 has it: tyres, mass, size, centre of gravity, suspension, gearbox (%s, %d gears), engine (%d-%d rpm, peak torque %.3f), drag and downforce, steering %.2f, brakes %.2f, %s	fyzika: vlastní fyzika auta %s, jako v Undergroundu: pneumatiky, hmotnost, rozměry, těžiště, zavěšení, převodovka (%s, převody: %d), motor (%d-%d ot./min, nejvyšší moment %.3f), odpor a přítlak, řízení %.2f, brzdy %.2f, %s
+rear drive	pohon zadních kol
+front drive	pohon předních kol
+four-wheel drive	pohon všech kol
+no speed limiter	bez omezovače rychlosti
+speed limiter %.0f mph	omezovač rychlosti %.0f mph
+%s: %d values changed (the wheels moved to the donor's%s)	%s: změněné hodnoty: %d (kola na místech kol nového auta%s)
+plate: %s has no plate picture of its own, it stays	SPZ: %s nemá vlastní obrázek SPZ, zůstává stávající
+plate: %s's number plate on %s (%s)	SPZ: SPZ auta %s na autě %s (%s)
+swatches: no SkinInfo for %s, the car select's colours stay	vzorky barev: chybí SkinInfo pro %s, barvy ve výběru auta zůstávají
+swatches: %s	vzorky barev: %s
+engine sound: no %s record, not taken	zvuk motoru: chybí záznam %s, nepřenesen
+engine sound: not taken (%s)	zvuk motoru: nepřenesen (%s)
+engine sound: %s has no Underground engine bank, %s's stays	zvuk motoru: %s nemá v Undergroundu banku motoru, zůstává zvuk auta %s
+engine sound: %s's bank has fewer than four loops, not taken	zvuk motoru: banka auta %s má méně než čtyři smyčky, nepřenesen
+engine sound: the middle bands play %s	zvuk motoru: ve středních otáčkách hraje %s
+%s: vertices of %d bytes	%s: vrcholy po %d B
+%s: not an engine table	%s: není to tabulka motoru
+%s: no voice plays sample %d	%s: vzorek %d nehraje žádný hlas
+no bank %s	chybí banka %s
+%s has no %s%s	%s: chybí %s%s
+%s: no pitch for %s	%s: chybí výška tónu pro %s
+names %s / %s	názvy %s / %s
+specs %g bhp, 0-60 %s s, %g mph	údaje %g k, 0-60 za %s s, %g mph
+%s has no body	%s nemá karoserii
+at their own rate (%s Hz)	s vlastní frekvencí (%s Hz)
+resampled to %d..%d Hz to fit the sound memory	převzorkováno na %d..%d Hz, aby se vešly do zvukové paměti
+%s the low loop	%s spodní smyčka
+%s the high loop	%s horní smyčka
+engine sound: %s's (C%dU%d, %s and %s), %d loops, %d bytes of %d room, %s	zvuk motoru: z auta %s (C%dU%d, %s a %s), smyčky: %d, obsazené bajty: %d z %d, %s
+engine sound: the port plays Underground's own pitch (SOUND\\%s.PIT); the PS2's line in cents is off it by %.0f cents on average (worst voice %s %.0f): scale %d, detunes %s; gains %s	zvuk motoru: port hraje výšku tónu přímo z Undergroundu (SOUND\\%s.PIT); přímka PS2 v centech se od ní liší v průměru o %.0f centů (nejhorší hlas %s, %.0f): měřítko %d, rozladění %s; hlasitost %s
+engine sound: %s -> SOUND\\%s for %s	zvuk motoru: %s -> SOUND\\%s pro %s
+%s: the file %08x lies past the archive's end	%s: soubor %08x leží za koncem archivu
+car records not read (%s): names from the program only	záznamy aut nepřečteny (%s): názvy jsou jen z programu
+%s: %d files, %d named, %d by what they hold	%s: soubory: %d, pojmenované: %d, poznané podle obsahu: %d
+it cannot be unpacked, it is damaged	nelze ho rozbalit, je poškozený
+unpacked to %s	rozbaleno do %s
+unused: %s	nepoužívá se: %s
+%s is cut short	%s je neúplný
+%s: its list of files is damaged	%s: seznam souborů je poškozený
+the image's archive names other files than data\\index.txt: it is not the disc the game was installed from (%d entries against %d)	archiv v obrazu má jiné soubory než data\\index.txt: hra nebyla nainstalována z tohoto disku (položky: %d proti %d)
+%s is missing from data	v data chybí %s
+… and %d more	… a ještě %d
+the disc's list of files would be of another size (%d instead of %d)	seznam souborů na disku by měl jinou velikost (%d místo %d)
+; more than a single-layer DVD holds (%d)	; víc, než se vejde na jednovrstvé DVD (%d)
+archive: %d files, %d sectors (was %d); the image %d sectors (was %d)%s	archiv: soubory: %d, sektory: %d (bylo %d); obraz: sektory: %d (bylo %d)%s
+differs: %08x %s	liší se: %08x %s
+read back: %d archive entries, %d differ; boot files %s	kontrolní čtení: položky archivu: %d, liší se: %d; zaváděcí soubory: %s
+%s: %s is %dx%d; a PS2 draws at most %d a side	%s: %s má %dx%d; PS2 kreslí strany nejvýš do %d
+%s +%d KB	%s +%d KB
+%d of %s's pictures showed another's: they have pixels of their own now	některé obrázky (%d) auta %s ukazovaly cizí pixely: teď mají vlastní
+%d pictures of other cars showed %s's: they have pixels of their own now and look as they did	některé obrázky jiných aut (%d) ukazovaly pixely auta %s: teď mají vlastní a vypadají jako dřív
+warning: %s	pozor: %s
+Files: %d of %d	Soubory: %d z %d
+Search	Hledat
+Nothing of that name	Nic s tímto názvem
+; the PS2 and the PC port
+MODE	REŽIM
+PC port	Port pro PC
+Port	Port
+The game has 128 MB of memory (port 0.20 and later), pictures go up to 2048 a side, the jukebox takes any number of tracks. Larger pictures of the menus and the HUD go into data\\replace: the port draws them sharper.	Hra má 128 MB paměti (port 0.20 a novější), obrázky mohou mít stranu až 2048 a jukebox pojme libovolný počet skladeb. Větší obrázky menu a HUD jdou do data\\replace: port je kreslí ostřeji.
+check the limits	kontrola limitů
+Limits of the port	Limity portu
+Everything fits the PC port.	Do portu pro PC se vejde všechno.
+limits: %s	limity: %s
+limits: not checked (%s)	limity: nezkontrolovány (%s)
+memory bar: not counted (%s)	ukazatel paměti: nespočítán (%s)
+%s over the limits of the PC port:\n\n%s%s	%s nad limity portu pro PC:\n\n%s%s
+%s over the PS2's limits:\n\n%s%s\n\nFor the PC port choose its mode in Settings: it has more room.	%s nad limity PS2:\n\n%s%s\n\nPokud děláte mody pro port pro PC, vyberte v Nastavení jeho režim: má víc místa.
+%s is %dx%d; the port draws at most %d a side	%s má %dx%d; port kreslí strany nejvýš do %d
+the car files grew by %.1f MB, the game has %d MB of memory in the port and takes about %d MB itself (most: %s)	soubory aut narostly o %.1f MB, hra má v portu %d MB paměti a sama zabírá asi %d MB (nejvíc: %s)
+the game itself, about	samotná hra, přibližně
+Game memory	Paměť hry
+the game itself and what the car files grew by	samotná hra a to, o kolik narostly soubory aut
+the car is %.1f MB larger; in the port the game has %d MB of memory	auto je o %.1f MB větší; v portu má hra %d MB paměti
+%s grows by %d KB (in the port the game has %d MB of memory)	%s naroste o %d KB (v portu má hra %d MB paměti)
+; the bodies drawn from further away
+%s: made of the near body, %d triangles	%s: vytvořeno z blízké karoserie, trojúhelníky: %d
+Far bodies	Vzdálené karoserie
+Your body is in the near view only. From further away the game still draws the old one: %s.\n\nMake the far bodies of yours? They get about as many triangles as the old ones had.	Vaše karoserie je vidět jen zblízka. Z větší dálky hra pořád kreslí starou: %s.\n\nVytvořit vzdálené karoserie z té vaší? Budou mít přibližně tolik trojúhelníků, kolik měly staré.
+; mods put together with what is there
+%s: put together with what was changed there already	%s: spojeno s tím, co tam už bylo změněno
+%s: changed by both, the mod's is taken: %s	%s: změněno na obou stranách, platí verze z modu: %s
+%s: this mod's changes are out, the later ones stay	%s: změny tohoto modu jsou pryč, pozdější zůstávají
+together with a change	spolu se změnou
+\n\nChanged already, and put together with the mod: %d. What the mod changed goes in, the rest of your changes and of the other mods stays.	\n\nUž změněno, spojí se s modem: %d. Vloží se to, co změnil mod, ostatní vaše změny a změny jiných modů zůstanou.
+; sharper pictures for the port
+sharper picture %s	ostřejší obrázek %s
+%s: %dx%d in the port, the game's picture stays %dx%d (%s)	%s: v portu %dx%d, obrázek hry zůstává %dx%d (%s)
+the port draws a sharper one: %d x %d (data\\%s); click it to see both	port kreslí ostřejší: %d x %d (data\\%s); kliknutím oba porovnáte
+These PNGs are not the size of their pictures:\n\n%s%s\n\nYes: the pictures take the new size (sharper, and the file grows; the game has %d MB of memory in the port).\nNo: leave these out.	Tyto soubory PNG mají jinou velikost než jejich obrázky:\n\n%s%s\n\nAno: obrázky převezmou novou velikost (budou ostřejší a soubor naroste; v portu má hra %d MB paměti).\nNe: tyto soubory vynechat.
+take %d sharper pictures for the port	načtení ostřejších obrázků pro port: %d
+The port draws these pictures sharper; they lie in data\\replace. The PS2 does not see them.	Port kreslí tyto obrázky ostřeji; leží v data\\replace. PS2 je nevidí.
+Take out the sharper pictures of %s, %d of them? The port draws the game's own again. This is done at once, without Save to game.	Odebrat ostřejší obrázky: %s, celkem %d? Port bude zase kreslit obrázky hry. Provede se to hned, bez „Uložit do hry“.
+; a car's colours
+Black	Černá
+White	Bílá
+Silver	Stříbrná
+Orange	Oranžová
+Yellow	Žlutá
+Gold	Zlatá
+Brown	Hnědá
+Light Green	Světle zelená
+Light Blue	Světle modrá
+%d of %d	%d z %d
+Not in the game	Není ve hře
+NFS Edition (PC)	NFS Edition (PC)
+Extra (PC)	Navíc (PC)
+Minimap:	Minimapa:
+3D	3D
+2D	2D
+Fixed	Pevná
+On	Zap.
+At the bottom (PC port)	Dole (port pro PC)
+The game's own code draws the minimap: it cannot be moved, its colours are on the right. The marks on it are an example. In the PC port it goes to the bottom by Options > HUD > Minimap Position.	Minimapu kreslí kód samotné hry: nedá se posunout, její barvy jsou vpravo. Značky na ní jsou jen příklad. V portu pro PC ji dolů přesune volba Options > HUD > Minimap Position.
+MINIMAP COLOURS	BARVY MINIMAPY
+Choose the colour	Vybrat barvu
+Road	Silnice
+Ground	Pozadí
+You	Vy
+Rivals	Soupeři
+Roadblocks	Zátarasy
+Start	Start
+Ghost	Duch
+Player 2	Hráč 2
+You (cop)	Vy (policista)
+Chased car	Stíhané auto
+Original colours	Původní barvy
+The road and the ground change on all tracks at once, on the PS2 too. The marks change in the PC port only, from version 0.21.	Silnice a pozadí se mění na všech tratích, i na PS2. Značky se mění jen v portu pro PC, od verze 0.21.
+They change on all tracks at once. The colours of the cars and the other marks are in the game's code: only the PC port can have others, and they are here when the mods are for the port.	Mění se na všech tratích. Barvy aut a ostatních značek jsou v kódu hry: jiné může mít jen port pro PC a tady se ukážou, když jsou mody pro port.
+colour of the minimap	barva minimapy
+the minimap in the game's own colours	minimapa v původních barvách hry
+colour of the minimap's road	barva silnice na minimapě
+colour of the minimap's ground	barva pozadí minimapy
+colours of the minimap's marks	barvy značek na minimapě
+This game has no pictures of the minimap.	Tato hra nemá obrázky minimapy.
+ (PC)	 (PC)
+The PC port adds this colour: turn on Options > Extras > Extra Cars & Liveries in the game. A picture you change goes into data/replace.	Tuto barvu přidává port pro PC: zapněte ve hře Options > Extras > Extra Cars & Liveries. Změněný obrázek se uloží do data/replace.
+This skin is in the game's files, but no car shows it.	Tento skin je v souborech hry, ale žádné auto ho neukazuje.
+This car has %d colours already, the most the game takes.	Toto auto už má plný počet barev (%d), víc hra nepřijme.
+Copy to the car's colours	Kopírovat do barev auta
+Copy to the normal colours	Kopírovat do běžných barev
+Copy to the HP version	Kopírovat do verze HP
+You choose a copy in the car select, on the PS2 too, and the rivals drive in it.	Kopii si vyberete ve výběru auta, i na PS2, a jezdí v ní i soupeři.
+This is the NFS Edition that the PC port adds: turn on Options > Extras > Extra Cars & Liveries in the game. A picture you change goes into data/replace.	Toto je NFS Edition, kterou přidává port pro PC: zapněte ve hře Options > Extras > Extra Cars & Liveries. Změněný obrázek se uloží do data/replace.
+The NFS Edition that the PC port adds drives by these numbers too, with a little more power at high revs.	NFS Edition, kterou přidává port pro PC, jezdí také podle těchto čísel, jen má ve vysokých otáčkách o něco větší výkon.
+Add a colour	Přidat barvu
+Add a colour: %d more fit	Přidat barvu (volná místa: %d)
+Auto	Autom.
+Gloss	Lesklý
+Metallic	Metalíza
+Pearl	Perleť
+Colour	Barva
+Colour %d	Barva %d
+The colours of this skin cannot be told apart.	Barvy tohoto skinu se nepodařilo rozlišit.
+No paint was found on this skin.	Na tomto skinu se nenašel žádný lak.
+Colours the police radio names:	Barvy, které zná policejní vysílačka:
+Shine	Lesk
+Police radio: %s	Policejní vysílačka: %s
+The police will not name this colour	Policie tuto barvu nepojmenuje
+shine: %s	lesk: %s
+The port shows its own sharper picture of this skin instead: data/%s	Port místo tohoto skinu ukazuje vlastní ostřejší obrázek: data/%s
+Delete this colour	Smazat tuto barvu
+Original colour	Původní barva
+New colour	Nová barva
+Copy of the skin in view	Kopie zobrazeného skinu
+It is made from the skin in view and can be changed afterwards. You choose it in the car select, and the rivals drive in it too.	Vytvoří se ze zobrazeného skinu a dá se potom měnit. Vyberete si ji ve výběru auta a jezdí v ní i soupeři.
+On the PS2 a game for two shows the first 8 colours of a car.	Na PS2 je ve hře pro dva vidět jen prvních 8 barev auta.
+colour %d of %s	barva %d auta %s
+new colour %d of %s	nová barva %d auta %s
+one more colour of %s	další barva auta %s
+colour %d of %s taken away	odebraná barva %d auta %s
+colour %d of %s as the original	původní barva %d auta %s
+%s: %d added colours taken away	%s: odebrané přidané barvy: %d
+%s has %d colours, the most the game takes	%s už má plný počet barev (%d), víc hra nepřijme
+%s takes no more colours	%s další barvy nepřijme
+%s has a colour %d	%s už má barvu %d
+%s: colour %d is the game's own	%s: barva %d patří samotné hře
+%s: no free number for one more colour	%s: není volné číslo pro další barvu
+%s: no colours of cars in it	%s: nejsou v něm žádné barvy aut
+%s: no such picture	%s: takový obrázek neexistuje

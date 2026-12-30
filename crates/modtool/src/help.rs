@@ -1,7 +1,7 @@
 //! Help over the window, and what the program is.
 
 use crate::app::{Core, Mark, NAME};
-use crate::lang::{russian, tr};
+use crate::lang::{self, tr};
 use crate::t;
 use crate::theme::{BODY, bold, font, p};
 use crate::ui::{self, Button};
@@ -14,10 +14,6 @@ const YEAR: &str = "2026";
 #[derive(Default)]
 pub struct Help {
     pub open: bool,
-}
-/// The help in the window's language.
-fn text() -> &'static str {
-    if russian() { include_str!("help_ru.txt") } else { include_str!("help_en.txt") }
 }
 /// A line of capitals is a chapter's name.
 fn is_head(line: &str) -> bool {
@@ -37,7 +33,7 @@ impl Help {
             frame.show(ui, |ui| ScrollArea::vertical().id_salt("help text").auto_shrink([false, false]).max_height(high).min_scrolled_height(high).show(ui, |ui| {
                 ui.spacing_mut().item_spacing.y = 4.0;
                 ui.style_mut().interaction.selectable_labels = true;
-                for line in text().lines() {
+                for line in lang::now().help.lines() {
                     let inner = line.trim_start();
                     if inner.is_empty() {
                         ui.add_space(8.0);
@@ -77,14 +73,20 @@ mod tests {
     fn the_version_is_the_programs() {
         assert_eq!(format!("{}.0", crate::VERSION), env!("CARGO_PKG_VERSION"));
     }
-    /// Both languages have the same chapters, and none of the old program's names.
+    /// Every language has the same lines, and none of the old program's names.
     #[test]
-    fn both_helps_have_the_same_chapters() {
-        let heads = |s: &str| s.lines().filter(|l| is_head(l)).count();
-        let (en, ru) = (include_str!("help_en.txt"), include_str!("help_ru.txt"));
-        assert_eq!((heads(en), heads(ru)), (13, 13));
-        for old in ["ModManager", "Modding suite", ".py"] {
-            assert!(!en.contains(old) && !ru.contains(old), "{old}");
+    fn the_helps_have_the_same_lines() {
+        // a chapter, an empty line, one moved to the right or a plain one
+        let kinds = |s: &str| s.lines().map(|l| (is_head(l), l.is_empty(), l.len() - l.trim_start().len())).collect::<Vec<_>>();
+        let en = kinds(lang::LANGS[0].help);
+        assert_eq!(en.iter().filter(|k| k.0).count(), 13);
+        for l in &lang::LANGS {
+            let (own, n) = (kinds(l.help), en.len());
+            assert_eq!(own.len(), n, "{}", l.code);
+            assert_eq!(own.iter().zip(&en).position(|(a, b)| a != b), None, "{}: the line of the help counted from 0", l.code);
+            for old in ["ModManager", "Modding suite", ".py"] {
+                assert!(!l.help.contains(old), "{}: {old}", l.code);
+            }
         }
     }
 }

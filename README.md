@@ -4,7 +4,7 @@ A Windows program for modding **Need for Speed: Hot Pursuit 2** (the Blackbox PS
 [Windows port](https://github.com/ZloiKILLER/nfshp2-port-win)). It takes the game's assets out of an installed game or a
 disc image, shows them, and puts your changes back:
 
-- cars, each on one page: skins, model, physics, engine sound, its name and figures in the menus;
+- cars, each on one page: skins and colours, model, physics, engine sound, its name and figures in the menus;
 - cars of Need for Speed: Underground in place of the game's;
 - tracks: models and pictures, with a viewer of four views (scene, collision, AI lanes, grids and cameras);
 - other models: the menus' and the race's, drivers, dashboards;
@@ -47,7 +47,9 @@ What you change, on any page, waits in the bar at the bottom of the window. **Sa
 
 **Settings** (the gear):
 
-- **Language**: English or Russian;
+- **Language**: that of Windows, or one of nineteen: English, Čeština, Deutsch, Español, Français, Hrvatski, Italiano, Magyar,
+  Nederlands, Polski, Português, Română, Svenska, Türkçe, Ελληνικά, Русский, Српски, Українська, Қазақша. A wrong word in yours?
+  Tell it in Issues: a language is one plain text file (`crates/modtool/lang`);
 - the theme, the accent colour and the size of the window's text;
 - **Mode**: what your mod is for.
   - **PS2**: the program warns when your files pass what a PS2 has room for.

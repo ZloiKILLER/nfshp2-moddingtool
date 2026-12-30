@@ -11,8 +11,9 @@ use std::sync::Arc;
 use common::Game;
 use hp2::convert::{self, Options};
 use hp2::donor::Car;
+use hp2::edits::{self, Of, Paint};
 use hp2::history::{rel_to, walk};
-use hp2::stage::Files;
+use hp2::stage::{self, Files, Stage};
 use hp2::{Line, restore};
 use rayon::prelude::*;
 use real::{data, disc, golden, none_differ, sha, u1};
@@ -53,7 +54,8 @@ fn game() -> Option<Game> {
                  "SOUND/ENGINE.LTB", "SOUND/ENGINE.CTB"].map(String::from);
     let want = |p: &String| [".geo", ".lang", ".msh", ".msb"].iter().any(|e| p.to_lowercase().ends_with(e)) && !p.contains("U1E");
     let rels: Vec<String> = walk(&from).iter().map(|p| rel_to(p, &from)).filter(want).chain(named).collect();
-    rels.par_iter().for_each(|r| g.put(r, &disc(&from, r)));
+    rels.par_iter().for_each(|r| g.put(&real::place_then(&from, r), &disc(&from, r)));
+    g.put("index.txt", real::index_then().as_bytes());
     Some(g)
 }
 fn sums(data: &Path, files: &Files) -> Sums {
@@ -128,6 +130,25 @@ fn one_after_another_carried_over_and_back() {
     }
     assert!(steps.next().is_none());
     none_differ("steps", want.chain.len(), bad);
+}
+
+/// The new car has skins of its own: the colours added to the one it replaces go, and the files are as without them.
+#[test]
+fn added_colours_of_the_replaced_car_go() {
+    let (Some(root), Some(g)) = (u1(), game()) else { return };
+    let car = Car::read(&root, "SUPRA").unwrap();
+    let put = |said: &mut Vec<Line>| sums(&g.data, &convert::convert(&g.data, "CLK_GTR", &car, &Options::default(), &mut |l| said.push(l)).unwrap());
+    let plain = put(&mut Vec::new());
+    let s = Arc::new(Stage::default());
+    stage::use_stage(Some(s.clone()));
+    let main = edits::skins(&g.data, "CLK_GTR").unwrap().mains(1)[0].rgb;
+    let k = edits::add_colour(&g.data, "CLK_GTR", 1, &Paint { to: vec![(main, [100, 0, 0])], gloss: None }, &Of::default()).unwrap();
+    assert_eq!(k, 3);
+    s.commit().unwrap();
+    stage::use_stage(None);
+    let mut said = Vec::new();
+    assert!(put(&mut said) == plain);
+    assert!(said.iter().any(|l| l.to_string() == "CLK_GTR: 1 added colours taken away"), "{said:?}");
 }
 
 #[test]

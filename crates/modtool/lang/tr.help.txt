@@ -1,0 +1,69 @@
+NFSHP2 Mod Tool; Need for Speed: Hot Pursuit 2 oyununun araçlarını, pistlerini, modellerini, resimlerini, metinlerini, menülerini, sesini ve filmlerini değiştirir. Kurulu bir oyunun dosyalarıyla çalışır: PC portunun data\ klasörü veya sizin için açtığı bir disk görüntüsü.
+
+NASIL ÇALIŞIR
+Değiştirdikleriniz pencerenin altındaki çubukta bekler: “Kaydedilmedi: kaplama 2: BMW M5, Lotus Elise fiziği”. “Oyuna kaydet” düğmesine basana kadar oyuna hiçbir şey girmez; bastığınızda ya hepsi yazılır ya da bir engel varsa hiçbiri yazılmaz. “Değişiklikleri at” bekleyenleri siler. Kaydetmeden önce sayfadan sayfaya geçip birçok şeyi değiştirebilirsiniz. Yalnızca mod kurmak, modu kaldırmak ve “Tüm orijinalleri geri yükle…” bir sorudan sonra hemen yapılır.
+Bir dosya ilk kez değiştirildiğinde orijinali yanında <dosya>.orig olarak saklanır, “Orijinali geri yükle” onu geri getirir. Sonraki her kayıt da yerine geçtiği sürümü (her dosyanın en yeni 5 sürümünü) “Değişikliklerim” sayfasında saklar.
+Listelerde ● işareti orijinalden farklı olanı gösterir.
+
+OYUN
+Program oyunu, portun kurulum programının kurduğu yerde bulur. Bulamazsa yan menünün altındaki “Değiştir…” düğmesine basın ve speed.exe’nin bulunduğu klasörü seçin. “Yenile” oyunu yeniden okur. “Disk görüntüsünü aç” (Ctrl+K veya oyun açık değilken ilk sayfa) herhangi bir bölgenin .iso dosyasını yanındaki bir klasöre bir kez açar.
+
+PENCERE
+Yan menüde bölümler vardır; başlığın altındaki sekmeler bölümün sayfalarıdır. Ctrl+PgUp ve Ctrl+PgDn tüm sayfaları dolaşır, Ctrl+B menüyü daraltır.
+    Ara (Ctrl+K) bir aracı, pisti, resmi, sesi, modeli, menü dosyasını, filmi veya komutu adının bir bölümünden bulur. Filtre (Ctrl+F) sayfadaki listeyi daraltır.
+    Dosyalar pencereye bırakılabilir: model (OBJ), resimler (PNG), sesler, müzik, video, araç sayıları (JSON), metin tablosu (TSV), mod (.hp2mod), disk görüntüsü (.iso) veya bir oyunun klasörü. O an ekrandaki araca, piste veya dosyaya giderler.
+    Ayarlar (dişli çark): dil, tema, vurgu rengi, yazı boyutu, önizleme grafiği, resim düzenleyici, mod türü (PS2 veya PC portu) ve oyunun tüm dosyaları.
+    Günlük, programın yaptığı her şeyi gösterir.
+
+ARAÇLAR
+“Yarış”, “Polis” ve “Trafik” üç listedir. Bir aracın sekmeleri:
+    Kaplamalar: o kaplamayı aracın üzerinde görmek için aracın altındaki numaraya tıklayın. “Düzenleyicide aç” onu kendi programınızda açar ve oradaki her kayıt kendiliğinden geri gelir. “Dosyadan al…” herhangi bir resmi alıp kaplamanın boyutuna ölçekler; “PNG olarak kaydet…” size dosyayı verir. “Bu aracın tüm resimleri…” farları, amblemleri ve geri kalanını içerir.
+    Renk: ekrandaki kaplamanın boyası. Polis telsizinin adını söyleyebildiği renklerden birini alın veya büyük kareye tıklayıp başka bir renk seçin. Polis kendi renginizin adını söylemez, yalnızca aracı söyler. Amblemler, lambalar ve camlar olduğu gibi kalır. “Işıltı” boyanın nasıl parladığıdır; “Otomatik” oyunun böyle bir renk için kullandığını alır. Kaplamalardan sonraki + bir yarış aracına veya onun NFS Edition sürümüne bir renk daha ekler, toplam 10’a kadar: onu araç seçiminde seçersiniz, rakipler de onunla sürer. Son kaplamalar PC portunun ekledikleridir: on araç için ek renkler ile BMW M5 ve Z8 araçlarının NFS Edition sürümleri; onlar da yeniden boyanıp düzenlenebilir. Böyle bir kaplama ve oyunda olmayan bir kaplama, altındaki düğmeyle aracın kendi renklerine kopyalanabilir.
+    Model: “OBJ olarak kaydet…” ile kaydedin, Blender’da veya başka bir 3D programda değiştirin, sonra “Modeli değiştir…” ile aynı dosyayı seçin. Her şekil olur; parçalar adlarına göre yerlerine gider, bu yüzden nesne ve malzeme adlarını koruyun. Blender’da Up Z, Forward Y ile içe ve dışa aktarın. “Şimdi” ve “Orijinal” ikisini karşılaştırır. Oyun uzaktan daha basit gövdeler çizer (ayrıntı B, C, D): OBJ içine bu adlarla daha basit kopyalar koyun veya sorduğunda programın bunları gövdenizden yapmasına izin verin. “Ayrıntılar: aracın parçaları” parçaların listesini açar.
+    Fizik: ağırlık, güç, tutuş, frenler, vitesler ve diğerleri; sayı, Enter’a basınca veya alandan çıkınca kabul edilir. Güç ve tutuş, orijinalin kaç katı olduğunu gösterir. “Tüm sayıları göster” listenin tamamını açar. HP sürümü aracın daha hızlı ikizidir. “Karşılaştır” yanına başka bir aracın sayılarını koyar. Sayılar bir dosyaya kaydedilebilir ve dosyadan alınabilir.
+    Ses: motorun sesleri; dinlenir, kaydedilir ve değiştirilir. Bazı araçlar aynı ses takımını paylaşır: sayfa bunu yazar.
+    Menülerde: araç seçme ekranındaki ad ve değerler, her dilde. Bunlar yalnızca yazıdır.
+“Tüm aracı geri yükle” bunların hepsini o tek araç için geri getirir.
+
+UNDERGROUND’DAN
+İlk Need for Speed Underground (PC) oyunundan bir aracı bu oyundaki bir aracın yerine koyar. Underground klasörünü bir kez seçin; sonra şeritten bir araç, yerine geçeceği aracı ve birlikte gelecekleri seçin: tekerlekler, farlar, motor sesi, ad ve amblem, fizik, menülerdeki değerler. “Oyuna koy” biraz sürer, sonuç da her değişiklik gibi alttaki çubukta bekler. En güvenli yer BMW M5’tir. Korna, silecekler ve darbe izleri eski aracınki olarak kalır.
+
+PİSTLER
+Listede her pist adıyla yer alır; harita rotalarını gösterir.
+    “3D olarak aç” pistin tamamını aynı anda dört görünümde gösterir; bir görünüme çift tıklamak onu büyütür. “Üstten” bir haritadır: kaydırmak için sürükleyin, yakınlaştırmak için tekerleği çevirin, sürücüyü yerleştirmek için sağ tıklayın. “Serbest” pistin üzerinde uçar: sol tuşla sürüklemek döndürür, W A S D Q E uçurur, Shift hızlandırır. “Sürücü” sürücü koltuğundan bakar; “Çarpışma yüzeyinde sür” açıkken pistin kendi zemininde sürersiniz (W gaz, S fren, A D direksiyon).
+    “Sahne”, “Çarpışma”, “Rotalar” ve “İşaretler” bir görünümde nelerin gösterileceğini seçer: zemin türüne göre çarpışma yüzeyi, bilgisayar araçlarının rotaları ve sürüş çizgileri, başlangıç ızgaraları, başlangıç çizgileri, ara noktalar ve tekrar kameraları. Tıklayınca orada ne olduğu yazılır; “Ölç” bir cetveldir. Oradaki “OBJ dışa aktar” çarpışma yüzeyini, rotaları ve kamera yollarını kaydeder.
+    “Parçaları değiştir…” bir OBJ içindeki parçaları alır. Araçlar yine eski zeminde sürer, bu yüzden yolu çok az kaydırın.
+    “Resimler” pistin kendi resimleridir.
+
+KİŞİ VE NESNELER
+Diğer modeller: menülerin platformu, araç örtüsü ve küçük pistleri; yarışın çivili şeridi, varili, roketi ve işaretleri; sürücüler ve polisler; kokpit görünümünün ön panelleri. Onlara 3D olarak bakın, OBJ olarak kaydedin ve OBJ dosyasını geri alın.
+
+METİN VE MENÜLER
+    Metinler: oyunun altı dilindeki her satır; düzenlemek için çift tıklayın. “Tablo olarak kaydet…” ve “Tablo al…” aynı anda çok sayıda satır içindir. Yalnızca oyunun yazı tipindeki harfler gösterilebilir. Portun kendi metinleri de görünür, ama burada değiştirilmez.
+    Menü ekranları: her ekran oyunun çizdiği gibidir. Bir nesneyi sürükleyin veya yerini, boyutunu, rengini, metnini ya da resmini sağda değiştirin. Yarışın HUD’u INGAMEB.BUN içindedir; mini haritayı oyunun kendi kodu çizer, bu yüzden burada görünür ama taşınamaz. Renkleri sağdadır: yol ve zemin her pistte birden değişir, PS2’de de; işaretler ise yalnızca PC portunda, 0.21 sürümünden itibaren değişir. Rengin yanındaki kare bir palet açar.
+    Resimler: menülerin ve diğer ortak dosyaların tüm resimleri.
+
+RESİMLER
+Döşemeler veya liste. Önizlemeye tıklamak resmi büyük açar: tekerlek yakınlaştırır, A saydamlığı gösterir, değiştirilmiş resim orijinaliyle karşılaştırılabilir.
+    PNG, kendi adını taşıyan resmin yerine geçer. Boyutu farklıysa program sorar: resim yeni boyutu alabilir, 16 renkli bir resme 256 renk verilebilir. Mod türü PS2 iken oyunun belleği azdır (yarıştaki tüm araçlar için yaklaşık 5 MB boş), bu yüzden resimleri yalnızca gerektiği kadar büyük yapın. En büyüğü 16 renkte 1024 x 1024 veya 256 renkte 1024 x 512’dir.
+    Mod türü PC portu iken menülerin veya HUD’un daha büyük bir resmi data\replace içine gider: oyunun kendi resmi kalır, port onun yerine sizinkini çizer; ekranda aynı boyutta, ama daha keskin. “Orijinali geri yükle” onu çıkarır.
+
+SES VE FİLMLER
+    Müzik: müzik kutusu. “Müzik ekle…” WAV, MP3, OGG, FLAC veya AIFF alır, aynı anda birkaç tane; adlar dosyaların etiketlerinden gelir. “Adı ve ne zaman çaldığı…” sanatçıyı, başlığı, albümü, türü ve ne zaman çaldığını ayarlar: yarışlar, kovalamaca, menüler veya her zaman. Oyunda 6 tür, tür başına 20 şarkı ve toplam 32 şarkı için yer var; PC portunda böyle bir sınır yok.
+    Sesler: efektler ve konuşma. “Çal” ve “Orijinali çal” onları karşılaştırır; oradan dinlemek için dalga biçimine tıklayın. “Tüm sesleri kaydet…” ve “Tüm sesleri al…” oyunun tamamıyla birden çalışır. “BAN ve DAT yeniden yaz…” konuşmayı bir WAV klasöründen, her biri kendi uzunluğunda, yeniden oluşturur. Kaydedildiği gibi bırakılan ses atlanır.
+    Filmler: bir filmi oynatın, AVI olarak kaydedin veya yerine sesiyle birlikte herhangi bir video koyun.
+
+DEĞİŞİKLİK VE MOD
+    Değişikliklerim: kaydedilmeyi bekleyenler ve oyunda değişen her dosya, önceki sürümleriyle. Her sürüme geri dönülebilir.
+    Modlar: “Mod kur…” bir .hp2mod dosyasını oyuna koyar ve önce neyi değiştirdiğini söyler. “Modu kaldır…” önceden orada olanı geri verir. İki mod aynı dosyayı değiştirebilir: her birinin değiştirdiği girer (farklı araçların kaplamaları, sayılar, metinler); ikisi de aynı şeyi değiştirmişse sonrakininki alınır. Sağda kendi değişikliklerinizden bir mod yaparsınız: ona bir ad verin ve girmemesi gereken dosyaları çıkarın.
+    Disk görüntüsü: kayıtlı tüm değişikliklerinizi içeren bir PS2 disk görüntüsü; PCSX2, OPL veya diske yazmak için. Orijinal görüntü gerekir, o yalnızca okunur.
+
+PS2 VEYA PC PORTU
+Ayarlar’daki mod türü, modunuzun ne için olduğunu belirler. Oyunun dosyaları ayrılan yeri aşınca program uyarır, durum çubuğunun üstündeki şerit de ne kadar dolu olduğunu gösterir.
+    PS2: konsolun kendi belleği, kenarı 1024’e kadar resimler, müzik kutusunun 32 şarkısı.
+    PC portu: tüm oyun için 128 MB (port 0.20 ve sonrası), kenarı 2048’e kadar resimler, istediğiniz kadar şarkı. Böyle yapılmış bir mod PS2’de çalışmayabilir.
+Oyunun kendisinin alamayacağı şey iki durumda da reddedilir.
+
+KOMUT SATIRINDAN
+    ModTool.exe [oyun klasörü]    pencere
+    ModTool.exe --help            aynı iş penceresiz: araçlar, resimler, sesler, disk görüntüleri

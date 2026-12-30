@@ -1,0 +1,69 @@
+Az NFSHP2 Mod Tool a Need for Speed: Hot Pursuit 2 autóit, pályáit, modelljeit, képeit, szövegeit, menüit, hangjait és filmjeit módosítja. Egy telepített játék fájljaival dolgozik: a PC-port data\ mappájával vagy egy lemezképpel, amelyet kicsomagol neked.
+
+HOGYAN MŰKÖDIK
+Amit módosítasz, az ablak alján lévő sávban várakozik: „Nincs mentve: 2. skin (BMW M5), fizika (Lotus Elise)”. Semmi sem kerül a játékba, amíg meg nem nyomod a „Mentés a játékba” gombot; akkor minden beíródik, vagy semmi, ha valami az útjában áll. A „Módosítások elvetése” eldobja, ami várakozik. Mentés előtt oldalról oldalra léphetsz, és több dolgot is módosíthatsz. Csak a modok telepítése és eltávolítása, valamint a „Minden eredeti visszaállítása…” hajtódik végre azonnal, rákérdezés után.
+Egy fájl első módosításakor az eredeti megmarad mellette <fájl>.orig néven, és az „Eredeti visszaállítása” hozza vissza. Minden későbbi mentés a lecserélt verziót is megőrzi (fájlonként a legújabb 5-öt) a Módosításaim oldalon.
+A listákban a ● jelzi, ami eltér az eredetitől.
+
+A JÁTÉK
+A program ott keresi a játékot, ahová a port telepítője tette. Ha nem találja, nyomd meg az oldalsó menü alján a „Mappa…” gombot, és válaszd ki azt a mappát, amelyben a speed.exe van. Az „Újratöltés” újra beolvassa a játékot. A „Lemezkép megnyitása” (Ctrl+K, vagy az első oldal, ha nincs megnyitva játék) bármely régió .iso fájlját egyszer kicsomagolja egy mellette lévő mappába.
+
+AZ ABLAK
+Az oldalsó menüben vannak a szakaszok; a cím alatti lapok egy szakasz oldalai. A Ctrl+PgUp és a Ctrl+PgDn mindegyiken végiglépked, a Ctrl+B összecsukja a menüt.
+    A Keresés (Ctrl+K) a neve egy részlete alapján talál meg egy autót, pályát, képet, hangot, modellt, menüfájlt, filmet vagy parancsot. A Szűrő (Ctrl+F) az oldal listáját szűkíti.
+    Fájlokat az ablakra is húzhatsz: modellt (OBJ), képeket (PNG), hangokat, zenét, videót, egy autó számait (JSON), szövegtáblázatot (TSV), modot (.hp2mod), lemezképet (.iso) vagy egy játék mappáját. Ezek az éppen látható autóhoz, pályához vagy fájlhoz kerülnek.
+    Beállítások (a fogaskerék): nyelv, téma, kiemelőszín, a szöveg mérete, az előnézetek rajzolása, a képszerkesztő, a mód (PS2 vagy PC-port) és a játék összes fájlja.
+    A Napló mindent mutat, amit a program csinált.
+
+AUTÓK
+A három lista a Verseny, a Rendőrség és a Forgalom. Egy autó lapjai:
+    Skinek: kattints egy számra az autó alatt, hogy azt a skint lásd rajta. A „Szerkesztés képszerkesztőben” a saját programodban nyitja meg, és ott minden mentés magától visszakerül ide. A „Betöltés fájlból…” bármilyen képet elfogad, és a skin méretére igazítja; a „Mentés PNG-ként…” adja a fájlt. „Az autó összes képe…” alatt vannak a lámpák, az emblémák és a többi.
+    Szín: a látható skin fényezése. Válassz egyet azok közül a színek közül, amelyeket a rendőrségi rádió meg tud nevezni, vagy bármilyen mást a nagy négyzetre kattintva. A saját színedet a rendőrség nem nevezi meg, csak az autót. Az emblémák, a lámpák és az üvegek nem változnak. A Csillogás azt adja meg, hogyan csillan a fényezés; az Auto azt veszi, amit a játék az ilyen színhez használ. A skinek utáni + gomb még egy színt ad egy versenyautóhoz vagy az NFS Edition változatához, legfeljebb 10-ig: az autóválasztóban választhatod ki, és az ellenfelek is járnak vele. Az utolsó skinek azok, amelyeket a PC-port ad hozzá: további színek tíz autóhoz, valamint a BMW M5 és a Z8 NFS Edition változata; ezek is átfesthetők és szerkeszthetők. Az ilyen skin, és az is, amelyik nincs a játékban, az alatta lévő gombbal az autó saját színei közé másolható.
+    Modell: „Mentés OBJ-ként…”, módosítsd Blenderben vagy más 3D-programban, aztán „Modell cseréje…” ugyanazzal a fájllal. Bármilyen forma jó; az alkatrészek a nevük szerint kerülnek a helyükre, ezért tartsd meg az objektumok és az anyagok nevét. Blenderben Up Z, Forward Y beállítással importálj és exportálj. A „Most” és az „Eredeti” a kettőt veti össze. Távolabbról a játék egyszerűbb karosszériákat rajzol (B, C, D részletesség): tegyél az OBJ-be egyszerűbb másolatokat ezeken a neveken, vagy hagyd, hogy a program készítse el őket a karosszériádból, amikor rákérdez. A „Részletek: az autó alkatrészei” nyitja meg a listájukat.
+    Fizika: tömeg, teljesítmény, tapadás, fékek, fokozatok és így tovább; a szám akkor lép életbe, amikor megnyomod az Entert vagy elhagyod a mezőt. A teljesítmény és a tapadás az eredeti többszöröse. A „Minden szám megjelenítése” a teljes listát nyitja meg. A HP változat az autó gyorsabb ikertestvére. Az „Összehasonlítás” egy másik autó számait teszi mellé. A számok fájlba menthetők, és fájlból be is tölthetők.
+    Hang: a motor hangjai meghallgatásra, mentésre és cserére. Néhány autó közös készletet használ: ezt az oldal jelzi.
+    A menükben: az autóválasztó képernyő neve és adatai, minden nyelven. Ezek csak feliratok.
+„Az egész autó visszaállítása” mindezt visszahozza annál az egy autónál.
+
+UNDERGROUNDBÓL
+Az első Need for Speed Underground (PC) egyik autóját teszi a játék egyik autója helyére. Válaszd ki egyszer az Underground mappáját, aztán egy autót a sávon, az autót, amelyet lecserél, és azt, ami átkerül vele: kerekek, lámpák, motorhang, név és embléma, fizika, adatok a menükben. A „Berakás a játékba” eltart egy pillanatig, az eredmény pedig a sávban várakozik, mint bármelyik módosítás. A legbiztonságosabb hely a BMW M5. A duda, az ablaktörlők és az ütésnyomok a régi autóéi maradnak.
+
+PÁLYÁK
+A listában minden pálya a nevén szerepel; a térkép az útvonalait mutatja.
+    A „Megnyitás 3D-ben” az egész pályát egyszerre négy nézetben mutatja; dupla kattintás nagyítja a nézetet. A Felülről nézet térkép: húzással mozgatható, a görgő nagyít, a jobb gomb helyezi el a vezetőt. A Szabad nézet a pálya fölött repül: bal gombbal húzva forog, a W A S D Q E repül, a Shift gyorsít. A Vezető nézet a vezetőülésből néz; ha a „Vezetés az ütközési felületen” be van kapcsolva, a pálya valódi felületén vezetsz (W gáz, S fék, A D kormány).
+    A Jelenet, az Ütközés, a Sávok és a Jelölők választja ki, mit mutasson egy nézet: az ütközést talajfajták szerint, a gépi autók útvonalait és íveit, a rajtrácsokat, a rajtvonalakat, a részidőpontokat és a visszajátszás kameráit. Kattintásra kiderül, mi van az adott helyen; a Mérés egy vonalzó. Az „OBJ exportálása” ott az ütközést, a sávokat és a kamerák útját menti.
+    A „Részek cseréje…” azokat a részeket veszi át, amelyek benne vannak az OBJ-ben. Az autók továbbra is a régi felületen haladnak, ezért az utat csak kicsit mozgasd el.
+    A Képek a pálya saját képei.
+
+EMBEREK ÉS TÁRGYAK
+A többi modell: a menük dobogója, az autóponyva és a kis pályák, a verseny szögesszalagja, hordója, rakétája és jelölői, a vezetők és a rendőrök, valamint a belső nézet műszerfalai. Nézd meg őket 3D-ben, mentsd el OBJ-ként, és töltsd vissza az OBJ-t.
+
+SZÖVEGEK ÉS MENÜK
+    Szövegek: minden sor a játék hat nyelvén; dupla kattintással szerkeszthető. A „Mentés táblázatként…” és a „Táblázat betöltése…” akkor jó, ha egyszerre sok sorral dolgozol. Csak a játék betűkészletében meglévő betűk jeleníthetők meg. A port saját szövegei is látszanak, de itt nem módosíthatók.
+    Menüképernyők: minden képernyő úgy, ahogy a játék rajzolja. Húzz el egy objektumot, vagy módosítsd jobb oldalt a helyét, a méretét, a színét, a szövegét vagy a képét. A verseny HUD-ja az INGAMEB.BUN fájlban van; a minitérképet a játék saját kódja rajzolja, ezért ott látszik, de nem mozgatható. A színei jobb oldalt vannak: az út és a háttér minden pályán egyszerre változik, PS2-n is, a jelölők pedig csak a PC-portban, a 0.21-es verziótól. A szín melletti négyzet palettát nyit meg.
+    Képek: a menük és a többi közös fájl összes képe.
+
+KÉPEK
+Csempék vagy Lista. Az előnézetre kattintva a kép nagyban nyílik meg: a görgő nagyít, az A az átlátszóságot mutatja, és a módosított kép összevethető az eredetivel.
+    A PNG az azonos nevű képhez kerül. Ha más a mérete, a program rákérdez: a kép átveheti az új méretet, a 16 színű képből pedig 256 színű lehet. PS2 módban a játéknak kevés a memóriája (egy verseny összes autójának kb. 5 MB szabad), ezért csak akkora képeket készíts, amekkora szükséges. A legnagyobb 1024 x 1024 16 színnel vagy 1024 x 512 256 színnel.
+    PC-port módban a menük vagy a HUD nagyobb képe a data\replace mappába kerül: a játék saját képe megmarad, a port pedig a tiédet rajzolja a helyére, élesebben és ugyanakkora méretben. Az „Eredeti visszaállítása” veszi ki onnan.
+
+HANG ÉS FILMEK
+    Zene: a zenegép (Jukebox). A „Zene hozzáadása…” WAV, MP3, OGG, FLAC vagy AIFF fájlt fogad el, egyszerre többet is; a nevek a fájlok címkéiből jönnek. A „Név, és hogy mikor szól…” állítja be az előadót, a címet, az albumot, a műfajt és a módot: versenyek, üldözések, menük vagy mindig. A játékban 6 műfajnak, műfajonként 20 és összesen 32 zeneszámnak van hely; a PC-portban nincs ilyen korlát.
+    Hangok: effektek és beszéd. A „Lejátszás” és az „Eredeti lejátszása” a kettőt veti össze; kattints a hullámformára, hogy onnan szóljon. A „Minden hang mentése…” és a „Minden hang betöltése…” az egész játékkal egyszerre dolgozik. A „BAN és DAT újraépítése…” egy WAV-okat tartalmazó mappából készíti el újra a beszédet, mindegyiket a saját hosszában. Az a hang, amelyik a mentés óta nem változott, kimarad.
+    Filmek: játssz le egyet, mentsd el AVI-ként, vagy tegyél a helyére bármilyen videót a hangjával együtt.
+
+MÓDOSÍTÁSOK ÉS MODOK
+    Módosításaim: ami mentésre vár, és minden módosított fájl a játékban a korábbi verzióival. Bármelyik verzió visszaállítható.
+    Modok: a „Mod telepítése…” egy .hp2mod fájlt tesz a játékba, és előtte megmondja, mit módosít. A „Mod eltávolítása…” visszaadja, ami előtte volt. Két mod ugyanazt a fájlt is módosíthatja: bekerül, amit külön-külön módosítottak (különböző autók skinjei, számok, szövegek), és ahol mindkettő ugyanazt módosította, ott a későbbié érvényes. Jobb oldalt a saját módosításaidból készíthetsz modot: adj neki nevet, és hagyd ki azokat a fájlokat, amelyek nem valók bele.
+    Lemezkép: PS2-lemezkép az összes mentett módosításoddal, PCSX2-höz, OPL-hez vagy lemezre íráshoz. Az eredeti lemezkép kell hozzá, amelyet a program csak olvas.
+
+PS2 VAGY PC-PORT
+A Beállításokban a mód mondja meg, mire készül a modod. A program figyelmeztet, ha a játék fájljai nem férnek el a rendelkezésre álló helyen, és az állapotsor fölötti sáv mutatja, mennyire van tele.
+    PS2: a konzol saját memóriája, legfeljebb 1024 oldalhosszú képek, 32 zeneszám a zenegépben.
+    PC-port: 128 MB az egész játéknak (0.20-as és újabb port), legfeljebb 2048 oldalhosszú képek, akárhány zeneszám. Az így készült mod lehet, hogy nem működik PS2-n.
+Amit maga a játék nem fogad el, azt a program mindkét módban visszautasítja.
+
+PARANCSSORBÓL
+    ModTool.exe [játékmappa]      az ablak
+    ModTool.exe --help            ugyanez a munka ablak nélkül: autók, képek, hangok, lemezképek

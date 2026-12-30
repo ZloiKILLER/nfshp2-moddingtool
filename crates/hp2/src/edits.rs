@@ -15,8 +15,10 @@ use sha1::{Digest, Sha1};
 
 use crate::assets::{self, CAR_TEXTURES, GLOBALB, Rebuilt};
 use crate::car::CarType;
+use crate::extra::Extra;
 use crate::history::{base_name, norm, orig, under};
 use crate::line::{Kind, repr};
+use crate::mapcolour;
 use crate::physics::{self, Values};
 use crate::pic::Pic;
 use crate::screens::{self, Object, Part, Val};
@@ -24,7 +26,11 @@ use crate::sound::{Sounds, Source};
 use crate::stage::{self, Edit, Files, Held, Laid, Stage};
 use crate::stats::{Spec, Stats};
 use crate::text::{self, TABLES, Table, Texts};
-use crate::{Fault, Line, Res, convert, fault, line, obj, restore, sharp, tex, things};
+use crate::tex::Texture;
+use crate::{Fault, Line, Res, convert, extra, fault, line, obj, restore, sharp, tex, things};
+
+mod colours;
+pub use colours::*;
 
 /// The window's stage: an edit needs one.
 fn now() -> Arc<Stage> {
@@ -450,24 +456,45 @@ pub fn sharper(data: &Path, rel: &str, files: &[PathBuf], of: &Of) -> Res<Option
     Ok(last.map(|edit| Done { edit, lines, changed }))
 }
 
+/// A picture for a skin the port adds: it goes into data\\replace, as large as it comes.
+fn port_skin(data: &Path, port: &Extra, c: &extra::Colour, mut pic: Pic, own_alpha: bool, of: &Of) -> Res<Option<Done>> {
+    let names = c.pictures();
+    if !own_alpha && let Some(was) = port.picture(data, &names[0]).filter(|w| w.min_alpha() < 250) {
+        pic.alpha_of(&was);
+    }
+    let files = port.files(data, c, &pic)?;
+    if files.iter().all(|(p, b)| stage::exists(p) && stage::read(p).is_ok_and(|now| *now == *b)) {
+        return Ok(None);
+    }
+    let key = format!("pictures|{}|{}", extra::EXE.to_uppercase(), names.join("|"));
+    let e = Edit::files(key, line!("colour %d of %s", c.number, of.or(&c.model)), held(files)?);
+    Ok(Some(Done { edit: lay(e.kind("pictures").page(of.page).last())?, lines: Vec::new(), changed: names.into() }))
+}
+
 /// A picture for a car's skin, at the skin's own size, and for the small picture of it the game shows from further away.
 pub fn skin(data: &Path, car: &str, number: i32, file: &Path, of: &Of) -> Res<Option<Done>> {
     let car = car.to_uppercase();
-    let buf = stage::read(&under(data, CAR_TEXTURES))?;
-    let ts = tex::read_textures(&buf);
     let (pic, own_alpha) = Pic::read(file).map_err(|e| cant(fault!("%s: cannot be read (%s)", base_name(file), e)))?;
-    let mut kept = Vec::new();
-    for n in [format!("{car}_SKIN{number}"), format!("{car}_SKIN{number}B")] {
-        let Some(t) = ts.iter().rfind(|t| t.name.eq_ignore_ascii_case(&n)) else { continue };
-        let p = Kept(Kept::place(&format!("{n}.png"))?);
-        let sized = if (pic.w, pic.h) == (t.width, t.height) { pic.clone() } else { pic.scaled(t.width, t.height) };
-        if own_alpha { sized.write_png(&p.0)? } else { sized.write_opaque_png(&p.0)? }
-        kept.push(p);
+    let port = extra::of(data);
+    if let Some(c) = port.colour(&car, number) {
+        return port_skin(data, &port, c, pic, own_alpha, of);
     }
-    if kept.is_empty() {
-        return Err(cant(fault!("%s has no skin %d", of.or(&car), number)));
+    // (the pictures of an added colour are in GLOBALB)
+    for rel in [CAR_TEXTURES, GLOBALB] {
+        let ts = tex::read_textures(&stage::read(&under(data, rel))?);
+        let mut kept = Vec::new();
+        for n in [format!("{car}_SKIN{number}"), format!("{car}_SKIN{number}B")] {
+            let Some(t) = ts.iter().rfind(|t| t.name.eq_ignore_ascii_case(&n)) else { continue };
+            let p = Kept(Kept::place(&format!("{n}.png"))?);
+            let sized = if (pic.w, pic.h) == (t.width, t.height) { pic.clone() } else { pic.scaled(t.width, t.height) };
+            if own_alpha { sized.write_png(&p.0)? } else { sized.write_opaque_png(&p.0)? }
+            kept.push(p);
+        }
+        if !kept.is_empty() {
+            return lay_pictures(data, rel, kept, false, &|c| if c == car { of.name.clone() } else { None }, of);
+        }
     }
-    lay_pictures(data, CAR_TEXTURES, kept, false, &|c| if c == car { of.name.clone() } else { None }, of)
+    Err(cant(fault!("%s has no skin %d", of.or(&car), number)))
 }
 
 /// The texts of a table (text::export_tsv's form). None: nothing in it is another.
@@ -521,6 +548,39 @@ pub fn set_screen(data: &Path, rel: &str, screen: usize, obj: usize, fields: &BT
     };
     let e = Edit::new(key, line!("menu screens in %s", base_name(rel.as_ref())), [path], make);
     lay(e.kind("screens").page(of.page).value(value)).map(Some)
+}
+
+fn map_key(p: &mapcolour::Part) -> &'static str {
+    match p {
+        mapcolour::Part::Road(_) => "mapcolour|road",
+        mapcolour::Part::Ground(_) => "mapcolour|ground",
+        mapcolour::Part::Marks(_) => "mapcolour|marks",
+    }
+}
+/// A colour of the race's minimap: the road's on every track, the ground's, or the marks'. None: it has it without an edit.
+pub fn set_map_colour(data: &Path, part: mapcolour::Part, of: &Of) -> Res<Option<Laid>> {
+    let (s, d, key) = (now(), data.to_path_buf(), map_key(&part));
+    let make = move || mapcolour::files(&d, &part);
+    let made = s.below(key, &make).map_err(cant)?;
+    if made.is_empty() {
+        s.drop_keys(&[key]);
+        return Ok(None);
+    }
+    let label = match part {
+        mapcolour::Part::Road(_) => line!("colour of the minimap's road"),
+        mapcolour::Part::Ground(_) => line!("colour of the minimap's ground"),
+        mapcolour::Part::Marks(_) => line!("colours of the minimap's marks"),
+    };
+    let e = Edit::new(key, label, made.into_iter().map(|f| f.0), make);
+    lay(e.kind("screens").page(of.page).value(part)).map(Some)
+}
+/// The minimap in the game's own colours.
+pub fn map_colours_back(data: &Path, of: &Of) -> Res<()> {
+    let c = mapcolour::original(data).ok_or_else(|| cant(fault!("This game has no pictures of the minimap.")))?;
+    now().together(|| {
+        [mapcolour::Part::Road(c.road), mapcolour::Part::Ground(c.ground), mapcolour::Part::Marks(c.marks)]
+            .into_iter().try_for_each(|p| set_map_colour(data, p, of).map(|_| ()))
+    })
 }
 
 // ---- models ----------------------------------------------------------------------------------------------------------------
@@ -620,10 +680,26 @@ pub fn whole_files(files: Files, label: Line, kind: &'static str, page: &'static
     lay(Edit::files(key, label, held(files)?).kind(kind).page(page))
 }
 
+/// The skins the port adds on a model that another car has taken the place of: some of that one's.
+fn port_skins_too(data: &Path, car: &str, made: &Files) -> Res<Files> {
+    let (port, mut out) = (extra::of(data), Files::new());
+    let pack = made.iter().find(|f| norm(&f.0) == norm(&under(data, CAR_TEXTURES)));
+    let Some((_, b)) = pack.filter(|_| port.of_model(car).next().is_some()) else { return Ok(out) };
+    let ts = tex::read_textures(b);
+    let skins: Vec<&Texture> = (1..=9).filter_map(|k| ts.iter().rfind(|t| t.name.eq_ignore_ascii_case(&format!("{car}_SKIN{k}")))).collect();
+    for c in port.of_model(car) {
+        if let Some(p) = skins.get(c.number as usize % skins.len().max(1)).and_then(|t| tex::shown(t, b, 0)) {
+            out.extend(port.files(data, c, &p)?);
+        }
+    }
+    Ok(out)
+}
+
 /// A finished conversion (convert::convert, made below this edit's key) as an edit; on other shared files than it was made from
 /// only the car's own parts go in. donor: the name of the car that comes.
-pub fn converted(data: &Path, car: &str, made: Files, donor: &Line, of: &Of) -> Res<Laid> {
+pub fn converted(data: &Path, car: &str, mut made: Files, donor: &Line, of: &Of) -> Res<Laid> {
     let (car, data) = (car.to_uppercase(), data.to_path_buf());
+    made.extend(port_skins_too(&data, &car, &made)?);
     let key = converted_key(&car);
     // (its own geometry and sound bank are nobody else's)
     let own = |p: &Path| p.extension().is_some_and(|e| ["geo", "msh", "msb", "pit"].iter().any(|x| e.eq_ignore_ascii_case(x)));
@@ -655,8 +731,9 @@ fn about(e: &Edit, car: &str, types: &[String]) -> bool {
     let (kind, of) = (k.next().unwrap_or_default(), k.next().unwrap_or_default());
     match kind {
         "physics" | "menu" => types.iter().any(|t| t == of),
-        "model" | "convert" | "restore" | "engine" => of == car,
-        "pictures" => of.ends_with("CARS/TEXTURES.TEX") && k.all(|n| n.strip_prefix(car).is_some_and(|r| r.starts_with('_'))),
+        "colour" => types.iter().any(|t| t.eq_ignore_ascii_case(of)),
+        "model" | "convert" | "restore" | "engine" | "paint" | "colourback" => of == car,
+        "pictures" => [CAR_TEXTURES, GLOBALB, extra::EXE].iter().any(|r| of.ends_with(&r.to_uppercase())) && k.all(|n| n.strip_prefix(car).is_some_and(|r| r.starts_with('_'))),
         _ => false,
     }
 }

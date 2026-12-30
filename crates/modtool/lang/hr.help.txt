@@ -1,0 +1,69 @@
+NFSHP2 Mod Tool mijenja aute, staze, modele, slike, tekstove, izbornike, zvuk i filmove igre Need for Speed: Hot Pursuit 2. Radi s datotekama instalirane igre: s mapom data\ PC porta ili sa slikom diska koju sam raspakira.
+
+KAKO RADI
+Ono što promijenite čeka u traci na dnu prozora: „Nije spremljeno: BMW M5 – skin 2, Lotus Elise – fizika”. Ništa ne ulazi u igru dok ne pritisnete „Spremi u igru”; tada se zapisuje sve, ili ništa ako nešto smeta. „Odbaci promjene” odbacuje ono što čeka. Možete ići sa stranice na stranicu i promijeniti više stvari prije spremanja. Samo instaliranje ili uklanjanje moda i „Vrati sve originale…” djeluju odmah, nakon pitanja.
+Kad se datoteka prvi put promijeni, original se čuva pokraj nje kao <datoteka>.orig, a „Vrati original” ga vraća. Svako sljedeće spremanje čuva i verziju koju zamjenjuje (najnovijih 5 za svaku datoteku), na stranici „Moje promjene”.
+U popisima ● označava ono što se razlikuje od originala.
+
+IGRA
+Program pronalazi igru ondje gdje ju je instalirao instalacijski program porta. Ako je ne nađe, pritisnite „Promijeni…” na dnu bočnog izbornika i odaberite mapu u kojoj je speed.exe. „Osvježi” ponovno čita igru. „Otvori sliku diska” (Ctrl+K ili prva stranica dok nijedna igra nije otvorena) jednom raspakira .iso bilo koje regije u mapu pokraj njega.
+
+PROZOR
+U bočnom su izborniku odjeljci, a kartice ispod naslova stranice su tog odjeljka. Ctrl+PgUp i Ctrl+PgDn prolaze kroz sve, a Ctrl+B sažima izbornik.
+    Traži (Ctrl+K) pronalazi auto, stazu, sliku, zvuk, model, datoteku izbornika, film ili naredbu po dijelu naziva. Filtar (Ctrl+F) sužava popis na stranici.
+    Datoteke se mogu ispustiti na prozor: model (OBJ), slike (PNG), zvukovi, glazba, videozapis, brojevi auta (JSON), tablica tekstova (TSV), mod (.hp2mod), slika diska (.iso) ili mapa igre. Idu u auto, stazu ili datoteku koja je prikazana.
+    Postavke (zupčanik): jezik, tema, boja isticanja, veličina teksta, način crtanja pregleda, uređivač slika, način rada (PS2 ili PC port) i sve datoteke igre.
+    Dnevnik prikazuje sve što je program učinio.
+
+AUTI
+Trkaći, Policija i Promet tri su popisa. Kartice auta:
+    Skinovi: kliknite broj ispod auta da na njemu vidite taj skin. „Otvori u uređivaču slika” otvara ga u vašem programu, a svako spremanje ondje automatski stiže ovamo. „Učitaj iz datoteke…” prima bilo koju sliku i prilagođava je veličini skina; „Spremi kao PNG…” daje vam datoteku. Pod „Sve slike ovog auta…” su njegova svjetla, znakovi i ostalo.
+    Boja: lak prikazanog skina. Uzmite jednu od boja koje policijski radio zna imenovati ili bilo koju drugu klikom na veliki kvadrat. Vašu vlastitu boju policija ne imenuje, nego samo auto. Znakovi, svjetla i stakla ostaju kakvi jesu. Sjaj je način na koji se boja ljeska; „Zadano” uzima ono što igra ima za takvu boju. Znak + iza skinova dodaje još jednu boju trkaćem autu ili njegovu NFS Editionu, do 10: birate je pri odabiru auta, a koriste je i suparnici. Zadnji skinovi su ono što dodaje PC port: dodatne boje za deset auta te NFS Edition za BMW M5 i Z8; i oni se mogu prebojiti i uređivati. Takav skin, kao i onaj kojeg nema u igri, može se gumbom ispod njega kopirati u vlastite boje auta.
+    Model: „Spremi kao OBJ…”, izmijenite ga u Blenderu ili drugom 3D programu, a zatim „Zamijeni model…” s istom datotekom. Prihvaća se svaki oblik; dijelovi idu na mjesto dijelova istog naziva, zato zadržite nazive objekata i materijala. U Blenderu uvozite i izvozite s Up Z, Forward Y. „Sada” i „Original” služe za usporedbu. Igra izdaleka crta jednostavnije karoserije (razine detalja B, C, D): stavite u OBJ jednostavnije kopije s tim nazivima ili pustite da ih program napravi od vaše karoserije kad vas to pita. „Detalji: dijelovi auta” otvara njihov popis.
+    Fizika: masa, snaga, prianjanje, kočnice, brzine i drugo; broj se prihvaća kad pritisnete Enter ili izađete iz polja. Snaga i prianjanje izraženi su kao višekratnik originala. „Prikaži sve brojeve” otvara cijeli popis. HP verzija je brži blizanac auta. „Usporedi s” pokraj stavlja brojeve drugog auta. Brojevi se mogu spremiti u datoteku i učitati iz nje.
+    Zvuk motora: zvukovi motora koje možete slušati, spremati i mijenjati. Neki auti dijele isti komplet: to piše na stranici.
+    U izbornicima: naziv i brojke sa zaslona za odabir auta, na svim jezicima. To su samo natpisi.
+„Vrati cijeli auto” vraća sve to za taj jedan auto.
+
+IZ UNDERGROUNDA
+Stavlja auto iz prvog Need for Speed Undergrounda (PC) na mjesto auta iz igre. Jednom odaberite mapu Undergrounda, zatim auto na traci, auto koji on zamjenjuje i što se prenosi s njim: kotači, svjetla, zvuk motora, naziv i znak, fizika, brojke u izbornicima. „Stavi u igru” traje trenutak, a rezultat čeka u traci kao i svaka promjena. BMW M5 je najsigurnije mjesto. Truba, brisači i tragovi udaraca ostaju od starog auta.
+
+STAZE
+Na popisu su sve staze po nazivu; karta prikazuje njihove rute.
+    „Otvori u 3D-u” prikazuje cijelu stazu u četiri prikaza odjednom; dvoklik na prikaz povećava ga. „Odozgo” je karta: povlačenje je pomiče, kotačić zumira, desni klik postavlja vozača. „Slobodno” leti iznad staze: povlačenje lijevom tipkom okreće, W A S D Q E leti, Shift je brže. „Vozač” gleda s vozačeva sjedala; uz „Vožnju po koliziji” vozite po samoj podlozi staze (W gas, S kočnica, A D skretanje).
+    „Scena”, „Kolizija”, „Putanje” i „Oznake” određuju što prikaz pokazuje: koliziju po vrsti podloge, rute i linije vožnje auta kojima upravlja računalo, startne pozicije, startne linije, točke prolaznog vremena i kamere reprize. Klik kaže što je na tom mjestu; „Mjerenje” je ravnalo. „Izvezi OBJ” ondje sprema koliziju, putanje i staze kamera.
+    „Zamijeni dijelove…” uzima dijelove koji su u OBJ-u. Auti i dalje voze po staroj podlozi, zato cestu pomičite samo malo.
+    „Slike” su slike same staze.
+
+LJUDI I PREDMETI
+Ostali modeli: postolje, navlaka za auto i male staze iz izbornika, šiljci, bačva, raketa i oznake iz utrke, vozači i policajci te ploče s instrumentima za pogled iz kabine. Pogledajte ih u 3D-u, spremite kao OBJ i učitajte OBJ natrag.
+
+TEKST I IZBORNICI
+    Tekstovi: svaki redak na šest jezika igre; dvokliknite za uređivanje. „Spremi kao tablicu…” i „Učitaj tablicu…” služe za mnogo redaka odjednom. Mogu se prikazati samo slova iz fonta igre. Prikazuju se i vlastiti tekstovi porta, ali se ovdje ne mijenjaju.
+    Zasloni izbornika: svaki zaslon onako kako ga igra crta. Povucite objekt ili mu desno promijenite mjesto, veličinu, boju, tekst ili sliku. HUD utrke je u INGAMEB.BUN; minikartu crta sam kod igre, pa se ondje vidi, ali se ne može pomaknuti. Njezine su boje desno: cesta i podloga mijenjaju se na svim stazama odjednom, i na PS2-u, a oznake samo u PC portu, od verzije 0.21. Kvadrat pokraj boje otvara paletu.
+    Slike: sve slike izbornika i ostalih zajedničkih datoteka.
+
+SLIKE
+Pločice ili Popis. Klik na pregled otvara veliku sliku: kotačić zumira, A prikazuje prozirnost, a promijenjena slika može se usporediti s originalom.
+    PNG ide na mjesto slike istog naziva. Ako je druge veličine, program pita: slika može dobiti novu veličinu, a ona sa 16 boja može ih dobiti 256. U načinu rada PS2 igra ima malo memorije (oko 5 MB slobodno za sve aute u utrci), zato neka slike budu velike samo koliko treba. Najviše je 1024 x 1024 sa 16 boja ili 1024 x 512 s 256.
+    U načinu rada PC port veća slika izbornika ili HUD-a ide u data\replace: slika igre ostaje, a port na njezinu mjestu crta vašu, oštriju i u istoj veličini. „Vrati original” je uklanja.
+
+ZVUK I FILMOVI
+    Glazba: džuboks. „Dodaj glazbu…” prima WAV, MP3, OGG, FLAC ili AIFF, i više datoteka odjednom; nazivi se uzimaju iz oznaka u datotekama. „Naziv i gdje svira…” određuje izvođača, naslov, album, žanr i način: utrke, potjere, izbornici ili uvijek. U igru stane 6 žanrova, 20 pjesama po žanru i ukupno 32; PC port nema tog ograničenja.
+    Zvukovi: efekti i govor. „Pusti” i „Pusti original” služe za usporedbu; kliknite valni oblik za slušanje od tog mjesta. „Spremi sve zvukove…” i „Učitaj sve zvukove…” rade s cijelom igrom odjednom. „Ponovno zapiši BAN i DAT…” izrađuje govor iznova iz mape s WAV-ovima, svaki u svojoj duljini. Zvuk koji nije mijenjan nakon spremanja preskače se.
+    Filmovi: pustite film, spremite ga kao AVI ili na njegovo mjesto stavite bilo koji videozapis, s njegovim zvukom.
+
+PROMJENE I MODOVI
+    Moje promjene: ono što čeka spremanje i svaka promijenjena datoteka u igri s ranijim verzijama. Svaka se verzija može vratiti.
+    Modovi: „Instaliraj mod…” stavlja datoteku .hp2mod u igru i najprije kaže što ona mijenja. „Ukloni mod…” vraća ono što je bilo prije. Dva moda smiju mijenjati istu datoteku: ulazi ono što je svaki promijenio (skinovi različitih auta, brojevi, tekstovi), a gdje su oba promijenila isto, uzima se ono iz kasnijeg. Desno od svojih promjena izrađujete mod: dajte mu naziv i izostavite datoteke koje ne trebaju ući.
+    Slika diska: slika PS2 diska sa svim vašim spremljenim promjenama, za PCSX2, OPL ili snimljeni disk. Potrebna je originalna slika diska, koja se samo čita.
+
+PS2 ILI PC PORT
+Način rada u postavkama govori čemu je vaš mod namijenjen. Program upozorava kad datoteke igre prijeđu ono za što ima mjesta, a traka iznad statusnog retka prikazuje koliko je popunjeno.
+    PS2: memorija s kojom radi igra s diska, slike do 1024 po stranici, 32 pjesme u džuboksu.
+    PC port: 128 MB za cijelu igru (port 0.20 i noviji), slike do 2048 po stranici, neograničen broj pjesama. Mod napravljen na taj način možda neće raditi na PS2-u.
+Ono što sama igra ne može primiti odbija se u oba slučaja.
+
+IZ NAREDBENOG RETKA
+    ModTool.exe [mapa igre]       prozor
+    ModTool.exe --help            isti posao bez prozora: auti, slike, zvukovi, slike diska

@@ -9,6 +9,9 @@ use std::sync::Arc;
 
 use common::Game;
 use hp2::edits::{self, Of};
+use hp2::hudmap::{self, Map};
+use hp2::mapcolour::{self, Pictures};
+use hp2::pic::Pic;
 use hp2::screens::{self, Library, Part, Screen, Shown, Val};
 use hp2::stage::{self, Stage};
 use rayon::prelude::*;
@@ -78,6 +81,51 @@ fn the_game_is_closed_once_its_menus_are_there() {
     assert!(screens::dump_of(game("no such test"), &d.path().join("b.txt")).is_err(), "one that writes nothing");
 }
 
+/// The map the game's code draws: at its place on the HUD of a race, under what lies over it, and on no other screen.
+#[test]
+fn the_hud_has_its_map() {
+    let Some(d) = data() else { return };
+    let lib = Library::read(&d, "ENGLISH").unwrap();
+    let all: Vec<Screen> = screens::FILES.iter().flat_map(|r| screens::read_screens(&disc(&d, r)).unwrap()).collect();
+    let have = |n: usize| all.iter().filter(|s| hudmap::kinds(s.hash).len() == n).map(|s| s.name()).collect::<Vec<_>>();
+    assert_eq!((have(3), have(1)), (vec!["HUD".to_string()], vec!["HUD_PLAYER_1".to_string(), "HUD_PLAYER_2".to_string()]));
+    let hud = all.iter().find(|s| s.name() == "HUD").unwrap();
+    let pictures = Pictures::read(&d).unwrap();
+    let marks = mapcolour::read_marks(&d);
+    assert_eq!((pictures.track.w, pictures.track.h), (256, 256));
+    let bare = screens::render(hud, &lib, 1.0, false);
+    let changed = |p: &Pic| {
+        let at: Vec<(usize, usize)> = (0..480).flat_map(|y| (0..640).map(move |x| (x, y))).filter(|(x, y)| p.at(*x, *y) != bare.at(*x, *y)).collect();
+        let (x, y) = (at.iter().map(|a| a.0), at.iter().map(|a| a.1));
+        ([x.clone().min().unwrap(), y.clone().min().unwrap(), x.max().unwrap() + 1, y.max().unwrap() + 1], at.len())
+    };
+    let white = |p: &Pic, b: [usize; 4]| (b[1]..b[3]).flat_map(|y| (b[0]..b[2]).map(move |x| (x, y))).filter(|(x, y)| p.at(*x, *y)[..3].iter().all(|c| *c > 180)).count();
+    for (k, kind) in hudmap::kinds(hud.hash).iter().enumerate() {
+        for low in [false, true] {
+            let map = Map { kind, pictures: pictures.clone(), marks, cop: false, low };
+            let p = screens::render_with(hud, &lib, 1.0, false, Some(&map));
+            let ((is, n), place) = (changed(&p), map.place());
+            assert!(is.iter().zip(place).enumerate().all(|(i, (a, b))| if i < 2 { *a as f64 >= b - 1.0 } else { *a as f64 <= b + 1.0 }), "{k} {low}: {is:?} {place:?}");
+            // (a map with a ground is seen whole; the whole track is lines only)
+            assert!(if k < 2 { n > 7000 } else { (1000..9000).contains(&n) }, "{k}: {n}");
+            assert!(white(&p, is) > white(&bare, is) + 100, "{k}: the road");
+            let red = (is[1]..is[3]).flat_map(|y| (is[0]..is[2]).map(move |x| (x, y))).filter(|(x, y)| { let c = p.at(*x, *y); c[0] > 180 && c[1] < 130 && c[2] < 40 });
+            assert!(red.count() > 15, "{k}: the player");
+        }
+    }
+    // the ground of the 2D map dims what lies under it, and an object of the layers over it is drawn on it
+    let over = |layer: i8| {
+        let mut s = hud.clone();
+        s.objects.retain(|o| o.name == "P1_POSITION");
+        s.objects[0].layer = layer;
+        let pictures = Pictures { track: Arc::new(Pic::plain(8, 8, [0; 4])), ..pictures.clone() };
+        let map = Map { kind: &hudmap::kinds(s.hash)[1], pictures, marks, cop: false, low: false };
+        let p = screens::render_with(&s, &lib, 1.0, false, Some(&map));
+        white(&p, [22, 262, 122, 290])
+    };
+    assert!(over(0) > 50 && over(15) == 0, "{} {}", over(0), over(15));
+}
+
 #[test]
 fn an_object_is_found_where_it_is_drawn() {
     let Some(d) = data() else { return };
@@ -132,4 +180,33 @@ fn what_is_typed_changes_the_same_bytes() {
     let want = golden::<Golden>("screens").edits;
     let bad = got.iter().zip(&want).filter(|(g, w)| g != w).map(|(g, w)| format!("\n   made  {g:?}\n   wants {w:?}")).collect();
     none_differ("screen edits", want.len(), bad);
+}
+
+/// Each kind of mark is on the map, in the colour it is given.
+#[test]
+fn the_marks_on_the_map() {
+    let Some(d) = data() else { return };
+    let lib = Library::read(&d, "ENGLISH").unwrap();
+    let all: Vec<Screen> = screens::FILES.iter().flat_map(|r| screens::read_screens(&disc(&d, r)).unwrap()).collect();
+    let pictures = Pictures::read(&d).unwrap();
+    // of colours of which no two are alike, and none is the road's or the ground's
+    let marks: mapcolour::Marks = [[255, 0, 0], [0, 255, 0], [0, 0, 255], [255, 255, 0], [255, 0, 255], [0, 255, 255], [255, 128, 0], [128, 0, 255], [0, 255, 128]];
+    let seen = |name: &str, k: usize, cop: bool, marks: mapcolour::Marks| {
+        let s = all.iter().find(|s| s.name() == name).unwrap();
+        let map = Map { kind: &hudmap::kinds(s.hash)[k], pictures: pictures.clone(), marks, cop, low: false };
+        let mut s = s.clone();
+        s.objects.clear();
+        let p = screens::render_with(&s, &lib, 2.0, false, Some(&map));
+        if let Ok(to) = std::env::var("HP2_SHOTS") {
+            p.write_png(&std::path::Path::new(&to).join(format!("map_{name}_{k}_{cop}_{}.png", marks[0][1]))).unwrap();
+        }
+        let near = |a: [u8; 4], b: [u8; 3]| a.iter().zip(b).all(|(a, b)| a.abs_diff(b) < 40);
+        // (one half sees through a roadblock)
+        let block = |c: [u8; 4]| c[0] < 40 && (60..160).contains(&c[1]) && c[1].abs_diff(c[2].saturating_mul(2)) < 40;
+        (0..9).filter(|i| p.pixels().filter(|c| if *i == 8 { block(*c) } else { near(*c, marks[*i]) }).count() > 12).collect::<Vec<_>>()
+    };
+    (0..3).for_each(|k| _ = seen("HUD", k, false, mapcolour::read_marks(&d)));
+    let got: Vec<Vec<usize>> = (0..6).map(|k| seen("HUD", k / 2, k % 2 == 1, marks)).chain([seen("HUD_PLAYER_1", 0, false, marks)]).collect();
+    let (race, police) = (vec![0, 3, 4, 5, 6, 8], vec![2, 4, 6, 7, 8]);
+    assert_eq!(got, [race.clone(), police.clone(), race.clone(), police.clone(), race, police, vec![0, 1, 3, 4, 6, 8]]);
 }

@@ -1,6 +1,6 @@
 # Features
 
-What the NFSHP2 Mod Tool 0.17 can change, page by page. What you change goes into the game when you press **Save to
+What the NFSHP2 Mod Tool 0.18 can change, page by page. What you change goes into the game when you press **Save to
 game**, and any change can be undone. The first change of a file keeps the disc's version as `<file>.orig`, and
 **Restore original** puts it back. Later saves keep the versions they replace as well (the last 5 of each file), and
 [My changes](#my-changes) puts any of them back.
@@ -8,7 +8,7 @@ game**, and any change can be undone. The first change of a file keeps the disc'
 | Section | Page | What you change | Game files |
 |---|---|---|---|
 | Home | | where to start: repaint a car, replace a model, speed and handling, add music, install a mod, make your own | |
-| Cars | [Cars](#cars) | one car on one page: skins, model, physics, engine sound, its name and figures in the menus | `CARS\<CAR>\GEOMETRY.geo`, `CARS\TEXTURES.tex`, `GLOBAL\GLOBALB.BUN`, `SOUND\`, `LANGUAGES\` |
+| Cars | [Cars](#cars) | one car on one page: skins and colours, model, physics, engine sound, its name and figures in the menus | `CARS\<CAR>\GEOMETRY.geo`, `CARS\TEXTURES.tex`, `GLOBAL\GLOBALB.BUN`, `SOUND\`, `LANGUAGES\` |
 | | [From Underground](#from-underground) | a car of NFS Underground in place of an HP2 car | the same files |
 | Tracks | [Tracks](#tracks) | track models, through OBJ, and pictures, with a viewer of four views | `TRACKS\TRACKB<nn>.BUN`, the track's `.tex` files |
 | People & things | [People & things](#people--things) | the menus' and the race's models, the drivers, the dashboards, through OBJ | `FRONTEND\FRONTB.BUN`, `GLOBAL\INGAMEB.BUN`, `GLOBAL\CHARACTERSA.geo`, `CARS\<CAR>\DASHGEOM.geo` |
@@ -44,7 +44,7 @@ game**, and any change can be undone. The first change of a file keeps the disc'
 - **Drop files** on the window: a mod installs; an OBJ goes to the car, track or model in view; PNGs to the pictures;
   WAVs to the sounds in view; music files to the Jukebox; a video to the chosen movie; a JSON to the car's physics; a table
   to Texts; a disc image or a game's folder opens.
-- **Settings**: language (English or Russian), theme, accent colour, the size of the window's text, the previews'
+- **Settings**: language (nineteen, or that of Windows), theme, accent colour, the size of the window's text, the previews'
   graphics, the image editor, and the mode: PS2 or PC port (see [Limits](#limits)).
 - **A disc image opens too**: an `.iso` of the game (any region, or the A0.98 prototype) is unpacked once into a folder
   beside it, and the program works on that folder.
@@ -62,6 +62,32 @@ game draws it. **Restore the whole car** puts back everything of one car and lea
 - **Take from a file...** takes any picture, scaled to the skin's size; the small skin of the far bodies is painted too.
   **Save as PNG...** gives you the file.
 - **All pictures of this car...**: its lights, badges, icons and the rest.
+
+### Colours
+
+- **Colour**: any skin of any car in another paint. Take one of the 13 colours the police radio can name, or any other from
+  the palette or by its number (#RRGGBB). The seams go with the paint; badges, lamps, glass and grilles stay, and so do
+  the seats, unless the car has them in the paint's colour in the game too. A car of several colours (stripes, a police
+  car's doors) has each of them to change alone. The far body's small skin and the square in the car select follow by
+  themselves. **Original colour** puts the disc's back.
+- **Police radio**: a car in one of the 13 colours is called by it. A colour of your own is not named: the police say the
+  car alone, from the game's own recordings. The one phrase that has no car in it, only "a red sports car", is left out then;
+  the HSV Coupe GTS and the Ferrari 360 Spider NFS Edition have no other, as the game never names them.
+- **Shine**: gloss, metallic or pearl. Auto takes what the game's own nearest colours have.
+- **+** adds a colour to a racing car or an NFS Edition, up to 10 each: first the 13 colours of the police radio are
+  offered, or a copy of the skin in view. You choose it in the car select, and the rivals drive in it too, on the PS2
+  and in the PC port; a PS2 game for two shows the first 8. **Delete this colour** takes it away again. Police and
+  traffic cars take no more colours, theirs can be repainted.
+- **NFS Edition (PC)**: the BMW M5 and the BMW Z8 have an NFS Edition in the PC port (from 0.20, Options > Extras > Extra Cars &
+  Liveries). When the game's folder has the port's `speed.exe`, their skins stand after the car's own ones: look at them in
+  3D, repaint them, edit them in an image editor, take the original back. A changed one is a PNG in `data\replace`; more
+  colours cannot be added to them. A car put in the place of the M5 or the Z8 is its NFS Edition too.
+- **Extra (PC)**: the colours the PC port adds to ten of the game's cars by the same option (the BMW M5, the Viper GTS, the
+  Corvette Z06, the F1 LM, the 911 Turbo, the XKR, the Diablo, the Murcielago, the Speedster and the VX220) are shown and
+  changed the same way.
+- **Not in the game**: five skins lie in the game's files that no car shows (the BMW M5 and Z8, the 360 Spider and Challenge, the
+  Jaguar XKR). **Copy to the car's colours** under such a skin, and under one of the port's, makes it a colour of the car: for
+  the car select, for the rivals, on the PS2 too.
 
 ### Model
 
@@ -181,7 +207,13 @@ bones they move by.
 
 - Every screen of the menus and the HUD, drawn as the game draws it, with the game's own fonts and pictures.
 - Drag an object on the preview, or change its fields: position, scale, layer, visible or not, colour and transparency,
-  text, and picture.
+  text, and picture. A colour is chosen in a palette and is seen on the screen while it is being chosen.
+- The HUD is drawn with the minimap, whose place and size are in the game's code and not in its files: 3D, 2D or the whole
+  track, at its own place or at the bottom, where the PC port can have it. It cannot be moved here; it is there to
+  place the rest of the HUD around it.
+- **Minimap colours:** the road and the dark ground, on every track at once, on the PS2 too; and in the PC port (0.21 and
+  later) the marks: you, the rivals, the police, the roadblocks, the start, the ghost, the second player, and the two of Be The
+  Cop. The map shows one mark of each kind, and one button brings the game's own colours back.
 - **As the port draws them** shows the menus with the Windows port's own pages and rows (Graphics, Controls, Profiles
   and others), to look at. **Take them from the port...** starts the game for a few seconds to read them.
 
@@ -261,9 +293,9 @@ A mod as one file (`.hp2mod`) to share: a name, an author, a version, a descript
   and whether any of them is changed already, by you or by another mod, or belongs to another region's disc.
 - **Remove the mod...** puts back what it replaced. Mods can be removed in any order.
 - Two mods may change the same file, and a mod goes over your own changes: what each changed goes in. Skins of different
-  cars in `CARS\TEXTURES.tex`, numbers of different cars in `GLOBALB.BUN`, texts and models in one file all stay. Where both
-  changed the same thing the later one's is taken, and the log names it. A file that cannot be put together this way
-  goes in whole.
+  cars in `CARS\TEXTURES.tex`, numbers of different cars, added colours and a mod's own new pictures in `GLOBALB.BUN`,
+  texts and models in one file all stay. Where both changed the same thing the later one's is taken, and the log names it. A file that cannot be
+  put together this way goes in whole.
 - A damaged file is refused and changes nothing.
 
 ## Disc image

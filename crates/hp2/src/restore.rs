@@ -12,17 +12,18 @@ use rustc_hash::FxHashMap;
 use crate::assets::{self, CAR_TEXTURES, GLOBALB};
 use crate::car::{self, CarType};
 use crate::chunk::*;
+use crate::colour;
 use crate::history::{orig, under};
 use crate::physics::Values;
 use crate::stage::{self, Bytes, Files};
 use crate::stats::Stats;
 use crate::tex::{self, Texture};
 use crate::text::{self, LangFile};
-use crate::{Line, Res, line, screens};
+use crate::{Line, Res, extra, line, screens};
 
 pub const FRONTB: &str = "FRONTEND/FRONTB.BUN";
 /// GLOBALB: 64-byte records {car type's index, skin number, name[32], paint, material, swatch, ...} (GetSkinInfo 0x188180).
-const SKIN_INFO: u32 = 0x34601;
+pub(crate) const SKIN_INFO: u32 = 0x34601;
 pub const LAMPS: [&str; 2] = ["HEADLIGHT", "BRAKELIGHT"];
 pub const OWN_KINDS: [&str; 3] = ["SKIN", LAMPS[0], LAMPS[1]];
 
@@ -57,11 +58,16 @@ pub fn restore_car(data: &Path, car: &str, log: &mut dyn FnMut(Line)) -> Res<Fil
         if let Some(was) = original(&path)? {
             let now = stage::read(&path)?;
             cars.extend(spoilt_namesake(data, &car, &now, &was, log)?);
-            let mut new = now.to_vec();
+            let added = colour::added(&now)?.len();
+            let mut new = colour::without(&now, &car)?;
+            if new != **now {
+                log(line!("%s: %d added colours taken away", &car, added - colour::added(&new)?.len()));
+            }
             for c in &cars {
                 skins_back(&mut new, &was, c)?;
                 records_back(&mut new, &was, c)?;
             }
+            new = colour::tidy(&new)?;
             if plate_back(&mut new, &was, &car)? {
                 log(line!("%s: number plate back to the game's own", &car));
             }
@@ -71,6 +77,10 @@ pub fn restore_car(data: &Path, car: &str, log: &mut dyn FnMut(Line)) -> Res<Fil
         }
     }
     out.extend(menus_back(data, &cars, log)?);
+    let port = extra::of(data);
+    for c in port.of_model(&car) {
+        out.extend(port.back(data, c)?);
+    }
     Ok(out)
 }
 
@@ -124,9 +134,27 @@ pub fn unshare(buf: &mut Vec<u8>, was: Option<&[u8]>, car: &str, log: &mut dyn F
     Ok(())
 }
 
+/// One skin of the car as the original pack has it.
+pub(crate) fn skin_back(buf: &mut Vec<u8>, was: &[u8], car: &str, number: i32) -> Res<bool> {
+    let car = car.to_uppercase();
+    let names = [format!("{car}_SKIN{number}"), format!("{car}_SKIN{number}B")];
+    let old = tex::read_textures(was).into_iter().filter(|t| names.contains(&t.name.to_uppercase())).collect();
+    let back = pictures_back(buf, was, old)?;
+    if !back.is_empty() {
+        *buf = or_original(std::mem::take(buf), was);
+    }
+    Ok(!back.is_empty())
+}
 /// The car's pictures of these kinds as the original pack has them; the other cars' are not touched.
 pub fn own_pictures_back(buf: &mut Vec<u8>, was: &[u8], car: &str, kinds: &[&str], log: &mut dyn FnMut(Line)) -> Res<bool> {
-    let old: Vec<Texture> = tex::read_textures(was).into_iter().filter(|t| is_own(t, car, kinds)).collect();
+    let back = pictures_back(buf, was, tex::read_textures(was).into_iter().filter(|t| is_own(t, car, kinds)).collect())?;
+    if !back.is_empty() {
+        log(line!("put back as the game has them: %s", back.join(", ")));
+    }
+    Ok(!back.is_empty())
+}
+/// Pictures of the original pack put back into buf. Answers the names of those that were others.
+fn pictures_back(buf: &mut Vec<u8>, was: &[u8], old: Vec<Texture>) -> Res<Vec<String>> {
     let read = |buf: &[u8]| -> FxHashMap<u32, Texture> { tex::read_textures(buf).into_iter().map(|t| (t.hash, t)).collect() };
     let mut now = read(buf);
     // one that still shows another's pixels, and those were changed: it needs its own first
@@ -150,18 +178,26 @@ pub fn own_pictures_back(buf: &mut Vec<u8>, was: &[u8], car: &str, kinds: &[&str
             back.push(n.name.clone());
         }
     }
-    if !back.is_empty() {
-        log(line!("put back as the game has them: %s", back.join(", ")));
+    // what shows their pixels got its palette with them
+    let ids: Vec<u32> = old.iter().map(|t| t.hash).collect();
+    for t in tex::read_textures(was).iter().filter(|t| t.palette_size != 0 && ids.contains(&t.parent)) {
+        let Some(n) = now.get(&t.hash).filter(|n| n.parent == t.parent && n.palette_size == t.palette_size) else { continue };
+        let at = n.palette_place();
+        buf[at].copy_from_slice(t.raw(was).1);
     }
-    Ok(!back.is_empty())
+    Ok(back)
 }
 
-/// The original's bytes when every texture of buf is the original's (a picture that had another size and went back leaves
-/// its old room in the file), otherwise buf.
+/// The original's bytes when every texture of buf looks as the original's (a picture that had another size and went back, or one
+/// that got pixels of its own, leaves its old room in the file), otherwise buf.
 fn or_original(buf: Vec<u8>, was: &[u8]) -> Vec<u8> {
     let (a, b) = (tex::read_textures(&buf), tex::read_textures(was));
-    let kind = |t: &Texture| (t.name.clone(), t.hash, t.parent, t.width, t.height, t.bpp, t.image_size, t.palette_size);
-    let same = |(t, o): (&Texture, &Texture)| kind(t) == kind(o) && (t.parent != 0 || t.raw(&buf) == o.raw(was));
+    let kind = |t: &Texture| (t.name.clone(), t.hash, t.width, t.height, t.bpp, t.image_size, t.palette_size);
+    fn image<'a>(t: &Texture, all: &[Texture], b: &'a [u8]) -> Option<&'a [u8]> {
+        let of = if t.parent == 0 { Some(t) } else { all.iter().rfind(|p| p.hash == t.parent) };
+        of.map(|t| t.raw(b).0)
+    }
+    let same = |(t, o): (&Texture, &Texture)| kind(t) == kind(o) && t.raw(&buf).1 == o.raw(was).1 && image(t, &a, &buf) == image(o, &b, was);
     if a.len() == b.len() && a.iter().zip(&b).all(same) { was.to_vec() } else { buf }
 }
 
@@ -186,6 +222,13 @@ pub(crate) fn skin_records(b: &[u8], car: &str) -> Res<BTreeMap<(i32, i32), usiz
 pub fn skins_back(b: &mut [u8], was: &[u8], car: &str) -> Res<()> {
     let (now, old) = (skin_records(b, car)?, skin_records(was, car)?);
     now.iter().filter_map(|(k, r)| Some((*r, *old.get(k)?))).for_each(|(r, o)| b[r..r + 64].copy_from_slice(&was[o..o + 64]));
+    Ok(())
+}
+/// The records of one skin of the car's types.
+pub(crate) fn label_back(b: &mut [u8], was: &[u8], car: &str, number: i32) -> Res<()> {
+    let (now, old) = (skin_records(b, car)?, skin_records(was, car)?);
+    let of = now.iter().filter(|(k, _)| k.1 == number).filter_map(|(k, r)| Some((*r, *old.get(k)?)));
+    of.for_each(|(r, o)| b[r..r + 64].copy_from_slice(&was[o..o + 64]));
     Ok(())
 }
 /// The records of the car's types, whole.

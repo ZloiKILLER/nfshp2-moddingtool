@@ -1,6 +1,8 @@
 //! The pages.
 pub mod cars;
 pub mod changes;
+pub mod choice;
+pub mod colours;
 pub mod disc;
 pub mod donor;
 pub mod figures;

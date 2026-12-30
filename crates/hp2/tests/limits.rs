@@ -79,7 +79,8 @@ fn what_is_over_the_ps2s_room() {
     for f in std::fs::read_dir(from.join("SOUND")).unwrap() {
         let f = f.unwrap().file_name().to_string_lossy().into_owned();
         let up = f.to_uppercase();
-        if ["U1E", "NEWE"].iter().any(|m| up.starts_with(m)) || !(up.ends_with(".MSH") || up.ends_with(".MSB")) {
+        // (the F50's engine is in: the game this was made on had it under its hash)
+        if (["U1E", "NEWE"].iter().any(|m| up.starts_with(m)) && !up.starts_with("NEWETESTAROSA.")) || !(up.ends_with(".MSH") || up.ends_with(".MSB")) {
             continue;
         }
         let b = disc(&from, &format!("SOUND/{f}"));

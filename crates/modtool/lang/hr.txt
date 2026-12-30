@@ -1,0 +1,1357 @@
+Cars	Auti
+Textures	Teksture
+Physics	Fizika
+Tracks	Staze
+Models	Modeli
+Texts & menus	Tekst i izbornici
+Texts	Tekstovi
+Menu screens	Zasloni izbornika
+Sound & movies	Zvuk i filmovi
+Music	Glazba
+Sounds	Zvukovi
+Movies	Filmovi
+Underground car	Auto iz Undergrounda
+Disc image	Slika diska
+All files	Sve datoteke
+Changes & mods	Promjene i modovi
+Changes	Promjene
+Mod packages	Paketi modova
+Collapse menu (Ctrl+B)	Sažmi izbornik (Ctrl+B)
+Expand menu (Ctrl+B)	Proširi izbornik (Ctrl+B)
+Game	Igra
+(none)	(nema)
+Change…	Promijeni…
+Reload	Osvježi
+Settings	Postavke
+Help	Pomoć
+About	O programu
+Filter	Filtar
+Log ▴	Dnevnik ▴
+Log ▾	Dnevnik ▾
+ · %d of %d	 · %d od %d
+%s%s · %d s	%s%s · %d s
+● changed	● promijenjeno
+Save to game	Spremi u igru
+Discard changes	Odbaci promjene
+Restore original	Vrati original
+ · PS2 only, the port takes more	 · samo PS2, u port stane više
+   … and %d more	   … i još %d
+PS2 only: the PC port lifts this limit.	Samo PS2: PC port nema to ograničenje.
+THEME	TEMA
+ACCENT COLOUR	BOJA ISTICANJA
+Amber	Jantarna
+Blue	Plava
+Green	Zelena
+Red	Crvena
+Purple	Ljubičasta
+Teal	Tirkizna
+UI SCALE	VELIČINA SUČELJA
+LANGUAGE	JEZIK
+GRAPHICS	GRAFIKA
+Basic	Osnovna
+Advanced	Napredna
+Previews draw as the game does: its lighting, materials and reflections.	Pregledi se crtaju kao u igri: s njezinim osvjetljenjem, materijalima i odrazima.
+Previews use simple lighting.	Pregledi koriste jednostavno osvjetljenje.
+Off	Isklj.
+Check now	Provjeri sada
+Warns when the game's files pass the PS2's memory: picture sizes, sound memory, the jukebox, the cars' memory in a race.	Upozorava kad datoteke igre prijeđu memoriju PS2-a: veličine slika, zvučna memorija, džuboks, memorija za aute u utrci.
+Close	Zatvori
+Limits PS2	Ograničenja PS2-a
+Nothing is over the PS2's limits.	Sve je unutar ograničenja PS2-a.
+\n• … and %d more (in the log)	\n• … i još %d (u dnevniku)
+These are	Ovo je
+Now	Sada
+ (PS2 only; the port takes it)	 (samo PS2; port to prima)
+%s is %dx%d; the PS2's GS draws at most %d a side	%s ima %dx%d; GS na PS2-u crta najviše %d po stranici
+%s (%dx%d, %d-bit) is over the game's texture memory for one picture (%d blocks)	%s (%dx%d, %d-bitna) prelazi memoriju tekstura koju igra ima za jednu sliku (blokova: %d)
+engine bank of %d KB, a race's sound memory has room for %d KB (two players on the largest track)	banka motora ima %d KB, a zvučna memorija utrke prima %d KB (dva igrača na najvećoj stazi)
+grew by %d KB; the 2 MB of sound memory holds the disc's banks with little to spare	narasla je za %d KB; u 2 MB zvučne memorije banke s diska stanu gotovo bez ostatka
+%d genres; the game has room for %d	žanrova: %d; igra prima najviše %d
+%d tracks in %s; the game has room for %d a genre	pjesama: %d u žanru %s; igra prima najviše %d po žanru
+%d tracks; the game has room for %d in all	pjesama: %d; igra ih ukupno prima %d
+the car files grew by %.1f MB, a race has about %d MB free for all the cars (most: %s)	datoteke auta narasle su za %.1f MB, a u utrci je za sve aute slobodno oko %d MB (najviše: %s)
+not checked (%s)	nije provjereno (%s)
+%.2f MB	%.2f MB
+%d KB	%d KB
+%s of %s%s	%s od %s%s
+system	sustav
+track %s	staza %s
+engine %s	motor %s
+Sound memory	Zvučna memorija
+largest track, two players on the two largest engines	najveća staza, dva igrača s dva najveća motora
+Jukebox	Džuboks
+tracks	pjesama
+blocks	blokova
+%d of %d genres, at most %d of %d in a genre	žanrova %d od %d, u žanru najviše %d od %d
+Car files grown	Rast datoteka auta
+a race's free memory, about	slobodna memorija utrke, otprilike
+PS2 only: over the GS's %d a side	samo PS2: više od %d po stranici za GS
+sides up to %d	stranice do %d
+largest %s %dx%d, %s	najveća %s %dx%d, %s
+Pictures of %s	Slike: %s
+Pictures	Slike
+Menu pictures	Slike izbornika
+Select the game folder (the one with speed.exe)	Odaberite mapu igre (onu u kojoj je speed.exe)
+SKIN	SKIN
+MODEL	MODEL
+Export OBJ…	Izvezi OBJ…
+Engine sound	Zvuk motora
+PART	DIO
+TRIANGLES	TROKUTI
+in the game	u igri
+OBJ for %s	OBJ za %s
+Cancel	Odustani
+Export %s	Izvoz: %s
+Each part is saved to %s.obj (the file to edit and import back),\nand the assembled car to %s_whole.obj.	Svaki se dio sprema u %s.obj (datoteka koja se uređuje i uvozi natrag),\na sastavljeni auto u %s_whole.obj.
+Mesh only (UVs, normals, material names; no textures)	Samo mreža (UV, normale, nazivi materijala; bez tekstura)
+With textures	S teksturama
+Default skin (%d)	Zadani skin (%d)
+Selected skins:	Odabrani skinovi:
+All skins (%d), one folder each	Svi skinovi (%d), svaki u svojoj mapi
+ (not in game)	 (nije u igri)
+Level of detail for the whole car	Razina detalja za cijeli auto
+Export…	Izvezi…
+File	Datoteka
+List	Popis
+Tiles	Pločice
+SIZE	VELIČINA
+BITS	BITOVI
+(no pixels of its own)	(nema vlastitih piksela)
+%s · %d x %d · %d bits	%s · %d x %d · bitova: %d
+same as original	isto kao original
+  (too big for the game: skipped)	  (prevelika za igru: preskočena)
+  (over the PS2's 1024 a side)	  (više od 1024 po stranici za PS2)
+Colours	Boje
+model of %s	model: %s
+texts: %s	tekstovi: %s
+menus	izbornici
+bytes	bajtova
+KB	KB
+MB	MB
+GB	GB
+Restore all originals…	Vrati sve originale…
+CHANGED	PROMIJENJENO
+ORIGINAL	ORIGINAL
+MOD	MOD
+FILE	DATOTEKA
+before a save	prije spremanja
+before a restore	prije vraćanja
+before a mod	prije moda
+Restore all originals	Vraćanje svih originala
+Name	Naziv
+Author	Autor
+Version	Verzija
+Description	Opis
+NAME	NAZIV
+VERSION	VERZIJA
+AUTHOR	AUTOR
+INSTALLED	INSTALIRANO
+  by 	  autor: 
+\n… and %d more	\n… i još %d
+\n\nInstall it?	\n\nInstalirati?
+over a change	preko promjene
+over the original	preko originala
+Power, bhp	Snaga, KS
+0-60 mph, s	0-60 mph, s
+Top speed, mph	Najveća brzina, mph
+Wheels and tyres	Kotači i gume
+Lights	Svjetla
+Discard	Odbaci
+%s in %s: reading its cars…	%s u %s: čitanje auta…
+in the menus: 	u izbornicima: 
+model	model
+physics	fizika
+ and 	 i 
+collision	kolizija
+Brakes	Kočnice
+Steering	Upravljač
+Final drive	Završni prijenos
+Drag	Otpor zraka
+Builds a PS2 disc image with all your changes, for PCSX2, OPL or a burned disc. The boot files, the PS2 logo and the system modules come from the original image; the game's archive is rebuilt from the installed game.	Izrađuje sliku diska za PS2 sa svim vašim promjenama, za PCSX2, OPL ili snimanje na disk. Datoteke za pokretanje, logotip PS2 i sistemski moduli uzimaju se iz originalne slike diska; arhiva igre ponovno se sastavlja iz instalirane igre.
+Original image (.iso)	Originalna slika diska (.iso)
+New image	Nova slika diska
+Browse…	Pregledaj…
+Build disc image	Izradi sliku diska
+The original must be the disc the game was installed from; it is only read. Only the game's own files go in: the port's translations, menu pages and settings stay in the port. Resized textures are not recommended on a disc yet (they are listed before the image is built); models much denser than the originals may lose parts of a frame on a PS2. The image is read back and checked after it is built. Try it in PCSX2 before you burn a disc.	Original mora biti disk s kojeg je igra instalirana; on se samo čita. Na sliku diska idu samo datoteke same igre: prijevodi, stranice izbornika i postavke porta ostaju u portu. Teksture promijenjene veličine zasad se ne preporučuju za disk (bit će navedene prije izrade); s modelima mnogo gušćima od originalnih na PS2-u mogu nedostajati dijelovi slike. Nakon izrade slika diska ponovno se čita i provjerava. Isprobajte je u PCSX2 prije nego što snimite disk.
+The original disc image	Originalna slika diska
+The new disc image	Nova slika diska
+%s already exists. Replace it?	%s već postoji. Zamijeniti?
+0-60 mph (s)	0-60 mph (s)
+Top speed (mph)	Najveća brzina (mph)
+Top speed (km/h)	Najveća brzina (km/h)
+Power (BHP)	Snaga (KS)
+Full name	Puni naziv
+Short name	Kratki naziv
+car geometry	geometrija auta
+texture pack	paket tekstura
+bundle	paket
+texts	tekstovi
+movie	film
+sound bank index	indeks zvučne banke
+sound bank	zvučna banka
+music	glazba
+speech	govor
+sound (unused build file)	zvuk (nekorištena datoteka izrade)
+demo replay	demo snimka
+markers	oznake
+cut-scene camera	kamera međuscene
+cut-scene	međuscena
+engine sound curves	krivulje zvuka motora
+speech events	događaji govora
+PS2 module	PS2 modul
+the game's program	program igre
+disc tag	oznaka diska
+PS2 icon	PS2 ikona
+speech table	tablica govora
+the port: the game's file index	port: indeks datoteka igre
+the port: its translations and text overrides	port: njegovi prijevodi i zamjene tekstova
+the port: its cursor	port: njegov pokazivač
+written by the installer for reading; the game does not read it	zapisao ju je instalacijski program radi čitanja; igra je ne čita
+the program opens only JukeboxM.JBC (and the demo disc's)	program otvara samo JukeboxM.JBC (i onaj s demo diska)
+a build file, no reference in the program	datoteka izrade, program je nigdje ne spominje
+a note of the disc	bilješka na disku
+the program asks for PAL.TAG, not this	program traži PAL.TAG, a ne ovu datoteku
+backup: the original, kept by the mod tool	kopija: original koji čuva ovaj program
+not in the game's index: the game can't see it	nije u indeksu igre: igra je ne vidi
+empty in the original	prazna u originalu
+used: the game asks for it by name	koristi se: igra je traži po nazivu
+used: read in the port's test runs	koristi se: pročitana u probnim pokretanjima porta
+used: its numbered family is read	koristi se: čita se njezin numerirani niz
+not seen in the port's test runs (may still be used: cut-scenes, regions, demos)	nije se pojavila u probnim pokretanjima porta (možda se ipak koristi: međuscene, regije, demo)
+Show	Prikaži
+all	sve
+used	korištene
+unused or not seen	nekorištene ili nezabilježene
+port files and backups	datoteke porta i kopije
+empty	prazne
+TYPE	VRSTA
+PAGE	STRANICA
+STATUS	STANJE
+Used: the game asks for the file by name, or the port read it in its test runs (the five recorded demos), or a file of the same numbered family was read. Unused: no name the game builds matches it. Files outside the index belong to the port.	Koristi se: igra datoteku traži po nazivu, ili ju je port čitao u probnim pokretanjima (pet snimljenih demo vožnji), ili je čitana datoteka istog numeriranog niza. Ne koristi se: ne odgovara joj nijedan naziv koji igra slaže. Datoteke izvan indeksa pripadaju portu.
+%d files: %d used, %d unused or not seen	datoteka: %d; korištenih: %d, nekorištenih ili nezabilježenih: %d
+s	s
+mph	mph
+bhp	KS
+Model	Model
+ENGINE TORQUE	OKRETNI MOMENT MOTORA
+Play	Pusti
+Stop	Zaustavi
+SOUND	ZVUK
+SECONDS	SEKUNDE
+Normal	Obična
+HP version	HP verzija
+idle %g · red line %g · max %g rpm	prazni hod %g · crvena zona %g · najviše %g okr/min
+no body	nema karoserije
+no windscreen	nema vjetrobrana
+no hood (foot %.2f m up, roof %.2f m)	nema haube (podnožje na %.2f m visine, krov na %.2f m)
+foot %.2f m ahead, %.2f m up	podnožje %.2f m ispred, na %.2f m visine
+the menus: platform, car cover, the track select's tracks	izbornici: postolje, navlaka za auto, staze sa zaslona za odabir
+the race: spikes, smoke bomb, rocket, barrel, bushes, ticket book, markers, drivers	utrka: šiljci, dimna bomba, raketa, bačva, grmlje, blok s kaznama, oznake, vozači
+the cut-scenes' drivers and cops	vozači i policajci iz međuscena
+the %s's dashboard in the cockpit view	%s: ploča s instrumentima za pogled iz kabine
+texture file	datoteka tekstura
+menu file	datoteka izbornika
+command	naredba
+page	stranica
+car	auto
+track	staza
+texture	tekstura
+sound	zvuk
+Open a disc image…	Otvori sliku diska…
+.iso of any region, or the A0.98 prototype	.iso bilo koje regije ili prototip A0.98
+Select a disc image of the game	Odaberite sliku diska igre
+PS2 disc image	Slika diska za PS2
+Not the game's disc	Nije disk igre
+%s is not a disc image of Hot Pursuit 2 (no NFSHP2\\ZZDATA.BIN, nor DATA.BIN at its root).	%s nije slika diska igre Hot Pursuit 2 (nema NFSHP2\\ZZDATA.BIN ni DATA.BIN u korijenu).
+Open the disc image	Otvaranje slike diska
+The pages read the game's files from a folder: the image is unpacked once (about %.1f GB) into\n\n%s\n\nYour changes are saved there. Yes: unpack there. No: choose another folder.	Program čita datoteke igre iz mape: slika diska raspakira se jednom (oko %.1f GB) u\n\n%s\n\nOndje se spremaju i vaše promjene. Da: raspakiraj ondje. Ne: odaberi drugu mapu.
+Select an empty folder for the disc's files (about %.1f GB)	Odaberite praznu mapu za datoteke diska (oko %.1f GB)
+Folder not empty	Mapa nije prazna
+%s already has a data folder: choose an empty one.	%s već sadrži mapu data: odaberite praznu.
+%s cannot be made: %s	%s nije moguće stvoriti: %s
+Unpacking %s	Raspakiravanje: %s
+Settings…	Postavke…
+Show log	Prikaži dnevnik
+↑ ↓ select    Enter open    Esc close	↑ ↓ odabir    Enter otvori    Esc zatvori
+changed	promijenjeno
+original	original
+Wheels	Kotači
+Body	Karoserija
+Tyres	Gume
+Suspension	Ovjes
+Gearbox	Mjenjač
+Engine	Motor
+Aero	Aerodinamika
+Control	Upravljanje
+General	Općenito
+forward, m	naprijed, m
+left, m	lijevo, m
+up, m	gore, m
+the drawn wheel moved sideways, m	pomak nacrtanog kotača u stranu, m
+m, the box the physics uses	m, okvir koji koristi fizika
+grip when sliding	prianjanje pri klizanju
+m, the wheel drawn	m, nacrtani kotač
+part of the red line	udio crvene zone
+rear's share: 1 rear drive, 0 front, between: four wheel	udio stražnjih: 1 stražnji pogon, 0 prednji, između: na sva četiri
+the limiter starts 100 below	graničnik počinje 100 niže
+torque curve, idle to max RPM evenly	krivulja momenta, ravnomjerno od praznog hoda do najvećih okretaja
+hand brake	ručna kočnica
+front's share	udio prednjih
+top speed, mph	najveća brzina, mph
+1 on the HP versions	1 na HP verzijama
+class 0..9	razred 0..9
+ port	 port
+Text %d	Tekst %d
+Text	Tekst
+SCREENS	ZASLONI
+OBJECT	OBJEKT
+Layer (0–28)	Sloj (0–28)
+Show hidden objects	Prikaži skrivene objekte
+ [port: %s]	 [port: %s]
+text	tekst
+picture	slika
+ (hidden)	 (skriveno)
+The port's menus	Izbornici porta
+The game will start for a few seconds to load its menus, then close by itself. Continue?	Igra će se pokrenuti na nekoliko sekundi da učita svoje izbornike, a zatim će se sama zatvoriti. Nastaviti?
+Play original	Pusti original
+TRACKS	PJESME
+Move up	Pomakni gore
+Move down	Pomakni dolje
+SOUND OF A TRACK	ZVUK PJESME
+ALL GAME SOUND	SAV ZVUK IGRE
+TRACK	PJESMA
+genre	žanr
+kind	vrsta
+size	veličina
+stereo	stereo
+mono	mono
+, loops	, petlja
+bank %d  %s	banka %d  %s
+%d clips	isječaka: %d
+clip %d	isječak %d
+Artist	Izvođač
+Title	Naslov
+Album	Album
+Genre	Žanr
+Plays	Svira
+Track %d	Pjesma %d
+New track: %s	Nova pjesma: %s
+ (%d of %d)	 (%d od %d)
+reading %s…	čitanje: %s…
+a track of its own: not in the original	vlastita pjesma: nema je u originalu
+replaced: click a waveform to play it from there, or use Play / Play original	zamijenjeno: kliknite valni oblik za slušanje od tog mjesta ili koristite „Pusti” / „Pusti original”
+can't read it: %s	nije moguće pročitati: %s
+Select a movie	Odaberite film
+MOVIE	FILM
+Video for %s	Videozapis za %s
+Sound	Zvuk
+Quality	Kvaliteta
+end (%d frames)	kraj (kadrova: %d)
+frame %d of %d, %.1f s	kadar %d od %d, %.1f s
+Select a sound to see its waveform	Odaberite zvuk da vidite njegov valni oblik
+Current	Sadašnja
+Original	Original
+Side by side	Usporedno
+Space: switch	Razmaknica: prebaci
+Show transparency (A)	Prikaži prozirnost (A)
+Wheel: zoom   Drag: pan	Kotačić: zum   Povlačenje: pomak
+ · original %d x %d	 · original %d x %d
+%s — viewer	%s — prikaz
+Detail	Razina detalja
+Skin	Skin
+Wireframe	Žičani prikaz
+Hood camera	Kamera na haubi
+Behind the windscreen (m)	Iza vjetrobrana (m)
+Higher (m)	Više (m)
+Looking down (deg)	Pogled dolje (°)
+Lens across 16:9 (deg)	Objektiv po širini 16:9 (°)
+The port's	Kao u portu
+Left drag: rotate   Right drag or wheel: zoom   Middle drag: pan	Lijeva tipka: okretanje   Desna tipka ili kotačić: zum   Srednja tipka: pomak
+No hood view for this car (%s)	Ovaj auto nema pogled s haube (%s)
+eye %.2f m %s the middle, %.2f m up; lens %d (%s)	kamera %.2f m %s sredine, na %.2f m visine; objektiv %d (%s)
+ahead of	ispred
+behind	iza
+%s: %d triangles (body %d)	%s: trokuta %d (karoserija %d)
+%d triangles	trokuta: %d
+%s: %d triangles	%s: trokuta %d
+Racing routes	Trkaće rute
+Road edges	Rubovi ceste
+AI lines	AI linije
+Traffic lanes	Trake prometa
+Top	Odozgo
+Free	Slobodno
+Driver	Vozač
+Scene	Scena
+Collision	Kolizija
+Lanes	Putanje
+Marks	Oznake
+Starting grids	Startne pozicije
+Start lines and split points	Startne linije i točke prolaznog vremena
+Replay cameras	Kamere reprize
+Camera trigger zones (map views)	Zone okidanja kamera (na karti)
+%s  —  %s triangles  ·  %s collision polygons  ·  %d routes, %d of them traffic	%s  —  trokuta %s  ·  poligona kolizije %s  ·  ruta %d, od toga prometnih %d
+1 view	1 prikaz
+4 views	4 prikaza
+Direction	Smjer
+Forward	Naprijed
+Backward	Unatrag
+Grid position	Mjesto na startu
+Go there	Idi tamo
+Drive on collision	Vožnja po koliziji
+Lanes layer	Sloj putanja
+Marks layer	Sloj oznaka
+Overview	Pregled
+Measure	Mjerenje
+LANES	PUTANJE
+COLLISION	KOLIZIJA
+Map: drag to pan   Wheel: zoom   W A S D: move   Right-click: place the driver	Karta: povlačenje za pomak   Kotačić: zum   W A S D: kretanje   Desni klik: postavi vozača
+Left drag: rotate   Wheel or right drag: zoom   Middle drag: pan   W A S D Q E: fly (Shift: faster)	Lijeva tipka: okretanje   Kotačić ili desna tipka: zum   Srednja tipka: pomak   W A S D Q E: let (Shift: brže)
+Driver: W accelerate   S brake/reverse   A D steer   Shift: more power   Left drag: look around	Vozač: W gas   S kočnica/unatrag   A D skretanje   Shift: više snage   Lijeva tipka: razgledavanje
+Driver: W A S D move   Q E down/up   Shift: faster   Left drag: look around	Vozač: W A S D kretanje   Q E dolje/gore   Shift: brže   Lijeva tipka: razgledavanje
+Measuring: click to add a point   Backspace: remove the last point   Esc: clear	Mjerenje: klik dodaje točku   Backspace: ukloni zadnju točku   Esc: obriši sve
+   ·   Click: inspect	   ·   Klik: podaci o mjestu
+   ·   Double-click: one view / four views	   ·   Dvoklik: jedan prikaz / četiri prikaza
+no collision surface there	tamo nema površine kolizije
+x %.1f  y %.1f: no collision polygon there	x %.1f  y %.1f: tamo nema poligona kolizije
+wall	zid
+underside	donja strana
+infinitely high	beskonačna visina
+tall (heights x4)	velika visina (visine x4)
+polygon %d · %s (terrain %d) · flags 0x%02x%s · %d corners · slope %.0f° · x %.1f  y %.1f  z %.2f	poligon %d · %s (podloga %d) · zastavice 0x%02x%s · kutova %d · nagib %.0f° · x %.1f  y %.1f  z %.2f
+ruler: x %.1f  y %.1f  z %.2f — click the next point	ravnalo: x %.1f  y %.1f  z %.2f — kliknite sljedeću točku
+ruler: %d points · last %.1f m · total %.1f m (%.1f m on the map) · height %+.1f m	ravnalo: točaka %d · zadnja dionica %.1f m · ukupno %.1f m (%.1f m na karti) · visina %+.1f m
+Collision and lanes of %s	Kolizija i putanje: %s
+can't save %s: %s	nije moguće spremiti %s: %s
+saved %s (and %s.mtl), in the same space as the track's _world.obj	spremljeno: %s (i %s.mtl), u istom prostoru kao datoteka _world.obj te staze
+this track has no %s starting grid	ova staza nema startnih pozicija (%s)
+no road under the driver: collision driving is off	pod vozačem nema ceste: vožnja po koliziji je isključena
+the end of the road surface	kraj površine ceste
+%d km/h   x %.0f  y %.0f  z %.1f   %s	%d km/h   x %.0f  y %.0f  z %.1f   %s
+none	nema
+road	cesta
+dirt	zemlja
+dirt road	zemljana cesta
+puddle	lokva
+deep water	duboka voda
+grass	trava
+sand	pijesak
+snow	snijeg
+dirt shoulder	zemljana bankina
+sand shoulder	pješčana bankina
+snow shoulder	snježna bankina
+sidewalk	pločnik
+snow sidewalk	snježni pločnik
+rock	stijena
+wood wall	drveni zid
+cactus wall	zid od kaktusa
+solid wall	čvrsti zid
+boardwalk	daščana šetnica
+cobblestone	kamene kocke
+mud puddle	blatna lokva
+rough road	neravna cesta
+grass shoulder	travnata bankina
+autumn leaves	jesensko lišće
+autumn leaves shoulder	bankina s jesenskim lišćem
+mulch	malč
+mulch shoulder	bankina s malčem
+road (autumn)	cesta (jesen)
+plant	biljka
+post	stup
+metal grate	metalna rešetka
+pothole	rupa na cesti
+How to use the modding suite	Kako koristiti program
+OK	U redu
+About - %s	O programu - %s
+Version %s\nMade by %s, %s	Verzija %s\nAutor: %s, %s
+Home	Početna
+What would you like to change?	Što želite promijeniti?
+The game: %s	Igra: %s
+Repaint a car	Preboji auto
+Its skins, as pictures for any image editor	Njegovi skinovi, kao slike za bilo koji uređivač slika
+Replace a model	Zamijeni model
+A car's shape from Blender or any 3D program	Oblik auta iz Blendera ili bilo kojeg 3D programa
+Speed and handling	Brzina i upravljivost
+Power, grip, brakes, gears, top speed	Snaga, prianjanje, kočnice, mjenjač, najveća brzina
+Add music	Dodaj glazbu
+Your own tracks in the jukebox	Vlastite pjesme u džuboksu
+Install a mod	Instaliraj mod
+A .hp2mod file; it can be taken out again	Datoteka .hp2mod; mod se može i ukloniti
+Make your own mod	Napravi svoj mod
+Your changes as one file to share	Vaše promjene u jednoj datoteci za dijeljenje
+Changes wait at the bottom of the window until you press Save to game. The original files are always kept, so anything can be put back.	Promjene čekaju na dnu prozora dok ne pritisnete „Spremi u igru”. Originalne datoteke uvijek se čuvaju, pa se sve može vratiti.
+Which game do you want to change?	Koju igru želite mijenjati?
+Choose the game's folder…	Odaberi mapu igre…
+Open a disc image (.iso)…	Otvori sliku diska (.iso)…
+The folder is the PC port's, the one with speed.exe. A disc image of the PS2 game of any region is unpacked once into a folder beside it.	To je mapa PC porta, ona u kojoj je speed.exe. Slika diska igre za PS2 bilo koje regije raspakira se jednom u mapu pokraj nje.
+There is no game in %s any more.	U %s više nema igre.
+No game is open yet.	Nijedna igra još nije otvorena.
+People & things	Ljudi i predmeti
+My changes	Moje promjene
+Mods	Modovi
+From Underground	Iz Undergrounda
+Racing	Trkaći
+Police	Policija
+Traffic	Promet
++ From Underground…	+ Iz Undergrounda…
+Skins	Skinovi
+In menus	U izbornicima
+%s mph	%s mph
+folder %s	mapa %s
+%s BHP	%s KS
+0-60 in %s s	0-60 za %s s
+Restore the whole car	Vrati cijeli auto
+Put the original %s back: its model, skins, physics, engine and names in the menus?\n\nThe other cars stay as they are.	Vratiti original: %s? Vraćaju se model, skinovi, fizika, zvuk motora i nazivi u izbornicima.\n\nOstali auti ostaju kakvi jesu.
+It is the original already.	Ovo je već original.
+it is the original already	već je original
+the original %s	original: %s
+Edit in an image editor	Otvori u uređivaču slika
+Take from a file…	Učitaj iz datoteke…
+Save as PNG…	Spremi kao PNG…
+Every save in the image editor comes here by itself. A picture of another size is scaled to the skin's.	Svako spremanje u uređivaču slika automatski stiže ovamo. Slika druge veličine prilagođava se veličini skina.
+All pictures of this car…	Sve slike ovog auta…
+← Back to the skins	← Natrag na skinove
+(no picture)	(nema slike)
+Skin %d of %d	Skin %d od %d
+This skin has no picture of its own.	Ovaj skin nema vlastitu sliku.
+A picture for skin %d of %s	Slika za skin %d auta %s
+skin %d of %s	%2$s – skin %1$d
+Save the skin as	Spremi skin kao
+save %s	spremanje: %s
+saved %s	spremljeno: %s
+Replace the model…	Zamijeni model…
+Save as OBJ…	Spremi kao OBJ…
+Original model	Originalni model
+Open in a window	Otvori u prozoru
+Save the car as OBJ, change it in Blender or another 3D program, and take the same OBJ back: parts go to the parts of their names.	Spremite auto kao OBJ, izmijenite ga u Blenderu ili drugom 3D programu i učitajte isti OBJ natrag: dijelovi idu na mjesto dijelova istog naziva.
+Details: the car's parts ▾	Detalji: dijelovi auta ▾
+Details: the car's parts ▴	Detalji: dijelovi auta ▴
+Save selected parts…	Spremi odabrane dijelove…
+Changed parts: %d	Promijenjenih dijelova: %d
+read %s	čitanje: %s
+Select parts first.	Najprije odaberite dijelove.
+Folder for the model	Mapa za model
+save the model of %s	spremanje modela: %s
+saved in %s	spremljeno u %s
+Put the original model of %s back? Its skins and physics stay.	Vratiti originalni model: %s? Skinovi i fizika ostaju.
+the original model of %s	%s – originalni model
+Weight	Masa
+kg	kg
+Engine power	Snaga motora
+× original	× original
+Tyre grip	Prianjanje guma
+Speed limiter	Graničnik brzine
+Gears	Broj brzina
+Air drag	Otpor zraka
+NOW	SADA
+COMPARE WITH	USPOREDI S
+Its original	Original
+ALL NUMBERS	SVI BROJEVI
+Show every number	Prikaži sve brojeve
+Hide them	Sakrij ih
+Original numbers	Originalni brojevi
+Save to a file…	Spremi u datoteku…
+Enter, or leaving the field, takes the number.	Broj se prihvaća tipkom Enter ili izlaskom iz polja.
+The game has no physics of this car.	Igra nema fiziku za ovaj auto.
+%s: a number is needed, not %s	%s: potreban je broj, a ne %s
+%s: from %g to %g	%s: od %g do %g
+%s: a whole number	%s: cijeli broj
+%s (HP version)	%s (HP verzija)
+Save the numbers as	Spremi brojeve kao
+A file of car numbers	Datoteka s brojevima auta
+%s is not a file of car numbers	%s nije datoteka s brojevima auta
+%s: no such car type, skipped	%s: nema takvog auta, preskočeno
+%s: no field %s, skipped	%s: nema polja %s, preskočeno
+take %s	učitavanje: %s
+ENGINE SOUND	ZVUK MOTORA
+Replace with a file…	Zamijeni datotekom…
+Save selected as WAV…	Spremi odabrano kao WAV…
+Save all as WAV…	Spremi sve kao WAV…
+Take a folder of WAVs…	Učitaj mapu s WAV-ovima…
+Original sound	Originalni zvuk
+Double-click a sound to hear it.	Dvokliknite zvuk da ga čujete.
+This car has no engine sound of its own.	Ovaj auto nema vlastiti zvuk motora.
+The same sound is in: %s. A change is heard in all of them.	Isti zvuk imaju: %s. Promjena se čuje kod svih.
+Only this car has this sound.	Samo ovaj auto ima taj zvuk.
+Put the original sounds back: %s?	Vratiti originalne zvukove: %s?
+What the car select screen shows, in every language of the game. These are only words: the car itself is on the Physics tab.	Što prikazuje zaslon za odabir auta, na svim jezicima igre. To su samo natpisi: sam auto mijenja se na kartici „Fizika”.
+The menus have no line for this car: the player never chooses it.	Izbornici nemaju redak za ovaj auto: igrač ga nikad ne bira.
+Sedan	Limuzina
+Sedan 2	Limuzina 2
+Ambulance	Hitna pomoć
+Bus	Autobus
+Coupe	Kupe
+Fire engine	Vatrogasno vozilo
+Hatchback	Hatchback
+Hatchback 2	Hatchback 2
+Minivan	Monovolumen
+Panel van	Furgon
+Parcel van	Dostavni furgon
+Pickup	Pickup
+Taxi	Taksi
+Taxi 2	Taksi 2
+%s (overcast)	%s (oblačno)
+%s (sunset)	%s (zalazak sunca)
+%s (dawn)	%s (zora)
+%s (sunrise)	%s (izlazak sunca)
+Track %s	Staza %s
+pictures	slike
+Not saved:	Nije spremljeno:
+ and %d more	 i još %d
+%d changes	promjena: %d
+Another job is still running:\n%s\n\nTry again when it is done.	Još traje drugi posao:\n%s\n\nPokušajte ponovno kad završi.
+One moment	Samo trenutak
+%s cannot be written: the game is running. Close it and try again.	U %s nije moguće pisati: igra je pokrenuta. Zatvorite je i pokušajte ponovno.
+%s cannot be written: Windows does not let this program write into the game's folder. Start the program as administrator, or move the game out of Program Files.	U %s nije moguće pisati: Windows ne dopušta ovom programu pisanje u mapu igre. Pokrenite program kao administrator ili premjestite igru iz mape Program Files.
+%s cannot be written: it is read-only, or another program has it open.	U %s nije moguće pisati: datoteka je samo za čitanje ili je otvorena u drugom programu.
+The disk is full.	Disk je pun.
+Not done	Nije učinjeno
+Nothing changed	Ništa nije promijenjeno
+\n\nKeep the change?	\n\nZadržati promjenu?
+Look at this first	Najprije pogledajte ovo
+The game has it so already.	U igri je već tako.
+Not as typed	Nije kako je upisano
+Discard everything that is not saved?\n\n%s	Odbaciti sve što nije spremljeno?\n\n%s
+saved to the game: %d files	spremljeno u igru, datoteka: %d
+Saved	Spremljeno
+The game is running: it shows the changes after you start it again.	Igra je pokrenuta: promjene će se vidjeti kad je ponovno pokrenete.
+save to the game	spremanje u igru
+Not saved	Nije spremljeno
+Save the changes to the game before closing?	Spremiti promjene u igru prije zatvaranja?
+Save the changes to the game open now, before the other one is opened?	Spremiti promjene u sada otvorenu igru prije nego što se otvori druga?
+open the game in %s	otvaranje igre iz mape %s
+%s: opened as unpacked before, %s	%s: otvoreno iz ranije raspakirane mape, %s
+game: %s (%d cars)	igra: %s (auta: %d)
+choose the game's folder first	najprije odaberite mapu igre
+the game has no car type %s	igra nema auto %s
+physics of %s	%s – fizika
+%s %d: no such text id, skipped (new ids are not possible)	%s %d: nema teksta s tim brojem, preskočeno (novi brojevi nisu mogući)
+%d texts	tekstova: %d
+1 text	1 tekst
+menu texts of %s	%s – tekstovi u izbornicima
+%d skins of %s	%2$s – skinova: %1$d
+picture %s	slika %s
+%d pictures of %s	%2$s – slika: %1$d
+no PNG files there	tamo nema PNG datoteka
+%s: cannot be read (%s)	%s: nije moguće pročitati (%s)
+%s has no skin %d	%s nema skin %d
+the layer is a number from %d to %d	sloj je broj od %d do %d
+menu screens in %s	zasloni izbornika u %s
+models of %s	%s – modeli
+%s as the original	%s – vraćanje na original
+The program to edit pictures with	Program za uređivanje slika
+Programs	Programi
+%s is open in the image editor: every save there comes here by itself	%s je otvoreno u uređivaču slika: svako spremanje ondje automatski stiže ovamo
+Select a picture	Odaberite sliku
+Take from PNG files…	Učitaj iz PNG datoteka…
+Save selected as PNG…	Spremi odabrano kao PNG…
+Save all as PNG…	Spremi sve kao PNG…
+A PNG goes to the picture of its own name. One of another size gives the picture that size.	PNG ide na mjesto slike istog naziva. Ako je druge veličine, slika dobiva tu veličinu.
+PICTURE	SLIKA
+shares another picture's pixels	dijeli piksele s drugom slikom
+changed (original: %d x %d); click it to see both	promijenjena (original: %d x %d); kliknite da vidite obje
+Select one picture first.	Najprije odaberite jednu sliku.
+%s shows another picture's pixels: edit that one.	%s prikazuje piksele druge slike: uredite nju.
+take %d pictures	učitavanje slika: %d
+PNGs to take (each goes to the picture of its name)	PNG-ovi za učitavanje (svaki ide na mjesto slike istog naziva)
+Not taken	Nije učitano
+There are no pictures of these names here:\n%s\n\nA PNG must have the picture's name, as Save as PNG gives it.	Ovdje nema slika s ovim nazivima:\n%s\n\nPNG mora imati naziv slike, kakav daje „Spremi kao PNG”.
+Another size	Druga veličina
+These PNGs are not the size of their pictures:\n\n%s%s\n\nYes: the pictures take the new size (sharper, and the file grows; the game has about 5 MB of memory free for all the cars of a race).\nNo: leave these out.	Ovi PNG-ovi nisu iste veličine kao njihove slike:\n\n%s%s\n\nDa: slike dobivaju novu veličinu (oštrije su, a datoteka raste; igra ima oko 5 MB slobodne memorije za sve aute u utrci).\nNe: ti se PNG-ovi izostavljaju.
+%d of them have 16 colours in the game. Give them 256? They keep more detail and take twice the memory.	Neke od njih u igri imaju 16 boja (slika: %d). Dati im 256? Zadržat će više detalja, a zauzeti dvostruko više memorije.
+Save as PNG	Spremanje u PNG
+Select pictures first.	Najprije odaberite slike.
+Folder for the PNG files	Mapa za PNG datoteke
+save %d pictures	spremanje slika: %d
+%d pictures saved in %s	spremljeno slika: %d, u %s
+Put the original %s back?\n\nIt holds: %s. Everything changed in it goes back, on other pages too.	Vratiti original datoteke %s?\n\nSadrži: %s. Vraća se sve što je u njoj promijenjeno, i na drugim stranicama.
+The PC port shows its own text instead in: %s.	PC port umjesto toga prikazuje vlastiti tekst: %s.
+Edit…	Uredi…
+Double-click a line does the same.	Isto se postiže dvoklikom na redak.
+AS A TABLE	KAO TABLICA
+Save as a table…	Spremi kao tablicu…
+Take a table…	Učitaj tablicu…
+For Excel, LibreOffice or any text editor (tab-separated, UTF-8). Only the letters the game has can be shown.	Za Excel, LibreOffice ili bilo koji uređivač teksta (odvojeno tabulatorima, UTF-8). Mogu se prikazati samo slova koja igra ima.
+PC PORT	PC PORT
+Show the port's texts	Prikaži tekstove porta
+The PC port has texts of its own in data\\lang. They are only shown here, and they win over the game's.	PC port ima vlastite tekstove u data\\lang. Ovdje se samo prikazuju, a imaju prednost pred tekstovima igre.
+ID	ID
+port	port
+Select a line first.	Najprije odaberite redak.
+This text is the PC port's own: it is in data\\lang, one file for each language.	Ovaj tekst pripada PC portu: nalazi se u data\\lang, po jedna datoteka za svaki jezik.
+Save the table as	Spremi tablicu kao
+Table	Tablica
+%d texts saved in %s	spremljeno tekstova: %d, u %s
+A table of texts	Tablica tekstova
+%s is not a table of texts	%s nije tablica tekstova
+Put the original texts back in every language? The cars' names and figures in the menus are texts too.	Vratiti originalne tekstove na svim jezicima? Nazivi i brojke auta u izbornicima također su tekstovi.
+the original texts	originalni tekstovi
+ON THE SCREEN	NA ZASLONU
+Height ×	Visina ×
+Width ×	Širina ×
+Colour (RGBA)	Boja (RGBA)
+Number of its text (0: the text above)	Broj njegova teksta (0: tekst iznad)
+Picture	Slika
+Visible	Vidljivo
+Save the picture of it…	Spremi sliku zaslona…
+THE PORT'S MENUS	IZBORNICI PORTA
+As the port draws them	Kako ih crta port
+The game's files	Datoteke igre
+Take them from the port…	Učitaj ih iz porta…
+The PC port moves some of these in its own code. This starts the game for a few seconds to see where; that view is only to look at.	PC port neke od njih pomiče vlastitim kodom. Igra će se zato pokrenuti na nekoliko sekundi da se vidi kamo; taj je prikaz samo za gledanje.
+Drag an object to move it. The game's own code still moves some of them (slides, the scrolling text, the car list) and fills in the texts it prints.	Povucite objekt da ga pomaknete. Neke od njih i dalje pomiče sam kod igre (klizanja, pomični tekst, popis auta), a on i upisuje tekstove koje ispisuje.
+The port's menus are not taken yet: press Take them from the port first.	Izbornici porta još nisu učitani: najprije pritisnite „Učitaj ih iz porta”.
+(no name)	(bez naziva)
+The number does not fit.	Broj ne stane.
+The game's letters have no %s here.	Među slovima igre ovdje nema %s.
+A colour is eight signs, RRGGBBAA: FF000080 is a full red.	Boja se piše s osam znakova, RRGGBBAA: FF000080 je potpuno crvena.
+There is no picture %s.	Nema slike %s.
+A number is needed, not %s.	Potreban je broj, a ne %s.
+There is no speed.exe in this game's folder.	U mapi ove igre nema datoteke speed.exe.
+the game gave nothing: this needs the port 0.11 or newer	igra nije dala ništa: potreban je port 0.11 ili noviji
+the port's menus: %d screens	izbornici porta, zaslona: %d
+take the port's menus	učitavanje izbornika porta
+Save the picture as	Spremi sliku kao
+New video for %s	Novi videozapis za %s
+Small file	Mala datoteka
+Good	Dobra
+Best	Najbolja
+Choose a WAV…	Odaberi WAV…
+None: the movie is silent.	Nema: film je bez zvuka.
+Sound for the movie	Zvuk za film
+MOVIES	FILMOVI
+Replace with a video…	Zamijeni videozapisom…
+Save as AVI…	Spremi kao AVI…
+Save all…	Spremi sve…
+Any video will do (MP4, AVI, MKV…): it is made the movie's size at 30 frames a second. A movie saved as AVI plays in any player.	Može bilo koji videozapis (MP4, AVI, MKV…): dobit će veličinu filma i 30 kadrova u sekundi. Film spremljen kao AVI radi u svakom programu za reprodukciju.
+yes	da
+Select one movie first.	Najprije odaberite jedan film.
+Select movies first.	Najprije odaberite filmove.
+Folder for the movies	Mapa za filmove
+%d movies saved in %s	spremljeno filmova: %d, u %s
+save %d movies	spremanje filmova: %d
+Video	Video
+movie %s	film %s
+new video for %s	novi videozapis za %s
+Put the original %s back?	Vratiti original: %s?
+sound: %s	zvuk: %s
+Look in 3D	Pogledaj u 3D-u
+The chosen models, or all of them when none is chosen. A changed file shows the original beside it.	Odabrani modeli, ili svi ako nijedan nije odabran. Uz promijenjenu datoteku prikazuje se i original.
+Replace from an OBJ…	Zamijeni iz OBJ-a…
+POINTS	TOČKE
+PICTURES	SLIKE
+Only the models that are in the OBJ change, in any shape. Their pictures are on the Pictures page.	Mijenjaju se samo modeli koji su u OBJ-u, a oblik može biti bilo kakav. Njihove su slike na stranici „Slike”.
+Folder for the models	Mapa za modele
+save the models of %s	spremanje modela: %s
+backup	kopija
+look through the files	pregled datoteka
+track viewer: double-click a view to enlarge it, right-click the map to place the driver	preglednik staze: dvoklik na prikaz povećava ga, a desni klik na karti postavlja vozača
+build the view of %s	priprema prikaza: %s
+Track	Staza
+Open in 3D	Otvori u 3D-u
+Four views with the collision, the computer cars' lanes, the starting grids and the replay cameras. It takes some seconds.	Četiri prikaza s kolizijom, putanjama auta kojima upravlja računalo, startnim pozicijama i kamerama reprize. Otvaranje traje nekoliko sekundi.
+Replace parts…	Zamijeni dijelove…
+Save as OBJ, no pictures…	Spremi kao OBJ, bez slika…
+Only the parts that are in the OBJ change. The ground the cars drive on, the computer cars' lanes and the cameras stay, so move the road only a little.	Mijenjaju se samo dijelovi koji su u OBJ-u. Podloga po kojoj auti voze, putanje auta kojima upravlja računalo i kamere ostaju, zato cestu pomičite samo malo.
+TRACKS/%s · %.1f MB	TRACKS/%s · %.1f MB
+Put the original %s back, its model and its pictures?	Vratiti original: %s, i model i slike?
+IMAGE EDITOR	UREĐIVAČ SLIKA
+Choose…	Odaberi…
+As in Windows	Kao u Windowsima
+All files of the game…	Sve datoteke igre…
+advanced	napredna
+Edit in an image editor opens %s.	„Otvori u uređivaču slika” otvara %s.
+Edit in an image editor opens the program Windows edits PNGs with.	„Otvori u uređivaču slika” otvara program kojim Windows uređuje PNG datoteke.
+%s: physics	%s: fizika
+Read the game again	Ponovno učitaj igru
+Another game folder…	Druga mapa igre…
+Light or dark window	Svijetli ili tamni prozor
+Fold the menu	Sažmi izbornik
+Install a mod…	Instaliraj mod…
+Open the car, the track or the model the OBJ is for, and drop it there.	Otvorite auto, stazu ili model za koji je OBJ namijenjen i ispustite ga ondje.
+%s has no place here. What can be dropped: a model (OBJ), pictures (PNG), sounds, music, a video, a car's numbers (JSON), a table of texts (TSV), a mod (.hp2mod), a disc image (.iso) or a game's folder.	Za %s ovdje nema mjesta. Može se ispustiti: model (OBJ), slike (PNG), zvukovi, glazba, videozapis, brojevi auta (JSON), tablica tekstova (TSV), mod (.hp2mod), slika diska (.iso) ili mapa igre.
+Another folder…	Druga mapa…
+Choose the folder…	Odaberi mapu…
+INSTEAD OF	UMJESTO
+WHAT COMES WITH IT	ŠTO SE PRENOSI
+Name and badge in the menus	Naziv i znak u izbornicima
+Figures in the menus:	Brojke u izbornicima:
+figures in the menus	brojke u izbornicima
+Put it into the game	Stavi u igru
+Put it in again	Stavi ponovno
+In Underground	U Undergroundu
+In your game now	Sada u vašoj igri
+The car it replaces	Auto koji zamjenjuje
+%s instead of %s	%s umjesto %s
+The folder of Need for Speed Underground (the one with speed.exe)	Mapa igre Need for Speed Underground (ona u kojoj je speed.exe)
+Cars come from the first Need for Speed Underground for PC.\nChoose its folder, the one with speed.exe.	Auti dolaze iz prvog Need for Speed Undergrounda za PC.\nOdaberite njegovu mapu, onu u kojoj je speed.exe.
+There is no Need for Speed Underground in %s	U %s nema igre Need for Speed Underground
+That folder holds %s: only the first Underground can be read.	U toj je mapi %s: može se čitati samo prvi Underground.
+%s in %s · %d cars	%s u %s · auta: %d
+%s: a number from %g to %g	%s: broj od %g do %g
+%s, paint %d	%s, boja %d
+as the original has it	kao u originalu
+instead of %s, not saved yet	umjesto %s, još nije spremljeno
+One moment…	Samo trenutak…
+The horn, the wipers and the marks of blows stay %s's.	Truba, brisači i tragovi udaraca ostaju od auta %s.
+The engine sound, the wipers and the marks of blows stay %s's.	Zvuk motora, brisači i tragovi udaraca ostaju od auta %s.
+The safest place: nothing in the game asks for this car by name.	Najsigurnije mjesto: ništa u igri ne traži ovaj auto po nazivu.
+Its HP version has the same model and changes too.	Njegova HP verzija ima isti model pa se i ona mijenja.
+Its own (the wheels move)	Vlastita (kotači se pomiču)
+On the wheels of %s	Na kotačima auta %s
+Physics (only in its own size)	Fizika (samo u vlastitoj veličini)
+put %s in place of %s	%s umjesto %s
+Put the original %s back?\n\nIts model, its skins and lights, its wheels, physics and sound, and its name and figures in the menus go back. The other cars stay.	Vratiti original: %s?\n\nVraćaju se njegov model, skinovi i svjetla, kotači, fizika i zvuk te naziv i brojke u izbornicima. Ostali auti ostaju.
+before a mod was removed	prije uklanjanja moda
+skins of all the cars	skinovi svih auta
+physics of all the cars, shared pictures	fizika svih auta, zajedničke slike
+the race's screens and models	zasloni i modeli utrke
+NOT SAVED	NIJE SPREMLJENO
+Open	Otvori
+open	otvori
+Put this version back	Vrati ovu verziju
+Show in the folder	Prikaži u mapi
+EARLIER VERSIONS	RANIJE VERZIJE
+Every save keeps the file it replaces, the newest %d of each, and the original apart, so any save can be undone.	Svako spremanje čuva datoteku koju zamjenjuje (najnovijih verzija po datoteci: %d), a original zasebno, pa se svako spremanje može poništiti.
+Delete the earlier versions…	Izbriši ranije verzije…
+Delete the earlier versions	Brisanje ranijih verzija
+FILE IN THE GAME	DATOTEKA U IGRI
+the original	original
+earlier: %s	ranija: %s
+CHANGED IN THE GAME: %d	PROMIJENJENO U IGRI: %d
+NOTHING IS CHANGED IN THE GAME	U IGRI NIŠTA NIJE PROMIJENJENO
+They take %s now.	Sada zauzimaju %s.
+Choose a file, or open its row to see its earlier versions.	Odaberite datoteku ili otvorite njezin redak da vidite ranije verzije.
+The disc never had this file: it goes with the car or the mod that brought it.	Te datoteke na disku nikad nije bilo: nestaje zajedno s autom ili modom koji ju je donio.
+Earlier versions: %d	Ranijih verzija: %d
+an earlier %s	%s – ranija verzija
+Nothing is changed in the game.	U igri ništa nije promijenjeno.
+Put the originals of all %d changed files back, and drop what is not saved?\n\nThe installed mods go too. The files as they are now stay among the earlier versions.	Vratiti originale svih promijenjenih datoteka (%d) i odbaciti ono što nije spremljeno?\n\nUklanjaju se i instalirani modovi. Sadašnje datoteke ostaju među ranijim verzijama.
+all the originals	svi originali
+There are no earlier versions.	Nema ranijih verzija.
+Delete %s of earlier versions in %s?\n\nThis cannot be undone. The originals stay.	Izbrisati ranije verzije (%s) u %s?\n\nTo se ne može poništiti. Originali ostaju.
+history	ranije verzije
+Remove the mod…	Ukloni mod…
+Remove a mod	Uklanjanje moda
+MAKE A MOD OF YOUR CHANGES	NAPRAVITE MOD OD SVOJIH PROMJENA
+Save as a mod…	Spremi kao mod…
+The files that go in: click one to leave it out or take it back.	Datoteke koje ulaze u mod: kliknite datoteku da je izostavite ili vratite.
+WHAT IT IS	ŠTO JE TO
+A removed mod gives back what was in the game before it.	Uklonjeni mod vraća ono što je bilo u igri prije njega.
+Give the mod a name first.	Najprije dajte modu naziv.
+Make a mod	Izrada moda
+A mod is made of what is saved in the game. Save the changes now?	Mod se izrađuje od onoga što je spremljeno u igri. Spremiti promjene sada?
+Nothing is changed in the game, or every file is left out.	U igri ništa nije promijenjeno ili su sve datoteke izostavljene.
+Save the mod as	Spremi mod kao
+Modding suite package	Paket moda
+make the mod %s	izrada moda %s
+mod saved: %s (%d files, %s)	mod je spremljen: %s (datoteka: %d, %s)
+Mod to install	Mod za instalaciju
+another version of the game	druga verzija igre
+\n\nChanged by you or by another mod already: %d. The mod replaces them; removing it brings them back as they are now.	\n\nVeć ste ih promijenili vi ili drugi mod: %d. Mod ih zamjenjuje, a njegovim uklanjanjem vraćaju se kakve su sada.
+\n\nMade for another version of the game: %d. They may not work here.	\n\nNapravljeno za drugu verziju igre: %d. Ovdje možda neće raditi.
+\n\nWhat is not saved stays, over the mod.	\n\nOno što nije spremljeno ostaje, preko moda.
+install %s	instalacija: %s
+Remove %s? Its %d files go back to what they were before it.	Ukloniti %s? Njegove datoteke (%d) vraćaju se na ono što su bile prije njega.
+\n\nChanged after it was installed, and those changes go too: %s. They stay among the earlier versions.	\n\nPromijenjeno nakon instalacije, pa nestaju i te promjene: %s. Ostaju među ranijim verzijama.
+remove %s	uklanjanje: %s
+%s can't be written: close the game and other programs that use it, or allow writing to its folder. Nothing was changed.	U %s nije moguće pisati: zatvorite igru i druge programe koji koriste tu datoteku ili dopustite pisanje u njezinu mapu. Ništa nije promijenjeno.
+Not enough room on the disk for %s. Nothing was changed.	Na disku nema dovoljno mjesta za %s. Ništa nije promijenjeno.
+a file outside the game	datoteka izvan igre
+not a file a mod may change	mod ne smije mijenjati tu datoteku
+%s is not a mod package, or it is damaged.	%s nije paket moda ili je oštećen.
+%s is of a newer format (%s): update the modding suite	%s je u novijem formatu (%s): ažurirajte program
+%s is damaged (%s).	%s je oštećen (%s).
+%s: the package's copy is damaged	%s: kopija u paketu je oštećena
+%s is damaged: nothing was installed.	%s je oštećen: ništa nije instalirano.
+installed %s	instalirano: %s
+no installed package %s	nema instaliranog paketa %s
+%s: stays as %s has it	%s: ostaje kakvo je u modu %s
+%s: its original is back already	%s: original je već vraćen
+restored %s	vraćeno: %s
+INSTALLED MODS	INSTALIRANI MODOVI
+RATE (HZ)	FREKV. (HZ)
+Choose the original disc image first.	Najprije odaberite originalnu sliku diska.
+Choose where to save the new image.	Odaberite kamo spremiti novu sliku diska.
+The new image must be another file than the original.	Nova slika diska mora biti druga datoteka, a ne original.
+The image is made of the game's saved files. Save your changes to the game first?\n\nNo: the image without them.	Slika diska izrađuje se od spremljenih datoteka igre. Spremiti najprije vaše promjene u igru?\n\nNe: slika diska bez njih.
+%d files of the new image do not read back as they are in the game: do not use it. The log names them.	Neke datoteke nove slike diska ne čitaju se onako kako su u igri (%d): nemojte je koristiti. Navedene su u dnevniku.
+The image is built and checked:\n%s	Slika diska je izrađena i provjerena:\n%s
+\n\nIt is larger than a single-layer DVD (4.38 GB): fine for PCSX2 and OPL, but burning it needs a dual-layer disc.	\n\nVeća je od jednoslojnog DVD-a (4,38 GB): za PCSX2 i OPL to nije problem, ali za snimanje je potreban dvoslojni disk.
+\n\nMay not work on a PS2:\n%s	\n\nMožda neće raditi na PS2-u:\n%s
+disc image built: %s	izrađena slika diska: %s
+build the disc image	izrada slike diska
+Every race	Svaka utrka
+Effects of a race	Efekti utrke
+The menus	Izbornici
+Alpine tracks	Alpske staze
+Desert tracks	Pustinjske staze
+Mediterranean tracks	Mediteranske staze
+Parkland tracks	Šumske staze
+Tropical tracks	Tropske staze
+Speech: %s	Govor: %s
+Engine: %s	Motor: %s
+the music	glazba
+Select one sound first.	Najprije odaberite jedan zvuk.
+Select one track first.	Najprije odaberite jednu pjesmu.
+Select sounds first.	Najprije odaberite zvukove.
+Select tracks first.	Najprije odaberite pjesme.
+Folder for the WAV files	Mapa za WAV datoteke
+save sounds as WAV	spremanje zvukova kao WAV
+%d WAV files saved in %s	spremljeno WAV datoteka: %d, u %s
+Sound file for %s	Zvučna datoteka za %s
+replace with %s	zamjena datotekom %s
+Folder with the WAV files	Mapa s WAV datotekama
+%s: there is no sound of that name here	%s: ovdje nema zvuka tog naziva
+%d replaced, %d are the same as they were.	Zamijenjeno: %d, isto kao prije: %d.
+Not taken:	Nije učitano:
+WAV files	WAV datoteke
+take the WAV files of a folder	učitavanje WAV datoteka iz mape
+LISTEN	SLUŠANJE
+WHOLE LIST	CIJELI POPIS
+CHANNELS	KANALI
+GENRE	ŽANR
+PLAYS	SVIRA
+A WAV goes to the sound of its own name, as saving them names the files.	WAV ide na mjesto zvuka istog naziva, a takve nazive datoteke dobivaju pri spremanju.
+Save every sound…	Spremi sve zvukove…
+Take every sound…	Učitaj sve zvukove…
+BAN & DAT Rewrite…	Ponovno zapiši BAN i DAT…
+Sounds of	Zvukovi:
+Folder for all the game's sounds	Mapa za sve zvukove igre
+save every sound of the game	spremanje svih zvukova igre
+Folder with Effects, Music and Speech	Mapa u kojoj su Effects, Music i Speech
+sounds from %s	zvukovi iz %s
+Folder with speech WAVs, or with Speech\\<LANGUAGE> in it	Mapa s WAV-ovima govora ili s mapama Speech\\<JEZIK> u njoj
+BAN & DAT Rewrite	Ponovni zapis BAN i DAT
+There are no speech WAVs in %s.\n\nThey need the names saving them gives (bank0003_19AddPrime_clip00.wav), right in the folder with a speech chosen on this page, or in Speech\\<LANGUAGE> folders.	U %s nema WAV-ova govora.\n\nPotrebni su nazivi kakvi nastaju pri spremanju (bank0003_19AddPrime_clip00.wav), izravno u mapi ako je na ovoj stranici odabran govor ili u mapama Speech\\<JEZIK>.
+%s\n\nThe original speech is made again with these WAVs, each at its own length. What was replaced in it before goes: a clip that is not in the folder is the original one.	%s\n\nOriginalni govor izrađuje se iznova s ovim WAV-ovima, svaki u svojoj duljini. Ranije zamjene u njemu nestaju: isječak kojeg nema u mapi bit će originalan.
+speech from %s	govor iz %s
+%d sounds taken	učitano zvukova: %d
+the original sounds: %s	originalni zvukovi: %s
+Add music…	Dodaj glazbu…
+Name and where it plays…	Naziv i gdje svira…
+Remove from the jukebox	Ukloni iz džuboksa
+This game has no JUKEBOXM.JBC.	Ova igra nema JUKEBOXM.JBC.
+This game's jukebox is of another form: its tracks can be heard and saved, not changed.	Džuboks ove igre drukčijeg je oblika: pjesme se mogu slušati i spremati, ali ne i mijenjati.
+Put the original music back? Your tracks leave the jukebox.	Vratiti originalnu glazbu? Vaše pjesme nestaju iz džuboksa.
+Plays: %s (each player can change it on the Jukebox screen).\nThe game has room for %d letters of all the fields together, these take %d.	Svira: %s (svaki igrač to može promijeniti na zaslonu Jukebox).\nU igru stane najviše slova u svim poljima zajedno: %d, a ovdje ih je %d.
+The jukebox is full: the game has room for %d tracks.	Džuboks je pun: igra prima najviše pjesama: %d.
+Music files for new tracks	Glazbene datoteke za nove pjesme
+The game has room for %d more tracks: the first %d files are taken.	U igri još ima mjesta za pjesme: %d. Uzimaju se prve datoteke, njih %d.
+track %d: %s (%s)	pjesma %d: %s (%s)
+Not added:\n\n%s	Nije dodano:\n\n%s
+add %s	dodavanje: %s
+add %d tracks	dodavanje pjesama: %d
+The jukebox needs at least one track.	U džuboksu mora ostati barem jedna pjesma.
+%s: not an installed game (no data\\index.txt with CARS\\ beside it)	%s: ovdje nema instalirane igre (nema data\\index.txt i mape CARS\\ pokraj njega)
+Only the near body (%s) took the new shape: from further away the game draws %s, still the old ones. Name copies of your body so in the OBJ, simpler ones if you like	Novi oblik dobila je samo bliska karoserija (%s): izdaleka igra crta %s, a to su još stare. Dodajte u OBJ kopije svoje karoserije s tim nazivima, mogu biti i jednostavnije
+%s is the whole track put together (export only); import %s.obj, the parts	%s je cijela staza sastavljena u jedno (samo za izvoz); učitajte %s.obj, s dijelovima
+the car is %.1f MB larger; a race keeps about 5 MB of the game's memory free for everything	auto je veći za %.1f MB; u utrci igra ima oko 5 MB slobodne memorije za sve
+the collision, the AI's routes and the cameras stay as they were: cars drive on the old ground	kolizija, putanje AI vozača i kamere ostale su iste: auti voze po staroj podlozi
+the shape the car is hit by went with its body: %.2f x %.2f x %.2f m	oblik kolizije promijenio se zajedno s karoserijom: %.2f x %.2f x %.2f m
+%s: %d faces have no picture coordinates (UV); the picture cannot lie on them right	%s: broj ploha bez koordinata slike (UV): %d; slika na njima neće ležati ispravno
+%s lies on its side: export it with Z up and Y forward, as the tool's own OBJ is	%s leži na boku: izvezite ga sa Z prema gore i Y prema naprijed, kao što je u OBJ-u iz ovog programa
+%s: %d faces have no material; they take the part's main picture	%s: broj ploha bez materijala: %d; dobivaju glavnu sliku tog dijela
+%s: the material %s is no picture of the game; its %d faces take the part's main picture	%s: materijal %s nije slika iz igre; njegove plohe (%d) dobivaju glavnu sliku tog dijela
+the model is in %s: brought back to the game's metres	model je u jedinici %s: preračunat u metre igre
+the model is %.3g times the size of what it replaces	novi model %.3g puta je veći od onoga koji zamjenjuje
+%s went into %s with the object before it	%s je ušlo u %s zajedno s prethodnim objektom
+%s: the game has no part of that name here, left out	%s: igra ovdje nema dio tog naziva, izostavljeno
+%s: %d strips, more than a solid holds	%s: traka %d, više nego što jedan dio može primiti
+%s: %d vertices, more than a solid's count holds	%s: vrhova %d, više nego što jedan dio može primiti
+no field %s	nema polja %s
+Mass: from %g to %g tonnes (1.35 is a car of 1350 kg)	Mass: od %g do %g tona (1.35 je auto od 1350 kg)
+Gear%d: from %g to %g (the car has %d gears)	Gear%d: od %g do %g (broj brzina ovog auta: %d)
+IdleRPM, RedLineRPM and MaxRPM: each larger than the one before	IdleRPM, RedLineRPM i MaxRPM: svaki mora biti veći od prethodnog
+%s: left as it was: %s	%s: ostalo kako je bilo: %s
+%s %d: the game's letters have no %s; left as it was	%s %d: među slovima igre nema %s; ostalo kako je bilo
+%s %d: the game puts %s in there, in that order; left as it was	%s %d: igra ovdje umeće %s, tim redom; ostalo kako je bilo
+nothing	ništa
+%s %d: %d letters, the game has room for %d; left as it was	%s %d: slova %d, a igra prima najviše %d; ostalo kako je bilo
+%s %d: %s is left out: the game will not show it	%s %d: %s je izostavljeno: igra to neće prikazati
+%s: no such language file, skipped	%s: nema takve jezične datoteke, preskočeno
+%s: %s is not the number of a text	%s: %s nije broj teksta
+%s holds %d characters	%s: najviše znakova: %d
+%s: can't read it (%s)	%s: nije moguće pročitati (%s)
+%s: no sound in it	%s: u datoteci nema zvuka
+%s: this video cannot be opened	%s: ovaj videozapis nije moguće otvoriti
+%s: no frames	%s: nema kadrova
+%s: no '-' in it (the game splits the name on '-')	%s: u nazivu nema '-' (igra po znaku '-' dijeli naziv)
+%s: Latin letters only (the game's font has no others)	%s: samo latinična slova (drugih u fontu igre nema)
+A title is needed	Potreban je naslov
+A genre is needed: a tune without one is not on the Jukebox screen	Potreban je žanr: pjesme bez žanra nema na zaslonu Jukebox
+The whole name is %d letters; the game has room for %d	Cijeli naziv ima slova: %d; igra prima najviše %d
+Track %d has this name already (the game takes two tracks of one name for one)	Pjesma %d već ima taj naziv (dvije pjesme istog naziva igra smatra jednom)
+The game has room for %d tracks	Igra prima najviše pjesama: %d
+%s borrows its pixels from another texture (hash %08x): change that one	%s posuđuje piksele od druge teksture (hash %08x): promijenite nju
+%dx%d: a side from 8 to %d, the width even	%dx%d: stranica od 8 do %d, širina paran broj
+%s at %dx%d, %d-bit takes %d blocks of the GS's memory; the game copes with %d at most (the disc's largest texture). Make the picture smaller.	%s (%dx%d, %d-bitna) zauzima blokova memorije GS-a: %d; igra može podnijeti najviše %d (najveća tekstura s diska). Smanjite sliku.
+%s at %dx%d, %d-bit takes %d blocks of the GS's memory; the game copes with %d at most (the disc's largest texture). Make the picture smaller or keep 16 colours.	%s (%dx%d, %d-bitna) zauzima blokova memorije GS-a: %d; igra može podnijeti najviše %d (najveća tekstura s diska). Smanjite sliku ili zadržite 16 boja.
+%s is not a disc image	%s nije slika diska
+%s: not the game's disc (no NFSHP2\\ZZDATA.BIN, nor DATA.BIN at its root)	%s: nije disk igre (nema NFSHP2\\ZZDATA.BIN ni DATA.BIN u korijenu)
+%s already holds a game (data\\index.txt): choose an empty folder	%s već sadrži igru (data\\index.txt): odaberite praznu mapu
+the game would be %.1f GB, more than its disc can hold (4 GB)	igra bi zauzela %.1f GB, više nego što stane na njezin disk (4 GB)
+%s has no skin of its own to paint	%s nema vlastiti skin za bojenje
+; the window
+Yes	Da
+No	Ne
+System	Kao sustav
+Light	Svijetla
+Dark	Tamna
+error	pogreška
+skin %d	skin %d
+forward	smjer naprijed
+backward	smjer unatrag
+The window cannot be opened: this program needs OpenGL 3.3.	Prozor nije moguće otvoriti: ovom programu treba OpenGL 3.3.
+An error in the program: it has to close. The game's files are as they were last saved.	Pogreška u programu: mora se zatvoriti. Datoteke igre ostaju kakve su bile pri zadnjem spremanju.
+cars: what is changed was not found (%s)	auti: nije utvrđeno što je promijenjeno (%s)
+; the files
+%s: no such file	%s: nema takve datoteke
+no car %s (looked for %s)	nema auta %s (traženo: %s)
+no track %s	nema staze %s
+not a picture	ovo nije slika
+%s is not there.	%s: ne postoji.
+Stopped.	Zaustavljeno.
+The file is damaged, or not what it should be (%s).	Datoteka je oštećena ili nije ono što bi trebala biti (%s).
+damaged file	oštećena datoteka
+no texts in this game	u ovoj igri nema tekstova
+the file is not a table of cars	datoteka nije tablica auta
+not a language file (chunk %08x)	nije jezična datoteka (blok %08x)
+chunk %08x at 0x%x runs past its parent	blok %08x na adresi 0x%x izlazi iz svojeg nadređenog bloka
+chunk %08x in a solid list	blok %08x u popisu modela
+line %d of the OBJ cannot be read: %s	redak %d OBJ datoteke nije moguće pročitati: %s
+; a car out and in
+note: %s has no car type record in GLOBALB; the whole car has no wheels	napomena: %s nema zapis o autu u GLOBALB; sastavljeni auto nema kotače
+no pictures	bez slika
+%d textures, skin %s	tekstura %d, skin %s
+%d textures	tekstura: %d
+%s: %d parts, whole car of %d pieces, %s -> %s	%s: dijelova %d, sastavljeni auto od komada %d, %s -> %s
+%s: %d solids, %d placed, %d materials -> %s	%s: modela %d, postavljeno %d, materijala %d -> %s
+made just now	upravo napravljeno
+%s grows by %d KB (the game keeps the PS2's memory: a race has about 5 MB free for all the cars)	%s raste za %d KB (igra ima memoriju kao na PS2-u: u utrci je oko 5 MB slobodno za sve aute)
+  %s: light material %d past its table of %d, none used	  %s: svjetlosni materijal %d izvan je njegove tablice od %d, ne koristi se nijedan
+  %s: texture %08x added to its table	  %s: tekstura %08x dodana je u njegovu tablicu
+%s: %d pictures, more than a solid holds	%s: slika %d, više nego što jedan dio može primiti
+%s: %d triangles in %d strips, %d strip vertices (was %d)	%s: trokuta %d u %d traka, vrhova u trakama %d (bilo je %d)
+object %s: a placed copy from the whole car (edit the part itself), skipped	objekt %s: postavljena kopija iz sastavljenog auta (uredite sam dio), preskočeno
+object %s: no faces, skipped	objekt %s: nema ploha, preskočeno
+  %s: its damage info does not match its old vertices, left as it was (dents off)	  %s: podaci o oštećenjima ne odgovaraju starim vrhovima, ostavljeni su kakvi su bili (bez udubljenja)
+  %s: damage keys moved over to %d vertices	  %s: podaci o oštećenjima preneseni su na vrhove, njih %d
+nothing imported	ništa nije uvezeno
+section %d: %d instance boxes grown	odsječak %d: povećanih okvira objekata %d
+light material %d does not fit a strip	svjetlosni materijal %d ne stane u traku
+; pictures
+%s: no texture of that name in %s	%s: teksture tog naziva nema u %s
+%s: %s is %dx%d, the picture %dx%d (without --keep-size the texture takes the picture's size)	%s: %s ima %dx%d, a slika %dx%d (bez --keep-size tekstura preuzima veličinu slike)
+%s: the game draws it at its size in pixels, so it stays %dx%d (yours is %dx%d)	%s: igra je crta u njezinoj veličini u pikselima, pa ostaje %dx%d (vaša ima %dx%d)
+%s: the file has no transparency; the texture's own was kept	%s: datoteka nema prozirnost; zadržana je prozirnost teksture
+%s: 256 colours at %dx%d would pass what the game's texture memory takes; kept at 16	%s: 256 boja pri %dx%d ne bi stalo u memoriju tekstura igre; ostaje 16
+%s is %dx%d, the picture %dx%d	%s ima %dx%d, a slika %dx%d
+%s is in no texture pack	%s nije ni u jednom paketu tekstura
+%s: %d bits a texel	%s: bitova po točki: %d
+%s: %d bits a texel cannot become %d	%s: broj bitova po točki %d ne može se pretvoriti u %d
+textures of more than one pack	teksture iz više paketa
+unchanged	bez promjene
+palette kept	paleta zadržana
+new palette	nova paleta
+new pixels	novi pikseli
+now %dx%d, %d-bit: %s	sada %dx%d, %d-bitna: %s
+%s; %d textures sharing its pixels keep their colours (%d with colours of their own)	%s; tekstura koje dijele njezine piksele: %d, zadržavaju svoje boje (vlastite boje ima ih %d)
+%s; %d textures sharing its pixels keep their colours	%s; tekstura koje dijele njezine piksele: %d, zadržavaju svoje boje
+new palette, %d colours kept for the textures that share it	nova paleta, za teksture koje je dijele zadržano boja: %d
+; the original back
+%s: number plate back to the game's own	%s: registarska pločica ponovno je ona iz igre
+put back as the game has them: %s	vraćeno kako je u igri: %s
+menus: %s put back	izbornici: vraćeno %s
+%s: an earlier version of this tool gave it %s's wheels, physics and sound; it is a converted car itself: convert it again	%s: ranija verzija ovog programa dala mu je kotače, fiziku i zvuk auta %s; i sam je preneseni auto: prenesite ga ponovno
+%s: an earlier version of this tool changed it with %s; it goes back to the game's own	%s: ranija verzija ovog programa promijenila ga je zajedno s autom %s; vraća se original iz igre
+%s: the game's font has no %s	%s: font igre nema %s
+%s: the table is empty	%s: tablica je prazna
+; texts and menus
+@ is a line break, \\x80.. are pad buttons, %s and %d are filled in by the game.	@ je prijelom retka, \\x80.. su tipke gamepada, a %s i %d popunjava igra.
+added	dodano
+moved	pomaknuto
+; people and things
+%s: %d models changed, %d -> %d bytes	%s: promijenjenih modela %d, %d -> %d bajtova
+%s: %d models, %d pictures -> %s	%s: modela %d, slika %d -> %s
+; sounds
+Music files	Glazbene datoteke
+There is no sound bank %s.	Nema zvučne banke %s.
+current	sadašnje
+%s · %.2f s	%s · %.2f s
+World Racing	Utrke
+Hot Pursuit	Potjera
+Menu	Izbornik
+Menu/Racing	Izbornik/utrke
+Always	Uvijek
+never	nikad
+races without cops	u utrkama bez policije
+races with cops	u utrkama s policijom
+the menus	u izbornicima
+menus and races without cops	u izbornicima i utrkama bez policije
+menus and every race	u izbornicima i svim utrkama
+cut short	datoteka je nepotpuna
+%s: %d-byte samples are not supported	%s: %d-bajtni uzorci nisu podržani
+it is not an effects bank	to nije banka efekata
+it is not the jukebox's file	to nije datoteka džuboksa
+This music file has more than one category: only its sounds can be changed	Ova glazbena datoteka ima više od jedne kategorije: mogu se mijenjati samo njezini zvukovi
+The mode is one of the six	Način je jedan od šest
+it is not a speech file	to nije datoteka govora
+the speech's two files do not go together	dvije datoteke govora ne idu zajedno
+bank at %d: a clip of it stands for another one (not supported)	banka na %d: jedan njezin isječak zamjenjuje drugi (nije podržano)
+bank at %d would be too long	banka na %d bila bi preduga
+%s: %d WAVs	%s: WAV-ova: %d
+%d WAVs -> %s	WAV-ova: %d -> %s
+no speech WAVs in %s (bankNNNN_..._clipNN.wav, or Speech\\<LANGUAGE> folders)	u %s nema WAV-ova govora (bankNNNN_..._clipNN.wav ili mape Speech\\<JEZIK>)
+%s: %s is no clip of it	%s: ovdje nema isječka %s
+%s: %d clips put in, %d as on the disc; from the disc's %s; %s	%s: umetnuto isječaka %d, kao na disku %d; s diska uzeto: %s; %s
+copy (.orig)	kopija (.orig)
+files	datoteke
+the files were that already	datoteke su već bile takve
+written %s	zapisano: %s
+%s: %s is no sound of it	%s: ovdje nema zvuka %s
+%s: nothing changed (%d as they were)	%s: ništa nije promijenjeno (isto kao prije: %d)
+; the bank %s by %d KB (the sound chip has 2 MB for every bank loaded at once, and a race leaves about 270 KB of it free)	; banka %s za %d KB (zvučni čip ima 2 MB za sve istodobno učitane banke, a u utrci ostaje oko 270 KB slobodno)
+grows	raste
+shrinks	se smanjuje
+%s: %d changed, %d as they were%s	%s: promijenjeno %d, isto kao prije %d%s
+%d sounds changed	promijenjenih zvukova: %d
+; movies
+%s: not an AVI	%s: nije AVI
+%s: frame %d does not decode	%s: kadar %d nije moguće dekodirati
+%dx%d is not in macroblocks	%dx%d nije djeljivo sa 16
+%s: %dx%d is not in macroblocks	%s: %dx%d nije djeljivo sa 16
+a frame does not fit (%d bytes)	jedan kadar ne stane (bajtova: %d)
+, sound %.1f s	, zvuk %.1f s
+%s: %d frames %dx%d at %.3f fps%s -> %s	%s: kadrova %d, %dx%d, %.3f fps%s -> %s
+%s has no %s	%s: nema %s
+%s: %d frames at %.2f fps -> %d frames at %g fps, %dx%d	%s: kadrova %d pri %.2f fps -> %d pri %g fps, %dx%d
+no WAV given: the movie's sound is silence	nije zadan WAV: film će biti bez zvuka
+%s: %d key frames, %.1f MB of picture%s	%s: ključnih kadrova %d, slika zauzima %.1f MB%s
+%s is damaged in the program	%s je oštećeno u samom programu
+%s does not load: %s	%s se ne učitava: %s
+Whole, with black bars	Cijela slika, s crnim rubovima
+Fill, edges cut	Ispuni, odreži rubove
+Stretch	Rastegni
+FRAMES	KADROVI
+; cars from Underground
+position markers the target has not, added: %s	dodane oznake položaja kojih zamijenjeni auto nije imao: %s
+%d position markers moved (%d light sprites onto the donor's lamps)	pomaknutih oznaka položaja: %d (od toga svjetala na lampama novog auta: %d)
+middle brake light: its light sprite on %s's high centre brake lamp (%.2f, %.2f, %.2f)	srednje stop-svjetlo: njegovo svjetlo stoji na gornjoj srednjoj lampi auta %s (%.2f, %.2f, %.2f)
+middle brake light: %s has no centre brake lamp, its light sprite left out	srednje stop-svjetlo: %s nema srednju lampu, pa je njegovo svjetlo izostavljeno
+menus: no %s, the name pictures stay	izbornici: nema %s, slike naziva ostaju
+%s show it too	isto prikazuju i %s
+%s shows it too	isto prikazuje i %s
+menus: %s has no name picture in its game, %s stays	izbornici: %s u svojoj igri nema sliku naziva, %s ostaje
+menus: %s's maker (%s) has no badge in its game, %s stays	izbornici: marka auta %s (%s) u svojoj igri nema znak, %s ostaje
+menus: the badge %s stays: %s	izbornici: znak %s ostaje: %s
+menus: the strip icon %s stays: %s	izbornici: ikona u traci %s ostaje: %s
+menus: %s from %s's	izbornici: %s iz auta %s
+it shows another car's	prikazuje tekstove drugog auta
+menus: %s has no texts of its own (%s), they stay	izbornici: %s nema vlastite tekstove (%s), ostaju kakvi jesu
+menus: %s now: %s, in %d languages	izbornici: %s sada: %s, jezika: %d
+%s has no car type record	%s nema zapis o vrsti auta
+%s has no car record	%s nema zapis o autu
+%s has no skin of its own	%s nema vlastiti skin
+donor %s: wheels from its car record: x %.3f and %.3f, half track %.3f, z %.3f, radius %.3f	novi auto %s: kotači iz njegova zapisa: x %.3f i %.3f, pola traga %.3f, z %.3f, polumjer %.3f
+skins: the donor's first %d paints	skinovi: prve boje novog auta, njih %d
+fit: the donor scaled %.3f to the target's wheelbase %.2f m	prilagodba: novi auto povećan %.3f puta na međuosovinski razmak od %.2f m
+; the paint slot as U1 composes it (door lines, trim, grilles) at %dx%d	; boja karoserije složena kao u Undergroundu (rubovi vrata, letvice, rešetke), %dx%d
+skin atlas %dx%d: %d pictures, %d swatches%s	list skina %dx%d: slika %d, uzoraka boje %d%s
+lamps: brake lights at the vertex level %d of 31, as %s's own	lampe: svjetlina stop-svjetala %d od 31, kao kod auta %s
+brake: the donor's stock disc and calliper where U1 puts them (its wheel's brake marker, %.1f cm in from the outer face), the disc a solid circle	kočnice: serijski disk i kliješta novog auta ondje gdje ih stavlja Underground (%.1f cm unutra od vanjskog ruba kotača), disk je puni krug
+ (%s has one tyre model: the rear ones drawn %.0f mm wide too)	 (%s ima jedan model gume: i stražnje su nacrtane sa širinom %.0f mm)
+tyres: as U1 draws them: %.3f m radius, %.0f / %.0f mm wide, the outer faces at %.3f / %.3f m%s	gume kao u Undergroundu: polumjer %.3f m, širina %.0f / %.0f mm, vanjske strane na %.3f / %.3f m%s
+collision: %s from %.2f x %.2f x %.2f m to %.2f x %.2f x %.2f m, with the body's box	kolizija: %s s %.2f x %.2f x %.2f m na %.2f x %.2f x %.2f m, prema okviru karoserije
+collision: %s has no collision volume, nothing to fit	kolizija: %s nema vlastiti oblik kolizije, nema se što prilagoditi
+wheels: the donor's stock wheel in the skin; its see-through inner disc drawn as a solid circle	kotači: serijski kotač novog auta na listu skina; njegov prozirni unutarnji disk nacrtan je kao puni krug
+pictures changed: %s	promijenjene slike: %s
+plate: %s's own plate (%.2f x %.2f m) on the marker, tilted %.0f degrees back	pločica: vlastita pločica auta %s (%.2f x %.2f m) na svojem mjestu, nagnuta unatrag za %.0f stupnjeva
+headlights	prednja svjetla
+brake lights	stop-svjetla
+lamps: %s's %s are part of its body's picture, they do not change	lampe: na autu %s %s su dio slike karoserije, ne mijenjaju se
+lamps: %s's brake lights OFF and broken at %.2f, so they are as much darker than ON as %s's own	lampe: ugašena i razbijena stop-svjetla auta %s zatamnjena su na %.2f, da budu toliko tamnija od upaljenih koliko i kod auta %s
+lamps: no picture of broken %s for %s, its OFF one at %.2f	lampe: nema slike za razbijena %s auta %s, uzeta je slika ugašenih sa svjetlinom %.2f
+%s: the wheels back to the game's own (%d values)	%s: kotači ponovno kao u igri (vrijednosti: %d)
+physics: only with the original size, not taken	fizika: samo uz originalnu veličinu, nije prenesena
+physics: %s has no car record, %s's stays	fizika: %s nema zapis o autu, ostaje fizika auta %s
+physics: %s's own, as U1 has it: tyres, mass, size, centre of gravity, suspension, gearbox (%s, %d gears), engine (%d-%d rpm, peak torque %.3f), drag and downforce, steering %.2f, brakes %.2f, %s	fizika auta %s kao u Undergroundu: gume, masa, veličina, težište, ovjes, mjenjač (%s, brzina %d), motor (%d-%d okr/min, najveći moment %.3f), otpor zraka i potisak, upravljač %.2f, kočnice %.2f, %s
+rear drive	stražnji pogon
+front drive	prednji pogon
+four-wheel drive	pogon na sva četiri
+no speed limiter	bez graničnika brzine
+speed limiter %.0f mph	graničnik brzine %.0f mph
+%s: %d values changed (the wheels moved to the donor's%s)	%s: promijenjenih vrijednosti: %d (kotači su pomaknuti na mjesta novog auta%s)
+plate: %s has no plate picture of its own, it stays	pločica: %s nema vlastitu sliku pločice, ostaje kakva jest
+plate: %s's number plate on %s (%s)	pločica: registarska pločica auta %s na %s (%s)
+swatches: no SkinInfo for %s, the car select's colours stay	uzorci boja: nema SkinInfo za %s, boje u odabiru auta ostaju
+swatches: %s	uzorci boja: %s
+engine sound: no %s record, not taken	zvuk motora: nema zapisa %s, nije prenesen
+engine sound: not taken (%s)	zvuk motora: nije prenesen (%s)
+engine sound: %s has no Underground engine bank, %s's stays	zvuk motora: %s nema banku motora iz Undergrounda, ostaje zvuk auta %s
+engine sound: %s's bank has fewer than four loops, not taken	zvuk motora: banka auta %s ima manje od četiri petlje, nije prenesen
+engine sound: the middle bands play %s	zvuk motora: na srednjim okretajima svira %s
+%s: vertices of %d bytes	%s: vrhovi od %d bajtova
+%s: not an engine table	%s: nije tablica motora
+%s: no voice plays sample %d	%s: uzorak %d ne svira nijedan glas
+no bank %s	nema banke %s
+%s has no %s%s	%s: nema %s%s
+%s: no pitch for %s	%s: nema visine tona za %s
+names %s / %s	nazivi %s / %s
+specs %g bhp, 0-60 %s s, %g mph	podaci %g KS, 0-60 %s s, %g mph
+%s has no body	%s nema karoseriju
+at their own rate (%s Hz)	u vlastitoj kvaliteti (%s Hz)
+resampled to %d..%d Hz to fit the sound memory	kvaliteta smanjena na %d..%d Hz da stane u zvučnu memoriju
+%s the low loop	%s donja petlja
+%s the high loop	%s gornja petlja
+engine sound: %s's (C%dU%d, %s and %s), %d loops, %d bytes of %d room, %s	zvuk motora auta %s (C%dU%d, %s i %s): petlji %d, bajtova %d od %d, %s
+engine sound: the port plays Underground's own pitch (SOUND\\%s.PIT); the PS2's line in cents is off it by %.0f cents on average (worst voice %s %.0f): scale %d, detunes %s; gains %s	zvuk motora: port svira visinu tona iz samog Undergrounda (SOUND\\%s.PIT); ona PS2-a odstupa prosječno %.0f centi (najviše glas %s, %.0f): ljestvica %d, pomaci %s; glasnoća %s
+engine sound: %s -> SOUND\\%s for %s	zvuk motora: %s -> SOUND\\%s za %s
+%s: the file %08x lies past the archive's end	%s: datoteka %08x leži iza kraja arhive
+car records not read (%s): names from the program only	zapisi o autima nisu pročitani (%s): nazivi su uzeti samo iz programa
+%s: %d files, %d named, %d by what they hold	%s: datoteka %d, s nazivom %d, prepoznato po sadržaju %d
+it cannot be unpacked, it is damaged	nije je moguće raspakirati, oštećena je
+unpacked to %s	raspakirano u %s
+unused: %s	ne koristi se: %s
+%s is cut short	%s je nepotpuno
+%s: its list of files is damaged	%s: popis datoteka je oštećen
+the image's archive names other files than data\\index.txt: it is not the disc the game was installed from (%d entries against %d)	arhiva na slici diska sadrži druge datoteke nego data\\index.txt: to nije disk s kojeg je igra instalirana (zapisa: %d prema %d)
+%s is missing from data	%s nedostaje u mapi data
+… and %d more	… i još %d
+the disc's list of files would be of another size (%d instead of %d)	popis datoteka diska bio bi druge veličine (%d umjesto %d)
+; more than a single-layer DVD holds (%d)	; više nego što stane na jednoslojni DVD (%d)
+archive: %d files, %d sectors (was %d); the image %d sectors (was %d)%s	arhiva: datoteka %d, sektora %d (bilo je %d); slika diska: sektora %d (bilo je %d)%s
+differs: %08x %s	razlikuje se: %08x %s
+read back: %d archive entries, %d differ; boot files %s	ponovno pročitano: zapisa arhive %d, razlikuje se %d; datoteke za pokretanje: %s
+%s: %s is %dx%d; a PS2 draws at most %d a side	%s: %s ima %dx%d; PS2 crta najviše %d po stranici
+%s +%d KB	%s +%d KB
+%d of %s's pictures showed another's: they have pixels of their own now	%2$s: slika koje su prikazivale tuđe: %1$d; sada imaju vlastite piksele
+%d pictures of other cars showed %s's: they have pixels of their own now and look as they did	slika drugih auta koje su prikazivale slike auta %2$s: %1$d; sada imaju vlastite piksele i izgledaju kao prije
+warning: %s	upozorenje: %s
+Files: %d of %d	Datoteka: %d od %d
+Search	Traži
+Nothing of that name	Nema ničega s tim nazivom
+; the PS2 and the PC port
+MODE	NAČIN RADA
+PC port	PC port
+Port	Port
+The game has 128 MB of memory (port 0.20 and later), pictures go up to 2048 a side, the jukebox takes any number of tracks. Larger pictures of the menus and the HUD go into data\\replace: the port draws them sharper.	Igra ima 128 MB memorije (port 0.20 i noviji), slike smiju imati do 2048 po stranici, a džuboks prima neograničen broj pjesama. Veće slike izbornika i HUD-a idu u data\\replace: port ih crta oštrije.
+check the limits	provjera ograničenja
+Limits of the port	Ograničenja porta
+Everything fits the PC port.	Sve stane u PC port.
+limits: %s	ograničenja: %s
+limits: not checked (%s)	ograničenja: nisu provjerena (%s)
+memory bar: not counted (%s)	traka memorije: nije izračunata (%s)
+%s over the limits of the PC port:\n\n%s%s	%s izvan ograničenja PC porta:\n\n%s%s
+%s over the PS2's limits:\n\n%s%s\n\nFor the PC port choose its mode in Settings: it has more room.	%s izvan ograničenja PS2-a:\n\n%s%s\n\nZa PC port odaberite njegov način rada u postavkama: ondje ima više mjesta.
+%s is %dx%d; the port draws at most %d a side	%s ima %dx%d; port crta najviše %d po stranici
+the car files grew by %.1f MB, the game has %d MB of memory in the port and takes about %d MB itself (most: %s)	datoteke auta narasle su za %.1f MB, igra u portu ima %d MB memorije, a sama zauzima oko %d MB (najviše: %s)
+the game itself, about	sama igra, otprilike
+Game memory	Memorija igre
+the game itself and what the car files grew by	sama igra i ono za što su narasle datoteke auta
+the car is %.1f MB larger; in the port the game has %d MB of memory	auto je veći za %.1f MB; u portu igra ima %d MB memorije
+%s grows by %d KB (in the port the game has %d MB of memory)	%s raste za %d KB (u portu igra ima %d MB memorije)
+; the bodies drawn from further away
+%s: made of the near body, %d triangles	%s: napravljeno od bliske karoserije, trokuta: %d
+Far bodies	Udaljene karoserije
+Your body is in the near view only. From further away the game still draws the old one: %s.\n\nMake the far bodies of yours? They get about as many triangles as the old ones had.	Vaša se karoserija vidi samo izbliza. Izdaleka igra i dalje crta staru: %s.\n\nNapraviti udaljene karoserije od vaše? Imat će otprilike onoliko trokuta koliko su imale stare.
+; mods put together with what is there
+%s: put together with what was changed there already	%s: spojeno s onim što je ondje već promijenjeno
+%s: changed by both, the mod's is taken: %s	%s: isto je već bilo promijenjeno, uzima se iz moda: %s
+%s: this mod's changes are out, the later ones stay	%s: promjene ovog moda uklonjene su, kasnije ostaju
+together with a change	zajedno s promjenom
+\n\nChanged already, and put together with the mod: %d. What the mod changed goes in, the rest of your changes and of the other mods stays.	\n\nVeć promijenjeno i spojeno s modom: %d. Ulazi ono što je mod promijenio, a ostatak vaših promjena i promjena drugih modova ostaje.
+; sharper pictures for the port
+sharper picture %s	oštrija slika %s
+%s: %dx%d in the port, the game's picture stays %dx%d (%s)	%s: %dx%d u portu, slika igre ostaje %dx%d (%s)
+the port draws a sharper one: %d x %d (data\\%s); click it to see both	port crta oštriju: %d x %d (data\\%s); kliknite da vidite obje
+These PNGs are not the size of their pictures:\n\n%s%s\n\nYes: the pictures take the new size (sharper, and the file grows; the game has %d MB of memory in the port).\nNo: leave these out.	Ovi PNG-ovi nisu iste veličine kao njihove slike:\n\n%s%s\n\nDa: slike dobivaju novu veličinu (oštrije su, a datoteka raste; igra u portu ima %d MB memorije).\nNe: ti se PNG-ovi izostavljaju.
+take %d sharper pictures for the port	učitavanje oštrijih slika za port: %d
+The port draws these pictures sharper; they lie in data\\replace. The PS2 does not see them.	Port ove slike crta oštrije; nalaze se u data\\replace. PS2 ih ne vidi.
+Take out the sharper pictures of %s, %d of them? The port draws the game's own again. This is done at once, without Save to game.	Ukloniti oštrije slike za %s (%d)? Port će ponovno crtati slike igre. To se izvodi odmah, bez „Spremi u igru”.
+; a car's colours
+Black	Crna
+White	Bijela
+Silver	Srebrna
+Orange	Narančasta
+Yellow	Žuta
+Gold	Zlatna
+Brown	Smeđa
+Light Green	Svijetlozelena
+Light Blue	Svijetloplava
+%d of %d	%d od %d
+Not in the game	Nije u igri
+NFS Edition (PC)	NFS Edition (PC)
+Extra (PC)	Dodatne (PC)
+Minimap:	Minikarta:
+3D	3D
+2D	2D
+Fixed	Cijela staza
+On	Uklj.
+At the bottom (PC port)	Na dnu (PC port)
+The game's own code draws the minimap: it cannot be moved, its colours are on the right. The marks on it are an example. In the PC port it goes to the bottom by Options > HUD > Minimap Position.	Minikartu crta sam kod igre: ne može se pomaknuti, a njezine su boje desno. Oznake na njoj samo su primjer. U PC portu prelazi na dno opcijom Options > HUD > Minimap Position.
+MINIMAP COLOURS	BOJE MINIKARTE
+Choose the colour	Odaberi boju
+Road	Cesta
+Ground	Podloga
+You	Vi
+Rivals	Suparnici
+Roadblocks	Blokade
+Start	Start
+Ghost	Duh
+Player 2	Igrač 2
+You (cop)	Vi (policajac)
+Chased car	Progonjeni auto
+Original colours	Originalne boje
+The road and the ground change on all tracks at once, on the PS2 too. The marks change in the PC port only, from version 0.21.	Cesta i podloga mijenjaju se na svim stazama, i na PS2-u. Oznake se mijenjaju samo u PC portu, od verzije 0.21.
+They change on all tracks at once. The colours of the cars and the other marks are in the game's code: only the PC port can have others, and they are here when the mods are for the port.	Mijenjaju se na svim stazama. Boje auta i ostalih oznaka nalaze se u kodu igre: samo ih PC port može promijeniti, a ovdje se pojavljuju kad su modovi namijenjeni portu.
+colour of the minimap	boja minikarte
+the minimap in the game's own colours	minikarta u originalnim bojama igre
+colour of the minimap's road	boja ceste na minikarti
+colour of the minimap's ground	boja podloge minikarte
+colours of the minimap's marks	boje oznaka na minikarti
+This game has no pictures of the minimap.	Ova igra nema slike minikarte.
+ (PC)	 (PC)
+The PC port adds this colour: turn on Options > Extras > Extra Cars & Liveries in the game. A picture you change goes into data/replace.	Ovu boju dodaje PC port: u igri uključite Options > Extras > Extra Cars & Liveries. Slika koju promijenite ide u data/replace.
+This skin is in the game's files, but no car shows it.	Ovaj je skin u datotekama igre, ali ga nijedan auto ne prikazuje.
+This car has %d colours already, the most the game takes.	Ovaj auto već ima boja: %d, a to je najviše što igra prima.
+Copy to the car's colours	Kopiraj u boje auta
+Copy to the normal colours	Kopiraj u obične boje
+Copy to the HP version	Kopiraj u HP verziju
+You choose a copy in the car select, on the PS2 too, and the rivals drive in it.	Kopiju birate pri odabiru auta, i na PS2-u, a koriste je i suparnici.
+This is the NFS Edition that the PC port adds: turn on Options > Extras > Extra Cars & Liveries in the game. A picture you change goes into data/replace.	Ovo je NFS Edition koji dodaje PC port: u igri uključite Options > Extras > Extra Cars & Liveries. Slika koju promijenite ide u data/replace.
+The NFS Edition that the PC port adds drives by these numbers too, with a little more power at high revs.	NFS Edition koji dodaje PC port također vozi prema ovim brojevima, uz malo više snage pri visokim okretajima.
+Add a colour	Dodaj boju
+Add a colour: %d more fit	Dodaj boju: stane ih još %d
+Auto	Zadano
+Gloss	Sjajna
+Metallic	Metalik
+Pearl	Biserna
+Colour	Boja
+Colour %d	Boja %d
+The colours of this skin cannot be told apart.	Boje ovog skina nije moguće razlikovati.
+No paint was found on this skin.	Na ovom skinu nije pronađena boja karoserije.
+Colours the police radio names:	Boje koje policijski radio imenuje:
+Shine	Sjaj
+Police radio: %s	Policijski radio: %s
+The police will not name this colour	Policija neće imenovati ovu boju
+shine: %s	sjaj: %s
+The port shows its own sharper picture of this skin instead: data/%s	Port umjesto ovog skina prikazuje vlastitu oštriju sliku: data/%s
+Delete this colour	Izbriši ovu boju
+Original colour	Originalna boja
+New colour	Nova boja
+Copy of the skin in view	Kopija prikazanog skina
+It is made from the skin in view and can be changed afterwards. You choose it in the car select, and the rivals drive in it too.	Izrađuje se od prikazanog skina i poslije se može mijenjati. Birate je pri odabiru auta, a koriste je i suparnici.
+On the PS2 a game for two shows the first 8 colours of a car.	Na PS2-u igra za dva igrača prikazuje prvih 8 boja auta.
+colour %d of %s	%2$s – boja %1$d
+new colour %d of %s	%2$s – nova boja %1$d
+one more colour of %s	%s – još jedna boja
+colour %d of %s taken away	%2$s – uklonjena boja %1$d
+colour %d of %s as the original	%2$s – originalna boja %1$d
+%s: %d added colours taken away	%s: uklonjenih dodanih boja: %d
+%s has %d colours, the most the game takes	%s već ima boja: %d, a to je najviše što igra prima
+%s takes no more colours	%s ne prima više boja
+%s has a colour %d	%s već ima boju %d
+%s: colour %d is the game's own	%s: boja %d pripada samoj igri
+%s: no free number for one more colour	%s: nema slobodnog broja za još jednu boju
+%s: no colours of cars in it	%s: u datoteci nema boja auta
+%s: no such picture	%s: nema takve slike

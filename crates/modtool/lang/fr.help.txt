@@ -1,0 +1,69 @@
+NFSHP2 Mod Tool modifie les voitures, les circuits, les modèles, les images, les textes, les menus, les sons et les vidéos de Need for Speed: Hot Pursuit 2. Il travaille sur les fichiers d'un jeu installé : le dossier data\ du port PC, ou une image disque qu'il extrait pour vous.
+
+COMMENT ÇA MARCHE
+Ce que vous modifiez attend dans la barre en bas de la fenêtre : « Non enregistré : livrée 2 (BMW M5), physique (Lotus Elise) ». Rien n'entre dans le jeu tant que vous n'avez pas cliqué sur Enregistrer dans le jeu ; tout est alors écrit, ou rien si quelque chose s'y oppose. Abandonner les modifications supprime ce qui attend. Vous pouvez passer d'une page à l'autre et modifier plusieurs choses avant d'enregistrer. Seuls l'installation ou le retrait d'un mod et Rétablir tous les originaux… agissent tout de suite, après une question.
+La première fois qu'un fichier est modifié, l'original est gardé à côté sous le nom <fichier>.orig, et Rétablir l'original le remet en place. Chaque enregistrement suivant garde aussi la version qu'il remplace (les 5 plus récentes de chaque fichier), sur la page Mes modifications.
+Dans les listes, ● marque ce qui diffère de l'original.
+
+LE JEU
+Le programme trouve le jeu là où l'installateur du port l'a placé. Sinon, cliquez sur Changer… en bas du menu latéral et choisissez le dossier qui contient speed.exe. Recharger relit le jeu. Ouvrir une image disque (Ctrl+K, ou la première page quand aucun jeu n'est ouvert) extrait une seule fois un .iso de n'importe quelle région, dans un dossier placé à côté.
+
+LA FENÊTRE
+Le menu latéral contient les sections ; les onglets sous le titre sont les pages d'une section. Ctrl+PgUp et Ctrl+PgDn les parcourent toutes, Ctrl+B réduit le menu.
+    Rechercher (Ctrl+K) trouve une voiture, un circuit, une image, un son, un modèle, un fichier de menu, une vidéo ou une commande par une partie de son nom. Filtrer (Ctrl+F) réduit la liste de la page.
+    Des fichiers peuvent être déposés sur la fenêtre : un modèle (OBJ), des images (PNG), des sons, de la musique, une vidéo, les valeurs d'une voiture (JSON), un tableau de textes (TSV), un mod (.hp2mod), une image disque (.iso) ou le dossier d'un jeu. Ils vont à la voiture, au circuit ou au fichier affiché.
+    Paramètres (la roue dentée) : la langue, le thème, la couleur d'accent, la taille du texte, le dessin des aperçus, l'éditeur d'images, le mode (PS2 ou port PC) et tous les fichiers du jeu.
+    Le journal montre tout ce que le programme a fait.
+
+VOITURES
+Course, Police et Trafic sont les trois listes. Les onglets d'une voiture :
+    Livrées : cliquez sur un numéro sous la voiture pour voir cette livrée sur elle. Modifier dans un éditeur l'ouvre dans votre programme, et chaque enregistrement fait là-bas revient ici tout seul. Importer un fichier… prend n'importe quelle image et la ramène à la taille de la livrée ; Enregistrer en PNG… vous donne le fichier. Toutes les images de la voiture… montre ses feux, ses logos et le reste.
+    Couleur : la peinture de la livrée affichée. Prenez une des couleurs que la radio de la police sait nommer, ou n'importe quelle autre en cliquant sur le grand carré. La police ne nomme pas une couleur de votre choix, seulement la voiture. Les logos, les feux et les vitres restent tels quels. Finition règle les reflets de la peinture ; Auto prend ce que le jeu utilise pour une couleur de ce genre. Le + après les livrées ajoute une couleur à une voiture de course ou à sa NFS Edition, jusqu'à 10 : vous la choisissez avec la voiture, et les adversaires roulent aussi avec. Les dernières livrées sont celles qu'ajoute le port PC : des couleurs de plus pour dix voitures, et les NFS Edition des BMW M5 et Z8 ; elles peuvent aussi être repeintes et modifiées. Une telle livrée, ou une livrée absente du jeu, peut être copiée dans les couleurs de la voiture avec le bouton placé dessous.
+    Modèle : Enregistrer en OBJ…, modifiez-le dans Blender ou un autre logiciel 3D, puis Remplacer le modèle… avec le même fichier. Toutes les formes sont acceptées ; les pièces retrouvent leur place grâce à leur nom, gardez donc les noms des objets et des matériaux. Dans Blender, importez et exportez avec Up Z, Forward Y. Maintenant et Original comparent les deux. De plus loin, le jeu dessine des carrosseries plus simples (détail B, C, D) : mettez des copies simplifiées dans l'OBJ sous ces noms, ou laissez le programme les créer à partir de votre carrosserie quand il le propose. Détails : les pièces de la voiture ouvre leur liste.
+    Physique : le poids, la puissance, l'adhérence, les freins, les rapports et ainsi de suite ; une valeur est prise en compte quand vous appuyez sur Enter ou quittez le champ. La puissance et l'adhérence multiplient l'original. Toutes les valeurs ouvre la liste complète. La version HP est la jumelle plus rapide de la voiture. Comparer à montre à côté les valeurs d'une autre voiture. Les valeurs peuvent être enregistrées dans un fichier et reprises d'un fichier.
+    Son : les sons du moteur, à écouter, enregistrer et remplacer. Certaines voitures partagent les mêmes sons : la page le dit.
+    Dans les menus : le nom et les chiffres de l'écran de choix de la voiture, dans toutes les langues. Ce ne sont que des mots.
+Rétablir toute la voiture remet tout cela en place pour cette seule voiture.
+
+DEPUIS UNDERGROUND
+Met une voiture du premier Need for Speed Underground (PC) à la place d'une voiture du jeu. Choisissez une fois le dossier d'Underground, puis une voiture dans la bande, la voiture qu'elle remplace, et ce qui l'accompagne : les roues, les feux, le son du moteur, le nom et le logo, la physique, les chiffres dans les menus. Mettre dans le jeu prend un moment, et le résultat attend dans la barre comme toute modification. La BMW M5 est la place la plus sûre. Le klaxon, les essuie-glaces et les traces de chocs restent ceux de l'ancienne voiture.
+
+CIRCUITS
+La liste contient chaque circuit par son nom ; la carte montre ses tracés.
+    Ouvrir en 3D montre tout le circuit dans quatre vues à la fois ; un double-clic sur une vue l'agrandit. Dessus est une carte : glissez pour la déplacer, molette pour zoomer, clic droit pour placer le pilote. Libre survole le circuit : le bouton gauche tourne, W A S D Q E font voler, Shift accélère. Pilote regarde depuis le siège du conducteur ; avec Rouler sur les collisions, vous roulez sur le sol même du circuit (W accélérer, S freiner, A D tourner).
+    Scène, Collisions, Voies et Repères choisissent ce que montre une vue : les collisions par type de sol, les tracés et les trajectoires des voitures de l'ordinateur, les grilles de départ, les lignes de départ, les points intermédiaires et les caméras de replay. Un clic dit ce qui se trouve là ; Mesurer est une règle. Exporter en OBJ y enregistre les collisions, les voies et les trajets des caméras.
+    Remplacer des parties… importe les parties présentes dans un OBJ. Les voitures roulent toujours sur l'ancien sol, ne déplacez donc la route que légèrement.
+    Images contient les images propres au circuit.
+
+PERSONNAGES ET OBJETS
+Les autres modèles : le plateau des menus, la housse de voiture et les petits circuits ; la herse, le baril, la fusée et les repères de la course ; les conducteurs et les policiers ; les tableaux de bord de la vue cockpit. Regardez-les en 3D, enregistrez-les en OBJ et importez un OBJ à leur place.
+
+TEXTES ET MENUS
+    Textes : chaque ligne dans les six langues du jeu ; double-cliquez pour la modifier. Enregistrer un tableau… et Importer un tableau… servent à traiter beaucoup de lignes à la fois. Seules les lettres de la police du jeu peuvent être affichées. Les textes du port sont montrés aussi, mais ne se modifient pas ici.
+    Écrans de menu : chaque écran tel que le jeu le dessine. Faites glisser un objet, ou changez sa position, sa taille, sa couleur, son texte ou son image à droite. Le HUD de la course est dans INGAMEB.BUN ; la mini-carte est dessinée par le code du jeu : elle y est montrée, mais ne peut pas être déplacée. Ses couleurs sont à droite : la route et le fond changent sur tous les circuits à la fois, sur PS2 aussi, et les marques dans le port PC seulement, à partir de la version 0.21. Le carré à côté d'une couleur ouvre une palette.
+    Images : toutes les images des menus et des autres fichiers communs.
+
+IMAGES
+Vignettes ou Liste. Un clic sur l'aperçu ouvre l'image en grand : la molette zoome, A montre la transparence, et une image modifiée peut être comparée à l'original.
+    Un PNG remplace l'image qui porte son nom. Si sa taille est différente, le programme pose la question : l'image peut prendre la nouvelle taille, et une image de 16 couleurs peut en recevoir 256. En mode PS2, le jeu a peu de mémoire (environ 5 Mo libres pour toutes les voitures d'une course) : n'agrandissez les images qu'autant que nécessaire. La taille maximale est de 1024 x 1024 en 16 couleurs ou de 1024 x 512 en 256.
+    En mode port PC, une image agrandie des menus ou du HUD va dans data\replace : celle du jeu reste, et le port dessine la vôtre à sa place, plus nette et à la même taille. Rétablir l'original la retire.
+
+SONS ET VIDÉOS
+    Musique : le jukebox. Ajouter de la musique… accepte les fichiers WAV, MP3, OGG, FLAC ou AIFF, plusieurs à la fois ; les noms viennent des étiquettes des fichiers. Nom et diffusion… règle l'artiste, le titre, l'album, le genre et le mode : courses, poursuites, menus ou toujours. Le jeu a de la place pour 6 genres, 20 morceaux par genre et 32 en tout ; le port PC n'a pas cette limite.
+    Sons : les effets et les voix. Lire et Lire l'original les comparent ; cliquez sur une forme d'onde pour lire à partir de cet endroit. Enregistrer tous les sons… et Importer tous les sons… travaillent sur tout le jeu à la fois. Réécriture BAN et DAT… refait les voix à partir d'un dossier de WAV, chacun à sa propre durée. Un son laissé tel qu'il a été enregistré est ignoré.
+    Vidéos : lisez-en une, enregistrez-la en AVI, ou mettez n'importe quelle vidéo à sa place, avec son propre son.
+
+MODIFICATIONS ET MODS
+    Mes modifications : ce qui attend d'être enregistré, et chaque fichier modifié dans le jeu avec ses versions antérieures. N'importe quelle version peut être remise.
+    Mods : Installer un mod… met un fichier .hp2mod dans le jeu et dit d'abord ce qu'il change. Retirer le mod… rend ce qu'il y avait avant. Deux mods peuvent modifier le même fichier : ce que chacun a changé y entre (livrées de voitures différentes, valeurs, textes), et là où les deux ont changé la même chose, c'est le dernier installé qui compte. À droite, vous créez un mod à partir de vos propres modifications : donnez-lui un nom et excluez les fichiers qui ne doivent pas en faire partie.
+    Image disque : une image disque PS2 avec toutes vos modifications enregistrées, pour PCSX2, OPL ou un disque gravé. Il faut l'image originale, qui est seulement lue.
+
+PS2 OU PORT PC
+Le mode choisi dans les paramètres dit à quoi votre mod est destiné. Le programme prévient quand les fichiers du jeu dépassent la place disponible, et une bande au-dessus de la barre d'état montre à quel point elle est remplie.
+    PS2 : la mémoire du disque d'origine, des images jusqu'à 1024 par côté, les 32 morceaux du jukebox.
+    Port PC : 128 Mo pour tout le jeu (port 0.20 et suivants), des images jusqu'à 2048 par côté, autant de morceaux que vous voulez. Un mod créé ainsi peut ne pas fonctionner sur une PS2.
+Ce que le jeu lui-même ne peut pas accepter est refusé dans les deux cas.
+
+EN LIGNE DE COMMANDE
+    ModTool.exe [dossier du jeu]     la fenêtre
+    ModTool.exe --help               le même travail sans la fenêtre : voitures, images, sons, images disque

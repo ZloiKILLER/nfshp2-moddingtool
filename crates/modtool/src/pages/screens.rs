@@ -1,15 +1,20 @@
 //! The menus' screens: drawn as the game's files have them, and every object on them with its numbers.
 
+use super::choice::{Choice, Rgba, What, seen, unseen};
 use super::pictures::{number, what_is};
 use crate::app::{Core, Mark, Page, Pick};
 use crate::lang::{say, tr};
+use crate::rooms;
 use crate::theme::p;
 use crate::ui::{self, Chosen, Field, col};
 use crate::t;
 use eframe::egui::{self, Color32, ColorImage, Pos2, Rect, RichText, Sense, Stroke, StrokeKind, TextureHandle, TextureOptions, Ui, pos2, vec2};
 use hp2::edits::{self, Of};
 use hp2::history::base_name;
+use hp2::hudmap::{self, Map};
+use hp2::limits::Mode;
 use hp2::line::general;
+use hp2::mapcolour::{self, Colours, Pictures};
 use hp2::screens::{self, Library, Object, Part, Screen, Shown, Val, rgba_word};
 use hp2::{Res, line, stage};
 use std::collections::BTreeMap;
@@ -36,12 +41,31 @@ pub struct ScreensPage {
     dump: Option<Dump>,
     asked: bool,
     hidden: bool,
+    /// The map on the HUD: which of the game's kinds (NO_MAP: none), and lower as the PC port can have it.
+    map: usize,
+    low: bool,
+    /// The game whose hp2.ini said where the map is.
+    low_of: std::path::PathBuf,
+    /// The map's pictures with a track as an example, its colours, the game's own, and a policeman's map rather than a racer's.
+    pictures: Option<Pictures>,
+    colours: Option<Colours>,
+    own: Option<Colours>,
+    cop: bool,
+    /// The colour being chosen, of an object or of the map.
+    choice: Choice,
     picture: Option<(u64, TextureHandle)>,
     /// Where the mouse took the object.
     from: Option<Pos2>,
     /// Why the last number was not taken, and whose it was.
     note: (String, String),
 }
+/// The marks of the map in the order of the page.
+const MARKS: [(What, &str); 9] = [
+    (What::Mark(0), "You"), (What::Mark(3), "Rivals"), (What::Mark(4), "Police"), (What::Mark(8), "Roadblocks"), (What::Mark(6), "Start"),
+    (What::Mark(5), "Ghost"), (What::Mark(1), "Player 2"), (What::Mark(2), "You (cop)"), (What::Mark(7), "Chased car"),
+];
+/// None of the game's maps.
+const NO_MAP: usize = usize::MAX;
 /// A part's field: its heading, and whether a text or a picture has it.
 const FIELDS: [&[(Part, &str, bool, bool)]; 6] = [
     &[(Part::X, "X", true, true), (Part::Y, "Y", true, true)],
@@ -52,10 +76,18 @@ const FIELDS: [&[(Part, &str, bool, bool)]; 6] = [
     &[(Part::Texture, "Picture", false, true)],
 ];
 
+/// An object's colour, RRGGBBAA.
+fn word_of(o: &Object) -> Option<u32> {
+    match &o.shown {
+        Shown::Text { colour, .. } => Some(rgba_word(*colour)),
+        Shown::Picture { colours, .. } => Some(rgba_word(colours[0])),
+        #[allow(unreachable_patterns)]
+        _ => None,
+    }
+}
 fn shown(o: &Object, lib: &Library, part: Part) -> String {
     match (part, &o.shown, o.get(part)) {
-        (Part::Colour, Shown::Text { colour, .. }, _) => format!("{:08X}", rgba_word(*colour)),
-        (Part::Colour, Shown::Picture { colours, .. }, _) => format!("{:08X}", rgba_word(colours[0])),
+        (Part::Colour, ..) => word_of(o).map_or(String::new(), |w| format!("{w:08X}")),
         (Part::Texture, Shown::Picture { texture, .. }, _) => lib.name(*texture),
         (_, _, Val::Words(w)) => w.iter().map(|c| *c as char).collect(),
         (_, _, Val::Number(v)) => general(v, 6),
@@ -79,6 +111,13 @@ impl ScreensPage {
             self.object = Chosen::default();
         }
         self.lib = Library::read(&core.data, "ENGLISH").ok().map(Arc::new);
+        self.pictures = Pictures::read(&core.data);
+        (self.colours, self.own) = (mapcolour::read(&core.data), mapcolour::original(&core.data));
+        if self.low_of != core.game {
+            self.low_of = core.game.clone();
+            let said = std::fs::read_to_string(core.game.join("hp2.ini")).unwrap_or_default();
+            self.low = said.lines().any(|l| l.trim().strip_prefix("minimap_position=").is_some_and(|v| v.trim().starts_with('1')));
+        }
         self.fill(core);
     }
     /// The screens of the file in view; the screen and the object in view stay.
@@ -106,6 +145,32 @@ impl ScreensPage {
             self.jump = true;
         }
     }
+    /// Which of the maps this screen can have is chosen: the split screen has one kind only.
+    fn kind(&self, hash: u32) -> Option<usize> {
+        let last = hudmap::kinds(hash).len().checked_sub(1)?;
+        (self.map != NO_MAP).then(|| self.map.min(last))
+    }
+    /// The map of the screen in view, as it is drawn there.
+    fn map(&self) -> Option<Map> {
+        let (hash, colours) = (self.list.get(self.at)?.hash, self.colours_now()?);
+        let pictures = self.pictures.as_ref()?.painted(&colours);
+        Some(Map { kind: &hudmap::kinds(hash)[self.kind(hash)?], pictures, marks: colours.marks, cop: self.cop, low: self.low && hudmap::goes_low(hash) })
+    }
+    /// The map's colours with the one being chosen.
+    fn colours_now(&self) -> Option<Colours> {
+        let c = self.colours?;
+        Some(self.choice.draft().and_then(|(what, to)| what.part(to, &c)).map_or(c, |p| c.with(p)))
+    }
+    /// A colour as the files have it.
+    fn colour_of(&self, what: What) -> Option<Rgba> {
+        let full = |c: [u8; 3]| [c[0], c[1], c[2], 255];
+        match what {
+            What::Object(screen, k) => word_of(self.list.get(screen)?.objects.get(k)?).map(|w| seen(w.to_be_bytes())),
+            What::Road => self.colours.map(|c| full(c.road)),
+            What::Ground => self.colours.map(|c| c.ground),
+            What::Mark(k) => self.colours.map(|c| full(c.marks[k])),
+        }
+    }
     pub fn head(&mut self, core: &mut Core) -> (String, Option<bool>) {
         self.fresh(core);
         (self.rel.clone(), (!self.rel.is_empty()).then(|| stage::changed(&core.path(&self.rel))))
@@ -130,7 +195,30 @@ impl ScreensPage {
         ui::rest(ui, |ui| {
             egui::Panel::bottom("under the screen").frame(egui::Frame::NONE).show_separator_line(false).show(ui, |ui| {
                 ui.add_space(6.0);
-                ui::check(ui, &mut self.hidden, "Show hidden objects");
+                let hash = self.list.get(self.at).map_or(0, |s| s.hash);
+                let kinds = hudmap::kinds(hash);
+                ui.horizontal(|ui| {
+                    ui::check(ui, &mut self.hidden, "Show hidden objects");
+                    if kinds.is_empty() || self.pictures.is_none() {
+                        return;
+                    }
+                    ui.add_space(14.0);
+                    ui.label(tr("Minimap:"));
+                    ui.spacing_mut().item_spacing.x = 2.0;
+                    let now = self.kind(hash).unwrap_or(NO_MAP);
+                    for (k, name) in kinds.iter().map(|k| k.name).enumerate().chain([(NO_MAP, "Off")]) {
+                        if ui::part(ui, tr(name), k == now, true, None).clicked() {
+                            self.map = k;
+                        }
+                    }
+                    if hudmap::goes_low(hash) {
+                        ui.add_space(10.0);
+                        ui.add_enabled_ui(now != NO_MAP, |ui| ui::check(ui, &mut self.low, "At the bottom (PC port)"));
+                    }
+                });
+                if !kinds.is_empty() {
+                    ui::note(ui, "The game's own code draws the minimap: it cannot be moved, its colours are on the right. The marks on it are an example. In the PC port it goes to the bottom by Options > HUD > Minimap Position.");
+                }
                 ui::note(ui, "Drag an object to move it. The game's own code still moves some of them (slides, the scrolling text, the car list) and fills in the texts it prints.");
             });
             ui::rest(ui, |ui| self.canvas(core, ui));
@@ -154,7 +242,7 @@ impl ScreensPage {
             let none = Vec::new();
             let objects = self.list.get(self.at).map_or(&none, |s| &s.objects);
             let jump = self.object.first().filter(|_| std::mem::take(&mut self.jump));
-            pressed = ui::table(ui, "screen objects", &[col("OBJECT", 0.0), col("kind", 74.0)], objects.len(), &self.object, jump, &mut |i| {
+            pressed = ui::table(ui, "screen objects", &[col("OBJECT", 0.0), col("kind", 92.0)], objects.len(), &self.object, jump, &mut |i| {
                 let o = &objects[i];
                 let mark = self.marks.get(i).filter(|m| !m.is_empty()).map_or(String::new(), |m| t!(" [port: %s]", tr(m)));
                 let kind = tr(if o.texture().is_some() { "picture" } else { "text" });
@@ -195,10 +283,18 @@ impl ScreensPage {
                         ui.set_width(each);
                         ui.label(RichText::new(tr(title)).color(p().muted));
                         let value = has.map_or(String::new(), |(_, o)| shown(o, &lib, *part));
-                        let f = Field { id: title, who: &who, now: &value, width: each - 12.0, right: false, changed: false, enabled: has.is_some() };
-                        if let Some(text) = f.show(ui) {
-                            typed = Some((*part, text));
-                        }
+                        let palette = has.filter(|_| *part == Part::Colour).and_then(|(k, _)| Some((What::Object(self.at, *k), self.colour_of(What::Object(self.at, *k))?)));
+                        let room = if palette.is_some() { 27.0 } else { 0.0 };
+                        ui.horizontal(|ui| {
+                            ui.spacing_mut().item_spacing.x = 5.0;
+                            let f = Field { id: title, who: &who, now: &value, width: each - 12.0 - room, right: false, changed: false, enabled: has.is_some() };
+                            if let Some(text) = f.show(ui) {
+                                typed = Some((*part, text));
+                            }
+                            if let Some((what, now)) = palette {
+                                self.choice.square(ui, vec2(22.0, 22.0), what, now, tr("Choose the colour"));
+                            }
+                        });
                     });
                 }
             });
@@ -220,6 +316,8 @@ impl ScreensPage {
         if ui::button(ui, "Save the picture of it…") {
             self.save_picture(core);
         }
+        self.map_colours(core, ui);
+        self.lay_choice(core, ui);
         ui::head(ui, "THE PORT'S MENUS");
         let mut port = self.port;
         ui.radio_value(&mut port, false, tr("The game's files"));
@@ -237,6 +335,61 @@ impl ScreensPage {
         }
         ui::note(ui, "The PC port moves some of these in its own code. This starts the game for a few seconds to see where; that view is only to look at.");
     }
+    /// The colours of the map the screen in view has.
+    fn map_colours(&mut self, core: &mut Core, ui: &mut Ui) {
+        let hash = self.list.get(self.at).map_or(0, |s| s.hash);
+        let (Some(now), Some(own)) = (self.colours.filter(|_| !hudmap::kinds(hash).is_empty()), self.own) else { return };
+        ui::head(ui, "MINIMAP COLOURS");
+        let port = rooms::mode(core) == Mode::Port;
+        let mut row = |ui: &mut Ui, two: &[(What, &'static str)]| {
+            let each = (ui.available_width() - 6.0) / 2.0;
+            ui.horizontal(|ui| {
+                ui.spacing_mut().item_spacing.x = 6.0;
+                for (what, name) in two {
+                    ui.allocate_ui_with_layout(vec2(each, 22.0), egui::Layout::left_to_right(egui::Align::Center), |ui| {
+                        ui.set_width(each);
+                        if let Some(c) = self.colour_of(*what) && self.choice.square(ui, vec2(26.0, 20.0), *what, c, tr(name)) {
+                            self.cop = what.of_the_police().unwrap_or(self.cop);
+                        }
+                        ui.add(egui::Label::new(tr(name)).truncate());
+                    });
+                }
+            });
+        };
+        row(ui, &[(What::Road, "Road"), (What::Ground, "Ground")]);
+        if port {
+            for two in MARKS.chunks(2) {
+                row(ui, two);
+            }
+            ui::note(ui, "The road and the ground change on all tracks at once, on the PS2 too. The marks change in the PC port only, from version 0.21.");
+        } else {
+            ui::note(ui, "They change on all tracks at once. The colours of the cars and the other marks are in the game's code: only the PC port can have others, and they are here when the mods are for the port.");
+        }
+        if now != own && ui::button(ui, "Original colours") {
+            let data = core.data.clone();
+            core.run("the minimap in the game's own colours", move |_| edits::map_colours_back(&data, &Of::page(Page::Screens.name())), |_, ()| {});
+        }
+    }
+    /// The colour chosen in a palette becomes an edit once the mouse is let go.
+    fn lay_choice(&mut self, core: &mut Core, ui: &Ui) {
+        if core.busy() {
+            return;
+        }
+        let mut choice = std::mem::take(&mut self.choice);
+        let ready = choice.ready(ui, core.turn, |what| self.colour_of(what));
+        self.choice = choice;
+        let Some((what, c)) = ready else { return };
+        if let What::Object(screen, k) = what {
+            let v = self.list.get(screen).and_then(|s| s.objects.get(k)).zip(self.lib.as_ref())
+                .map(|(o, lib)| screens::typed(o, lib, Part::Colour, &format!("{:08X}", u32::from_be_bytes(unseen(c)))));
+            if let Some(Err(e)) = v.map(|v| v.and_then(|v| self.lay(core, k, BTreeMap::from([(Part::Colour, v)])))) {
+                core.fail(None, &e);
+            }
+        } else if let Some(part) = self.colours.and_then(|now| what.part(c, &now)) {
+            let data = core.data.clone();
+            core.run("colour of the minimap", move |_| edits::set_map_colour(&data, part, &Of::page(Page::Screens.name())).map(|_| ()), |_, ()| {});
+        }
+    }
     fn lay(&self, core: &Core, object: usize, fields: BTreeMap<Part, Val>) -> Res<()> {
         edits::set_screen(&core.data, &self.rel, self.at, object, &fields, &Of::page(Page::Screens.name())).map(|_| ())
     }
@@ -249,9 +402,17 @@ impl ScreensPage {
         let (Some(screen), Some(lib)) = (self.list.get(self.at), &self.lib) else { return };
         let k = (area.width() / 640.0).min(area.height() / 480.0).clamp(0.2, 1.5);
         let fine = (k * ui.pixels_per_point()) as f64;
-        let key = number((self.turn, &self.rel, self.at, self.port, self.hidden, (fine * 1000.0) as i64));
+        let draft = self.choice.draft().and_then(|(what, c)| if let What::Object(s, k) = what { Some((s, k, unseen(c))) } else { None }).filter(|d| d.0 == self.at);
+        let of_map = self.kind(screen.hash).map(|k| (k, self.low, self.cop, self.colours_now()));
+        let key = number((self.turn, &self.rel, self.at, self.port, self.hidden, (fine * 1000.0) as i64, of_map, draft));
         if self.picture.as_ref().is_none_or(|p| p.0 != key) {
-            let p = screens::render(screen, lib, fine, self.hidden);
+            // (with the colour that is being chosen)
+            let mut screen = std::borrow::Cow::Borrowed(screen);
+            if let Some((_, k, c)) = draft && let Some(o) = screen.objects.get(k)
+                && let Ok(v) = screens::typed(o, lib, Part::Colour, &format!("{:08X}", u32::from_be_bytes(c))) {
+                _ = screen.to_mut().objects[k].set(Part::Colour, &v);
+            }
+            let p = screens::render_with(&screen, lib, fine, self.hidden, self.map().as_ref());
             let image = ColorImage::from_rgba_unmultiplied([p.w, p.h], &p.px);
             self.picture = Some((key, ui.ctx().load_texture("menu screen", image, TextureOptions::LINEAR)));
         }
@@ -287,14 +448,14 @@ impl ScreensPage {
     fn save_picture(&self, core: &mut Core) {
         let (Some(screen), Some(lib)) = (self.list.get(self.at).cloned(), self.lib.clone()) else { return };
         let what = Pick { title: tr("Save the picture as").into(), filters: vec![("PNG".into(), vec!["png"])], save: Some(screen.name() + ".png"), ..Pick::default() };
-        let hidden = self.hidden;
+        let (hidden, map) = (self.hidden, self.map());
         core.pick(what, move |app, mut got| {
             let mut to = got.remove(0);
             if to.extension().is_none() {
                 to.set_extension("png");
             }
             let path = to.display().to_string();
-            app.core.run(line!("save %s", base_name(&to)), move |_| screens::render(&screen, &lib, 1.0, hidden).write_png(&to), move |app, ()| app.core.say(line!("saved %s", path)));
+            app.core.run(line!("save %s", base_name(&to)), move |_| screens::render_with(&screen, &lib, 1.0, hidden, map.as_ref()).write_png(&to), move |app, ()| app.core.say(line!("saved %s", path)));
         });
     }
     /// The game is started to write its menus down, and closed.

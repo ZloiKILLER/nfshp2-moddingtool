@@ -226,7 +226,7 @@ impl Panel {
     }
     fn look(&mut self, core: &Core, ctx: &Context) {
         let first = self.picked().first().copied();
-        let key = number((first, self.turn, core.turn, crate::lang::russian(), crate::rooms::mode(core)));
+        let key = number((first, self.turn, core.turn, crate::lang::now().code, crate::rooms::mode(core)));
         if key == self.preview.key {
             return;
         }
@@ -523,6 +523,8 @@ pub fn what_is(rel: &str) -> String {
         tr("physics of all the cars, shared pictures").into()
     } else if up == "GLOBAL/INGAMEB.BUN" {
         tr("the race's screens and models").into()
+    } else if rel.eq_ignore_ascii_case(hp2::mapcolour::MARKS_FILE) {
+        tr("colours of the minimap's marks").into()
     } else if let Some(n) = up.starts_with("TRACKS/TRACKB").then(|| last.get(6..)).flatten() {
         t!("track %s", n)
     } else if up.starts_with("LANGUAGES/") || up.ends_with(".LANG") {
@@ -724,6 +726,7 @@ mod tests {
         assert_eq!(what_is("CARS/BMWM5/GEOMETRY.geo"), "model of BMWM5");
         assert_eq!(what_is("TRACKS/TRACKB12.BUN"), "track 12");
         assert_eq!(what_is("GLOBAL/HUDTEX.tex"), "texture pack");
+        assert_eq!(what_is("replace/minimap.ini"), "colours of the minimap's marks");
         assert_eq!(what_is("FRONTEND/FRONTB1.BUN"), "menus");
     }
 }

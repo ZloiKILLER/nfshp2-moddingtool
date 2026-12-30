@@ -40,6 +40,22 @@ pub fn u1() -> Option<PathBuf> {
 pub fn disc(data: &Path, rel: &str) -> Arc<Vec<u8>> {
     hp2::stage::original(&hp2::history::under(data, rel)).unwrap_or_else(|e| panic!("{rel}: {e}"))
 }
+/// Where this install has a file: the port's installer up to 0.20 put the ones whose names it did not know under their hashes, and
+/// golden/ was made on such a game.
+pub fn place(data: &Path, rel: &str) -> String {
+    let hash = hp2::history::base_name(rel.as_ref()).split('.').next().and_then(|s| u32::from_str_radix(s, 16).ok());
+    let index = hp2::files::read_index(data).unwrap();
+    index.into_iter().find(|x| Some(x.0) == hash).map_or(rel.into(), |x| x.1)
+}
+/// data\index.txt of that game.
+pub fn index_then() -> String {
+    golden::<serde_json::Value>("files")["index"].as_str().unwrap().into()
+}
+/// Where that game had a file of this install.
+pub fn place_then(data: &Path, rel: &str) -> String {
+    let hash = hp2::files::read_index(data).unwrap().into_iter().find(|x| x.1.eq_ignore_ascii_case(rel)).map(|x| format!("{:08x} ", x.0));
+    hash.and_then(|h| index_then().lines().find_map(|l| l.strip_prefix(&h).map(String::from))).unwrap_or(rel.into())
+}
 /// What the Python tool made (tools/golden.py).
 pub fn golden<T: serde::de::DeserializeOwned>(name: &str) -> T {
     let p = Path::new(env!("CARGO_MANIFEST_DIR")).join(format!("../../golden/{name}.json"));

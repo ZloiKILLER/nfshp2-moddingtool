@@ -1,0 +1,1357 @@
+Cars	Bilar
+Textures	Texturer
+Physics	Fysik
+Tracks	Banor
+Models	Modeller
+Texts & menus	Texter och menyer
+Texts	Texter
+Menu screens	Menyskärmar
+Sound & movies	Ljud och film
+Music	Musik
+Sounds	Ljud
+Movies	Filmer
+Underground car	Underground-bil
+Disc image	Skivavbildning
+All files	Alla filer
+Changes & mods	Ändringar och moddar
+Changes	Ändringar
+Mod packages	Moddpaket
+Collapse menu (Ctrl+B)	Fäll ihop menyn (Ctrl+B)
+Expand menu (Ctrl+B)	Fäll ut menyn (Ctrl+B)
+Game	Spel
+(none)	(ingen)
+Change…	Ändra…
+Reload	Läs om
+Settings	Inställningar
+Help	Hjälp
+About	Om
+Filter	Filter
+Log ▴	Logg ▴
+Log ▾	Logg ▾
+ · %d of %d	 · %d av %d
+%s%s · %d s	%s%s · %d s
+● changed	● ändrad
+Save to game	Spara i spelet
+Discard changes	Förkasta ändringar
+Restore original	Återställ original
+ · PS2 only, the port takes more	 · bara PS2, porten klarar mer
+   … and %d more	   … och %d till
+PS2 only: the PC port lifts this limit.	Bara PS2: PC-porten tar bort den här gränsen.
+THEME	TEMA
+ACCENT COLOUR	ACCENTFÄRG
+Amber	Bärnsten
+Blue	Blå
+Green	Grön
+Red	Röd
+Purple	Lila
+Teal	Blågrön
+UI SCALE	SKALA
+LANGUAGE	SPRÅK
+GRAPHICS	GRAFIK
+Basic	Enkel
+Advanced	Avancerad
+Previews draw as the game does: its lighting, materials and reflections.	Förhandsvisningen ritas som i spelet: med spelets ljus, material och reflexer.
+Previews use simple lighting.	Förhandsvisningen använder enkelt ljus.
+Off	Av
+Check now	Kontrollera nu
+Warns when the game's files pass the PS2's memory: picture sizes, sound memory, the jukebox, the cars' memory in a race.	Varnar när spelets filer inte ryms i PS2:ans minne: bildstorlekar, ljudminne, jukeboxen, bilarnas minne i ett lopp.
+Close	Stäng
+Limits PS2	PS2-gränser
+Nothing is over the PS2's limits.	Allt håller sig inom PS2:ans gränser.
+\n• … and %d more (in the log)	\n• … och %d till (i loggen)
+These are	Totalt
+Now	Nu
+ (PS2 only; the port takes it)	 (bara PS2; porten klarar det)
+%s is %dx%d; the PS2's GS draws at most %d a side	%s är %dx%d; PS2:ans GS ritar högst %d pixlar per sida
+%s (%dx%d, %d-bit) is over the game's texture memory for one picture (%d blocks)	%s (%dx%d, %d bitar) är för stor för spelets texturminne för en bild (%d block)
+engine bank of %d KB, a race's sound memory has room for %d KB (two players on the largest track)	motorns ljudbank är på %d KB, i ett lopps ljudminne finns plats för %d KB (två spelare på den största banan)
+grew by %d KB; the 2 MB of sound memory holds the disc's banks with little to spare	växte med %d KB; skivans ljudbanker fyller redan nästan hela ljudminnet på 2 MB
+%d genres; the game has room for %d	genrer: %d; spelet har plats för %d
+%d tracks in %s; the game has room for %d a genre	låtar: %d i %s; spelet har plats för %d per genre
+%d tracks; the game has room for %d in all	låtar: %d; spelet har plats för %d totalt
+the car files grew by %.1f MB, a race has about %d MB free for all the cars (most: %s)	bilfilerna växte med %.1f MB, ett lopp har ungefär %d MB ledigt för alla bilar (mest: %s)
+not checked (%s)	inte kontrollerat (%s)
+%.2f MB	%.2f MB
+%d KB	%d KB
+%s of %s%s	%s av %s%s
+system	system
+track %s	bana %s
+engine %s	motor %s
+Sound memory	Ljudminne
+largest track, two players on the two largest engines	största banan, två spelare med de två största motorerna
+Jukebox	Jukebox
+tracks	låtar
+blocks	block
+%d of %d genres, at most %d of %d in a genre	genrer: %d av %d, högst %d av %d per genre
+Car files grown	Bilfilernas ökning
+a race's free memory, about	ledigt minne i ett lopp, ungefär
+PS2 only: over the GS's %d a side	bara PS2: över GS-gränsen på %d pixlar per sida
+sides up to %d	högst %d pixlar per sida
+largest %s %dx%d, %s	störst: %s %dx%d, %s
+Pictures of %s	Bilder för %s
+Pictures	Bilder
+Menu pictures	Menybilder
+Select the game folder (the one with speed.exe)	Välj spelmappen (den med speed.exe)
+SKIN	LACKERING
+MODEL	MODELL
+Export OBJ…	Exportera OBJ…
+Engine sound	Motorljud
+PART	DEL
+TRIANGLES	TRIANGLAR
+in the game	i spelet
+OBJ for %s	OBJ för %s
+Cancel	Avbryt
+Export %s	Exportera %s
+Each part is saved to %s.obj (the file to edit and import back),\nand the assembled car to %s_whole.obj.	Varje del sparas i %s.obj (filen som du ändrar och importerar tillbaka),\noch den hopsatta bilen i %s_whole.obj.
+Mesh only (UVs, normals, material names; no textures)	Bara nätet (UV, normaler, materialnamn; inga texturer)
+With textures	Med texturer
+Default skin (%d)	Standardlackering (%d)
+Selected skins:	Valda lackeringar:
+All skins (%d), one folder each	Alla lackeringar (%d), en mapp för varje
+ (not in game)	 (inte i spelet)
+Level of detail for the whole car	Detaljnivå för hela bilen
+Export…	Exportera…
+File	Fil
+List	Lista
+Tiles	Rutor
+SIZE	STORLEK
+BITS	BITAR
+(no pixels of its own)	(inga egna pixlar)
+%s · %d x %d · %d bits	%s · %d x %d · %d bitar
+same as original	samma som originalet
+  (too big for the game: skipped)	  (för stor för spelet: hoppas över)
+  (over the PS2's 1024 a side)	  (över PS2:ans 1024 pixlar per sida)
+Colours	Färger
+model of %s	modell av %s
+texts: %s	texter: %s
+menus	menyer
+bytes	byte
+KB	KB
+MB	MB
+GB	GB
+Restore all originals…	Återställ alla original…
+CHANGED	ÄNDRAD
+ORIGINAL	ORIGINAL
+MOD	MODD
+FILE	FIL
+before a save	före en sparning
+before a restore	före en återställning
+before a mod	före en modd
+Restore all originals	Återställ alla original
+Name	Namn
+Author	Upphovsman
+Version	Version
+Description	Beskrivning
+NAME	NAMN
+VERSION	VERSION
+AUTHOR	UPPHOVSMAN
+INSTALLED	INSTALLERAD
+  by 	  av 
+\n… and %d more	\n… och %d till
+\n\nInstall it?	\n\nInstallera?
+over a change	ovanpå en ändring
+over the original	ovanpå originalet
+Power, bhp	Effekt, hk
+0-60 mph, s	0-60 mph, s
+Top speed, mph	Toppfart, mph
+Wheels and tyres	Hjul och däck
+Lights	Lampor
+Discard	Förkasta
+%s in %s: reading its cars…	%s i %s: läser bilarna…
+in the menus: 	i menyerna: 
+model	modell
+physics	fysik
+ and 	 och 
+collision	kollision
+Brakes	Bromsar
+Steering	Styrning
+Final drive	Slutväxel
+Drag	Luftmotstånd
+Builds a PS2 disc image with all your changes, for PCSX2, OPL or a burned disc. The boot files, the PS2 logo and the system modules come from the original image; the game's archive is rebuilt from the installed game.	Skapar en PS2-skivavbildning med alla dina ändringar, för PCSX2, OPL eller en bränd skiva. Startfilerna, PS2-logotypen och systemmodulerna kommer från originalavbildningen; spelets arkiv byggs om från det installerade spelet.
+Original image (.iso)	Originalavbildning (.iso)
+New image	Ny avbildning
+Browse…	Bläddra…
+Build disc image	Skapa skivavbildning
+The original must be the disc the game was installed from; it is only read. Only the game's own files go in: the port's translations, menu pages and settings stay in the port. Resized textures are not recommended on a disc yet (they are listed before the image is built); models much denser than the originals may lose parts of a frame on a PS2. The image is read back and checked after it is built. Try it in PCSX2 before you burn a disc.	Originalet måste vara skivan som spelet installerades från; den läses bara. Bara spelets egna filer tas med: portens översättningar, menysidor och inställningar stannar i porten. Texturer med ändrad storlek rekommenderas ännu inte på en skiva (de listas innan avbildningen skapas); modeller som är mycket tätare än originalen kan tappa delar av bilden på en PS2. Avbildningen läses tillbaka och kontrolleras när den är klar. Prova den i PCSX2 innan du bränner en skiva.
+The original disc image	Den ursprungliga skivavbildningen
+The new disc image	Den nya skivavbildningen
+%s already exists. Replace it?	%s finns redan. Vill du ersätta den?
+0-60 mph (s)	0-60 mph (s)
+Top speed (mph)	Toppfart (mph)
+Top speed (km/h)	Toppfart (km/h)
+Power (BHP)	Effekt (hk)
+Full name	Fullständigt namn
+Short name	Kort namn
+car geometry	bilgeometri
+texture pack	texturpaket
+bundle	paket
+texts	texter
+movie	film
+sound bank index	index för ljudbank
+sound bank	ljudbank
+music	musik
+speech	tal
+sound (unused build file)	ljud (oanvänd byggfil)
+demo replay	demorepris
+markers	markeringar
+cut-scene camera	mellansekvensens kamera
+cut-scene	mellansekvens
+engine sound curves	motorljudets kurvor
+speech events	talhändelser
+PS2 module	PS2-modul
+the game's program	spelets program
+disc tag	skivans märke
+PS2 icon	PS2-ikon
+speech table	taltabell
+the port: the game's file index	porten: spelets filindex
+the port: its translations and text overrides	porten: dess översättningar och ersättningstexter
+the port: its cursor	porten: dess muspekare
+written by the installer for reading; the game does not read it	skriven av installationsprogrammet för läsning; spelet läser den inte
+the program opens only JukeboxM.JBC (and the demo disc's)	programmet öppnar bara JukeboxM.JBC (och demoskivans)
+a build file, no reference in the program	en byggfil, programmet hänvisar inte till den
+a note of the disc	en anteckning på skivan
+the program asks for PAL.TAG, not this	programmet frågar efter PAL.TAG, inte den här
+backup: the original, kept by the mod tool	säkerhetskopia: originalet, bevarat av moddverktyget
+not in the game's index: the game can't see it	inte i spelets index: spelet ser den inte
+empty in the original	tom i originalet
+used: the game asks for it by name	används: spelet frågar efter den vid namn
+used: read in the port's test runs	används: lästes i portens testkörningar
+used: its numbered family is read	används: dess numrerade serie läses
+not seen in the port's test runs (may still be used: cut-scenes, regions, demos)	sågs inte i portens testkörningar (kan ändå användas: mellansekvenser, regioner, demor)
+Show	Visa
+all	alla
+used	använda
+unused or not seen	oanvända eller inte sedda
+port files and backups	portfiler och säkerhetskopior
+empty	tomma
+TYPE	TYP
+PAGE	SIDA
+STATUS	STATUS
+Used: the game asks for the file by name, or the port read it in its test runs (the five recorded demos), or a file of the same numbered family was read. Unused: no name the game builds matches it. Files outside the index belong to the port.	Används: spelet frågar efter filen vid namn, porten läste den i sina testkörningar (de fem inspelade demorna) eller en fil i samma numrerade serie lästes. Oanvänd: inget namn som spelet bildar passar den. Filer utanför indexet hör till porten.
+%d files: %d used, %d unused or not seen	filer: %d, använda: %d, oanvända eller inte sedda: %d
+s	s
+mph	mph
+bhp	hk
+Model	Modell
+ENGINE TORQUE	MOTORNS VRIDMOMENT
+Play	Spela
+Stop	Stoppa
+SOUND	LJUD
+SECONDS	SEKUNDER
+Normal	Normal
+HP version	HP-version
+idle %g · red line %g · max %g rpm	tomgång %g · rödmarkerat %g · max %g v/min
+no body	ingen kaross
+no windscreen	ingen vindruta
+no hood (foot %.2f m up, roof %.2f m)	ingen motorhuv (nederkant %.2f m upp, tak %.2f m)
+foot %.2f m ahead, %.2f m up	nederkant %.2f m framåt, %.2f m upp
+the menus: platform, car cover, the track select's tracks	menyerna: podium, bilöverdrag, banvalets banor
+the race: spikes, smoke bomb, rocket, barrel, bushes, ticket book, markers, drivers	loppet: spikmatta, rökbomb, raket, tunna, buskar, bötesblock, markeringar, förare
+the cut-scenes' drivers and cops	mellansekvensernas förare och poliser
+the %s's dashboard in the cockpit view	instrumentbräda i förarvyn: %s
+texture file	texturfil
+menu file	menyfil
+command	kommando
+page	sida
+car	bil
+track	bana
+texture	textur
+sound	ljud
+Open a disc image…	Öppna en skivavbildning…
+.iso of any region, or the A0.98 prototype	.iso från valfri region, eller prototypen A0.98
+Select a disc image of the game	Välj en skivavbildning av spelet
+PS2 disc image	PS2-skivavbildning
+Not the game's disc	Inte spelets skiva
+%s is not a disc image of Hot Pursuit 2 (no NFSHP2\\ZZDATA.BIN, nor DATA.BIN at its root).	%s är inte en skivavbildning av Hot Pursuit 2 (varken NFSHP2\\ZZDATA.BIN eller DATA.BIN i rotmappen).
+Open the disc image	Öppna skivavbildningen
+The pages read the game's files from a folder: the image is unpacked once (about %.1f GB) into\n\n%s\n\nYour changes are saved there. Yes: unpack there. No: choose another folder.	Spelets filer läses från en mapp: avbildningen packas upp en gång (ungefär %.1f GB) i\n\n%s\n\nDina ändringar sparas där. Ja: packa upp där. Nej: välj en annan mapp.
+Select an empty folder for the disc's files (about %.1f GB)	Välj en tom mapp för skivans filer (ungefär %.1f GB)
+Folder not empty	Mappen är inte tom
+%s already has a data folder: choose an empty one.	%s har redan en mapp data: välj en tom.
+%s cannot be made: %s	%s kan inte skapas: %s
+Unpacking %s	Packar upp %s
+Settings…	Inställningar…
+Show log	Visa loggen
+↑ ↓ select    Enter open    Esc close	↑ ↓ välj    Enter öppna    Esc stäng
+changed	ändrad
+original	original
+Wheels	Hjul
+Body	Kaross
+Tyres	Däck
+Suspension	Fjädring
+Gearbox	Växellåda
+Engine	Motor
+Aero	Aerodynamik
+Control	Köregenskaper
+General	Allmänt
+forward, m	framåt, m
+left, m	åt vänster, m
+up, m	uppåt, m
+the drawn wheel moved sideways, m	det ritade hjulet flyttat i sidled, m
+m, the box the physics uses	m, måtten som fysiken använder
+grip when sliding	grepp vid sladd
+m, the wheel drawn	m, det ritade hjulet
+part of the red line	del av rödmarkerat varvtal
+rear's share: 1 rear drive, 0 front, between: four wheel	andel bak: 1 bakhjulsdrift, 0 framhjulsdrift, däremellan fyrhjulsdrift
+the limiter starts 100 below	begränsaren börjar 100 lägre
+torque curve, idle to max RPM evenly	momentkurva, jämnt från tomgång till maxvarv
+hand brake	handbroms
+front's share	andel fram
+top speed, mph	toppfart, mph
+1 on the HP versions	1 för HP-versionerna
+class 0..9	klass 0..9
+ port	 port
+Text %d	Text %d
+Text	Text
+SCREENS	SKÄRMAR
+OBJECT	OBJEKT
+Layer (0–28)	Lager (0–28)
+Show hidden objects	Visa dolda objekt
+ [port: %s]	 [port: %s]
+text	text
+picture	bild
+ (hidden)	 (dold)
+The port's menus	Portens menyer
+The game will start for a few seconds to load its menus, then close by itself. Continue?	Spelet startar i några sekunder för att läsa in sina menyer och stänger sig sedan självt. Vill du fortsätta?
+Play original	Spela originalet
+TRACKS	LÅTAR
+Move up	Flytta upp
+Move down	Flytta ned
+SOUND OF A TRACK	EN LÅTS LJUD
+ALL GAME SOUND	ALLT LJUD I SPELET
+TRACK	LÅT
+genre	genre
+kind	typ
+size	storlek
+stereo	stereo
+mono	mono
+, loops	, slinga
+bank %d  %s	bank %d  %s
+%d clips	%d klipp
+clip %d	klipp %d
+Artist	Artist
+Title	Titel
+Album	Album
+Genre	Genre
+Plays	Spelas
+Track %d	Låt %d
+New track: %s	Ny låt: %s
+ (%d of %d)	 (%d av %d)
+reading %s…	läser %s…
+a track of its own: not in the original	en egen låt: finns inte i originalet
+replaced: click a waveform to play it from there, or use Play / Play original	ersatt: klicka i en vågform för att spela därifrån, eller använd ”Spela” / ”Spela originalet”
+can't read it: %s	kan inte läsas: %s
+Select a movie	Välj en film
+MOVIE	FILM
+Video for %s	Video för %s
+Sound	Ljud
+Quality	Kvalitet
+end (%d frames)	slut (%d bildrutor)
+frame %d of %d, %.1f s	bildruta %d av %d, %.1f s
+Select a sound to see its waveform	Välj ett ljud för att se dess vågform
+Current	Nuvarande
+Original	Original
+Side by side	Sida vid sida
+Space: switch	Blanksteg: växla
+Show transparency (A)	Visa genomskinlighet (A)
+Wheel: zoom   Drag: pan	Hjul: zooma   Dra: panorera
+ · original %d x %d	 · original %d x %d
+%s — viewer	%s — visning
+Detail	Detaljnivå
+Skin	Lackering
+Wireframe	Trådmodell
+Hood camera	Motorhuvskamera
+Behind the windscreen (m)	Bakom vindrutan (m)
+Higher (m)	Högre (m)
+Looking down (deg)	Blick nedåt (°)
+Lens across 16:9 (deg)	Bildvinkel vid 16:9 (°)
+The port's	Som i porten
+Left drag: rotate   Right drag or wheel: zoom   Middle drag: pan	Dra med vänster: rotera   Dra med höger eller hjul: zooma   Dra med mitten: panorera
+No hood view for this car (%s)	Ingen motorhuvsvy för den här bilen (%s)
+eye %.2f m %s the middle, %.2f m up; lens %d (%s)	öga %.2f m %s mitten, %.2f m upp; objektiv %d (%s)
+ahead of	framför
+behind	bakom
+%s: %d triangles (body %d)	%s: %d trianglar (kaross %d)
+%d triangles	%d trianglar
+%s: %d triangles	%s: %d trianglar
+Racing routes	Tävlingsrutter
+Road edges	Vägkanter
+AI lines	AI-linjer
+Traffic lanes	Trafikens rutter
+Top	Uppifrån
+Free	Fri
+Driver	Förare
+Scene	Scen
+Collision	Kollision
+Lanes	Rutter
+Marks	Markeringar
+Starting grids	Startuppställningar
+Start lines and split points	Startlinjer och mellantider
+Replay cameras	Repriskameror
+Camera trigger zones (map views)	Kamerornas utlösningszoner (kartvyer)
+%s  —  %s triangles  ·  %s collision polygons  ·  %d routes, %d of them traffic	%s  —  trianglar: %s  ·  kollisionspolygoner: %s  ·  rutter: %d, varav trafik: %d
+1 view	1 vy
+4 views	4 vyer
+Direction	Riktning
+Forward	Framåt
+Backward	Bakåt
+Grid position	Startplats
+Go there	Gå dit
+Drive on collision	Kör på kollisionen
+Lanes layer	Lager Rutter
+Marks layer	Lager Markeringar
+Overview	Översikt
+Measure	Mät
+LANES	RUTTER
+COLLISION	KOLLISION
+Map: drag to pan   Wheel: zoom   W A S D: move   Right-click: place the driver	Karta: dra för att panorera   Hjul: zooma   W A S D: flytta   Högerklick: placera föraren
+Left drag: rotate   Wheel or right drag: zoom   Middle drag: pan   W A S D Q E: fly (Shift: faster)	Dra med vänster: rotera   Hjul eller dra med höger: zooma   Dra med mitten: panorera   W A S D Q E: flyg (Shift: snabbare)
+Driver: W accelerate   S brake/reverse   A D steer   Shift: more power   Left drag: look around	Förare: W gasa   S bromsa/backa   A D styr   Shift: mer kraft   Dra med vänster: se dig omkring
+Driver: W A S D move   Q E down/up   Shift: faster   Left drag: look around	Förare: W A S D flytta   Q E ned/upp   Shift: snabbare   Dra med vänster: se dig omkring
+Measuring: click to add a point   Backspace: remove the last point   Esc: clear	Mätning: klicka för att lägga till en punkt   Backspace: ta bort sista punkten   Esc: rensa
+   ·   Click: inspect	   ·   Klick: undersök
+   ·   Double-click: one view / four views	   ·   Dubbelklick: en vy / fyra vyer
+no collision surface there	det finns ingen kollisionsyta där
+x %.1f  y %.1f: no collision polygon there	x %.1f  y %.1f: det finns ingen kollisionspolygon där
+wall	vägg
+underside	undersida
+infinitely high	oändligt hög
+tall (heights x4)	hög (höjder x4)
+polygon %d · %s (terrain %d) · flags 0x%02x%s · %d corners · slope %.0f° · x %.1f  y %.1f  z %.2f	polygon %d · %s (underlag %d) · flaggor 0x%02x%s · %d hörn · lutning %.0f° · x %.1f  y %.1f  z %.2f
+ruler: x %.1f  y %.1f  z %.2f — click the next point	linjal: x %.1f  y %.1f  z %.2f — klicka på nästa punkt
+ruler: %d points · last %.1f m · total %.1f m (%.1f m on the map) · height %+.1f m	linjal: %d punkter · senaste %.1f m · totalt %.1f m (%.1f m på kartan) · höjd %+.1f m
+Collision and lanes of %s	Kollision och rutter för %s
+can't save %s: %s	kan inte spara %s: %s
+saved %s (and %s.mtl), in the same space as the track's _world.obj	sparade %s (och %s.mtl), i samma koordinatsystem som banans _world.obj
+this track has no %s starting grid	den här banan har ingen startuppställning (%s)
+no road under the driver: collision driving is off	ingen väg under föraren: körning på kollisionen är av
+the end of the road surface	vägytans slut
+%d km/h   x %.0f  y %.0f  z %.1f   %s	%d km/h   x %.0f  y %.0f  z %.1f   %s
+none	inget
+road	väg
+dirt	jord
+dirt road	grusväg
+puddle	vattenpöl
+deep water	djupt vatten
+grass	gräs
+sand	sand
+snow	snö
+dirt shoulder	vägren av jord
+sand shoulder	vägren av sand
+snow shoulder	snöig vägren
+sidewalk	trottoar
+snow sidewalk	snöig trottoar
+rock	berg
+wood wall	trävägg
+cactus wall	kaktusvägg
+solid wall	solid vägg
+boardwalk	träspång
+cobblestone	kullersten
+mud puddle	lerpöl
+rough road	ojämn väg
+grass shoulder	vägren av gräs
+autumn leaves	höstlöv
+autumn leaves shoulder	vägren med höstlöv
+mulch	bark
+mulch shoulder	vägren med bark
+road (autumn)	väg (höst)
+plant	växt
+post	stolpe
+metal grate	metallgaller
+pothole	grop i vägen
+How to use the modding suite	Så fungerar moddverktyget
+OK	OK
+About - %s	Om %s
+Version %s\nMade by %s, %s	Version %s\nSkapad av %s, %s
+Home	Start
+What would you like to change?	Vad vill du ändra?
+The game: %s	Spelet: %s
+Repaint a car	Lackera om en bil
+Its skins, as pictures for any image editor	Dess lackeringar, som bilder för valfri bildredigerare
+Replace a model	Ersätt en modell
+A car's shape from Blender or any 3D program	En bils form från Blender eller ett annat 3D-program
+Speed and handling	Fart och köregenskaper
+Power, grip, brakes, gears, top speed	Effekt, grepp, bromsar, växlar, toppfart
+Add music	Lägg till musik
+Your own tracks in the jukebox	Dina egna låtar i jukeboxen
+Install a mod	Installera en modd
+A .hp2mod file; it can be taken out again	En .hp2mod-fil; den går att ta bort igen
+Make your own mod	Gör en egen modd
+Your changes as one file to share	Dina ändringar som en enda fil att dela
+Changes wait at the bottom of the window until you press Save to game. The original files are always kept, so anything can be put back.	Ändringarna väntar längst ned i fönstret tills du trycker på ”Spara i spelet”. Originalfilerna finns alltid kvar, så allt går att återställa.
+Which game do you want to change?	Vilket spel vill du ändra?
+Choose the game's folder…	Välj spelmappen…
+Open a disc image (.iso)…	Öppna en skivavbildning (.iso)…
+The folder is the PC port's, the one with speed.exe. A disc image of the PS2 game of any region is unpacked once into a folder beside it.	Mappen är PC-portens, den med speed.exe. En skivavbildning av PS2-spelet från valfri region packas upp en gång i en mapp bredvid.
+There is no game in %s any more.	Det finns inget spel i %s längre.
+No game is open yet.	Inget spel är öppet än.
+People & things	Människor och ting
+My changes	Mina ändringar
+Mods	Moddar
+From Underground	Från Underground
+Racing	Tävlingsbilar
+Police	Polis
+Traffic	Trafik
++ From Underground…	+ Från Underground…
+Skins	Lackeringar
+In menus	I menyerna
+%s mph	%s mph
+folder %s	mapp %s
+%s BHP	%s hk
+0-60 in %s s	0-60 på %s s
+Restore the whole car	Återställ hela bilen
+Put the original %s back: its model, skins, physics, engine and names in the menus?\n\nThe other cars stay as they are.	Vill du återställa originalet av %s: modell, lackeringar, fysik, motorljud och namn i menyerna?\n\nDe andra bilarna förblir som de är.
+It is the original already.	Det är redan originalet.
+it is the original already	det är redan originalet
+the original %s	originalet av %s
+Edit in an image editor	Redigera i bildredigerare
+Take from a file…	Hämta från en fil…
+Save as PNG…	Spara som PNG…
+Every save in the image editor comes here by itself. A picture of another size is scaled to the skin's.	Varje gång du sparar i bildredigeraren kommer bilden hit av sig själv. En bild i en annan storlek skalas till lackeringens.
+All pictures of this car…	Alla bilder för bilen…
+← Back to the skins	← Till lackeringarna
+(no picture)	(ingen bild)
+Skin %d of %d	Lackering %d av %d
+This skin has no picture of its own.	Den här lackeringen har ingen egen bild.
+A picture for skin %d of %s	En bild för lackering %d av %s
+skin %d of %s	lackering %d av %s
+Save the skin as	Spara lackeringen som
+save %s	spara %s
+saved %s	sparade %s
+Replace the model…	Ersätt modellen…
+Save as OBJ…	Spara som OBJ…
+Original model	Originalmodell
+Open in a window	Öppna i ett fönster
+Save the car as OBJ, change it in Blender or another 3D program, and take the same OBJ back: parts go to the parts of their names.	Spara bilen som OBJ, ändra den i Blender eller ett annat 3D-program och hämta tillbaka samma OBJ: delarna hittar sin plats efter namnen.
+Details: the car's parts ▾	Detaljer: bilens delar ▾
+Details: the car's parts ▴	Detaljer: bilens delar ▴
+Save selected parts…	Spara valda delar…
+Changed parts: %d	Ändrade delar: %d
+read %s	läs %s
+Select parts first.	Välj delar först.
+Folder for the model	Mapp för modellen
+save the model of %s	spara modellen av %s
+saved in %s	sparat i %s
+Put the original model of %s back? Its skins and physics stay.	Vill du återställa originalmodellen av %s? Lackeringarna och fysiken blir kvar.
+the original model of %s	originalmodellen av %s
+Weight	Vikt
+kg	kg
+Engine power	Motoreffekt
+× original	× original
+Tyre grip	Däckens grepp
+Speed limiter	Fartbegränsare
+Gears	Växlar
+Air drag	Luftmotstånd
+NOW	NU
+COMPARE WITH	JÄMFÖR MED
+Its original	Originalet
+ALL NUMBERS	ALLA VÄRDEN
+Show every number	Visa alla värden
+Hide them	Dölj dem
+Original numbers	Originalvärden
+Save to a file…	Spara i en fil…
+Enter, or leaving the field, takes the number.	Värdet börjar gälla när du trycker på Enter eller lämnar fältet.
+The game has no physics of this car.	Spelet har ingen fysik för den här bilen.
+%s: a number is needed, not %s	%s: här behövs ett tal, inte %s
+%s: from %g to %g	%s: från %g till %g
+%s: a whole number	%s: ett heltal
+%s (HP version)	%s (HP-version)
+Save the numbers as	Spara värdena som
+A file of car numbers	En fil med bilvärden
+%s is not a file of car numbers	%s är inte en fil med bilvärden
+%s: no such car type, skipped	%s: det finns ingen sådan biltyp, hoppas över
+%s: no field %s, skipped	%s: inget fält %s, hoppas över
+take %s	hämta %s
+ENGINE SOUND	MOTORLJUD
+Replace with a file…	Ersätt med en fil…
+Save selected as WAV…	Spara valda som WAV…
+Save all as WAV…	Spara alla som WAV…
+Take a folder of WAVs…	Hämta en mapp med WAV…
+Original sound	Originalljud
+Double-click a sound to hear it.	Dubbelklicka på ett ljud för att höra det.
+This car has no engine sound of its own.	Den här bilen har inget eget motorljud.
+The same sound is in: %s. A change is heard in all of them.	Samma ljud finns i: %s. En ändring hörs i alla.
+Only this car has this sound.	Bara den här bilen har det här ljudet.
+Put the original sounds back: %s?	Vill du återställa originalljuden: %s?
+What the car select screen shows, in every language of the game. These are only words: the car itself is on the Physics tab.	Det som bilvalet visar, på alla språk i spelet. Det här är bara ord: själva bilen ändras på fliken ”Fysik”.
+The menus have no line for this car: the player never chooses it.	Menyerna har ingen rad för den här bilen: spelaren väljer den aldrig.
+Sedan	Sedan
+Sedan 2	Sedan 2
+Ambulance	Ambulans
+Bus	Buss
+Coupe	Kupé
+Fire engine	Brandbil
+Hatchback	Halvkombi
+Hatchback 2	Halvkombi 2
+Minivan	Minibuss
+Panel van	Skåpbil
+Parcel van	Paketbil
+Pickup	Pickup
+Taxi	Taxi
+Taxi 2	Taxi 2
+%s (overcast)	%s (mulet)
+%s (sunset)	%s (solnedgång)
+%s (dawn)	%s (gryning)
+%s (sunrise)	%s (soluppgång)
+Track %s	Bana %s
+pictures	bilder
+Not saved:	Inte sparat:
+ and %d more	 och %d till
+%d changes	ändringar: %d
+Another job is still running:\n%s\n\nTry again when it is done.	Ett annat jobb pågår:\n%s\n\nFörsök igen när det är klart.
+One moment	Ett ögonblick
+%s cannot be written: the game is running. Close it and try again.	%s kan inte skrivas: spelet körs. Stäng det och försök igen.
+%s cannot be written: Windows does not let this program write into the game's folder. Start the program as administrator, or move the game out of Program Files.	%s kan inte skrivas: Windows låter inte programmet skriva i spelets mapp. Starta programmet som administratör eller flytta ut spelet ur Program Files.
+%s cannot be written: it is read-only, or another program has it open.	%s kan inte skrivas: filen är skrivskyddad eller öppen i ett annat program.
+The disk is full.	Disken är full.
+Not done	Inte utfört
+Nothing changed	Inget ändrat
+\n\nKeep the change?	\n\nVill du behålla ändringen?
+Look at this first	Titta på det här först
+The game has it so already.	I spelet är det redan så.
+Not as typed	Inte som du skrev
+Discard everything that is not saved?\n\n%s	Vill du förkasta allt som inte är sparat?\n\n%s
+saved to the game: %d files	sparat i spelet, filer: %d
+Saved	Sparat
+The game is running: it shows the changes after you start it again.	Spelet körs: ändringarna syns när du har startat om det.
+save to the game	spara i spelet
+Not saved	Inte sparat
+Save the changes to the game before closing?	Vill du spara ändringarna i spelet innan du stänger?
+Save the changes to the game open now, before the other one is opened?	Vill du spara ändringarna i spelet som är öppet nu, innan det andra öppnas?
+open the game in %s	öppna spelet i %s
+%s: opened as unpacked before, %s	%s: öppnad från en tidigare uppackning, %s
+game: %s (%d cars)	spel: %s (bilar: %d)
+choose the game's folder first	välj spelets mapp först
+the game has no car type %s	spelet har ingen biltyp %s
+physics of %s	fysik för %s
+%s %d: no such text id, skipped (new ids are not possible)	%s %d: det finns inget sådant textnummer, hoppas över (nya nummer går inte att lägga till)
+%d texts	%d texter
+1 text	1 text
+menu texts of %s	menytexter för %s
+%d skins of %s	%d lackeringar av %s
+picture %s	bild %s
+%d pictures of %s	%d bilder för %s
+no PNG files there	inga PNG-filer där
+%s: cannot be read (%s)	%s: kan inte läsas (%s)
+%s has no skin %d	%s har ingen lackering %d
+the layer is a number from %d to %d	lagret är ett tal från %d till %d
+menu screens in %s	menyskärmar i %s
+models of %s	modeller i %s
+%s as the original	%s som originalet
+The program to edit pictures with	Programmet att redigera bilder med
+Programs	Program
+%s is open in the image editor: every save there comes here by itself	%s är öppen i bildredigeraren: varje gång du sparar där kommer den hit av sig själv
+Select a picture	Välj en bild
+Take from PNG files…	Hämta från PNG-filer…
+Save selected as PNG…	Spara valda som PNG…
+Save all as PNG…	Spara alla som PNG…
+A PNG goes to the picture of its own name. One of another size gives the picture that size.	En PNG går till bilden med samma namn. Har den en annan storlek får bilden den storleken.
+PICTURE	BILD
+shares another picture's pixels	delar en annan bilds pixlar
+changed (original: %d x %d); click it to see both	ändrad (original: %d x %d); klicka för att se båda
+Select one picture first.	Välj en bild först.
+%s shows another picture's pixels: edit that one.	%s visar en annan bilds pixlar: redigera den i stället.
+take %d pictures	hämta %d bilder
+PNGs to take (each goes to the picture of its name)	PNG-filer att hämta (var och en går till bilden med samma namn)
+Not taken	Inte hämtat
+There are no pictures of these names here:\n%s\n\nA PNG must have the picture's name, as Save as PNG gives it.	Det finns inga bilder med dessa namn här:\n%s\n\nEn PNG måste ha bildens namn, så som ”Spara som PNG” ger det.
+Another size	En annan storlek
+These PNGs are not the size of their pictures:\n\n%s%s\n\nYes: the pictures take the new size (sharper, and the file grows; the game has about 5 MB of memory free for all the cars of a race).\nNo: leave these out.	Dessa PNG-filer har inte samma storlek som sina bilder:\n\n%s%s\n\nJa: bilderna får den nya storleken (skarpare, och filen växer; spelet har ungefär 5 MB minne ledigt för alla bilar i ett lopp).\nNej: ta inte med dem.
+%d of them have 16 colours in the game. Give them 256? They keep more detail and take twice the memory.	Bilder med 16 färger i spelet: %d. Vill du ge dem 256? De behåller fler detaljer och tar dubbelt så mycket minne.
+Save as PNG	Spara som PNG
+Select pictures first.	Välj bilder först.
+Folder for the PNG files	Mapp för PNG-filerna
+save %d pictures	spara %d bilder
+%d pictures saved in %s	bilder sparade: %d, i %s
+Put the original %s back?\n\nIt holds: %s. Everything changed in it goes back, on other pages too.	Vill du återställa originalet av %s?\n\nInnehåll: %s. Allt som är ändrat i filen återställs, även på andra sidor.
+The PC port shows its own text instead in: %s.	PC-porten visar i stället sin egen text i: %s.
+Edit…	Redigera…
+Double-click a line does the same.	Dubbelklick på en rad gör samma sak.
+AS A TABLE	SOM TABELL
+Save as a table…	Spara tabell…
+Take a table…	Hämta tabell…
+For Excel, LibreOffice or any text editor (tab-separated, UTF-8). Only the letters the game has can be shown.	För Excel, LibreOffice eller valfri textredigerare (tabbseparerat, UTF-8). Bara de bokstäver som spelet har kan visas.
+PC PORT	PC-PORTEN
+Show the port's texts	Visa portens texter
+The PC port has texts of its own in data\\lang. They are only shown here, and they win over the game's.	PC-porten har egna texter i data\\lang. De visas bara här, och de går före spelets.
+ID	ID
+port	port
+Select a line first.	Välj en rad först.
+This text is the PC port's own: it is in data\\lang, one file for each language.	Den här texten är PC-portens egen: den finns i data\\lang, en fil för varje språk.
+Save the table as	Spara tabellen som
+Table	Tabell
+%d texts saved in %s	texter sparade: %d, i %s
+A table of texts	En tabell med texter
+%s is not a table of texts	%s är inte en tabell med texter
+Put the original texts back in every language? The cars' names and figures in the menus are texts too.	Vill du återställa originaltexterna på alla språk? Bilarnas namn och värden i menyerna är också texter.
+the original texts	originaltexterna
+ON THE SCREEN	PÅ SKÄRMEN
+Height ×	Höjd ×
+Width ×	Bredd ×
+Colour (RGBA)	Färg (RGBA)
+Number of its text (0: the text above)	Textens nummer (0: texten ovan)
+Picture	Bild
+Visible	Synlig
+Save the picture of it…	Spara en bild av den…
+THE PORT'S MENUS	PORTENS MENYER
+As the port draws them	Som porten ritar dem
+The game's files	Spelets filer
+Take them from the port…	Hämta från porten…
+The PC port moves some of these in its own code. This starts the game for a few seconds to see where; that view is only to look at.	PC-porten flyttar en del av dessa i sin egen kod. För att se vart startas spelet i några sekunder; den vyn är bara till för att titta på.
+Drag an object to move it. The game's own code still moves some of them (slides, the scrolling text, the car list) and fills in the texts it prints.	Dra ett objekt för att flytta det. Spelets egen kod flyttar också en del av dem (delar som glider in, rullande text, billistan) och fyller i texterna som den skriver.
+The port's menus are not taken yet: press Take them from the port first.	Portens menyer är inte hämtade än: tryck på ”Hämta från porten” först.
+(no name)	(inget namn)
+The number does not fit.	Talet får inte plats.
+The game's letters have no %s here.	Spelets typsnitt har inget %s här.
+A colour is eight signs, RRGGBBAA: FF000080 is a full red.	En färg är åtta tecken, RRGGBBAA: FF000080 är rent rött.
+There is no picture %s.	Det finns ingen bild %s.
+A number is needed, not %s.	Här behövs ett tal, inte %s.
+There is no speed.exe in this game's folder.	Det finns ingen speed.exe i det här spelets mapp.
+the game gave nothing: this needs the port 0.11 or newer	spelet gav inget: här behövs porten 0.11 eller senare
+the port's menus: %d screens	portens menyer, skärmar: %d
+take the port's menus	hämta portens menyer
+Save the picture as	Spara bilden som
+New video for %s	Ny video för %s
+Small file	Liten fil
+Good	Bra
+Best	Bäst
+Choose a WAV…	Välj en WAV…
+None: the movie is silent.	Inget: filmen är tyst.
+Sound for the movie	Ljud till filmen
+MOVIES	FILMER
+Replace with a video…	Ersätt med en video…
+Save as AVI…	Spara som AVI…
+Save all…	Spara alla…
+Any video will do (MP4, AVI, MKV…): it is made the movie's size at 30 frames a second. A movie saved as AVI plays in any player.	Vilken video som helst duger (MP4, AVI, MKV…): den får filmens storlek och 30 bilder per sekund. En film som sparats som AVI går att spela i alla spelare.
+yes	ja
+Select one movie first.	Välj en film först.
+Select movies first.	Välj filmer först.
+Folder for the movies	Mapp för filmerna
+%d movies saved in %s	filmer sparade: %d, i %s
+save %d movies	spara %d filmer
+Video	Video
+movie %s	film %s
+new video for %s	ny video för %s
+Put the original %s back?	Vill du återställa originalet av %s?
+sound: %s	ljud: %s
+Look in 3D	Titta i 3D
+The chosen models, or all of them when none is chosen. A changed file shows the original beside it.	De valda modellerna, eller alla om ingen är vald. För en ändrad fil visas originalet bredvid.
+Replace from an OBJ…	Ersätt från en OBJ…
+POINTS	PUNKTER
+PICTURES	BILDER
+Only the models that are in the OBJ change, in any shape. Their pictures are on the Pictures page.	Bara de modeller som finns i OBJ-filen ändras, till vilken form som helst. Deras bilder finns på sidan ”Bilder”.
+Folder for the models	Mapp för modellerna
+save the models of %s	spara modellerna i %s
+backup	säkerhetskopia
+look through the files	gå igenom filerna
+track viewer: double-click a view to enlarge it, right-click the map to place the driver	banvisning: dubbelklicka på en vy för att förstora den, högerklicka på kartan för att placera föraren
+build the view of %s	bygg vyn av %s
+Track	Bana
+Open in 3D	Öppna i 3D
+Four views with the collision, the computer cars' lanes, the starting grids and the replay cameras. It takes some seconds.	Fyra vyer med kollisionen, datorbilarnas rutter, startuppställningarna och repriskamerorna. Det tar några sekunder.
+Replace parts…	Ersätt delar…
+Save as OBJ, no pictures…	Spara som OBJ utan bilder…
+Only the parts that are in the OBJ change. The ground the cars drive on, the computer cars' lanes and the cameras stay, so move the road only a little.	Bara de delar som finns i OBJ-filen ändras. Marken som bilarna kör på, datorbilarnas rutter och kamerorna blir kvar, så flytta vägen bara lite.
+TRACKS/%s · %.1f MB	TRACKS/%s · %.1f MB
+Put the original %s back, its model and its pictures?	Vill du återställa originalet av %s, både modell och bilder?
+IMAGE EDITOR	BILDREDIGERARE
+Choose…	Välj…
+As in Windows	Som i Windows
+All files of the game…	Alla spelets filer…
+advanced	avancerad
+Edit in an image editor opens %s.	”Redigera i bildredigerare” öppnar %s.
+Edit in an image editor opens the program Windows edits PNGs with.	”Redigera i bildredigerare” öppnar programmet som Windows redigerar PNG-filer med.
+%s: physics	%s: fysik
+Read the game again	Läs om spelet
+Another game folder…	En annan spelmapp…
+Light or dark window	Ljust eller mörkt fönster
+Fold the menu	Fäll ihop menyn
+Install a mod…	Installera en modd…
+Open the car, the track or the model the OBJ is for, and drop it there.	Öppna bilen, banan eller modellen som OBJ-filen är till för och släpp den där.
+%s has no place here. What can be dropped: a model (OBJ), pictures (PNG), sounds, music, a video, a car's numbers (JSON), a table of texts (TSV), a mod (.hp2mod), a disc image (.iso) or a game's folder.	%s har ingen plats här. Det här kan släppas: en modell (OBJ), bilder (PNG), ljud, musik, en video, en bils värden (JSON), en tabell med texter (TSV), en modd (.hp2mod), en skivavbildning (.iso) eller en spelmapp.
+Another folder…	En annan mapp…
+Choose the folder…	Välj mappen…
+INSTEAD OF	I STÄLLET FÖR
+WHAT COMES WITH IT	VAD SOM FÖLJER MED
+Name and badge in the menus	Namn och emblem i menyerna
+Figures in the menus:	Värden i menyerna:
+figures in the menus	värden i menyerna
+Put it into the game	Sätt in i spelet
+Put it in again	Sätt in igen
+In Underground	I Underground
+In your game now	I ditt spel nu
+The car it replaces	Bilen som ersätts
+%s instead of %s	%s i stället för %s
+The folder of Need for Speed Underground (the one with speed.exe)	Mappen för Need for Speed Underground (den med speed.exe)
+Cars come from the first Need for Speed Underground for PC.\nChoose its folder, the one with speed.exe.	Bilarna kommer från det första Need for Speed Underground för PC.\nVälj dess mapp, den med speed.exe.
+There is no Need for Speed Underground in %s	Det finns inget Need for Speed Underground i %s
+That folder holds %s: only the first Underground can be read.	Den mappen innehåller %s: bara det första Underground kan läsas.
+%s in %s · %d cars	%s i %s · bilar: %d
+%s: a number from %g to %g	%s: ett tal från %g till %g
+%s, paint %d	%s, färg %d
+as the original has it	som i originalet
+instead of %s, not saved yet	i stället för %s, inte sparat än
+One moment…	Ett ögonblick…
+The horn, the wipers and the marks of blows stay %s's.	Tutan, vindrutetorkarna och skadorna blir kvar från %s.
+The engine sound, the wipers and the marks of blows stay %s's.	Motorljudet, vindrutetorkarna och skadorna blir kvar från %s.
+The safest place: nothing in the game asks for this car by name.	Den säkraste platsen: inget i spelet frågar efter den här bilen vid namn.
+Its HP version has the same model and changes too.	Dess HP-version har samma modell och ändras också.
+Its own (the wheels move)	Sin egen (hjulen flyttas)
+On the wheels of %s	På hjulen från %s
+Physics (only in its own size)	Fysik (bara i sin egen storlek)
+put %s in place of %s	sätt in %s i stället för %s
+Put the original %s back?\n\nIts model, its skins and lights, its wheels, physics and sound, and its name and figures in the menus go back. The other cars stay.	Vill du återställa originalet av %s?\n\nModellen, lackeringarna och lamporna, hjulen, fysiken och ljudet samt namnet och värdena i menyerna återställs. De andra bilarna blir kvar.
+before a mod was removed	innan en modd togs bort
+skins of all the cars	lackeringar för alla bilar
+physics of all the cars, shared pictures	fysik för alla bilar, delade bilder
+the race's screens and models	loppets skärmar och modeller
+NOT SAVED	INTE SPARAT
+Open	Öppna
+open	öppna
+Put this version back	Återställ den här versionen
+Show in the folder	Visa i mappen
+EARLIER VERSIONS	TIDIGARE VERSIONER
+Every save keeps the file it replaces, the newest %d of each, and the original apart, so any save can be undone.	Varje gång du sparar behålls filen som ersätts, de %d senaste av varje, och originalet separat, så varje sparning går att ångra.
+Delete the earlier versions…	Ta bort tidigare versioner…
+Delete the earlier versions	Ta bort tidigare versioner
+FILE IN THE GAME	FIL I SPELET
+the original	originalet
+earlier: %s	tidigare: %s
+CHANGED IN THE GAME: %d	ÄNDRAT I SPELET: %d
+NOTHING IS CHANGED IN THE GAME	INGET ÄR ÄNDRAT I SPELET
+They take %s now.	De tar nu %s.
+Choose a file, or open its row to see its earlier versions.	Välj en fil, eller öppna dess rad för att se de tidigare versionerna.
+The disc never had this file: it goes with the car or the mod that brought it.	Skivan har aldrig haft den här filen: den försvinner med bilen eller modden som den kom med.
+Earlier versions: %d	Tidigare versioner: %d
+an earlier %s	en tidigare %s
+Nothing is changed in the game.	Inget är ändrat i spelet.
+Put the originals of all %d changed files back, and drop what is not saved?\n\nThe installed mods go too. The files as they are now stay among the earlier versions.	Vill du återställa originalen av alla ändrade filer (%d) och förkasta det som inte är sparat?\n\nDe installerade moddarna försvinner också. Filerna som de är nu blir kvar bland de tidigare versionerna.
+all the originals	alla original
+There are no earlier versions.	Det finns inga tidigare versioner.
+Delete %s of earlier versions in %s?\n\nThis cannot be undone. The originals stay.	Vill du ta bort %s tidigare versioner i %s?\n\nDet går inte att ångra. Originalen blir kvar.
+history	tidigare versioner
+Remove the mod…	Ta bort modden…
+Remove a mod	Ta bort en modd
+MAKE A MOD OF YOUR CHANGES	GÖR EN MODD AV DINA ÄNDRINGAR
+Save as a mod…	Spara som modd…
+The files that go in: click one to leave it out or take it back.	Filerna som tas med: klicka på en för att utelämna den eller ta med den igen.
+WHAT IT IS	INNEHÅLL
+A removed mod gives back what was in the game before it.	En borttagen modd ger tillbaka det som fanns i spelet före den.
+Give the mod a name first.	Ge modden ett namn först.
+Make a mod	Gör en modd
+A mod is made of what is saved in the game. Save the changes now?	En modd görs av det som är sparat i spelet. Vill du spara ändringarna nu?
+Nothing is changed in the game, or every file is left out.	Inget är ändrat i spelet, eller så är alla filer utelämnade.
+Save the mod as	Spara modden som
+Modding suite package	Moddpaket
+make the mod %s	gör modden %s
+mod saved: %s (%d files, %s)	modd sparad: %s (filer: %d, %s)
+Mod to install	Modd att installera
+another version of the game	en annan version av spelet
+\n\nChanged by you or by another mod already: %d. The mod replaces them; removing it brings them back as they are now.	\n\nRedan ändrade av dig eller av en annan modd: %d. Modden ersätter dem; tas den bort kommer de tillbaka som de är nu.
+\n\nMade for another version of the game: %d. They may not work here.	\n\nGjorda för en annan version av spelet: %d. De kanske inte fungerar här.
+\n\nWhat is not saved stays, over the mod.	\n\nDet som inte är sparat blir kvar, ovanpå modden.
+install %s	installera %s
+Remove %s? Its %d files go back to what they were before it.	Vill du ta bort %s? Dess filer (%d) blir som de var före den.
+\n\nChanged after it was installed, and those changes go too: %s. They stay among the earlier versions.	\n\nÄndrade efter installationen, och de ändringarna försvinner också: %s. De blir kvar bland de tidigare versionerna.
+remove %s	ta bort %s
+%s can't be written: close the game and other programs that use it, or allow writing to its folder. Nothing was changed.	%s kan inte skrivas: stäng spelet och andra program som använder filen, eller tillåt skrivning i dess mapp. Inget har ändrats.
+Not enough room on the disk for %s. Nothing was changed.	Det finns inte plats på disken för %s. Inget har ändrats.
+a file outside the game	en fil utanför spelet
+not a file a mod may change	inte en fil som en modd får ändra
+%s is not a mod package, or it is damaged.	%s är inte ett moddpaket, eller så är det skadat.
+%s is of a newer format (%s): update the modding suite	%s har ett nyare format (%s): uppdatera moddverktyget
+%s is damaged (%s).	%s är skadad (%s).
+%s: the package's copy is damaged	%s: paketets kopia är skadad
+%s is damaged: nothing was installed.	%s är skadad: inget installerades.
+installed %s	installerade %s
+no installed package %s	inget installerat paket %s
+%s: stays as %s has it	%s: förblir som i %s
+%s: its original is back already	%s: originalet är redan tillbaka
+restored %s	återställde %s
+INSTALLED MODS	INSTALLERADE MODDAR
+RATE (HZ)	FREKVENS (HZ)
+Choose the original disc image first.	Välj den ursprungliga skivavbildningen först.
+Choose where to save the new image.	Välj var den nya avbildningen ska sparas.
+The new image must be another file than the original.	Den nya avbildningen måste vara en annan fil än originalet.
+The image is made of the game's saved files. Save your changes to the game first?\n\nNo: the image without them.	Avbildningen görs av spelets sparade filer. Vill du spara dina ändringar i spelet först?\n\nNej: avbildningen utan dem.
+%d files of the new image do not read back as they are in the game: do not use it. The log names them.	Filer i den nya avbildningen som inte går att läsa tillbaka som de är i spelet: %d. Använd den inte. Loggen namnger dem.
+The image is built and checked:\n%s	Avbildningen är skapad och kontrollerad:\n%s
+\n\nIt is larger than a single-layer DVD (4.38 GB): fine for PCSX2 and OPL, but burning it needs a dual-layer disc.	\n\nDen är större än en dvd med ett lager (4,38 GB): det går bra för PCSX2 och OPL, men för att bränna den behövs en skiva med två lager.
+\n\nMay not work on a PS2:\n%s	\n\nFungerar kanske inte på en PS2:\n%s
+disc image built: %s	skivavbildning skapad: %s
+build the disc image	skapa skivavbildningen
+Every race	Alla lopp
+Effects of a race	Effekter i ett lopp
+The menus	Menyerna
+Alpine tracks	Alpbanor
+Desert tracks	Ökenbanor
+Mediterranean tracks	Medelhavsbanor
+Parkland tracks	Skogsbanor
+Tropical tracks	Tropiska banor
+Speech: %s	Tal: %s
+Engine: %s	Motor: %s
+the music	musiken
+Select one sound first.	Välj ett ljud först.
+Select one track first.	Välj en låt först.
+Select sounds first.	Välj ljud först.
+Select tracks first.	Välj låtar först.
+Folder for the WAV files	Mapp för WAV-filerna
+save sounds as WAV	spara ljud som WAV
+%d WAV files saved in %s	WAV-filer sparade: %d, i %s
+Sound file for %s	Ljudfil för %s
+replace with %s	ersätt med %s
+Folder with the WAV files	Mapp med WAV-filerna
+%s: there is no sound of that name here	%s: det finns inget ljud med det namnet här
+%d replaced, %d are the same as they were.	Ersatta: %d, oförändrade: %d.
+Not taken:	Inte hämtade:
+WAV files	WAV-filer
+take the WAV files of a folder	hämta WAV-filerna i en mapp
+LISTEN	LYSSNA
+WHOLE LIST	HELA LISTAN
+CHANNELS	KANALER
+GENRE	GENRE
+PLAYS	SPELAS
+A WAV goes to the sound of its own name, as saving them names the files.	En WAV går till ljudet med samma namn, så som filerna får sina namn när de sparas.
+Save every sound…	Spara alla ljud…
+Take every sound…	Hämta alla ljud…
+BAN & DAT Rewrite…	Skriv om BAN och DAT…
+Sounds of	Ljud från
+Folder for all the game's sounds	Mapp för alla spelets ljud
+save every sound of the game	spara alla spelets ljud
+Folder with Effects, Music and Speech	Mapp med Effects, Music och Speech
+sounds from %s	ljud från %s
+Folder with speech WAVs, or with Speech\\<LANGUAGE> in it	Mapp med WAV-filer med tal, eller med Speech\\<SPRÅK> i
+BAN & DAT Rewrite	Skriv om BAN och DAT
+There are no speech WAVs in %s.\n\nThey need the names saving them gives (bank0003_19AddPrime_clip00.wav), right in the folder with a speech chosen on this page, or in Speech\\<LANGUAGE> folders.	Det finns inga WAV-filer med tal i %s.\n\nDe behöver namnen som de får när de sparas (bank0003_19AddPrime_clip00.wav), direkt i mappen om ett tal är valt på den här sidan, eller i mappar Speech\\<SPRÅK>.
+%s\n\nThe original speech is made again with these WAVs, each at its own length. What was replaced in it before goes: a clip that is not in the folder is the original one.	%s\n\nOriginaltalet görs om med dessa WAV-filer, var och en i sin egen längd. Det som ersattes i det tidigare försvinner: ett klipp som inte finns i mappen blir originalet.
+speech from %s	tal från %s
+%d sounds taken	ljud hämtade: %d
+the original sounds: %s	originalljuden: %s
+Add music…	Lägg till musik…
+Name and where it plays…	Namn och var den spelas…
+Remove from the jukebox	Ta bort från jukeboxen
+This game has no JUKEBOXM.JBC.	Det här spelet har ingen JUKEBOXM.JBC.
+This game's jukebox is of another form: its tracks can be heard and saved, not changed.	Det här spelets jukebox har en annan form: låtarna kan höras och sparas, men inte ändras.
+Put the original music back? Your tracks leave the jukebox.	Vill du återställa originalmusiken? Dina låtar försvinner från jukeboxen.
+Plays: %s (each player can change it on the Jukebox screen).\nThe game has room for %d letters of all the fields together, these take %d.	Spelas: %s (varje spelare kan ändra det på skärmen Jukebox).\nSpelet har plats för %d bokstäver i alla fält tillsammans, de här tar %d.
+The jukebox is full: the game has room for %d tracks.	Jukeboxen är full: spelet har plats för %d låtar.
+Music files for new tracks	Musikfiler för nya låtar
+The game has room for %d more tracks: the first %d files are taken.	Lediga platser för låtar i spelet: %d. Bara de första filerna tas med: %d.
+track %d: %s (%s)	låt %d: %s (%s)
+Not added:\n\n%s	Inte tillagt:\n\n%s
+add %s	lägg till %s
+add %d tracks	lägg till %d låtar
+The jukebox needs at least one track.	Jukeboxen behöver minst en låt.
+%s: not an installed game (no data\\index.txt with CARS\\ beside it)	%s: inget installerat spel (ingen data\\index.txt med CARS\\ bredvid)
+Only the near body (%s) took the new shape: from further away the game draws %s, still the old ones. Name copies of your body so in the OBJ, simpler ones if you like	Bara den nära karossen (%s) fick den nya formen: längre bort ritar spelet %s, fortfarande de gamla. Ge kopior av din kaross de namnen i OBJ-filen, gärna enklare kopior
+%s is the whole track put together (export only); import %s.obj, the parts	%s är hela banan hopsatt (bara för export); importera %s.obj, delarna
+the car is %.1f MB larger; a race keeps about 5 MB of the game's memory free for everything	bilen är %.1f MB större; i ett lopp är ungefär 5 MB av spelets minne ledigt för allt
+the collision, the AI's routes and the cameras stay as they were: cars drive on the old ground	kollisionen, AI-rutterna och kamerorna är som de var: bilarna kör på den gamla marken
+the shape the car is hit by went with its body: %.2f x %.2f x %.2f m	bilens kollisionsform följde med karossen: %.2f x %.2f x %.2f m
+%s: %d faces have no picture coordinates (UV); the picture cannot lie on them right	%s: ytor utan bildkoordinater (UV): %d; bilden kan inte ligga rätt på dem
+%s lies on its side: export it with Z up and Y forward, as the tool's own OBJ is	%s ligger på sidan: exportera med Z uppåt och Y framåt, som moddverktygets egen OBJ
+%s: %d faces have no material; they take the part's main picture	%s: ytor utan material: %d; de får delens huvudbild
+%s: the material %s is no picture of the game; its %d faces take the part's main picture	%s: materialet %s är ingen bild i spelet; dess ytor (%d) får delens huvudbild
+the model is in %s: brought back to the game's metres	modellen är i %s: omräknad till spelets meter
+the model is %.3g times the size of what it replaces	modellen är %.3g gånger så stor som det den ersätter
+%s went into %s with the object before it	%s hamnade i %s tillsammans med objektet före
+%s: the game has no part of that name here, left out	%s: spelet har ingen del med det namnet här, utelämnad
+%s: %d strips, more than a solid holds	%s: %d remsor, fler än vad som ryms i en del
+%s: %d vertices, more than a solid's count holds	%s: %d hörnpunkter, fler än vad som ryms i en del
+no field %s	inget fält %s
+Mass: from %g to %g tonnes (1.35 is a car of 1350 kg)	Mass: från %g till %g ton (1.35 är en bil på 1350 kg)
+Gear%d: from %g to %g (the car has %d gears)	Gear%d: från %g till %g (bilens växlar: %d)
+IdleRPM, RedLineRPM and MaxRPM: each larger than the one before	IdleRPM, RedLineRPM och MaxRPM: varje värde större än det förra
+%s: left as it was: %s	%s: lämnades som det var: %s
+%s %d: the game's letters have no %s; left as it was	%s %d: spelets typsnitt har inget %s; lämnades som det var
+%s %d: the game puts %s in there, in that order; left as it was	%s %d: spelet sätter in %s där, i den ordningen; lämnades som det var
+nothing	inget
+%s %d: %d letters, the game has room for %d; left as it was	%s %d: %d bokstäver, spelet har plats för %d; lämnades som det var
+%s %d: %s is left out: the game will not show it	%s %d: %s utelämnas: spelet visar det inte
+%s: no such language file, skipped	%s: det finns ingen sådan språkfil, hoppas över
+%s: %s is not the number of a text	%s: %s är inte ett textnummer
+%s holds %d characters	%s rymmer %d tecken
+%s: can't read it (%s)	%s: kan inte läsas (%s)
+%s: no sound in it	%s: inget ljud i den
+%s: this video cannot be opened	%s: videon kan inte öppnas
+%s: no frames	%s: inga bildrutor
+%s: no '-' in it (the game splits the name on '-')	%s: får inte innehålla ”-” (spelet delar namnet där)
+%s: Latin letters only (the game's font has no others)	%s: bara latinska bokstäver (spelets typsnitt har inga andra)
+A title is needed	En titel behövs
+A genre is needed: a tune without one is not on the Jukebox screen	En genre behövs: en låt utan genre finns inte på skärmen Jukebox
+The whole name is %d letters; the game has room for %d	Hela namnet är %d bokstäver; spelet har plats för %d
+Track %d has this name already (the game takes two tracks of one name for one)	Låt %d har redan det här namnet (spelet tar två låtar med samma namn för en)
+The game has room for %d tracks	Spelet har plats för %d låtar
+%s borrows its pixels from another texture (hash %08x): change that one	%s lånar sina pixlar från en annan textur (hash %08x): ändra den i stället
+%dx%d: a side from 8 to %d, the width even	%dx%d: varje sida 8 till %d pixlar, bredden jämn
+%s at %dx%d, %d-bit takes %d blocks of the GS's memory; the game copes with %d at most (the disc's largest texture). Make the picture smaller.	%s i %dx%d, %d bitar tar %d block av GS-minnet; spelet klarar högst %d (skivans största textur). Gör bilden mindre.
+%s at %dx%d, %d-bit takes %d blocks of the GS's memory; the game copes with %d at most (the disc's largest texture). Make the picture smaller or keep 16 colours.	%s i %dx%d, %d bitar tar %d block av GS-minnet; spelet klarar högst %d (skivans största textur). Gör bilden mindre eller behåll 16 färger.
+%s is not a disc image	%s är inte en skivavbildning
+%s: not the game's disc (no NFSHP2\\ZZDATA.BIN, nor DATA.BIN at its root)	%s: inte spelets skiva (varken NFSHP2\\ZZDATA.BIN eller DATA.BIN i rotmappen)
+%s already holds a game (data\\index.txt): choose an empty folder	%s innehåller redan ett spel (data\\index.txt): välj en tom mapp
+the game would be %.1f GB, more than its disc can hold (4 GB)	spelet skulle bli %.1f GB, mer än vad som ryms på dess skiva (4 GB)
+%s has no skin of its own to paint	%s har ingen egen lackering att måla
+; the window
+Yes	Ja
+No	Nej
+System	System
+Light	Ljust
+Dark	Mörkt
+error	fel
+skin %d	lackering %d
+forward	framåt
+backward	bakåt
+The window cannot be opened: this program needs OpenGL 3.3.	Fönstret kan inte öppnas: programmet behöver OpenGL 3.3.
+An error in the program: it has to close. The game's files are as they were last saved.	Ett fel i programmet: det måste stängas. Spelets filer är som de var när de senast sparades.
+cars: what is changed was not found (%s)	bilar: det gick inte att ta reda på vad som är ändrat (%s)
+; the files
+%s: no such file	%s: det finns ingen sådan fil
+no car %s (looked for %s)	ingen bil %s (letade efter %s)
+no track %s	ingen bana %s
+not a picture	inte en bild
+%s is not there.	%s finns inte där.
+Stopped.	Stoppat.
+The file is damaged, or not what it should be (%s).	Filen är skadad eller inte vad den borde vara (%s).
+damaged file	skadad fil
+no texts in this game	inga texter i det här spelet
+the file is not a table of cars	filen är inte en tabell med bilar
+not a language file (chunk %08x)	inte en språkfil (block %08x)
+chunk %08x at 0x%x runs past its parent	block %08x vid 0x%x går utanför sitt överordnade block
+chunk %08x in a solid list	block %08x i en modellista
+line %d of the OBJ cannot be read: %s	rad %d i OBJ-filen kan inte läsas: %s
+; a car out and in
+note: %s has no car type record in GLOBALB; the whole car has no wheels	obs: %s har ingen biltypspost i GLOBALB; hela bilen har inga hjul
+no pictures	inga bilder
+%d textures, skin %s	%d texturer, lackering %s
+%d textures	%d texturer
+%s: %d parts, whole car of %d pieces, %s -> %s	%s: %d delar, hela bilen av %d stycken, %s -> %s
+%s: %d solids, %d placed, %d materials -> %s	%s: %d modeller, %d utplacerade, %d material -> %s
+made just now	gjord alldeles nyss
+%s grows by %d KB (the game keeps the PS2's memory: a race has about 5 MB free for all the cars)	%s växer med %d KB (spelet har PS2:ans minne: i ett lopp är ungefär 5 MB ledigt för alla bilar)
+  %s: light material %d past its table of %d, none used	  %s: ljusmaterial %d ligger utanför sin tabell på %d, inget används
+  %s: texture %08x added to its table	  %s: textur %08x tillagd i dess tabell
+%s: %d pictures, more than a solid holds	%s: %d bilder, fler än vad som ryms i en del
+%s: %d triangles in %d strips, %d strip vertices (was %d)	%s: %d trianglar i %d remsor, %d hörnpunkter i remsorna (var %d)
+object %s: a placed copy from the whole car (edit the part itself), skipped	objekt %s: en utplacerad kopia från hela bilen (redigera själva delen), hoppas över
+object %s: no faces, skipped	objekt %s: inga ytor, hoppas över
+  %s: its damage info does not match its old vertices, left as it was (dents off)	  %s: skadeuppgifterna stämmer inte med de gamla hörnpunkterna, lämnades som de var (inga bucklor)
+  %s: damage keys moved over to %d vertices	  %s: skadeuppgifter överförda till %d hörnpunkter
+nothing imported	inget importerat
+section %d: %d instance boxes grown	sektion %d: förstorade objektramar: %d
+light material %d does not fit a strip	ljusmaterial %d får inte plats i en remsa
+; pictures
+%s: no texture of that name in %s	%s: ingen textur med det namnet i %s
+%s: %s is %dx%d, the picture %dx%d (without --keep-size the texture takes the picture's size)	%s: %s är %dx%d, bilden %dx%d (utan --keep-size får texturen bildens storlek)
+%s: the game draws it at its size in pixels, so it stays %dx%d (yours is %dx%d)	%s: spelet ritar den pixel för pixel, så den förblir %dx%d (din är %dx%d)
+%s: the file has no transparency; the texture's own was kept	%s: filen har ingen genomskinlighet; texturens egen behölls
+%s: 256 colours at %dx%d would pass what the game's texture memory takes; kept at 16	%s: 256 färger i %dx%d är mer än spelets texturminne klarar; behölls på 16
+%s is %dx%d, the picture %dx%d	%s är %dx%d, bilden %dx%d
+%s is in no texture pack	%s finns inte i något texturpaket
+%s: %d bits a texel	%s: %d bitar per texel
+%s: %d bits a texel cannot become %d	%s: %d bitar per texel kan inte bli %d
+textures of more than one pack	texturer från mer än ett paket
+unchanged	oförändrad
+palette kept	paletten behölls
+new palette	ny palett
+new pixels	nya pixlar
+now %dx%d, %d-bit: %s	nu %dx%d, %d bitar: %s
+%s; %d textures sharing its pixels keep their colours (%d with colours of their own)	%s; %d texturer med samma pixlar behåller sina färger (%d med egna färger)
+%s; %d textures sharing its pixels keep their colours	%s; %d texturer med samma pixlar behåller sina färger
+new palette, %d colours kept for the textures that share it	ny palett, %d färger behölls för texturerna som delar den
+; the original back
+%s: number plate back to the game's own	%s: registreringsskylten är åter spelets egen
+put back as the game has them: %s	åter som i spelet: %s
+menus: %s put back	menyer: %s återställt
+%s: an earlier version of this tool gave it %s's wheels, physics and sound; it is a converted car itself: convert it again	%s: en tidigare version av det här programmet gav den hjul, fysik och ljud från %s; den är själv en överförd bil: överför den igen
+%s: an earlier version of this tool changed it with %s; it goes back to the game's own	%s: en tidigare version av det här programmet ändrade den tillsammans med %s; den får tillbaka spelets original
+%s: the game's font has no %s	%s: spelets typsnitt har inget %s
+%s: the table is empty	%s: tabellen är tom
+; texts and menus
+@ is a line break, \\x80.. are pad buttons, %s and %d are filled in by the game.	@ är en radbrytning, \\x80.. är knappar på handkontrollen, %s och %d fylls i av spelet.
+added	tillagt
+moved	flyttat
+; people and things
+%s: %d models changed, %d -> %d bytes	%s: %d modeller ändrade, %d -> %d byte
+%s: %d models, %d pictures -> %s	%s: %d modeller, %d bilder -> %s
+; sounds
+Music files	Musikfiler
+There is no sound bank %s.	Det finns ingen ljudbank %s.
+current	nuvarande
+%s · %.2f s	%s · %.2f s
+World Racing	Världsracing
+Hot Pursuit	Polisjakt
+Menu	Meny
+Menu/Racing	Meny/Racing
+Always	Alltid
+never	aldrig
+races without cops	i lopp utan polis
+races with cops	i lopp med polis
+the menus	i menyerna
+menus and races without cops	i menyerna och i lopp utan polis
+menus and every race	i menyerna och i alla lopp
+cut short	avklippt
+%s: %d-byte samples are not supported	%s: samplingar på %d byte stöds inte
+it is not an effects bank	det är ingen effektbank
+it is not the jukebox's file	det är inte jukeboxens fil
+This music file has more than one category: only its sounds can be changed	Den här musikfilen har mer än en kategori: bara dess ljud kan ändras
+The mode is one of the six	Läget är ett av de sex
+it is not a speech file	det är ingen talfil
+the speech's two files do not go together	talets två filer hör inte ihop
+bank at %d: a clip of it stands for another one (not supported)	bank vid %d: ett klipp i den står för ett annat (stöds inte)
+bank at %d would be too long	bank vid %d skulle bli för lång
+%s: %d WAVs	%s: %d WAV-filer
+%d WAVs -> %s	%d WAV-filer -> %s
+no speech WAVs in %s (bankNNNN_..._clipNN.wav, or Speech\\<LANGUAGE> folders)	inga WAV-filer med tal i %s (bankNNNN_..._clipNN.wav, eller mappar Speech\\<SPRÅK>)
+%s: %s is no clip of it	%s: %s är inget klipp i den
+%s: %d clips put in, %d as on the disc; from the disc's %s; %s	%s: klipp insatta: %d, som på skivan: %d; från skivan hämtades: %s; %s
+copy (.orig)	kopia (.orig)
+files	filer
+the files were that already	filerna var redan sådana
+written %s	skrev %s
+%s: %s is no sound of it	%s: %s är inget ljud i den
+%s: nothing changed (%d as they were)	%s: inget ändrat (oförändrade: %d)
+; the bank %s by %d KB (the sound chip has 2 MB for every bank loaded at once, and a race leaves about 270 KB of it free)	; banken %s med %d KB (ljudkretsen har 2 MB för alla banker som är laddade samtidigt, och i ett lopp är ungefär 270 KB av det ledigt)
+grows	växer
+shrinks	krymper
+%s: %d changed, %d as they were%s	%s: ändrade: %d, oförändrade: %d%s
+%d sounds changed	ljud ändrade: %d
+; movies
+%s: not an AVI	%s: ingen AVI
+%s: frame %d does not decode	%s: bildruta %d kan inte avkodas
+%dx%d is not in macroblocks	%dx%d är inte en multipel av 16
+%s: %dx%d is not in macroblocks	%s: %dx%d är inte en multipel av 16
+a frame does not fit (%d bytes)	en bildruta får inte plats (%d byte)
+, sound %.1f s	, ljud %.1f s
+%s: %d frames %dx%d at %.3f fps%s -> %s	%s: %d bildrutor %dx%d med %.3f fps%s -> %s
+%s has no %s	%s har inget %s
+%s: %d frames at %.2f fps -> %d frames at %g fps, %dx%d	%s: %d bildrutor med %.2f fps -> %d bildrutor med %g fps, %dx%d
+no WAV given: the movie's sound is silence	ingen WAV vald: filmen blir utan ljud
+%s: %d key frames, %.1f MB of picture%s	%s: %d nyckelbildrutor, %.1f MB bild%s
+%s is damaged in the program	%s är skadad i själva programmet
+%s does not load: %s	%s kan inte läsas in: %s
+Whole, with black bars	Hel, med svarta kanter
+Fill, edges cut	Fyll, kanterna beskärs
+Stretch	Sträck ut
+FRAMES	BILDRUTOR
+; cars from Underground
+position markers the target has not, added: %s	positionsmarkeringar som målbilen saknar, tillagda: %s
+%d position markers moved (%d light sprites onto the donor's lamps)	positionsmarkeringar flyttade: %d (varav ljuspunkter till donatorbilens lampor: %d)
+middle brake light: its light sprite on %s's high centre brake lamp (%.2f, %.2f, %.2f)	mittersta bromsljuset: dess ljuspunkt sitter på det höga mittersta bromsljuset hos %s (%.2f, %.2f, %.2f)
+middle brake light: %s has no centre brake lamp, its light sprite left out	mittersta bromsljuset: %s har inget, dess ljuspunkt utelämnas
+menus: no %s, the name pictures stay	menyer: ingen %s, namnbilderna blir kvar
+%s show it too	%s visar den också
+%s shows it too	%s visar den också
+menus: %s has no name picture in its game, %s stays	menyer: %s har ingen namnbild i sitt eget spel, %s blir kvar
+menus: %s's maker (%s) has no badge in its game, %s stays	menyer: märket för %s (%s) har inget emblem i sitt eget spel, %s blir kvar
+menus: the badge %s stays: %s	menyer: emblemet %s blir kvar: %s
+menus: the strip icon %s stays: %s	menyer: remsans ikon %s blir kvar: %s
+menus: %s from %s's	menyer: %s från %s
+it shows another car's	den visar en annan bils
+menus: %s has no texts of its own (%s), they stay	menyer: %s har inga egna texter (%s), de blir kvar
+menus: %s now: %s, in %d languages	menyer: %s nu: %s, språk: %d
+%s has no car type record	%s har ingen biltypspost
+%s has no car record	%s har ingen bilpost
+%s has no skin of its own	%s har ingen egen lackering
+donor %s: wheels from its car record: x %.3f and %.3f, half track %.3f, z %.3f, radius %.3f	donatorbil %s: hjul från dess bilpost: x %.3f och %.3f, halv spårvidd %.3f, z %.3f, radie %.3f
+skins: the donor's first %d paints	lackeringar: donatorbilens %d första färger
+fit: the donor scaled %.3f to the target's wheelbase %.2f m	storlek: donatorbilen skalad %.3f gånger till målbilens hjulbas %.2f m
+; the paint slot as U1 composes it (door lines, trim, grilles) at %dx%d	; lacken så som Underground sätter ihop den (dörrspringor, lister, galler), %dx%d
+skin atlas %dx%d: %d pictures, %d swatches%s	lackeringsblad %dx%d: %d bilder, %d färgrutor%s
+lamps: brake lights at the vertex level %d of 31, as %s's own	lampor: bromsljus med ljusstyrka %d av 31, som hos %s
+brake: the donor's stock disc and calliper where U1 puts them (its wheel's brake marker, %.1f cm in from the outer face), the disc a solid circle	bromsar: donatorbilens standardskiva och bromsok där Underground sätter dem (hjulets bromsmarkering, %.1f cm in från utsidan), skivan som en hel cirkel
+ (%s has one tyre model: the rear ones drawn %.0f mm wide too)	 (%s har en enda däckmodell: de bakre ritas också %.0f mm breda)
+tyres: as U1 draws them: %.3f m radius, %.0f / %.0f mm wide, the outer faces at %.3f / %.3f m%s	däck: som Underground ritar dem: radie %.3f m, %.0f / %.0f mm breda, utsidorna vid %.3f / %.3f m%s
+collision: %s from %.2f x %.2f x %.2f m to %.2f x %.2f x %.2f m, with the body's box	kollision: %s från %.2f x %.2f x %.2f m till %.2f x %.2f x %.2f m, efter karossens mått
+collision: %s has no collision volume, nothing to fit	kollision: %s har ingen kollisionsform, inget att anpassa
+wheels: the donor's stock wheel in the skin; its see-through inner disc drawn as a solid circle	hjul: donatorbilens standardhjul i lackeringen; dess genomskinliga innerskiva ritad som en hel cirkel
+pictures changed: %s	ändrade bilder: %s
+plate: %s's own plate (%.2f x %.2f m) on the marker, tilted %.0f degrees back	skylt: den egna från %s (%.2f x %.2f m) på markeringen, lutad %.0f grader bakåt
+headlights	strålkastare
+brake lights	bromsljus
+lamps: %s's %s are part of its body's picture, they do not change	lampor: hos %s är %s en del av karossens bild, de ändras inte
+lamps: %s's brake lights OFF and broken at %.2f, so they are as much darker than ON as %s's own	lampor: släckta och trasiga bromsljus hos %s i %.2f, så att de är lika mycket mörkare än tända som hos %s
+lamps: no picture of broken %s for %s, its OFF one at %.2f	lampor: ingen bild av trasiga %s för %s, den släckta i %.2f används
+%s: the wheels back to the game's own (%d values)	%s: hjulen åter som i spelet (värden: %d)
+physics: only with the original size, not taken	fysik: bara med originalstorleken, inte hämtad
+physics: %s has no car record, %s's stays	fysik: %s har ingen bilpost, den från %s blir kvar
+physics: %s's own, as U1 has it: tyres, mass, size, centre of gravity, suspension, gearbox (%s, %d gears), engine (%d-%d rpm, peak torque %.3f), drag and downforce, steering %.2f, brakes %.2f, %s	fysik: från %s, som i Underground: däck, vikt, storlek, tyngdpunkt, fjädring, växellåda (%s, %d växlar), motor (%d-%d v/min, högsta moment %.3f), luftmotstånd och marktryck, styrning %.2f, bromsar %.2f, %s
+rear drive	bakhjulsdrift
+front drive	framhjulsdrift
+four-wheel drive	fyrhjulsdrift
+no speed limiter	ingen fartbegränsare
+speed limiter %.0f mph	fartbegränsare %.0f mph
+%s: %d values changed (the wheels moved to the donor's%s)	%s: ändrade värden: %d (hjulen flyttade till donatorbilens%s)
+plate: %s has no plate picture of its own, it stays	skylt: %s har ingen egen skyltbild, den blir kvar
+plate: %s's number plate on %s (%s)	skylt: registreringsskylten från %s på %s (%s)
+swatches: no SkinInfo for %s, the car select's colours stay	färgrutor: ingen SkinInfo för %s, bilvalets färger blir kvar
+swatches: %s	färgrutor: %s
+engine sound: no %s record, not taken	motorljud: ingen post %s, inte hämtat
+engine sound: not taken (%s)	motorljud: inte hämtat (%s)
+engine sound: %s has no Underground engine bank, %s's stays	motorljud: %s har ingen ljudbank för motorn i Underground, det från %s blir kvar
+engine sound: %s's bank has fewer than four loops, not taken	motorljud: ljudbanken från %s har färre än fyra slingor, inte hämtat
+engine sound: the middle bands play %s	motorljud: i mellanregistret spelas %s
+%s: vertices of %d bytes	%s: hörnpunkter på %d byte
+%s: not an engine table	%s: ingen motortabell
+%s: no voice plays sample %d	%s: ingen röst spelar ljudet %d
+no bank %s	ingen ljudbank %s
+%s has no %s%s	%s har inget %s%s
+%s: no pitch for %s	%s: ingen tonhöjd för %s
+names %s / %s	namn %s / %s
+specs %g bhp, 0-60 %s s, %g mph	värden %g hk, 0-60 på %s s, %g mph
+%s has no body	%s har ingen kaross
+at their own rate (%s Hz)	i sin egen frekvens (%s Hz)
+resampled to %d..%d Hz to fit the sound memory	omräknade till %d..%d Hz för att rymmas i ljudminnet
+%s the low loop	%s den låga slingan
+%s the high loop	%s den höga slingan
+engine sound: %s's (C%dU%d, %s and %s), %d loops, %d bytes of %d room, %s	motorljud: från %s (C%dU%d, %s och %s), %d slingor, %d byte av %d möjliga, %s
+engine sound: the port plays Underground's own pitch (SOUND\\%s.PIT); the PS2's line in cents is off it by %.0f cents on average (worst voice %s %.0f): scale %d, detunes %s; gains %s	motorljud: porten spelar Undergrounds egen tonhöjd (SOUND\\%s.PIT); PS2:ans linje i cent avviker från den med i snitt %.0f cent (sämsta rösten %s %.0f): skala %d, avstämningar %s; volymer %s
+engine sound: %s -> SOUND\\%s for %s	motorljud: %s -> SOUND\\%s för %s
+%s: the file %08x lies past the archive's end	%s: filen %08x ligger bortom arkivets slut
+car records not read (%s): names from the program only	bilposterna lästes inte (%s): bara namn från programmet
+%s: %d files, %d named, %d by what they hold	%s: %d filer, %d med namn, %d efter innehåll
+it cannot be unpacked, it is damaged	den kan inte packas upp, den är skadad
+unpacked to %s	uppackad i %s
+unused: %s	oanvänt: %s
+%s is cut short	%s är avklippt
+%s: its list of files is damaged	%s: fillistan är skadad
+the image's archive names other files than data\\index.txt: it is not the disc the game was installed from (%d entries against %d)	avbildningens arkiv har andra filer än data\\index.txt: det är inte skivan som spelet installerades från (%d poster mot %d)
+%s is missing from data	%s saknas i data
+… and %d more	… och %d till
+the disc's list of files would be of another size (%d instead of %d)	skivans fillista skulle få en annan storlek (%d i stället för %d)
+; more than a single-layer DVD holds (%d)	; mer än vad som ryms på en dvd med ett lager (%d)
+archive: %d files, %d sectors (was %d); the image %d sectors (was %d)%s	arkiv: %d filer, %d sektorer (var %d); avbildningen %d sektorer (var %d)%s
+differs: %08x %s	skiljer sig: %08x %s
+read back: %d archive entries, %d differ; boot files %s	läst tillbaka: %d arkivposter, %d skiljer sig; startfiler %s
+%s: %s is %dx%d; a PS2 draws at most %d a side	%s: %s är %dx%d; en PS2 ritar högst %d pixlar per sida
+%s +%d KB	%s +%d KB
+%d of %s's pictures showed another's: they have pixels of their own now	bilder för %2$s som visade en annan bils pixlar: %1$d; de har nu egna
+%d pictures of other cars showed %s's: they have pixels of their own now and look as they did	bilder för andra bilar som visade pixlarna från %2$s: %1$d; de har nu egna och ser ut som förut
+warning: %s	varning: %s
+Files: %d of %d	Filer: %d av %d
+Search	Sök
+Nothing of that name	Inget med det namnet
+; the PS2 and the PC port
+MODE	LÄGE
+PC port	PC-port
+Port	Port
+The game has 128 MB of memory (port 0.20 and later), pictures go up to 2048 a side, the jukebox takes any number of tracks. Larger pictures of the menus and the HUD go into data\\replace: the port draws them sharper.	Spelet har 128 MB minne (porten 0.20 och senare), bilder får vara upp till 2048 pixlar per sida, jukeboxen tar hur många låtar som helst. Större bilder för menyerna och HUD:en hamnar i data\\replace: porten ritar dem skarpare.
+check the limits	kontrollera gränserna
+Limits of the port	Portens gränser
+Everything fits the PC port.	Allt ryms i PC-porten.
+limits: %s	gränser: %s
+limits: not checked (%s)	gränser: inte kontrollerade (%s)
+memory bar: not counted (%s)	minnesremsa: inte beräknad (%s)
+%s over the limits of the PC port:\n\n%s%s	%s över PC-portens gränser:\n\n%s%s
+%s over the PS2's limits:\n\n%s%s\n\nFor the PC port choose its mode in Settings: it has more room.	%s över PS2:ans gränser:\n\n%s%s\n\nFör PC-porten väljer du dess läge i Inställningar: där finns mer plats.
+%s is %dx%d; the port draws at most %d a side	%s är %dx%d; porten ritar högst %d pixlar per sida
+the car files grew by %.1f MB, the game has %d MB of memory in the port and takes about %d MB itself (most: %s)	bilfilerna växte med %.1f MB, spelet har %d MB minne i porten och tar själv ungefär %d MB (mest: %s)
+the game itself, about	själva spelet, ungefär
+Game memory	Spelminne
+the game itself and what the car files grew by	själva spelet och bilfilernas ökning
+the car is %.1f MB larger; in the port the game has %d MB of memory	bilen är %.1f MB större; i porten har spelet %d MB minne
+%s grows by %d KB (in the port the game has %d MB of memory)	%s växer med %d KB (i porten har spelet %d MB minne)
+; the bodies drawn from further away
+%s: made of the near body, %d triangles	%s: gjord av den nära karossen, %d trianglar
+Far bodies	Fjärrkarosser
+Your body is in the near view only. From further away the game still draws the old one: %s.\n\nMake the far bodies of yours? They get about as many triangles as the old ones had.	Din kaross syns bara på nära håll. Längre bort ritar spelet fortfarande den gamla: %s.\n\nVill du göra fjärrkarosser av din? De får ungefär lika många trianglar som de gamla hade.
+; mods put together with what is there
+%s: put together with what was changed there already	%s: sammanfogad med det som redan var ändrat där
+%s: changed by both, the mod's is taken: %s	%s: ändrat av båda, moddens används: %s
+%s: this mod's changes are out, the later ones stay	%s: den här moddens ändringar är borta, de senare blir kvar
+together with a change	tillsammans med en ändring
+\n\nChanged already, and put together with the mod: %d. What the mod changed goes in, the rest of your changes and of the other mods stays.	\n\nRedan ändrade och sammanfogade med modden: %d. Det som modden ändrade kommer in, resten av dina ändringar och de andra moddarnas blir kvar.
+; sharper pictures for the port
+sharper picture %s	skarpare bild %s
+%s: %dx%d in the port, the game's picture stays %dx%d (%s)	%s: %dx%d i porten, spelets bild förblir %dx%d (%s)
+the port draws a sharper one: %d x %d (data\\%s); click it to see both	porten ritar en skarpare: %d x %d (data\\%s); klicka för att se båda
+These PNGs are not the size of their pictures:\n\n%s%s\n\nYes: the pictures take the new size (sharper, and the file grows; the game has %d MB of memory in the port).\nNo: leave these out.	Dessa PNG-filer har inte samma storlek som sina bilder:\n\n%s%s\n\nJa: bilderna får den nya storleken (skarpare, och filen växer; spelet har %d MB minne i porten).\nNej: ta inte med dem.
+take %d sharper pictures for the port	hämta %d skarpare bilder för porten
+The port draws these pictures sharper; they lie in data\\replace. The PS2 does not see them.	Porten ritar de här bilderna skarpare; de ligger i data\\replace. PS2:an ser dem inte.
+Take out the sharper pictures of %s, %d of them? The port draws the game's own again. This is done at once, without Save to game.	Vill du ta bort de skarpare bilderna för %s (antal: %d)? Porten ritar då spelets egna igen. Det sker direkt, utan ”Spara i spelet”.
+; a car's colours
+Black	Svart
+White	Vit
+Silver	Silver
+Orange	Orange
+Yellow	Gul
+Gold	Guld
+Brown	Brun
+Light Green	Ljusgrön
+Light Blue	Ljusblå
+%d of %d	%d av %d
+Not in the game	Inte i spelet
+NFS Edition (PC)	NFS Edition (PC)
+Extra (PC)	Extra (PC)
+Minimap:	Minikarta:
+3D	3D
+2D	2D
+Fixed	Fast
+On	På
+At the bottom (PC port)	Nederst (PC-porten)
+The game's own code draws the minimap: it cannot be moved, its colours are on the right. The marks on it are an example. In the PC port it goes to the bottom by Options > HUD > Minimap Position.	Spelets egen kod ritar minikartan: den kan inte flyttas, dess färger finns till höger. Märkena på den är ett exempel. I PC-porten hamnar den nederst med Alternativ > HUD > Minikartans läge.
+MINIMAP COLOURS	MINIKARTANS FÄRGER
+Choose the colour	Välj färgen
+Road	Väg
+Ground	Underlag
+You	Du
+Rivals	Motståndare
+Roadblocks	Vägspärrar
+Start	Start
+Ghost	Spöke
+Player 2	Spelare 2
+You (cop)	Du (polis)
+Chased car	Jagad bil
+Original colours	Originalfärger
+The road and the ground change on all tracks at once, on the PS2 too. The marks change in the PC port only, from version 0.21.	Vägen och underlaget ändras på alla banor, även på PS2. Märkena ändras bara i PC-porten, från version 0.21.
+They change on all tracks at once. The colours of the cars and the other marks are in the game's code: only the PC port can have others, and they are here when the mods are for the port.	De ändras på alla banor. Färgerna på bilarna och de andra märkena finns i spelets kod: bara PC-porten kan ha andra, och de visas här när moddarna är för porten.
+colour of the minimap	minikartans färg
+the minimap in the game's own colours	minikartan i spelets egna färger
+colour of the minimap's road	färg på minikartans väg
+colour of the minimap's ground	färg på minikartans underlag
+colours of the minimap's marks	färger på minikartans märken
+This game has no pictures of the minimap.	Det här spelet har inga bilder av minikartan.
+ (PC)	 (PC)
+The PC port adds this colour: turn on Options > Extras > Extra Cars & Liveries in the game. A picture you change goes into data/replace.	PC-porten lägger till den här färgen: slå på Alternativ > Extramaterial > Extra bilar och färger i spelet. En bild som du ändrar hamnar i data/replace.
+This skin is in the game's files, but no car shows it.	Den här lackeringen finns i spelets filer, men ingen bil visar den.
+This car has %d colours already, the most the game takes.	Den här bilen har redan %d färger, fler tar inte spelet.
+Copy to the car's colours	Kopiera till bilens färger
+Copy to the normal colours	Kopiera till de vanliga färgerna
+Copy to the HP version	Kopiera till HP-versionen
+You choose a copy in the car select, on the PS2 too, and the rivals drive in it.	En kopia väljer du i bilvalet, även på PS2, och motståndarna kör med den.
+This is the NFS Edition that the PC port adds: turn on Options > Extras > Extra Cars & Liveries in the game. A picture you change goes into data/replace.	Det här är NFS Edition som PC-porten lägger till: slå på Alternativ > Extramaterial > Extra bilar och färger i spelet. En bild som du ändrar hamnar i data/replace.
+The NFS Edition that the PC port adds drives by these numbers too, with a little more power at high revs.	Den NFS Edition som PC-porten lägger till kör också med de här värdena, med lite mer effekt vid höga varvtal.
+Add a colour	Lägg till en färg
+Add a colour: %d more fit	Lägg till en färg: %d till får plats
+Auto	Auto
+Gloss	Blank
+Metallic	Metallic
+Pearl	Pärlemor
+Colour	Färg
+Colour %d	Färg %d
+The colours of this skin cannot be told apart.	Färgerna i den här lackeringen går inte att skilja åt.
+No paint was found on this skin.	Ingen lack hittades på den här lackeringen.
+Colours the police radio names:	Färger som polisradion nämner:
+Shine	Glans
+Police radio: %s	Polisradion: %s
+The police will not name this colour	Polisen nämner inte den här färgen
+shine: %s	glans: %s
+The port shows its own sharper picture of this skin instead: data/%s	Porten visar sin egen skarpare bild av den här lackeringen i stället: data/%s
+Delete this colour	Ta bort den här färgen
+Original colour	Originalfärg
+New colour	Ny färg
+Copy of the skin in view	Kopia av visad lackering
+It is made from the skin in view and can be changed afterwards. You choose it in the car select, and the rivals drive in it too.	Den görs av lackeringen som visas och kan ändras efteråt. Du väljer den i bilvalet, och motståndarna kör också med den.
+On the PS2 a game for two shows the first 8 colours of a car.	På PS2 visar ett spel för två bara bilens 8 första färger.
+colour %d of %s	färg %d av %s
+new colour %d of %s	ny färg %d av %s
+one more colour of %s	en färg till av %s
+colour %d of %s taken away	färg %d av %s borttagen
+colour %d of %s as the original	färg %d av %s som originalet
+%s: %d added colours taken away	%s: tillagda färger borttagna: %d
+%s has %d colours, the most the game takes	%s har %d färger, fler tar inte spelet
+%s takes no more colours	%s tar inte emot fler färger
+%s has a colour %d	%s har redan en färg %d
+%s: colour %d is the game's own	%s: färg %d är spelets egen
+%s: no free number for one more colour	%s: inget ledigt nummer för en färg till
+%s: no colours of cars in it	%s: inga bilfärger i den
+%s: no such picture	%s: det finns ingen sådan bild

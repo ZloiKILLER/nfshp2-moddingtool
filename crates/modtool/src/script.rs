@@ -3,15 +3,18 @@
 //! program's code 1.
 //!
 //!     page Cars           as from the side menu           size 1366 768
-//!     click LABEL         (LABEL#2: the second such)      dclick, right: the same
+//!     click LABEL         (LABEL#2: the second such)      dclick, right: the same; click scrolls to it
 //!     at LABEL 0.5 0.2    clicks a place of it            drag LABEL 80 -20 [right|middle]
 //!     wheel LABEL 3       ctrl+click LABEL                type TEXT        key Ctrl+S
 //!     answer PATH|PATH    what the next file question answers              drop PATH|PATH
+//!     {Settings}          a text of the window, in the language it speaks
 //!     idle                till no job runs                wait 0.5
 //!     expect TEXT         some label has it               absent TEXT
+//!     cut NAME            tells the texts in view that end in …, run out of their place or into one another
 //!     shot NAME           NAME.png in MODTOOL_SHOTS       dump             quit
 
 use crate::app::{App, Go, Page, SECTIONS};
+use eframe::egui::accesskit::{Action, ActionRequest, TreeId};
 use eframe::egui::{self, Context, Event, Key, Modifiers, MouseWheelUnit, PointerButton, Pos2, RawInput, Rect, TouchPhase, ViewportCommand, pos2, vec2};
 use hp2::pic::Pic;
 use std::collections::VecDeque;
@@ -26,6 +29,28 @@ struct Node {
     rect: Rect,
     on: bool,
     role: String,
+    id: egui::accesskit::NodeId,
+}
+/// A text as it is painted, and the place it may take.
+struct Painted {
+    text: String,
+    rect: Rect,
+    clip: Rect,
+    /// It ends in … for want of room.
+    elided: bool,
+}
+fn painted(shape: &egui::Shape, clip: Rect, out: &mut Vec<Painted>) {
+    match shape {
+        egui::Shape::Text(t) => {
+            let rect = Rect::from_min_size(t.pos, vec2(0.0, 0.0)).union(t.galley.mesh_bounds.translate(t.pos.to_vec2()));
+            // (what is scrolled away is not looked at)
+            if rect.width() > 0.0 && clip.y_range().contains(rect.center().y) && clip.x_range().intersection(rect.x_range()).span() > 0.0 {
+                out.push(Painted { text: t.galley.text().to_string(), rect: t.galley.mesh_bounds.translate(t.pos.to_vec2()), clip, elided: t.galley.elided });
+            }
+        }
+        egui::Shape::Vec(all) => all.iter().for_each(|s| painted(s, clip, out)),
+        _ => {}
+    }
 }
 #[derive(Debug)]
 struct File(PathBuf);
@@ -43,6 +68,7 @@ pub struct Script {
     events: VecDeque<Vec<Event>>,
     dropped: Vec<PathBuf>,
     nodes: Vec<Node>,
+    painted: Vec<Painted>,
     at: Pos2,
     /// Pictures since the last command.
     calm: u32,
@@ -51,14 +77,16 @@ pub struct Script {
     shot: Arc<AtomicBool>,
     failed: bool,
     ready: bool,
+    /// What the next command presses has been brought into view.
+    seen: bool,
 }
 impl Default for Script {
     fn default() -> Script {
         let text = std::env::var("MODTOOL_SCRIPT").ok().and_then(|p| std::fs::read_to_string(p).ok()).unwrap_or_default();
         let lines = text.lines().map(str::trim).enumerate().filter(|l| !l.1.is_empty() && !l.1.starts_with('#')).map(|(i, l)| (i + 1, l.to_string())).collect();
         Script {
-            lines, events: VecDeque::new(), dropped: Vec::new(), nodes: Vec::new(), at: Pos2::ZERO, calm: 0, until: None, since: Instant::now(),
-            shot: Arc::default(), failed: false, ready: false,
+            lines, events: VecDeque::new(), dropped: Vec::new(), nodes: Vec::new(), painted: Vec::new(), at: Pos2::ZERO, calm: 0, until: None, since: Instant::now(),
+            shot: Arc::default(), failed: false, ready: false, seen: false,
         }
     }
 }
@@ -78,14 +106,16 @@ impl Script {
         raw.dropped_files.extend(self.dropped.drain(..).map(|p| Arc::new(File(p)) as egui::DroppedFileHandle));
     }
     pub fn take(&mut self, out: &mut egui::FullOutput) {
+        self.painted.clear();
+        out.shapes.iter().for_each(|s| painted(&s.shape, s.clip_rect, &mut self.painted));
         let Some(tree) = &out.platform_output.accesskit_update else { return };
-        self.nodes = tree.nodes.iter().filter_map(|(_, n)| {
+        self.nodes = tree.nodes.iter().filter_map(|(id, n)| {
             let b = n.bounds()?;
             // an empty field goes by the name beside it
             let by = || n.labelled_by().first().and_then(|id| tree.nodes.iter().find(|x| x.0 == *id)).and_then(|x| x.1.label().or_else(|| x.1.value()));
             let text = n.label().or_else(|| n.value()).filter(|t| !t.is_empty()).or_else(by).unwrap_or_default().to_string();
             let rect = Rect::from_min_max(pos2(b.x0 as f32, b.y0 as f32), pos2(b.x1 as f32, b.y1 as f32));
-            (!text.is_empty()).then(|| Node { text, rect, on: !n.is_disabled(), role: format!("{:?}", n.role()) })
+            (!text.is_empty()).then(|| Node { text, rect, on: !n.is_disabled(), role: format!("{:?}", n.role()), id: *id })
         }).collect();
     }
     fn find(&self, label: &str) -> Result<Node, String> {
@@ -119,6 +149,17 @@ impl Script {
     }
 }
 
+/// {English} in a line: the window's own word for it.
+fn in_its_language(line: &str) -> String {
+    let Some((a, (b, c))) = line.split_once('{').and_then(|(a, x)| Some((a, x.split_once('}')?))) else { return line.into() };
+    format!("{a}{}{c}", crate::lang::say(&hp2::Line::new(b.to_string(), Vec::new())))
+}
+fn out_of_view(ctx: &Context, x: &Node) -> bool {
+    // SAFETY: (of the entropy alone) the id was made of this one
+    let id = unsafe { egui::Id::from_high_entropy_bits(x.id.0) };
+    ctx.read_response(id).is_some_and(|r| r.sense.senses_click() && !r.interact_rect.contains(x.rect.center()))
+}
+
 pub fn step(app: &mut App, ctx: &Context) {
     if !app.script.ready {
         app.script.ready = true;
@@ -137,6 +178,7 @@ pub fn step(app: &mut App, ctx: &Context) {
     }
     s.until = None;
     let Some((n, line)) = s.lines.front().cloned() else { return };
+    let line = in_its_language(&line);
     let (cmd, rest) = line.split_once(' ').unwrap_or((&line, ""));
     let rest = rest.trim();
     if cmd == "idle" || cmd == "expect" || cmd == "click" {
@@ -154,6 +196,16 @@ pub fn step(app: &mut App, ctx: &Context) {
             s.fail(n, "a job still runs after a minute");
         }
     }
+    // what a list has scrolled away is brought into view first, as a hand does: a click there would press something else
+    if cmd == "click" && !std::mem::replace(&mut s.seen, true) && let Ok(x) = s.find(rest) && out_of_view(ctx, &x) {
+        s.events.push_back(vec![Event::AccessKitActionRequest(ActionRequest {
+            action: Action::ScrollIntoView, target_tree: TreeId::ROOT, target_node: x.id, data: None,
+        })]);
+        s.until = Some(Instant::now() + Duration::from_millis(300)); // (the list glides there)
+        s.calm = 0;
+        return;
+    }
+    s.seen = false;
     s.lines.pop_front();
     s.calm = 0;
     eprintln!("{n}: {line}");
@@ -256,6 +308,18 @@ pub fn step(app: &mut App, ctx: &Context) {
         "dump" => for x in &s.nodes {
             eprintln!("    {:<14} {:>5.0} {:>5.0} {:>5.0} {:>4.0}{} {:?}", x.role, x.rect.left(), x.rect.top(), x.rect.width(), x.rect.height(), if x.on { "" } else { " off" }, x.text);
         },
+        "cut" => {
+            for (i, x) in s.painted.iter().enumerate() {
+                let past = (x.rect.right() - x.clip.right()).max(x.clip.left() - x.rect.left());
+                let into = s.painted[i + 1..].iter().find(|y| {
+                    let both = x.rect.intersect(x.clip).intersect(y.rect.intersect(y.clip));
+                    // (what lies under a dialog has another place)
+                    x.clip == y.clip && both.width() > 2.0 && both.height() > 5.0 && x.text != y.text
+                });
+                let why = if x.elided { "…".into() } else if past > 1.5 { format!("{past:.0} past") } else if let Some(y) = into { format!("over {:?}", y.text) } else { continue };
+                eprintln!("    cut | {rest} | {why} | {:?}", x.text);
+            }
+        }
         // the other windows as windows of their own, as the player has them
         "embed" => ctx.set_embed_viewports(rest != "off"),
         "close" => ctx.send_viewport_cmd(ViewportCommand::Close),

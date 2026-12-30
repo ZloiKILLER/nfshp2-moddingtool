@@ -1,0 +1,69 @@
+NFSHP2 Mod Tool mění auta, tratě, modely, obrázky, texty, menu, zvuk a filmy hry Need for Speed: Hot Pursuit 2. Pracuje se soubory nainstalované hry: se složkou data\ portu pro PC, nebo s obrazem disku, který vám rozbalí.
+
+JAK TO FUNGUJE
+Co změníte, čeká v pruhu dole v okně: „Neuloženo: skin 2 auta BMW M5, fyzika: Lotus Elise“. Do hry se nic nedostane, dokud nestisknete „Uložit do hry“; pak se zapíše všechno, nebo nic, pokud něco brání zápisu. „Zahodit změny“ odstraní, co čeká. Můžete přecházet mezi stránkami a před uložením změnit několik věcí. Hned, po dotazu, se provádí jen instalace a odebrání modu a „Obnovit všechny originály…“.
+Při první změně souboru zůstane vedle něj originál jako <soubor>.orig a „Obnovit originál“ ho vrátí. Každé další uložení uschová i verzi, kterou nahrazuje (5 nejnovějších od každého souboru), na stránce Moje změny.
+V seznamech označuje ● to, co se liší od originálu.
+
+HRA
+Program najde hru tam, kam ji nainstaloval instalátor portu. Pokud ne, stiskněte „Změnit…“ dole v postranním menu a vyberte složku s programem speed.exe. „Načíst znovu“ hru přečte znovu. „Otevřít obraz disku“ (Ctrl+K, nebo první stránka, když žádná hra není otevřená) jednou rozbalí .iso z libovolného regionu do složky vedle něj.
+
+OKNO
+V postranním menu jsou oddíly; karty pod nadpisem jsou stránky oddílu. Ctrl+PgUp a Ctrl+PgDn je procházejí všechny, Ctrl+B menu sbalí.
+    Hledat (Ctrl+K) najde auto, trať, obrázek, zvuk, model, soubor menu, film nebo příkaz podle části názvu. Filtr (Ctrl+F) zúží seznam na stránce.
+    Na okno se dají přetáhnout soubory: model (OBJ), obrázky (PNG), zvuky, hudba, video, čísla auta (JSON), tabulka textů (TSV), mod (.hp2mod), obraz disku (.iso) nebo složka hry. Použijí se pro auto, trať nebo soubor, který máte zobrazený.
+    Nastavení (ozubené kolo): jazyk, motiv, barva zvýraznění, velikost textu, způsob kreslení náhledů, grafický editor, režim (PS2 nebo port pro PC) a všechny soubory hry.
+    Log ukazuje všechno, co program udělal.
+
+AUTA
+Tři seznamy jsou Závodní, Policie a Provoz. Karty auta:
+    Skiny: klikněte na číslo pod autem a uvidíte na něm daný skin. „Upravit v grafickém editoru“ ho otevře ve vašem programu a každé uložení v něm se sem vrátí samo. „Načíst ze souboru…“ vezme libovolný obrázek a přizpůsobí ho velikosti skinu; „Uložit jako PNG…“ vám dá soubor. „Všechny obrázky auta…“ obsahuje světla, znaky a všechno ostatní.
+    Barva: lak zobrazeného skinu. Vezměte některou z barev, které umí pojmenovat policejní vysílačka, nebo jakoukoli jinou kliknutím na velký čtverec. Vaši vlastní barvu policie nepojmenuje, řekne jen auto. Znaky, lampy a skla zůstanou, jak jsou. „Lesk“ určuje, jak se lak třpytí; „Autom.“ použije to, co má hra pro takovou barvu. Tlačítko + za skiny přidá závodnímu autu nebo jeho verzi NFS Edition další barvu, celkem nejvýš 10: vyberete si ji ve výběru auta a jezdí v ní i soupeři. Poslední skiny přidává port pro PC: další barvy pro deset aut a NFS Edition aut BMW M5 a Z8; i ty se dají přelakovat a upravit. Takový skin, a také skin, který ve hře není, se dá zkopírovat do vlastních barev auta tlačítkem pod ním.
+    Model: „Uložit jako OBJ…“, změňte ho v Blenderu nebo jiném 3D programu a potom použijte „Vyměnit model…“ se stejným souborem. Tvar může být jakýkoli; díly se řadí podle svých názvů, proto názvy objektů a materiálů zachovejte. V Blenderu importujte a exportujte s Up Z, Forward Y. „Nyní“ a „Originál“ oba modely porovnají. Z větší dálky hra kreslí jednodušší karoserie (detaily B, C, D): dejte do OBJ jednodušší kopie s těmito názvy, nebo nechte program, ať je vytvoří z vaší karoserie, až se zeptá. „Podrobně: díly auta“ otevře jejich seznam.
+    Fyzika: hmotnost, výkon, přilnavost, brzdy, převody a tak dále; číslo se přijme, když stisknete Enter nebo opustíte pole. Výkon a přilnavost jsou násobky originálu. „Zobrazit všechna čísla“ otevře celý seznam. Verze HP je rychlejší dvojče auta. „Porovnat s“ ukáže vedle čísla jiného auta. Čísla se dají uložit do souboru a ze souboru načíst.
+    Zvuk: zvuky motoru k poslechu, uložení a výměně. Některá auta mají společnou sadu: stránka to oznámí.
+    V menu: název a údaje z obrazovky výběru auta, ve všech jazycích. Jsou to jen nápisy.
+„Obnovit celé auto“ tohle všechno u jednoho auta vrátí.
+
+Z UNDERGROUNDU
+Vloží auto z prvního dílu Need for Speed Underground (PC) místo některého auta hry. Jednou vyberte složku Undergroundu, potom auto v pásu, auto, které má nahradit, a co se s ním přenese: kola, světla, zvuk motoru, název a znak, fyzika, údaje v menu. „Vložit do hry“ chvilku trvá a výsledek čeká v pruhu jako každá jiná změna. Nejbezpečnější místo je BMW M5. Klakson, stěrače a stopy nárazů zůstanou ze starého auta.
+
+TRATĚ
+V seznamu jsou všechny tratě podle názvu; mapa ukazuje, kudy vedou.
+    „Otevřít ve 3D“ ukáže celou trať ve čtyřech pohledech najednou; dvojklik pohled zvětší. „Shora“ je mapa: tažením ji posunete, kolečkem přiblížíte, pravým tlačítkem umístíte řidiče. „Volný“ létá nad tratí: tažením levým tlačítkem otáčíte, W A S D Q E je let, Shift zrychlí. „Řidič“ se dívá ze sedadla řidiče; se zapnutou jízdou po kolizích jedete po skutečném povrchu trati (W plyn, S brzda, A D řízení).
+    Scéna, Kolize, Dráhy a Značky vybírají, co pohled ukazuje: kolize podle druhu povrchu, cesty a jízdní stopy aut počítače, startovní rošty, startovní čáry, mezičasy a kamery záznamu. Kliknutí řekne, co na místě je; „Měřit“ je pravítko. „Exportovat OBJ“ tam uloží kolize, dráhy a trasy kamer.
+    „Vyměnit díly…“ vezme ty díly, které jsou v OBJ. Auta dál jezdí po starém povrchu, proto silnici posouvejte jen málo.
+    Obrázky jsou vlastní obrázky trati.
+
+LIDÉ A PŘEDMĚTY
+Ostatní modely: plošina, plachta auta a malé tratě z menu, zastavovací pás, sud, raketa a značky ze závodu, řidiči a policisté a palubní desky pohledu z kabiny. Prohlédněte si je ve 3D, uložte jako OBJ a OBJ načtěte zpět.
+
+TEXTY A MENU
+    Texty: každý řádek v šesti jazycích hry; upravíte ho dvojklikem. „Uložit jako tabulku…“ a „Načíst tabulku…“ se hodí pro mnoho řádků najednou. Ukázat se dají jen písmena z písma hry. Vidět jsou i vlastní texty portu, ale tady se nemění.
+    Obrazovky menu: každá obrazovka tak, jak ji kreslí hra. Objekt přetáhněte, nebo vpravo změňte jeho místo, velikost, barvu, text či obrázek. HUD závodu je v INGAMEB.BUN; minimapu kreslí kód samotné hry, proto je tam vidět, ale nedá se posunout. Její barvy jsou vpravo: silnice a pozadí se mění na všech tratích najednou, i na PS2, značky jen v portu pro PC, od verze 0.21. Čtverec vedle barvy otevře paletu.
+    Obrázky: všechny obrázky menu a dalších společných souborů.
+
+OBRÁZKY
+Dlaždice nebo Seznam. Kliknutí na náhled otevře obrázek velký: kolečko přibližuje, A ukáže průhlednost a změněný obrázek se dá porovnat s originálem.
+    PNG patří obrázku se stejným názvem. Má-li jinou velikost, program se zeptá: obrázek může novou velikost převzít a obrázek se 16 barvami jich může dostat 256. V režimu PS2 má hra málo paměti (asi 5 MB volných pro všechna auta v závodě), proto dělejte obrázky jen tak velké, jak je potřeba. Největší je 1024 x 1024 v 16 barvách nebo 1024 x 512 ve 256.
+    V režimu portu pro PC jde větší obrázek menu nebo HUD do data\replace: obrázek hry zůstane a port na jeho místě kreslí ten váš, ostřejší a stejně velký. „Obnovit originál“ ho odebere.
+
+ZVUK A FILMY
+    Hudba: jukebox. „Přidat hudbu…“ přijme WAV, MP3, OGG, FLAC nebo AIFF, i několik najednou; názvy se berou ze štítků souborů. „Název a kdy hraje…“ nastaví interpreta, název, album, žánr a režim: závody, honičky, menu nebo vždy. Hra má místo pro 6 žánrů, 20 skladeb v žánru a celkem 32; port pro PC tento limit nemá.
+    Zvuky: efekty a řeč. „Přehrát“ a „Přehrát originál“ je porovnají; kliknutím do křivky přehrajete od daného místa. „Uložit všechny zvuky…“ a „Načíst všechny zvuky…“ pracují s celou hrou najednou. „Přestavět BAN a DAT…“ sestaví řeč znovu ze složky souborů WAV, každý ve své vlastní délce. Zvuk, který zůstal tak, jak byl uložen, se přeskočí.
+    Filmy: film přehrajte, uložte jako AVI, nebo na jeho místo dejte libovolné video i s jeho zvukem.
+
+ZMĚNY A MODY
+    Moje změny: co čeká na uložení a každý změněný soubor hry s jeho dřívějšími verzemi. Vrátit se dá kterákoli verze.
+    Mody: „Nainstalovat mod…“ vloží do hry soubor .hp2mod a nejdřív řekne, co mění. „Odebrat mod…“ vrátí to, co tam bylo předtím. Dva mody mohou měnit stejný soubor: použije se, co změnil každý z nich (skiny různých aut, čísla, texty), a kde oba změnily totéž, platí ten pozdější. Vpravo vytvoříte mod z vlastních změn: dejte mu název a vynechte soubory, které v něm být nemají.
+    Obraz disku: obraz disku PS2 se všemi uloženými změnami, pro PCSX2, OPL nebo k vypálení. Potřebuje původní obraz, ze kterého se jen čte.
+
+PS2 NEBO PORT PRO PC
+Režim v Nastavení říká, pro co je váš mod. Program upozorní, když soubory hry překročí dostupné místo, a pruh nad stavovým řádkem ukazuje, jak moc je zaplněné.
+    PS2: vlastní paměť konzole, obrázky se stranou do 1024, 32 skladeb v jukeboxu.
+    Port pro PC: 128 MB pro celou hru (port 0.20 a novější), obrázky se stranou do 2048, libovolný počet skladeb. Takto vytvořený mod nemusí na PS2 fungovat.
+Co nepřijme sama hra, se odmítne v obou režimech.
+
+Z PŘÍKAZOVÉHO ŘÁDKU
+    ModTool.exe [složka hry]      okno
+    ModTool.exe --help            stejná práce bez okna: auta, obrázky, zvuky, obrazy disku

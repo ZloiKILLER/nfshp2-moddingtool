@@ -1,0 +1,1357 @@
+Cars	Авто
+Textures	Текстури
+Physics	Фізика
+Tracks	Траси
+Models	Моделі
+Texts & menus	Тексти й меню
+Texts	Тексти
+Menu screens	Екрани меню
+Sound & movies	Звук і відео
+Music	Музика
+Sounds	Звуки
+Movies	Ролики
+Underground car	Авто з Underground
+Disc image	Образ диска
+All files	Усі файли
+Changes & mods	Зміни й моди
+Changes	Зміни
+Mod packages	Пакети модів
+Collapse menu (Ctrl+B)	Згорнути меню (Ctrl+B)
+Expand menu (Ctrl+B)	Розгорнути меню (Ctrl+B)
+Game	Гра
+(none)	(немає)
+Change…	Змінити…
+Reload	Оновити
+Settings	Налаштування
+Help	Довідка
+About	Про програму
+Filter	Фільтр
+Log ▴	Журнал ▴
+Log ▾	Журнал ▾
+ · %d of %d	 · %d з %d
+%s%s · %d s	%s%s · %d с
+● changed	● змінено
+Save to game	Зберегти в гру
+Discard changes	Відхилити зміни
+Restore original	Відновити оригінал
+ · PS2 only, the port takes more	 · лише PS2, порт вміщує більше
+   … and %d more	   … і ще %d
+PS2 only: the PC port lifts this limit.	Лише PS2: у порті для ПК цього обмеження немає.
+THEME	ТЕМА
+ACCENT COLOUR	КОЛІР АКЦЕНТУ
+Amber	Бурштин
+Blue	Синій
+Green	Зелений
+Red	Червоний
+Purple	Фіолетовий
+Teal	Бірюзовий
+UI SCALE	МАСШТАБ
+LANGUAGE	МОВА
+GRAPHICS	ГРАФІКА
+Basic	Проста
+Advanced	Як у грі
+Previews draw as the game does: its lighting, materials and reflections.	Попередній перегляд малюється як у грі: з її освітленням, матеріалами та відбиттями.
+Previews use simple lighting.	У попередньому перегляді просте освітлення.
+Off	Вимк.
+Check now	Перевірити
+Warns when the game's files pass the PS2's memory: picture sizes, sound memory, the jukebox, the cars' memory in a race.	Попереджає, коли файли гри не вміщаються в пам’ять PS2: розміри картинок, звукова пам’ять, музичний автомат, пам’ять для авто в перегонах.
+Close	Закрити
+Limits PS2	Обмеження PS2
+Nothing is over the PS2's limits.	Усе в межах обмежень PS2.
+\n• … and %d more (in the log)	\n• … і ще %d (у журналі)
+These are	Ось що
+Now	Зараз
+ (PS2 only; the port takes it)	 (лише PS2; порт це вміщує)
+%s is %dx%d; the PS2's GS draws at most %d a side	%s має розмір %dx%d; GS приставки PS2 малює щонайбільше %d на сторону
+%s (%dx%d, %d-bit) is over the game's texture memory for one picture (%d blocks)	%s (%dx%d, %d біт) не вміщається в текстурну пам’ять гри для однієї картинки (блоків: %d)
+engine bank of %d KB, a race's sound memory has room for %d KB (two players on the largest track)	банк двигуна %d КБ, а у звуковій пам’яті перегонів є місце для %d КБ (два гравці на найбільшій трасі)
+grew by %d KB; the 2 MB of sound memory holds the disc's banks with little to spare	збільшився на %d КБ; у 2 МБ звукової пам’яті банки з диска вміщаються майже впритул
+%d genres; the game has room for %d	жанрів: %d; у грі є місце для %d
+%d tracks in %s; the game has room for %d a genre	треків: %d у жанрі %s; у грі є місце для %d на жанр
+%d tracks; the game has room for %d in all	треків: %d; у грі є місце для %d загалом
+the car files grew by %.1f MB, a race has about %d MB free for all the cars (most: %s)	файли авто збільшилися на %.1f МБ, а в перегонах на всі авто вільно близько %d МБ (найбільше: %s)
+not checked (%s)	не перевірено (%s)
+%.2f MB	%.2f МБ
+%d KB	%d КБ
+%s of %s%s	%s з %s%s
+system	система
+track %s	траса %s
+engine %s	двигун %s
+Sound memory	Звукова пам’ять
+largest track, two players on the two largest engines	найбільша траса та два найбільші двигуни для двох гравців
+Jukebox	Музичний автомат
+tracks	треків
+blocks	блоків
+%d of %d genres, at most %d of %d in a genre	жанрів %d з %d, у жанрі щонайбільше %d з %d
+Car files grown	Приріст файлів авто
+a race's free memory, about	вільна пам’ять перегонів, приблизно
+PS2 only: over the GS's %d a side	лише PS2: більше за %d на сторону для GS
+sides up to %d	сторони до %d
+largest %s %dx%d, %s	найбільша %s %dx%d, %s
+Pictures of %s	Картинки %s
+Pictures	Картинки
+Menu pictures	Картинки меню
+Select the game folder (the one with speed.exe)	Виберіть папку гри (ту, де speed.exe)
+SKIN	СКІН
+MODEL	МОДЕЛЬ
+Export OBJ…	Експорт OBJ…
+Engine sound	Звук двигуна
+PART	ЧАСТИНА
+TRIANGLES	ТРИКУТНИКИ
+in the game	у грі
+OBJ for %s	OBJ для %s
+Cancel	Скасувати
+Export %s	Експорт %s
+Each part is saved to %s.obj (the file to edit and import back),\nand the assembled car to %s_whole.obj.	Кожна частина зберігається в %s.obj (цей файл редагують та імпортують назад),\nа зібране авто — у %s_whole.obj.
+Mesh only (UVs, normals, material names; no textures)	Лише сітка (UV, нормалі, назви матеріалів; без текстур)
+With textures	З текстурами
+Default skin (%d)	Типовий скін (%d)
+Selected skins:	Вибрані скіни:
+All skins (%d), one folder each	Усі скіни (%d), кожен у своїй папці
+ (not in game)	 (немає в грі)
+Level of detail for the whole car	Рівень деталізації для всього авто
+Export…	Експорт…
+File	Файл
+List	Список
+Tiles	Плитки
+SIZE	РОЗМІР
+BITS	БІТ
+(no pixels of its own)	(власних пікселів немає)
+%s · %d x %d · %d bits	%s · %d x %d · %d біт
+same as original	як в оригіналі
+  (too big for the game: skipped)	  (завелика для гри: пропущено)
+  (over the PS2's 1024 a side)	  (понад 1024 на сторону для PS2)
+Colours	Кольори
+model of %s	модель %s
+texts: %s	тексти: %s
+menus	меню
+bytes	байт
+KB	КБ
+MB	МБ
+GB	ГБ
+Restore all originals…	Відновити всі оригінали…
+CHANGED	ЗМІНЕНО
+ORIGINAL	ОРИГІНАЛ
+MOD	МОД
+FILE	ФАЙЛ
+before a save	до збереження
+before a restore	до відновлення
+before a mod	до мода
+Restore all originals	Відновити всі оригінали
+Name	Назва
+Author	Автор
+Version	Версія
+Description	Опис
+NAME	НАЗВА
+VERSION	ВЕРСІЯ
+AUTHOR	АВТОР
+INSTALLED	УСТАНОВЛЕНО
+  by 	  автор: 
+\n… and %d more	\n… і ще %d
+\n\nInstall it?	\n\nУстановити?
+over a change	поверх зміни
+over the original	поверх оригіналу
+Power, bhp	Потужність, к. с.
+0-60 mph, s	0–60 миль/год, с
+Top speed, mph	Макс. швидкість, миль/год
+Wheels and tyres	Колеса та шини
+Lights	Фари
+Discard	Відхилити
+%s in %s: reading its cars…	%s у %s: читання авто…
+in the menus: 	у меню: 
+model	модель
+physics	фізика
+ and 	 і 
+collision	зіткнення
+Brakes	Гальма
+Steering	Кермування
+Final drive	Головна передача
+Drag	Опір
+Builds a PS2 disc image with all your changes, for PCSX2, OPL or a burned disc. The boot files, the PS2 logo and the system modules come from the original image; the game's archive is rebuilt from the installed game.	Збирає образ диска PS2 з усіма вашими змінами для PCSX2, OPL або запису на диск. Завантажувальні файли, логотип PS2 і системні модулі беруться з оригінального образу; архів гри збирається заново з установленої гри.
+Original image (.iso)	Оригінальний образ (.iso)
+New image	Новий образ
+Browse…	Огляд…
+Build disc image	Зібрати образ диска
+The original must be the disc the game was installed from; it is only read. Only the game's own files go in: the port's translations, menu pages and settings stay in the port. Resized textures are not recommended on a disc yet (they are listed before the image is built); models much denser than the originals may lose parts of a frame on a PS2. The image is read back and checked after it is built. Try it in PCSX2 before you burn a disc.	Оригінал — це той диск, з якого встановлено гру; його програма лише читає. До образу потрапляють тільки файли самої гри: переклади, сторінки меню й налаштування порту залишаються в порті. Текстури зі зміненим розміром на диску поки що не радимо (їхній список покажемо перед збиранням); моделі, значно щільніші за оригінальні, можуть втрачати частини кадру на PS2. Після збирання образ читається й перевіряється. Спробуйте його в PCSX2, перш ніж записувати диск.
+The original disc image	Оригінальний образ диска
+The new disc image	Новий образ диска
+%s already exists. Replace it?	%s уже існує. Замінити?
+0-60 mph (s)	0–60 миль/год (с)
+Top speed (mph)	Макс. швидкість (миль/год)
+Top speed (km/h)	Макс. швидкість (км/год)
+Power (BHP)	Потужність (к. с.)
+Full name	Повна назва
+Short name	Коротка назва
+car geometry	геометрія авто
+texture pack	набір текстур
+bundle	пакет
+texts	тексти
+movie	ролик
+sound bank index	індекс банку звуків
+sound bank	банк звуків
+music	музика
+speech	мовлення
+sound (unused build file)	звук (невикористаний файл збірки)
+demo replay	повтор демо
+markers	мітки
+cut-scene camera	камера заставки
+cut-scene	заставка
+engine sound curves	криві звуку двигуна
+speech events	події мовлення
+PS2 module	модуль PS2
+the game's program	програма гри
+disc tag	мітка диска
+PS2 icon	значок PS2
+speech table	таблиця мовлення
+the port: the game's file index	порт: індекс файлів гри
+the port: its translations and text overrides	порт: його переклади та заміни текстів
+the port: its cursor	порт: його курсор
+written by the installer for reading; the game does not read it	записаний інсталятором для читання; гра його не читає
+the program opens only JukeboxM.JBC (and the demo disc's)	програма відкриває лише JukeboxM.JBC (і той, що з демодиска)
+a build file, no reference in the program	файл збірки, у програмі на нього немає посилань
+a note of the disc	нотатка на диску
+the program asks for PAL.TAG, not this	програма запитує PAL.TAG, а не цей
+backup: the original, kept by the mod tool	копія: оригінал, збережений цією програмою
+not in the game's index: the game can't see it	немає в індексі гри: гра його не бачить
+empty in the original	порожній в оригіналі
+used: the game asks for it by name	використовується: гра запитує його за назвою
+used: read in the port's test runs	використовується: його читали тестові прогони порту
+used: its numbered family is read	використовується: читається його нумерована група
+not seen in the port's test runs (may still be used: cut-scenes, regions, demos)	не траплявся в тестових прогонах порту (може використовуватися: заставки, регіони, демо)
+Show	Показати
+all	усі
+used	використовувані
+unused or not seen	невикористовувані або не помічені
+port files and backups	файли порту та копії
+empty	порожні
+TYPE	ТИП
+PAGE	СТОРІНКА
+STATUS	СТАН
+Used: the game asks for the file by name, or the port read it in its test runs (the five recorded demos), or a file of the same numbered family was read. Unused: no name the game builds matches it. Files outside the index belong to the port.	Використовується: гра запитує файл за назвою, або порт читав його в тестових прогонах (п’ять записаних демо), або читався файл тієї самої нумерованої групи. Не використовується: йому не відповідає жодна назва, яку складає гра. Файли поза індексом належать порту.
+%d files: %d used, %d unused or not seen	файлів: %d; використовуються: %d; не використовуються або не помічені: %d
+s	с
+mph	миль/год
+bhp	к. с.
+Model	Модель
+ENGINE TORQUE	КРУТНИЙ МОМЕНТ
+Play	Відтворити
+Stop	Стоп
+SOUND	ЗВУК
+SECONDS	СЕКУНДИ
+Normal	Звичайна
+HP version	HP-версія
+idle %g · red line %g · max %g rpm	холості %g · червона зона %g · максимум %g об/хв
+no body	немає кузова
+no windscreen	немає лобового скла
+no hood (foot %.2f m up, roof %.2f m)	немає капота (низ на %.2f м, дах %.2f м)
+foot %.2f m ahead, %.2f m up	низ на %.2f м попереду, %.2f м угору
+the menus: platform, car cover, the track select's tracks	меню: подіум, чохол авто, траси з екрана вибору траси
+the race: spikes, smoke bomb, rocket, barrel, bushes, ticket book, markers, drivers	перегони: шипи, димова шашка, ракета, бочка, кущі, книжка штрафів, мітки, водії
+the cut-scenes' drivers and cops	водії та поліціянти із заставок
+the %s's dashboard in the cockpit view	панель приладів %s для виду з кабіни
+texture file	файл текстур
+menu file	файл меню
+command	команда
+page	сторінка
+car	авто
+track	траса
+texture	текстура
+sound	звук
+Open a disc image…	Відкрити образ диска…
+.iso of any region, or the A0.98 prototype	.iso будь-якого регіону або прототип A0.98
+Select a disc image of the game	Виберіть образ диска гри
+PS2 disc image	Образ диска PS2
+Not the game's disc	Це не диск гри
+%s is not a disc image of Hot Pursuit 2 (no NFSHP2\\ZZDATA.BIN, nor DATA.BIN at its root).	%s — не образ диска Hot Pursuit 2 (немає ні NFSHP2\\ZZDATA.BIN, ні DATA.BIN у корені).
+Open the disc image	Відкрити образ диска
+The pages read the game's files from a folder: the image is unpacked once (about %.1f GB) into\n\n%s\n\nYour changes are saved there. Yes: unpack there. No: choose another folder.	Програма читає файли гри з папки: образ розпаковується один раз (близько %.1f ГБ) у\n\n%s\n\nТуди ж зберігаються ваші зміни. Так — розпакувати туди. Ні — вибрати іншу папку.
+Select an empty folder for the disc's files (about %.1f GB)	Виберіть порожню папку для файлів диска (близько %.1f ГБ)
+Folder not empty	Папка не порожня
+%s already has a data folder: choose an empty one.	У %s уже є папка data: виберіть порожню.
+%s cannot be made: %s	Не вдається створити %s: %s
+Unpacking %s	Розпакування %s
+Settings…	Налаштування…
+Show log	Показати журнал
+↑ ↓ select    Enter open    Esc close	↑ ↓ вибір    Enter відкрити    Esc закрити
+changed	змінено
+original	оригінал
+Wheels	Колеса
+Body	Кузов
+Tyres	Шини
+Suspension	Підвіска
+Gearbox	Коробка передач
+Engine	Двигун
+Aero	Аеродинаміка
+Control	Керування
+General	Загальне
+forward, m	уперед, м
+left, m	вліво, м
+up, m	угору, м
+the drawn wheel moved sideways, m	зсув намальованого колеса вбік, м
+m, the box the physics uses	м, габарити для фізики
+grip when sliding	зчеплення під час ковзання
+m, the wheel drawn	м, намальоване колесо
+part of the red line	частка червоної зони
+rear's share: 1 rear drive, 0 front, between: four wheel	частка задніх: 1 — задній привод, 0 — передній, між ними — повний
+the limiter starts 100 below	обмежувач починає діяти на 100 нижче
+torque curve, idle to max RPM evenly	крива моменту, від холостих до максимальних обертів рівномірно
+hand brake	ручне гальмо
+front's share	частка передніх
+top speed, mph	макс. швидкість, миль/год
+1 on the HP versions	1 у HP-версій
+class 0..9	клас 0..9
+ port	 порт
+Text %d	Текст %d
+Text	Текст
+SCREENS	ЕКРАНИ
+OBJECT	ОБ’ЄКТ
+Layer (0–28)	Шар (0–28)
+Show hidden objects	Показувати приховані об’єкти
+ [port: %s]	 [порт: %s]
+text	текст
+picture	картинка
+ (hidden)	 (прихований)
+The port's menus	Меню порту
+The game will start for a few seconds to load its menus, then close by itself. Continue?	Гра запуститься на кілька секунд, щоб завантажити меню, і закриється сама. Продовжити?
+Play original	Відтворити оригінал
+TRACKS	ТРЕКИ
+Move up	Вище
+Move down	Нижче
+SOUND OF A TRACK	ЗВУК ТРЕКУ
+ALL GAME SOUND	УВЕСЬ ЗВУК ГРИ
+TRACK	ТРЕК
+genre	жанр
+kind	вид
+size	розмір
+stereo	стерео
+mono	моно
+, loops	, цикл
+bank %d  %s	банк %d  %s
+%d clips	кліпів: %d
+clip %d	кліп %d
+Artist	Виконавець
+Title	Назва
+Album	Альбом
+Genre	Жанр
+Plays	Грає
+Track %d	Трек %d
+New track: %s	Новий трек: %s
+ (%d of %d)	 (%d з %d)
+reading %s…	читання %s…
+a track of its own: not in the original	власний трек: в оригіналі його немає
+replaced: click a waveform to play it from there, or use Play / Play original	замінено: клацніть хвилю, щоб слухати з цього місця, або скористайтеся «Відтворити» / «Відтворити оригінал»
+can't read it: %s	не читається: %s
+Select a movie	Виберіть ролик
+MOVIE	РОЛИК
+Video for %s	Відео для %s
+Sound	Звук
+Quality	Якість
+end (%d frames)	кінець (кадрів: %d)
+frame %d of %d, %.1f s	кадр %d з %d, %.1f с
+Select a sound to see its waveform	Виберіть звук, щоб побачити його хвилю
+Current	Поточна
+Original	Оригінал
+Side by side	Поруч
+Space: switch	Пробіл: перемкнути
+Show transparency (A)	Показати прозорість (A)
+Wheel: zoom   Drag: pan	Коліщатко: масштаб   Перетягування: зсув
+ · original %d x %d	 · оригінал %d x %d
+%s — viewer	%s — перегляд
+Detail	Деталізація
+Skin	Скін
+Wireframe	Каркас
+Hood camera	Камера на капоті
+Behind the windscreen (m)	За лобовим склом (м)
+Higher (m)	Вище (м)
+Looking down (deg)	Нахил униз (°)
+Lens across 16:9 (deg)	Кут огляду для 16:9 (°)
+The port's	Як у порті
+Left drag: rotate   Right drag or wheel: zoom   Middle drag: pan	Ліва кнопка: обертати   Права кнопка або коліщатко: масштаб   Середня: зсув
+No hood view for this car (%s)	Для цього авто немає виду з капота (%s)
+eye %.2f m %s the middle, %.2f m up; lens %d (%s)	око на %.2f м %s середини, на %.2f м угору; об’єктив %d (%s)
+ahead of	попереду
+behind	позаду
+%s: %d triangles (body %d)	%s: трикутників %d (кузов %d)
+%d triangles	%d трикут.
+%s: %d triangles	%s: трикутників %d
+Racing routes	Гоночні маршрути
+Road edges	Краї дороги
+AI lines	Лінії ШІ
+Traffic lanes	Смуги трафіку
+Top	Згори
+Free	Вільна
+Driver	Водій
+Scene	Сцена
+Collision	Зіткнення
+Lanes	Маршрути
+Marks	Позначки
+Starting grids	Стартові решітки
+Start lines and split points	Лінії старту й проміжні точки
+Replay cameras	Камери повтору
+Camera trigger zones (map views)	Зони перемикання камер (на карті)
+%s  —  %s triangles  ·  %s collision polygons  ·  %d routes, %d of them traffic	%s  —  трикутників %s  ·  полігонів зіткнення %s  ·  маршрутів %d, з них трафіку %d
+1 view	1 вид
+4 views	4 види
+Direction	Напрямок
+Forward	Прямий
+Backward	Зворотний
+Grid position	Місце на старті
+Go there	Перейти
+Drive on collision	Їзда поверхнею зіткнень
+Lanes layer	Шар маршрутів
+Marks layer	Шар позначок
+Overview	Огляд
+Measure	Виміряти
+LANES	МАРШРУТИ
+COLLISION	ЗІТКНЕННЯ
+Map: drag to pan   Wheel: zoom   W A S D: move   Right-click: place the driver	Карта: перетягування — зсув   Коліщатко: масштаб   W A S D: рух   Права кнопка: поставити водія
+Left drag: rotate   Wheel or right drag: zoom   Middle drag: pan   W A S D Q E: fly (Shift: faster)	Ліва кнопка: обертати   Коліщатко або права кнопка: масштаб   Середня кнопка: зсув   W A S D Q E: політ (Shift: швидше)
+Driver: W accelerate   S brake/reverse   A D steer   Shift: more power   Left drag: look around	Водій: W газ   S гальмо/назад   A D кермо   Shift: більше потужності   Ліва кнопка: озирнутися
+Driver: W A S D move   Q E down/up   Shift: faster   Left drag: look around	Водій: W A S D рух   Q E вниз/вгору   Shift: швидше   Ліва кнопка: озирнутися
+Measuring: click to add a point   Backspace: remove the last point   Esc: clear	Вимірювання: клацання додає точку   Backspace: прибрати останню   Esc: очистити
+   ·   Click: inspect	   ·   Клацання: оглянути
+   ·   Double-click: one view / four views	   ·   Подвійне клацання: один вид / чотири види
+no collision surface there	там немає поверхні зіткнення
+x %.1f  y %.1f: no collision polygon there	x %.1f  y %.1f: там немає полігона зіткнення
+wall	стіна
+underside	нижній бік
+infinitely high	нескінченно високий
+tall (heights x4)	високий (висоти x4)
+polygon %d · %s (terrain %d) · flags 0x%02x%s · %d corners · slope %.0f° · x %.1f  y %.1f  z %.2f	полігон %d · %s (покриття %d) · прапорці 0x%02x%s · кутів %d · ухил %.0f° · x %.1f  y %.1f  z %.2f
+ruler: x %.1f  y %.1f  z %.2f — click the next point	лінійка: x %.1f  y %.1f  z %.2f — клацніть наступну точку
+ruler: %d points · last %.1f m · total %.1f m (%.1f m on the map) · height %+.1f m	лінійка: точок %d · остання %.1f м · усього %.1f м (%.1f м на карті) · висота %+.1f м
+Collision and lanes of %s	Зіткнення й маршрути %s
+can't save %s: %s	не вдалося зберегти %s: %s
+saved %s (and %s.mtl), in the same space as the track's _world.obj	збережено %s (і %s.mtl), у тій самій системі координат, що й _world.obj траси
+this track has no %s starting grid	у цієї траси немає стартової решітки (%s)
+no road under the driver: collision driving is off	під водієм немає дороги: їзду поверхнею зіткнень вимкнено
+the end of the road surface	кінець дорожнього покриття
+%d km/h   x %.0f  y %.0f  z %.1f   %s	%d км/год   x %.0f  y %.0f  z %.1f   %s
+none	немає
+road	дорога
+dirt	ґрунт
+dirt road	ґрунтова дорога
+puddle	калюжа
+deep water	глибока вода
+grass	трава
+sand	пісок
+snow	сніг
+dirt shoulder	ґрунтове узбіччя
+sand shoulder	піщане узбіччя
+snow shoulder	снігове узбіччя
+sidewalk	тротуар
+snow sidewalk	засніжений тротуар
+rock	скеля
+wood wall	дерев’яна стіна
+cactus wall	стіна з кактусів
+solid wall	суцільна стіна
+boardwalk	дощатий настил
+cobblestone	бруківка
+mud puddle	брудна калюжа
+rough road	нерівна дорога
+grass shoulder	трав’яне узбіччя
+autumn leaves	осіннє листя
+autumn leaves shoulder	узбіччя з листям
+mulch	мульча
+mulch shoulder	узбіччя з мульчею
+road (autumn)	дорога (осінь)
+plant	рослина
+post	стовп
+metal grate	металева решітка
+pothole	вибоїна
+How to use the modding suite	Як користуватися програмою
+OK	OK
+About - %s	Про програму — %s
+Version %s\nMade by %s, %s	Версія %s\nАвтор: %s, %s
+Home	Початок
+What would you like to change?	Що хочете змінити?
+The game: %s	Гра: %s
+Repaint a car	Перефарбувати авто
+Its skins, as pictures for any image editor	Його скіни — картинки для будь-якого редактора
+Replace a model	Замінити модель
+A car's shape from Blender or any 3D program	Форма авто з Blender або іншої 3D-програми
+Speed and handling	Швидкість і керованість
+Power, grip, brakes, gears, top speed	Потужність, зчеплення, гальма, передачі
+Add music	Додати музику
+Your own tracks in the jukebox	Власні треки в музичному автоматі
+Install a mod	Установити мод
+A .hp2mod file; it can be taken out again	Файл .hp2mod; потім його можна прибрати
+Make your own mod	Зробити свій мод
+Your changes as one file to share	Ваші зміни одним файлом, щоб поділитися
+Changes wait at the bottom of the window until you press Save to game. The original files are always kept, so anything can be put back.	Зміни чекають унизу вікна, доки ви не натиснете «Зберегти в гру». Оригінальні файли завжди залишаються, тож повернути можна все.
+Which game do you want to change?	Яку гру хочете змінити?
+Choose the game's folder…	Вибрати папку гри…
+Open a disc image (.iso)…	Відкрити образ диска (.iso)…
+The folder is the PC port's, the one with speed.exe. A disc image of the PS2 game of any region is unpacked once into a folder beside it.	Потрібна папка порту для ПК — та, де speed.exe. Образ диска PS2 будь-якого регіону розпаковується один раз у папку поруч із ним.
+There is no game in %s any more.	У %s гри більше немає.
+No game is open yet.	Гру ще не відкрито.
+People & things	Люди й предмети
+My changes	Мої зміни
+Mods	Моди
+From Underground	З Underground
+Racing	Гоночні
+Police	Поліція
+Traffic	Трафік
++ From Underground…	+ З Underground…
+Skins	Скіни
+In menus	У меню
+%s mph	%s миль/год
+folder %s	папка %s
+%s BHP	%s к. с.
+0-60 in %s s	0–60 за %s с
+Restore the whole car	Відновити все авто
+Put the original %s back: its model, skins, physics, engine and names in the menus?\n\nThe other cars stay as they are.	Відновити оригінал %s: модель, скіни, фізику, звук двигуна та назви в меню?\n\nІнші авто залишаться як є.
+It is the original already.	Тут і так оригінал.
+it is the original already	тут і так оригінал
+the original %s	оригінал: %s
+Edit in an image editor	Відкрити в редакторі
+Take from a file…	Взяти з файлу…
+Save as PNG…	Зберегти в PNG…
+Every save in the image editor comes here by itself. A picture of another size is scaled to the skin's.	Кожне збереження в редакторі потрапляє сюди саме. Картинку іншого розміру буде підігнано під розмір скіна.
+All pictures of this car…	Усі картинки цього авто…
+← Back to the skins	← Назад до скінів
+(no picture)	(немає картинки)
+Skin %d of %d	Скін %d з %d
+This skin has no picture of its own.	У цього скіна немає власної картинки.
+A picture for skin %d of %s	Картинка для скіна %d: %s
+skin %d of %s	скін %d: %s
+Save the skin as	Зберегти скін
+save %s	збереження: %s
+saved %s	збережено: %s
+Replace the model…	Замінити модель…
+Save as OBJ…	Зберегти в OBJ…
+Original model	Оригінальна модель
+Open in a window	Відкрити у вікні
+Save the car as OBJ, change it in Blender or another 3D program, and take the same OBJ back: parts go to the parts of their names.	Збережіть авто в OBJ, змініть його в Blender або іншій 3D-програмі та візьміть той самий OBJ назад: деталі стануть на місця за назвами.
+Details: the car's parts ▾	Докладно: деталі авто ▾
+Details: the car's parts ▴	Докладно: деталі авто ▴
+Save selected parts…	Зберегти вибрані…
+Changed parts: %d	Змінено деталей: %d
+read %s	читання: %s
+Select parts first.	Спочатку виберіть деталі.
+Folder for the model	Папка для моделі
+save the model of %s	збереження моделі: %s
+saved in %s	збережено в %s
+Put the original model of %s back? Its skins and physics stay.	Відновити оригінальну модель %s? Скіни та фізика залишаться.
+the original model of %s	оригінальна модель: %s
+Weight	Вага
+kg	кг
+Engine power	Потужність двигуна
+× original	× оригіналу
+Tyre grip	Зчеплення шин
+Speed limiter	Обмежувач швидкості
+Gears	Передачі
+Air drag	Опір повітря
+NOW	ЗАРАЗ
+COMPARE WITH	ПОРІВНЯТИ З
+Its original	Його оригінал
+ALL NUMBERS	УСІ ЧИСЛА
+Show every number	Показати всі числа
+Hide them	Сховати їх
+Original numbers	Оригінальні числа
+Save to a file…	Зберегти у файл…
+Enter, or leaving the field, takes the number.	Число приймається після Enter або коли ви виходите з поля.
+The game has no physics of this car.	У грі немає фізики цього авто.
+%s: a number is needed, not %s	%s: потрібне число, а не %s
+%s: from %g to %g	%s: від %g до %g
+%s: a whole number	%s: потрібне ціле число
+%s (HP version)	%s (HP-версія)
+Save the numbers as	Зберегти числа
+A file of car numbers	Файл із числами авто
+%s is not a file of car numbers	%s — не файл із числами авто
+%s: no such car type, skipped	%s: такого авто в грі немає, пропущено
+%s: no field %s, skipped	%s: немає числа %s, пропущено
+take %s	взяти %s
+ENGINE SOUND	ЗВУК ДВИГУНА
+Replace with a file…	Замінити файлом…
+Save selected as WAV…	Вибрані у WAV…
+Save all as WAV…	Усі у WAV…
+Take a folder of WAVs…	Взяти папку з WAV…
+Original sound	Оригінальний звук
+Double-click a sound to hear it.	Двічі клацніть звук, щоб послухати.
+This car has no engine sound of its own.	У цього авто немає власного звуку двигуна.
+The same sound is in: %s. A change is heard in all of them.	Такий самий звук мають: %s. Зміну буде чути в усіх.
+Only this car has this sound.	Цей звук має лише це авто.
+Put the original sounds back: %s?	Відновити оригінальні звуки: %s?
+What the car select screen shows, in every language of the game. These are only words: the car itself is on the Physics tab.	Те, що показує екран вибору авто, усіма мовами гри. Це лише написи: саме авто змінюється на вкладці «Фізика».
+The menus have no line for this car: the player never chooses it.	У меню немає рядка для цього авто: гравець його не вибирає.
+Sedan	Седан
+Sedan 2	Седан 2
+Ambulance	Швидка допомога
+Bus	Автобус
+Coupe	Купе
+Fire engine	Пожежна машина
+Hatchback	Хетчбек
+Hatchback 2	Хетчбек 2
+Minivan	Мінівен
+Panel van	Фургон
+Parcel van	Поштовий фургон
+Pickup	Пікап
+Taxi	Таксі
+Taxi 2	Таксі 2
+%s (overcast)	%s (хмарно)
+%s (sunset)	%s (захід сонця)
+%s (dawn)	%s (світанок)
+%s (sunrise)	%s (схід сонця)
+Track %s	Траса %s
+pictures	картинки
+Not saved:	Не збережено:
+ and %d more	 і ще %d
+%d changes	змін: %d
+Another job is still running:\n%s\n\nTry again when it is done.	Ще триває інша робота:\n%s\n\nСпробуйте знову, коли вона закінчиться.
+One moment	Хвилинку
+%s cannot be written: the game is running. Close it and try again.	Не вдається записати %s: гру запущено. Закрийте її та спробуйте ще раз.
+%s cannot be written: Windows does not let this program write into the game's folder. Start the program as administrator, or move the game out of Program Files.	Не вдається записати %s: Windows не дозволяє програмі писати в папку гри. Запустіть програму від імені адміністратора або перенесіть гру з Program Files.
+%s cannot be written: it is read-only, or another program has it open.	Не вдається записати %s: файл лише для читання або відкритий в іншій програмі.
+The disk is full.	На диску немає місця.
+Not done	Не зроблено
+Nothing changed	Нічого не змінилося
+\n\nKeep the change?	\n\nЗалишити зміну?
+Look at this first	Спочатку погляньте на це
+The game has it so already.	У грі вже так і є.
+Not as typed	Не так, як введено
+Discard everything that is not saved?\n\n%s	Відхилити все незбережене?\n\n%s
+saved to the game: %d files	збережено в гру, файлів: %d
+Saved	Збережено
+The game is running: it shows the changes after you start it again.	Гру запущено: зміни буде видно після її перезапуску.
+save to the game	збереження в гру
+Not saved	Не збережено
+Save the changes to the game before closing?	Зберегти зміни в гру перед закриттям?
+Save the changes to the game open now, before the other one is opened?	Зберегти зміни у відкриту зараз гру, перш ніж відкрити іншу?
+open the game in %s	відкриття гри: %s
+%s: opened as unpacked before, %s	%s: відкрито з попереднього розпакування, %s
+game: %s (%d cars)	гра: %s (авто: %d)
+choose the game's folder first	спочатку виберіть папку гри
+the game has no car type %s	у грі немає авто %s
+physics of %s	фізика: %s
+%s %d: no such text id, skipped (new ids are not possible)	%s %d: такого номера тексту немає, пропущено (нові номери додати не можна)
+%d texts	тексти: %d
+1 text	один текст
+menu texts of %s	написи в меню: %s
+%d skins of %s	скіни (%d): %s
+picture %s	картинка %s
+%d pictures of %s	картинки (%d): %s
+no PNG files there	там немає файлів PNG
+%s: cannot be read (%s)	%s: не читається (%s)
+%s has no skin %d	%s не має скіна %d
+the layer is a number from %d to %d	шар — це число від %d до %d
+menu screens in %s	екрани меню у %s
+models of %s	моделі: %s
+%s as the original	%s як в оригіналі
+The program to edit pictures with	Програма для редагування картинок
+Programs	Програми
+%s is open in the image editor: every save there comes here by itself	%s відкрито в редакторі: кожне збереження саме потрапляє сюди
+Select a picture	Виберіть картинку
+Take from PNG files…	Взяти з файлів PNG…
+Save selected as PNG…	Вибрані в PNG…
+Save all as PNG…	Усі в PNG…
+A PNG goes to the picture of its own name. One of another size gives the picture that size.	PNG стає на місце картинки з такою самою назвою. Якщо його розмір інший, картинка набуде цього розміру.
+PICTURE	КАРТИНКА
+shares another picture's pixels	ті самі пікселі, що й в іншої картинки
+changed (original: %d x %d); click it to see both	змінено (оригінал: %d x %d); клацніть, щоб порівняти
+Select one picture first.	Спочатку виберіть одну картинку.
+%s shows another picture's pixels: edit that one.	%s показує пікселі іншої картинки: редагуйте ту.
+take %d pictures	взяти картинки: %d
+PNGs to take (each goes to the picture of its name)	Файли PNG (кожен стане на місце картинки з такою самою назвою)
+Not taken	Не взято
+There are no pictures of these names here:\n%s\n\nA PNG must have the picture's name, as Save as PNG gives it.	Тут немає картинок із такими назвами:\n%s\n\nPNG повинен мати назву картинки: саме таку дає «Зберегти в PNG».
+Another size	Інший розмір
+These PNGs are not the size of their pictures:\n\n%s%s\n\nYes: the pictures take the new size (sharper, and the file grows; the game has about 5 MB of memory free for all the cars of a race).\nNo: leave these out.	Розмір цих PNG не такий, як у картинок гри:\n\n%s%s\n\nТак: картинки набудуть нового розміру (чіткіші, але файл збільшиться; на всі авто в перегонах гра має близько 5 МБ вільної пам’яті).\nНі: не брати ці файли.
+%d of them have 16 colours in the game. Give them 256? They keep more detail and take twice the memory.	У грі вони мають по 16 кольорів (картинок: %d). Дати їм 256? Деталей буде більше, але пам’яті піде вдвічі більше.
+Save as PNG	Зберегти в PNG
+Select pictures first.	Спочатку виберіть картинки.
+Folder for the PNG files	Папка для файлів PNG
+save %d pictures	збереження картинок: %d
+%d pictures saved in %s	картинок збережено: %d, у %s
+Put the original %s back?\n\nIt holds: %s. Everything changed in it goes back, on other pages too.	Відновити оригінал %s?\n\nУ ньому: %s. Повернеться все, що в ньому змінено, і на інших сторінках теж.
+The PC port shows its own text instead in: %s.	Порт для ПК показує замість нього власний текст: %s.
+Edit…	Змінити…
+Double-click a line does the same.	Подвійне клацання рядка робить те саме.
+AS A TABLE	ТАБЛИЦЕЮ
+Save as a table…	Зберегти таблицю…
+Take a table…	Взяти таблицю…
+For Excel, LibreOffice or any text editor (tab-separated, UTF-8). Only the letters the game has can be shown.	Для Excel, LibreOffice або будь-якого текстового редактора (розділювач — табуляція, UTF-8). Гра покаже лише ті літери, які є в її шрифтах.
+PC PORT	ПОРТ ДЛЯ ПК
+Show the port's texts	Показувати тексти порту
+The PC port has texts of its own in data\\lang. They are only shown here, and they win over the game's.	Порт для ПК має власні тексти в data\\lang. Тут їх лише показано, і порт бере їх замість текстів гри.
+ID	НОМЕР
+port	порт
+Select a line first.	Спочатку виберіть рядок.
+This text is the PC port's own: it is in data\\lang, one file for each language.	Це текст самого порту: він лежить у data\\lang, по файлу на кожну мову.
+Save the table as	Зберегти таблицю
+Table	Таблиця
+%d texts saved in %s	текстів збережено: %d, у %s
+A table of texts	Таблиця текстів
+%s is not a table of texts	%s — не таблиця текстів
+Put the original texts back in every language? The cars' names and figures in the menus are texts too.	Відновити оригінальні тексти всіма мовами? Назви та показники авто в меню — теж тексти.
+the original texts	оригінальні тексти
+ON THE SCREEN	НА ЕКРАНІ
+Height ×	Висота ×
+Width ×	Ширина ×
+Colour (RGBA)	Колір (RGBA)
+Number of its text (0: the text above)	Номер тексту (0: текст вище)
+Picture	Картинка
+Visible	Видимий
+Save the picture of it…	Зберегти знімок екрана…
+THE PORT'S MENUS	МЕНЮ ПОРТУ
+As the port draws them	Як їх малює порт
+The game's files	Файли гри
+Take them from the port…	Взяти з порту…
+The PC port moves some of these in its own code. This starts the game for a few seconds to see where; that view is only to look at.	Частину цих меню порт для ПК пересуває власним кодом. Щоб дізнатися куди, гра запуститься на кілька секунд; цей вид призначено лише для перегляду.
+Drag an object to move it. The game's own code still moves some of them (slides, the scrolling text, the car list) and fills in the texts it prints.	Перетягніть об’єкт, щоб пересунути його. Деякі з них усе одно рухає сама гра (виїзди, рухомий рядок, список авто), і частину текстів теж підставляє вона.
+The port's menus are not taken yet: press Take them from the port first.	Меню порту ще не взято: спочатку натисніть «Взяти з порту».
+(no name)	(без назви)
+The number does not fit.	Число не вміщується.
+The game's letters have no %s here.	У шрифті гри немає знака %s.
+A colour is eight signs, RRGGBBAA: FF000080 is a full red.	Колір — це вісім знаків, RRGGBBAA: FF000080 — чистий червоний.
+There is no picture %s.	Немає картинки %s.
+A number is needed, not %s.	Потрібне число, а не %s.
+There is no speed.exe in this game's folder.	У папці цієї гри немає speed.exe.
+the game gave nothing: this needs the port 0.11 or newer	гра нічого не віддала: потрібен порт версії 0.11 або новішої
+the port's menus: %d screens	меню порту, екранів: %d
+take the port's menus	читання меню порту
+Save the picture as	Зберегти картинку
+New video for %s	Нове відео для %s
+Small file	Малий файл
+Good	Добра
+Best	Найкраща
+Choose a WAV…	Вибрати WAV…
+None: the movie is silent.	Немає: ролик буде без звуку.
+Sound for the movie	Звук для ролика
+MOVIES	РОЛИКИ
+Replace with a video…	Замінити відео…
+Save as AVI…	Зберегти в AVI…
+Save all…	Зберегти всі…
+Any video will do (MP4, AVI, MKV…): it is made the movie's size at 30 frames a second. A movie saved as AVI plays in any player.	Підійде будь-яке відео (MP4, AVI, MKV…): воно набуде розміру ролика, 30 кадрів за секунду. Ролик, збережений в AVI, відкриє будь-який програвач.
+yes	так
+Select one movie first.	Спочатку виберіть один ролик.
+Select movies first.	Спочатку виберіть ролики.
+Folder for the movies	Папка для роликів
+%d movies saved in %s	роликів збережено: %d, у %s
+save %d movies	збереження роликів: %d
+Video	Відео
+movie %s	ролик %s
+new video for %s	нове відео для %s
+Put the original %s back?	Відновити оригінал %s?
+sound: %s	звук: %s
+Look in 3D	Подивитися в 3D
+The chosen models, or all of them when none is chosen. A changed file shows the original beside it.	Вибрані моделі, а якщо не вибрано жодної — усі. Поруч зі зміненим файлом видно оригінал.
+Replace from an OBJ…	Замінити з OBJ…
+POINTS	ТОЧКИ
+PICTURES	КАРТИНКИ
+Only the models that are in the OBJ change, in any shape. Their pictures are on the Pictures page.	Змінюються лише ті моделі, які є в OBJ, форма будь-яка. Їхні картинки — на сторінці «Картинки».
+Folder for the models	Папка для моделей
+save the models of %s	збереження моделей: %s
+backup	копія
+look through the files	перегляд файлів
+track viewer: double-click a view to enlarge it, right-click the map to place the driver	перегляд траси: подвійне клацання збільшує вид, права кнопка на карті ставить водія
+build the view of %s	підготовка виду: %s
+Track	Траса
+Open in 3D	Відкрити в 3D
+Four views with the collision, the computer cars' lanes, the starting grids and the replay cameras. It takes some seconds.	Чотири види: зіткнення, маршрути авто комп’ютера, стартові решітки та камери повтору. Відкриття триває кілька секунд.
+Replace parts…	Замінити частини…
+Save as OBJ, no pictures…	В OBJ без картинок…
+Only the parts that are in the OBJ change. The ground the cars drive on, the computer cars' lanes and the cameras stay, so move the road only a little.	Змінюються лише ті частини, які є в OBJ. Поверхня, якою їдуть авто, маршрути авто комп’ютера та камери залишаються, тож дорогу зсувайте лише трохи.
+TRACKS/%s · %.1f MB	TRACKS/%s · %.1f МБ
+Put the original %s back, its model and its pictures?	Відновити оригінал %s, його модель і картинки?
+IMAGE EDITOR	РЕДАКТОР КАРТИНОК
+Choose…	Вибрати…
+As in Windows	Як у Windows
+All files of the game…	Усі файли гри…
+advanced	як у грі
+Edit in an image editor opens %s.	«Відкрити в редакторі» запускає %s.
+Edit in an image editor opens the program Windows edits PNGs with.	«Відкрити в редакторі» запускає програму, якою Windows редагує PNG.
+%s: physics	%s: фізика
+Read the game again	Прочитати гру заново
+Another game folder…	Інша папка гри…
+Light or dark window	Світле або темне вікно
+Fold the menu	Згорнути меню
+Install a mod…	Установити мод…
+Open the car, the track or the model the OBJ is for, and drop it there.	Відкрийте авто, трасу або модель, для якої цей OBJ, і киньте файл туди.
+%s has no place here. What can be dropped: a model (OBJ), pictures (PNG), sounds, music, a video, a car's numbers (JSON), a table of texts (TSV), a mod (.hp2mod), a disc image (.iso) or a game's folder.	Для %s тут немає місця. Можна кинути: модель (OBJ), картинки (PNG), звуки, музику, відео, числа авто (JSON), таблицю текстів (TSV), мод (.hp2mod), образ диска (.iso) або папку гри.
+Another folder…	Інша папка…
+Choose the folder…	Вибрати папку…
+INSTEAD OF	ЗАМІСТЬ
+WHAT COMES WITH IT	ЩО ПЕРЕНЕСТИ
+Name and badge in the menus	Назва й емблема в меню
+Figures in the menus:	Показники в меню:
+figures in the menus	показники в меню
+Put it into the game	Поставити в гру
+Put it in again	Поставити заново
+In Underground	В Underground
+In your game now	Зараз у вашій грі
+The car it replaces	Кого замінює
+%s instead of %s	%s замість %s
+The folder of Need for Speed Underground (the one with speed.exe)	Папка Need for Speed Underground (та, де speed.exe)
+Cars come from the first Need for Speed Underground for PC.\nChoose its folder, the one with speed.exe.	Авто беруться з першої Need for Speed Underground для ПК.\nВиберіть її папку — ту, де speed.exe.
+There is no Need for Speed Underground in %s	У %s немає Need for Speed Underground
+That folder holds %s: only the first Underground can be read.	У цій папці %s: читається лише перша Underground.
+%s in %s · %d cars	%s у %s · авто: %d
+%s: a number from %g to %g	%s: число від %g до %g
+%s, paint %d	%s, фарба %d
+as the original has it	як в оригіналі
+instead of %s, not saved yet	замість %s, ще не збережено
+One moment…	Хвилинку…
+The horn, the wipers and the marks of blows stay %s's.	Гудок, склоочисники та сліди ударів залишаться від %s.
+The engine sound, the wipers and the marks of blows stay %s's.	Звук двигуна, склоочисники та сліди ударів залишаться від %s.
+The safest place: nothing in the game asks for this car by name.	Найбезпечніше місце: гра ніде не звертається до цього авто за назвою.
+Its HP version has the same model and changes too.	HP-версія має ту саму модель і теж зміниться.
+Its own (the wheels move)	Власний (колеса зсунуться)
+On the wheels of %s	На колесах %s
+Physics (only in its own size)	Фізика (лише у власному розмірі)
+put %s in place of %s	%s замість %s
+Put the original %s back?\n\nIts model, its skins and lights, its wheels, physics and sound, and its name and figures in the menus go back. The other cars stay.	Відновити оригінал %s?\n\nПовернуться модель, скіни й фари, колеса, фізика та звук, назва й показники в меню. Інші авто залишаться як є.
+before a mod was removed	до видалення мода
+skins of all the cars	скіни всіх авто
+physics of all the cars, shared pictures	фізика всіх авто, спільні картинки
+the race's screens and models	екрани та моделі перегонів
+NOT SAVED	НЕ ЗБЕРЕЖЕНО
+Open	Відкрити
+open	відкрити
+Put this version back	Повернути цю версію
+Show in the folder	Показати в папці
+EARLIER VERSIONS	ПОПЕРЕДНІ ВЕРСІЇ
+Every save keeps the file it replaces, the newest %d of each, and the original apart, so any save can be undone.	Кожне збереження залишає файл, який воно замінює: до %d останніх версій кожного, а оригінал окремо. Тож будь-яке збереження можна скасувати.
+Delete the earlier versions…	Видалити попередні версії…
+Delete the earlier versions	Видалити попередні версії
+FILE IN THE GAME	ФАЙЛ У ГРІ
+the original	оригінал
+earlier: %s	попередня: %s
+CHANGED IN THE GAME: %d	ЗМІНЕНО В ГРІ: %d
+NOTHING IS CHANGED IN THE GAME	У ГРІ НІЧОГО НЕ ЗМІНЕНО
+They take %s now.	Зараз вони займають %s.
+Choose a file, or open its row to see its earlier versions.	Виберіть файл або розгорніть його рядок, щоб побачити попередні версії.
+The disc never had this file: it goes with the car or the mod that brought it.	На диску цього файлу ніколи не було: він зникне разом з авто або модом, з яким прийшов.
+Earlier versions: %d	Попередніх версій: %d
+an earlier %s	попередня версія: %s
+Nothing is changed in the game.	У грі нічого не змінено.
+Put the originals of all %d changed files back, and drop what is not saved?\n\nThe installed mods go too. The files as they are now stay among the earlier versions.	Відновити оригінали всіх змінених файлів (%d) і відхилити незбережене?\n\nУстановлені моди теж зникнуть. Файли в теперішньому вигляді залишаться серед попередніх версій.
+all the originals	усі оригінали
+There are no earlier versions.	Попередніх версій немає.
+Delete %s of earlier versions in %s?\n\nThis cannot be undone. The originals stay.	Видалити попередні версії (%s) у %s?\n\nСкасувати це не можна. Оригінали залишаться.
+history	попередні версії
+Remove the mod…	Видалити мод…
+Remove a mod	Видалити мод
+MAKE A MOD OF YOUR CHANGES	ЗРОБИТИ МОД ЗІ СВОЇХ ЗМІН
+Save as a mod…	Зберегти мод…
+The files that go in: click one to leave it out or take it back.	Файли, які ввійдуть до мода: клацніть, щоб прибрати файл або повернути його.
+WHAT IT IS	ЩО ЦЕ
+A removed mod gives back what was in the game before it.	Видалений мод повертає те, що було в грі до нього.
+Give the mod a name first.	Спочатку дайте моду назву.
+Make a mod	Зробити мод
+A mod is made of what is saved in the game. Save the changes now?	Мод збирається з того, що збережено в грі. Зберегти зміни зараз?
+Nothing is changed in the game, or every file is left out.	У грі нічого не змінено, або всі файли прибрано з мода.
+Save the mod as	Зберегти мод
+Modding suite package	Пакет мода (.hp2mod)
+make the mod %s	збирання мода %s
+mod saved: %s (%d files, %s)	мод збережено: %s (файлів: %d, %s)
+Mod to install	Мод для встановлення
+another version of the game	інша версія гри
+\n\nChanged by you or by another mod already: %d. The mod replaces them; removing it brings them back as they are now.	\n\nУже змінено вами або іншим модом: %d. Мод їх замінить, а після його видалення вони стануть такими, як зараз.
+\n\nMade for another version of the game: %d. They may not work here.	\n\nЗроблено для іншої версії гри: %d. Тут вони можуть не працювати.
+\n\nWhat is not saved stays, over the mod.	\n\nНезбережене залишиться, поверх мода.
+install %s	установлення: %s
+Remove %s? Its %d files go back to what they were before it.	Видалити %s? Його файли (%d) стануть такими, якими були до нього.
+\n\nChanged after it was installed, and those changes go too: %s. They stay among the earlier versions.	\n\nЗмінено вже після встановлення, і ці зміни теж зникнуть: %s. Вони залишаться серед попередніх версій.
+remove %s	видалення: %s
+%s can't be written: close the game and other programs that use it, or allow writing to its folder. Nothing was changed.	Не вдається записати %s: закрийте гру та інші програми, які його використовують, або дозвольте запис у його папку. Нічого не змінено.
+Not enough room on the disk for %s. Nothing was changed.	На диску бракує місця для %s. Нічого не змінено.
+a file outside the game	файл поза папкою гри
+not a file a mod may change	цей файл мод змінювати не може
+%s is not a mod package, or it is damaged.	%s — не пакет мода або файл пошкоджено.
+%s is of a newer format (%s): update the modding suite	%s має новіший формат (%s): оновіть програму
+%s is damaged (%s).	%s пошкоджено (%s).
+%s: the package's copy is damaged	%s: копію в моді пошкоджено
+%s is damaged: nothing was installed.	%s пошкоджено: нічого не встановлено.
+installed %s	установлено %s
+no installed package %s	мод %s не встановлено
+%s: stays as %s has it	%s: залишається таким, як у %s
+%s: its original is back already	%s: оригінал уже на місці
+restored %s	відновлено %s
+INSTALLED MODS	УСТАНОВЛЕНІ МОДИ
+RATE (HZ)	ЧАСТОТА (ГЦ)
+Choose the original disc image first.	Спочатку виберіть оригінальний образ диска.
+Choose where to save the new image.	Виберіть, куди зберегти новий образ.
+The new image must be another file than the original.	Новий образ має бути іншим файлом, не оригіналом.
+The image is made of the game's saved files. Save your changes to the game first?\n\nNo: the image without them.	Образ збирається зі збережених файлів гри. Спочатку зберегти ваші зміни в гру?\n\nНі: образ буде без них.
+%d files of the new image do not read back as they are in the game: do not use it. The log names them.	Деякі файли нового образу читаються не так, як у грі (%d): не користуйтеся ним. Їхні назви в журналі.
+The image is built and checked:\n%s	Образ зібрано й перевірено:\n%s
+\n\nIt is larger than a single-layer DVD (4.38 GB): fine for PCSX2 and OPL, but burning it needs a dual-layer disc.	\n\nВін більший за одношаровий DVD (4,38 ГБ): для PCSX2 та OPL це не важливо, а для запису потрібен двошаровий диск.
+\n\nMay not work on a PS2:\n%s	\n\nМоже не запрацювати на PS2:\n%s
+disc image built: %s	образ диска зібрано: %s
+build the disc image	збирання образу диска
+Every race	Усі перегони
+Effects of a race	Звуки перегонів
+The menus	Меню
+Alpine tracks	Альпійські траси
+Desert tracks	Пустельні траси
+Mediterranean tracks	Середземноморські траси
+Parkland tracks	Паркові траси
+Tropical tracks	Тропічні траси
+Speech: %s	Мовлення: %s
+Engine: %s	Двигун: %s
+the music	музика
+Select one sound first.	Спочатку виберіть один звук.
+Select one track first.	Спочатку виберіть один трек.
+Select sounds first.	Спочатку виберіть звуки.
+Select tracks first.	Спочатку виберіть треки.
+Folder for the WAV files	Папка для файлів WAV
+save sounds as WAV	збереження звуків у WAV
+%d WAV files saved in %s	файлів WAV збережено: %d, у %s
+Sound file for %s	Звуковий файл для %s
+replace with %s	заміна на %s
+Folder with the WAV files	Папка з файлами WAV
+%s: there is no sound of that name here	%s: звуку з такою назвою тут немає
+%d replaced, %d are the same as they were.	Замінено: %d, без змін: %d.
+Not taken:	Не взято:
+WAV files	Файли WAV
+take the WAV files of a folder	взяти файли WAV із папки
+LISTEN	СЛУХАТИ
+WHOLE LIST	УВЕСЬ СПИСОК
+CHANNELS	КАНАЛИ
+GENRE	ЖАНР
+PLAYS	ГРАЄ
+A WAV goes to the sound of its own name, as saving them names the files.	WAV стає на місце звуку з такою самою назвою: саме такі назви файли отримують під час збереження.
+Save every sound…	Зберегти всі звуки…
+Take every sound…	Взяти всі звуки…
+BAN & DAT Rewrite…	Перезапис BAN і DAT…
+Sounds of	Звуки:
+Folder for all the game's sounds	Папка для всіх звуків гри
+save every sound of the game	збереження всіх звуків гри
+Folder with Effects, Music and Speech	Папка, в якій є Effects, Music і Speech
+sounds from %s	звуки з %s
+Folder with speech WAVs, or with Speech\\<LANGUAGE> in it	Папка з WAV мовлення або з папками Speech\\<МОВА>
+BAN & DAT Rewrite	Перезапис BAN і DAT
+There are no speech WAVs in %s.\n\nThey need the names saving them gives (bank0003_19AddPrime_clip00.wav), right in the folder with a speech chosen on this page, or in Speech\\<LANGUAGE> folders.	У %s немає WAV мовлення.\n\nПотрібні назви, які дає збереження (bank0003_19AddPrime_clip00.wav): прямо в папці, якщо на цій сторінці вибрано мовлення, або в папках Speech\\<МОВА>.
+%s\n\nThe original speech is made again with these WAVs, each at its own length. What was replaced in it before goes: a clip that is not in the folder is the original one.	%s\n\nОригінальне мовлення буде зібрано заново з цими WAV, кожен своєї довжини. Попередні заміни в ньому зникнуть: кліп, якого немає в папці, буде оригінальним.
+speech from %s	мовлення з %s
+%d sounds taken	звуків узято: %d
+the original sounds: %s	оригінальні звуки: %s
+Add music…	Додати музику…
+Name and where it plays…	Назва й де грає…
+Remove from the jukebox	Прибрати з автомата
+This game has no JUKEBOXM.JBC.	У цій грі немає JUKEBOXM.JBC.
+This game's jukebox is of another form: its tracks can be heard and saved, not changed.	Музику цієї гри записано інакше: треки можна слухати й зберігати, але не змінювати.
+Put the original music back? Your tracks leave the jukebox.	Відновити оригінальну музику? Ваші треки зникнуть з автомата.
+Plays: %s (each player can change it on the Jukebox screen).\nThe game has room for %d letters of all the fields together, these take %d.	Грає: %s (кожен гравець може змінити це на екрані музичного автомата).\nУ грі є місце для %d літер на всі поля разом, тут %d.
+The jukebox is full: the game has room for %d tracks.	Музичний автомат заповнено: у грі є місце для %d треків.
+Music files for new tracks	Музичні файли для нових треків
+The game has room for %d more tracks: the first %d files are taken.	Скільки ще треків уміститься в грі: %d. Буде взято лише перші файли (%d).
+track %d: %s (%s)	трек %d: %s (%s)
+Not added:\n\n%s	Не додано:\n\n%s
+add %s	додати %s
+add %d tracks	додати треки: %d
+The jukebox needs at least one track.	У музичному автоматі має залишитися хоча б один трек.
+%s: not an installed game (no data\\index.txt with CARS\\ beside it)	%s: тут немає встановленої гри (немає data\\index.txt і папки CARS\\ поруч)
+Only the near body (%s) took the new shape: from further away the game draws %s, still the old ones. Name copies of your body so in the OBJ, simpler ones if you like	Нову форму отримав лише ближній кузов (%s): здалеку гра малює %s, і вони залишилися старими. Додайте в OBJ копії свого кузова з цими назвами, можна простіші
+%s is the whole track put together (export only); import %s.obj, the parts	%s — це вся траса разом, лише для перегляду; беріть %s.obj, де траса частинами
+the car is %.1f MB larger; a race keeps about 5 MB of the game's memory free for everything	авто збільшилося на %.1f МБ; у перегонах гра має близько 5 МБ вільної пам’яті на все
+the collision, the AI's routes and the cameras stay as they were: cars drive on the old ground	зіткнення, маршрути ШІ та камери залишилися як були: авто їдуть старою поверхнею
+the shape the car is hit by went with its body: %.2f x %.2f x %.2f m	форма для зіткнень змінилася разом із кузовом: %.2f x %.2f x %.2f м
+%s: %d faces have no picture coordinates (UV); the picture cannot lie on them right	%s: граней без координат картинки (UV): %d; картинка ляже на них неправильно
+%s lies on its side: export it with Z up and Y forward, as the tool's own OBJ is	%s лежить на боці: експортуйте модель з віссю Z угору та Y вперед, як в OBJ цієї програми
+%s: %d faces have no material; they take the part's main picture	%s: граней без матеріалу: %d; на них ляже головна картинка деталі
+%s: the material %s is no picture of the game; its %d faces take the part's main picture	%s: матеріал %s — не картинка гри; на його грані (%d) ляже головна картинка деталі
+the model is in %s: brought back to the game's metres	розміри моделі задано в %s: переведено в метри гри
+the model is %.3g times the size of what it replaces	модель більша за попередню в %.3g раза
+%s went into %s with the object before it	%s увійшло в %s разом із попереднім об’єктом
+%s: the game has no part of that name here, left out	%s: деталі з такою назвою тут немає, пропущено
+%s: %d strips, more than a solid holds	%s: смуг %d, в одну деталь стільки не вміщується
+%s: %d vertices, more than a solid's count holds	%s: вершин %d, в одну деталь стільки не вміщується
+no field %s	немає числа %s
+Mass: from %g to %g tonnes (1.35 is a car of 1350 kg)	Mass: від %g до %g тонн (1.35 — це авто вагою 1350 кг)
+Gear%d: from %g to %g (the car has %d gears)	Gear%d: від %g до %g (передач в авто: %d)
+IdleRPM, RedLineRPM and MaxRPM: each larger than the one before	IdleRPM, RedLineRPM і MaxRPM: кожне більше за попереднє
+%s: left as it was: %s	%s: залишено як було: %s
+%s %d: the game's letters have no %s; left as it was	%s %d: у шрифті гри немає знака %s; залишено як було
+%s %d: the game puts %s in there, in that order; left as it was	%s %d: гра підставляє сюди %s, саме в такому порядку; залишено як було
+nothing	нічого
+%s %d: %d letters, the game has room for %d; left as it was	%s %d: літер %d, а в грі є місце для %d; залишено як було
+%s %d: %s is left out: the game will not show it	%s %d: знак %s прибрано: гра його не покаже
+%s: no such language file, skipped	%s: такого файлу мови немає, пропущено
+%s: %s is not the number of a text	%s: %s — не номер тексту
+%s holds %d characters	%s: вміщується знаків: %d
+%s: can't read it (%s)	%s: не читається (%s)
+%s: no sound in it	%s: у ньому немає звуку
+%s: this video cannot be opened	%s: це відео не відкривається
+%s: no frames	%s: немає кадрів
+%s: no '-' in it (the game splits the name on '-')	%s: без знака «-» (за ним гра ділить назву)
+%s: Latin letters only (the game's font has no others)	%s: лише латинські літери (інших у шрифті гри немає)
+A title is needed	Потрібна назва
+A genre is needed: a tune without one is not on the Jukebox screen	Потрібен жанр: без нього треку не буде на екрані музичного автомата
+The whole name is %d letters; the game has room for %d	Усі поля разом мають літер: %d, а в грі є місце для %d
+Track %d has this name already (the game takes two tracks of one name for one)	Трек %d уже має таку назву (два треки з однією назвою гра вважає одним)
+The game has room for %d tracks	У грі є місце для %d треків
+%s borrows its pixels from another texture (hash %08x): change that one	%s бере пікселі в іншої текстури (номер %08x): змінюйте ту
+%dx%d: a side from 8 to %d, the width even	%dx%d: сторона від 8 до %d, ширина парна
+%s at %dx%d, %d-bit takes %d blocks of the GS's memory; the game copes with %d at most (the disc's largest texture). Make the picture smaller.	%s розміром %dx%d, %d біт, займає блоків пам’яті GS: %d, а гра впорається щонайбільше з %d (найбільша текстура диска). Зменште картинку.
+%s at %dx%d, %d-bit takes %d blocks of the GS's memory; the game copes with %d at most (the disc's largest texture). Make the picture smaller or keep 16 colours.	%s розміром %dx%d, %d біт, займає блоків пам’яті GS: %d, а гра впорається щонайбільше з %d (найбільша текстура диска). Зменште картинку або залиште 16 кольорів.
+%s is not a disc image	%s — не образ диска
+%s: not the game's disc (no NFSHP2\\ZZDATA.BIN, nor DATA.BIN at its root)	%s: це не диск гри (немає ні NFSHP2\\ZZDATA.BIN, ні DATA.BIN у корені)
+%s already holds a game (data\\index.txt): choose an empty folder	У %s уже є гра (data\\index.txt): виберіть порожню папку
+the game would be %.1f GB, more than its disc can hold (4 GB)	гра займала б %.1f ГБ, а на її диск вміщується 4 ГБ
+%s has no skin of its own to paint	%s не має власного скіна, який можна фарбувати
+; the window
+Yes	Так
+No	Ні
+System	Як у Windows
+Light	Світла
+Dark	Темна
+error	помилка
+skin %d	скін %d
+forward	прямий напрямок
+backward	зворотний напрямок
+The window cannot be opened: this program needs OpenGL 3.3.	Вікно не відкривається: програмі потрібен OpenGL 3.3.
+An error in the program: it has to close. The game's files are as they were last saved.	Помилка в програмі, її буде закрито. Файли гри залишилися такими, як під час останнього збереження.
+cars: what is changed was not found (%s)	авто: не вдалося дізнатися, що змінено (%s)
+; the files
+%s: no such file	%s: такого файлу немає
+no car %s (looked for %s)	немає авто %s (шукали %s)
+no track %s	немає траси %s
+not a picture	це не картинка
+%s is not there.	%s: такого файлу немає.
+Stopped.	Зупинено.
+The file is damaged, or not what it should be (%s).	Файл пошкоджено або це не той файл (%s).
+damaged file	пошкоджений файл
+no texts in this game	у цій грі немає текстів
+the file is not a table of cars	у файлі немає таблиці авто
+not a language file (chunk %08x)	це не файл мови (блок %08x)
+chunk %08x at 0x%x runs past its parent	блок %08x за адресою 0x%x виходить за межі свого розділу
+chunk %08x in a solid list	блок %08x у списку моделей
+line %d of the OBJ cannot be read: %s	рядок %d файлу OBJ не читається: %s
+; a car out and in
+note: %s has no car type record in GLOBALB; the whole car has no wheels	примітка: %s не має запису авто в GLOBALB; зібране авто буде без коліс
+no pictures	без картинок
+%d textures, skin %s	текстур %d, скін %s
+%d textures	текстур %d
+%s: %d parts, whole car of %d pieces, %s -> %s	%s: деталей %d, зібране авто з %d частин, %s -> %s
+%s: %d solids, %d placed, %d materials -> %s	%s: моделей %d, розставлено %d, матеріалів %d -> %s
+made just now	щойно зроблено
+%s grows by %d KB (the game keeps the PS2's memory: a race has about 5 MB free for all the cars)	%s збільшується на %d КБ (пам’ять гри як на PS2: у перегонах на всі авто вільно близько 5 МБ)
+  %s: light material %d past its table of %d, none used	  %s: матеріалу світла %d немає в таблиці з %d, узято порожній
+  %s: texture %08x added to its table	  %s: текстуру %08x додано до таблиці
+%s: %d pictures, more than a solid holds	%s: картинок %d, більше, ніж уміщує деталь
+%s: %d triangles in %d strips, %d strip vertices (was %d)	%s: трикутників %d у %d смугах, вершин у них %d (було %d)
+object %s: a placed copy from the whole car (edit the part itself), skipped	об’єкт %s: копія із зібраного авто (редагуйте саму деталь), пропущено
+object %s: no faces, skipped	об’єкт %s: немає граней, пропущено
+  %s: its damage info does not match its old vertices, left as it was (dents off)	  %s: дані про вм’ятини не відповідають старим вершинам, залишено як було (вм’ятин не буде)
+  %s: damage keys moved over to %d vertices	  %s: вм’ятини перенесено на вершини (%d)
+nothing imported	нічого не імпортовано
+section %d: %d instance boxes grown	ділянка %d: збільшено рамок видимості: %d
+light material %d does not fit a strip	матеріал світла %d не вміщується у смугу
+; pictures
+%s: no texture of that name in %s	%s: текстури з такою назвою немає в %s
+%s: %s is %dx%d, the picture %dx%d (without --keep-size the texture takes the picture's size)	%s: %s має розмір %dx%d, а картинка %dx%d (без --keep-size текстура набуває розміру картинки)
+%s: the game draws it at its size in pixels, so it stays %dx%d (yours is %dx%d)	%s: гра малює її піксель у піксель, тому розмір залишається %dx%d (у вашої %dx%d)
+%s: the file has no transparency; the texture's own was kept	%s: у файлі немає прозорості, залишено прозорість текстури
+%s: 256 colours at %dx%d would pass what the game's texture memory takes; kept at 16	%s: 256 кольорів при %dx%d не вмістяться в текстурну пам’ять гри, залишено 16
+%s is %dx%d, the picture %dx%d	%s має розмір %dx%d, а картинка %dx%d
+%s is in no texture pack	%s немає в жодному наборі текстур
+%s: %d bits a texel	%s: %d біт на піксель
+%s: %d bits a texel cannot become %d	%s: %d біт на піксель не можна перетворити на %d
+textures of more than one pack	текстури з різних наборів
+unchanged	без змін
+palette kept	палітру збережено
+new palette	нова палітра
+new pixels	нові пікселі
+now %dx%d, %d-bit: %s	тепер %dx%d, %d біт: %s
+%s; %d textures sharing its pixels keep their colours (%d with colours of their own)	%s; текстур із тими самими пікселями: %d, вони зберігають свої кольори (з власними кольорами: %d)
+%s; %d textures sharing its pixels keep their colours	%s; текстур із тими самими пікселями: %d, вони зберігають свої кольори
+new palette, %d colours kept for the textures that share it	нова палітра, залишено кольорів: %d — для текстур із тією самою палітрою
+; the original back
+%s: number plate back to the game's own	%s: номерний знак знову оригінальний
+put back as the game has them: %s	повернуто як у грі: %s
+menus: %s put back	меню: повернуто %s
+%s: an earlier version of this tool gave it %s's wheels, physics and sound; it is a converted car itself: convert it again	%s: попередня версія цієї програми дала йому колеса, фізику та звук від %s; воно й саме є перенесеним авто, перенесіть його ще раз
+%s: an earlier version of this tool changed it with %s; it goes back to the game's own	%s: попередня версія цієї програми змінила його разом із %s; повертається оригінал
+%s: the game's font has no %s	%s: у шрифті гри немає %s
+%s: the table is empty	%s: таблиця порожня
+; texts and menus
+@ is a line break, \\x80.. are pad buttons, %s and %d are filled in by the game.	@ переносить рядок, \\x80 і далі — кнопки геймпада, замість %s і %d гра підставить своє.
+added	додано
+moved	зсунуто
+; people and things
+%s: %d models changed, %d -> %d bytes	%s: змінено моделей %d, %d -> %d байт
+%s: %d models, %d pictures -> %s	%s: моделей %d, картинок %d -> %s
+; sounds
+Music files	Музичні файли
+There is no sound bank %s.	Немає банку звуків %s.
+current	зараз
+%s · %.2f s	%s · %.2f с
+World Racing	Перегони
+Hot Pursuit	Погоня
+Menu	Меню
+Menu/Racing	Меню й перегони
+Always	Завжди
+never	ніде
+races without cops	перегони без поліції
+races with cops	перегони з поліцією
+the menus	меню
+menus and races without cops	меню та перегони без поліції
+menus and every race	меню та всі перегони
+cut short	файл обривається
+%s: %d-byte samples are not supported	%s: семпли по %d байт не підтримуються
+it is not an effects bank	це не банк ефектів
+it is not the jukebox's file	це не файл музичного автомата
+This music file has more than one category: only its sounds can be changed	У цьому файлі музики більше однієї категорії: змінювати можна лише самі звуки
+The mode is one of the six	Режим — один із шести
+it is not a speech file	це не файл мовлення
+the speech's two files do not go together	два файли мовлення не підходять один до одного
+bank at %d: a clip of it stands for another one (not supported)	банк на %d: один його кліп замінює інший (не підтримується)
+bank at %d would be too long	банк на %d став би задовгим
+%s: %d WAVs	%s: файлів WAV %d
+%d WAVs -> %s	файлів WAV %d -> %s
+no speech WAVs in %s (bankNNNN_..._clipNN.wav, or Speech\\<LANGUAGE> folders)	у %s немає WAV мовлення (bankNNNN_..._clipNN.wav або папок Speech\\<LANGUAGE>)
+%s: %s is no clip of it	%s: кліпу %s тут немає
+%s: %d clips put in, %d as on the disc; from the disc's %s; %s	%s: вставлено кліпів %d, як на диску %d; з диска взято: %s; %s
+copy (.orig)	копія (.orig)
+files	файли
+the files were that already	файли такими й були
+written %s	записано %s
+%s: %s is no sound of it	%s: звуку %s тут немає
+%s: nothing changed (%d as they were)	%s: нічого не змінилося (як були: %d)
+; the bank %s by %d KB (the sound chip has 2 MB for every bank loaded at once, and a race leaves about 270 KB of it free)	; банк %s на %d КБ (звуковий чип має 2 МБ на всі завантажені банки, у перегонах вільно близько 270 КБ)
+grows	зростає
+shrinks	зменшується
+%s: %d changed, %d as they were%s	%s: змінено %d, як були %d%s
+%d sounds changed	змінено звуків: %d
+; movies
+%s: not an AVI	%s: це не AVI
+%s: frame %d does not decode	%s: кадр %d не декодується
+%dx%d is not in macroblocks	%dx%d не кратне 16
+%s: %dx%d is not in macroblocks	%s: %dx%d не кратне 16
+a frame does not fit (%d bytes)	кадр не вміщується (%d байт)
+, sound %.1f s	, звук %.1f с
+%s: %d frames %dx%d at %.3f fps%s -> %s	%s: кадрів %d, %dx%d, %.3f кадр/с%s -> %s
+%s has no %s	%s: немає %s
+%s: %d frames at %.2f fps -> %d frames at %g fps, %dx%d	%s: кадрів %d при %.2f кадр/с -> %d при %g кадр/с, %dx%d
+no WAV given: the movie's sound is silence	WAV не вибрано: ролик буде без звуку
+%s: %d key frames, %.1f MB of picture%s	%s: ключових кадрів %d, картинка %.1f МБ%s
+%s is damaged in the program	%s пошкоджено в самій програмі
+%s does not load: %s	%s не завантажується: %s
+Whole, with black bars	Повністю, з чорними смугами
+Fill, edges cut	Заповнити, краї обрізати
+Stretch	Розтягнути
+FRAMES	КАДРИ
+; cars from Underground
+position markers the target has not, added: %s	додано мітки, яких не було в авто: %s
+%d position markers moved (%d light sprites onto the donor's lamps)	пересунуто міток: %d (з них на фари та ліхтарі донора: %d)
+middle brake light: its light sprite on %s's high centre brake lamp (%.2f, %.2f, %.2f)	середній стоп-сигнал: його світло стоїть на верхньому ліхтарі %s (%.2f, %.2f, %.2f)
+middle brake light: %s has no centre brake lamp, its light sprite left out	середній стоп-сигнал: %s його не має, світло прибрано
+menus: no %s, the name pictures stay	меню: немає %s, картинки назв залишаються
+%s show it too	його показують і %s
+%s shows it too	його показує і %s
+menus: %s has no name picture in its game, %s stays	меню: %s не має картинки назви у своїй грі, %s залишається
+menus: %s's maker (%s) has no badge in its game, %s stays	меню: марка %s (%s) не має емблеми у своїй грі, %s залишається
+menus: the badge %s stays: %s	меню: емблема %s залишається: %s
+menus: the strip icon %s stays: %s	меню: значок у стрічці %s залишається: %s
+menus: %s from %s's	меню: %s взято від %s
+it shows another car's	воно показує тексти іншого авто
+menus: %s has no texts of its own (%s), they stay	меню: %s не має власних текстів (%s), вони залишаються
+menus: %s now: %s, in %d languages	меню: тепер у %s: %s, мов: %d
+%s has no car type record	%s: немає запису типу авто
+%s has no car record	%s: немає запису авто
+%s has no skin of its own	%s: немає власного скіна
+donor %s: wheels from its car record: x %.3f and %.3f, half track %.3f, z %.3f, radius %.3f	донор %s: колеса з його запису авто: x %.3f і %.3f, півколія %.3f, z %.3f, радіус %.3f
+skins: the donor's first %d paints	скіни: перші фарби донора (%d)
+fit: the donor scaled %.3f to the target's wheelbase %.2f m	розмір: донора збільшено в %.3f під колісну базу %.2f м
+; the paint slot as U1 composes it (door lines, trim, grilles) at %dx%d	; кузов пофарбовано, як в Underground (щілини дверей, накладки, решітки), %dx%d
+skin atlas %dx%d: %d pictures, %d swatches%s	аркуш скіна %dx%d: картинок %d, зразків кольору %d%s
+lamps: brake lights at the vertex level %d of 31, as %s's own	ліхтарі: яскравість стоп-сигналів %d з 31, як у %s
+brake: the donor's stock disc and calliper where U1 puts them (its wheel's brake marker, %.1f cm in from the outer face), the disc a solid circle	гальма: стандартні диск і супорт донора там, де їх ставить Underground (на %.1f см глибше від краю колеса), диск суцільний
+ (%s has one tyre model: the rear ones drawn %.0f mm wide too)	 (%s має одну модель колеса: задні теж намальовано завширшки %.0f мм)
+tyres: as U1 draws them: %.3f m radius, %.0f / %.0f mm wide, the outer faces at %.3f / %.3f m%s	шини як в Underground: радіус %.3f м, ширина %.0f / %.0f мм, зовнішній край на %.3f / %.3f м%s
+collision: %s from %.2f x %.2f x %.2f m to %.2f x %.2f x %.2f m, with the body's box	зіткнення: %s з %.2f x %.2f x %.2f м на %.2f x %.2f x %.2f м, за розміром кузова
+collision: %s has no collision volume, nothing to fit	зіткнення: %s не має власної форми, підганяти нічого
+wheels: the donor's stock wheel in the skin; its see-through inner disc drawn as a solid circle	колеса: стандартне колесо донора на аркуші скіна; його прозорий внутрішній диск намальовано суцільним колом
+pictures changed: %s	змінено картинки: %s
+plate: %s's own plate (%.2f x %.2f m) on the marker, tilted %.0f degrees back	номер: табличка %s (%.2f x %.2f м) на своєму місці, нахил назад %.0f градусів
+headlights	фари
+brake lights	стоп-сигнали
+lamps: %s's %s are part of its body's picture, they do not change	ліхтарі: у %s %s намальовано на самому кузові, вони не змінюються
+lamps: %s's brake lights OFF and broken at %.2f, so they are as much darker than ON as %s's own	ліхтарі: вимкнені та розбиті стоп-сигнали %s затемнено до %.2f, щоб вони відрізнялися від увімкнених так само, як у %s
+lamps: no picture of broken %s for %s, its OFF one at %.2f	ліхтарі: немає картинки розбитих (%s) у %s, узято вимкнену з яскравістю %.2f
+%s: the wheels back to the game's own (%d values)	%s: колеса знову як у грі (значень: %d)
+physics: only with the original size, not taken	фізика: лише разом із власним розміром, не взято
+physics: %s has no car record, %s's stays	фізика: %s не має запису авто, залишається від %s
+physics: %s's own, as U1 has it: tyres, mass, size, centre of gravity, suspension, gearbox (%s, %d gears), engine (%d-%d rpm, peak torque %.3f), drag and downforce, steering %.2f, brakes %.2f, %s	фізика %s, як в Underground: шини, маса, розміри, центр ваги, підвіска, коробка (%s, передач %d), двигун (%d-%d об/хв, найбільший момент %.3f), опір і притискна сила, кермо %.2f, гальма %.2f, %s
+rear drive	задній привод
+front drive	передній привод
+four-wheel drive	повний привод
+no speed limiter	без обмежувача швидкості
+speed limiter %.0f mph	обмежувач швидкості %.0f миль/год
+%s: %d values changed (the wheels moved to the donor's%s)	%s: змінено значень: %d (колеса пересунуто на місця донора%s)
+plate: %s has no plate picture of its own, it stays	номер: %s не має власної картинки номера, він залишається
+plate: %s's number plate on %s (%s)	номер: номерний знак %s на %s (%s)
+swatches: no SkinInfo for %s, the car select's colours stay	зразки кольору: немає SkinInfo для %s, кольори у виборі авто залишаються
+swatches: %s	зразки кольору: %s
+engine sound: no %s record, not taken	звук двигуна: немає запису %s, не взято
+engine sound: not taken (%s)	звук двигуна: не взято (%s)
+engine sound: %s has no Underground engine bank, %s's stays	звук двигуна: %s не має банку двигуна в Underground, залишається від %s
+engine sound: %s's bank has fewer than four loops, not taken	звук двигуна: у банку %s менше чотирьох звуків, не взято
+engine sound: the middle bands play %s	звук двигуна: на середніх обертах звучать %s
+%s: vertices of %d bytes	%s: вершини по %d байт
+%s: not an engine table	%s: це не таблиця двигуна
+%s: no voice plays sample %d	%s: семпл %d ніде не звучить
+no bank %s	немає банку %s
+%s has no %s%s	%s: немає %s%s
+%s: no pitch for %s	%s: немає висоти звуку для %s
+names %s / %s	назви %s / %s
+specs %g bhp, 0-60 %s s, %g mph	показники %g к. с., 0–60 за %s с, %g миль/год
+%s has no body	%s: немає кузова
+at their own rate (%s Hz)	у власній якості (%s Гц)
+resampled to %d..%d Hz to fit the sound memory	якість знижено до %d..%d Гц, щоб вистачило звукової пам’яті
+%s the low loop	%s нижній
+%s the high loop	%s верхній
+engine sound: %s's (C%dU%d, %s and %s), %d loops, %d bytes of %d room, %s	звук двигуна %s (C%dU%d, %s і %s): звуків %d, байт %d з %d, %s
+engine sound: the port plays Underground's own pitch (SOUND\\%s.PIT); the PS2's line in cents is off it by %.0f cents on average (worst voice %s %.0f): scale %d, detunes %s; gains %s	звук двигуна: порт відтворює висоту звуку самої Underground (SOUND\\%s.PIT); на PS2 вона відхиляється в середньому на %.0f центів (найгірше %s, %.0f): шкала %d, зсуви %s; гучність %s
+engine sound: %s -> SOUND\\%s for %s	звук двигуна: %s -> SOUND\\%s для %s
+%s: the file %08x lies past the archive's end	%s: файл %08x лежить за кінцем архіву
+car records not read (%s): names from the program only	записи авто не прочитано (%s): назви взято лише з програми
+%s: %d files, %d named, %d by what they hold	%s: файлів %d, з назвою %d, названо за вмістом %d
+it cannot be unpacked, it is damaged	його не розпакувати, він пошкоджений
+unpacked to %s	розпаковано в %s
+unused: %s	не використовується: %s
+%s is cut short	%s обривається
+%s: its list of files is damaged	%s: список файлів пошкоджено
+the image's archive names other files than data\\index.txt: it is not the disc the game was installed from (%d entries against %d)	в архіві образу інші файли, ніж у data\\index.txt: гру встановлено не з цього диска (записів %d проти %d)
+%s is missing from data	%s: немає в data
+… and %d more	… і ще %d
+the disc's list of files would be of another size (%d instead of %d)	список файлів диска був би іншого розміру (%d замість %d)
+; more than a single-layer DVD holds (%d)	; більше, ніж уміщує одношаровий DVD (%d)
+archive: %d files, %d sectors (was %d); the image %d sectors (was %d)%s	архів: файлів %d, секторів %d (було %d); образ: секторів %d (було %d)%s
+differs: %08x %s	відрізняється: %08x %s
+read back: %d archive entries, %d differ; boot files %s	прочитано назад: записів архіву %d, відрізняються %d; завантажувальні файли: %s
+%s: %s is %dx%d; a PS2 draws at most %d a side	%s: %s має розмір %dx%d; PS2 малює щонайбільше %d на сторону
+%s +%d KB	%s +%d КБ
+%d of %s's pictures showed another's: they have pixels of their own now	картинки %2$s (%1$d) показували чужі пікселі: тепер вони мають власні
+%d pictures of other cars showed %s's: they have pixels of their own now and look as they did	картинки інших авто (%d) показували пікселі %s: тепер вони мають власні, а вигляд той самий
+warning: %s	увага: %s
+Files: %d of %d	Файлів: %d з %d
+Search	Пошук
+Nothing of that name	Нічого з такою назвою
+; the PS2 and the PC port
+MODE	РЕЖИМ
+PC port	Порт для ПК
+Port	Порт
+The game has 128 MB of memory (port 0.20 and later), pictures go up to 2048 a side, the jukebox takes any number of tracks. Larger pictures of the menus and the HUD go into data\\replace: the port draws them sharper.	Гра має 128 МБ пам’яті (порт 0.20 і новіші), картинки до 2048 на сторону, треків у музичному автоматі скільки завгодно. Більші картинки меню та HUD потрапляють у data\\replace: порт малює їх чіткіше.
+check the limits	перевірка обмежень
+Limits of the port	Обмеження порту
+Everything fits the PC port.	Для порту все вміщується.
+limits: %s	обмеження: %s
+limits: not checked (%s)	обмеження: не перевірено (%s)
+memory bar: not counted (%s)	смужка пам’яті: не пораховано (%s)
+%s over the limits of the PC port:\n\n%s%s	%s виходить за обмеження порту для ПК:\n\n%s%s
+%s over the PS2's limits:\n\n%s%s\n\nFor the PC port choose its mode in Settings: it has more room.	%s виходить за обмеження PS2:\n\n%s%s\n\nДля порту на ПК виберіть його режим у налаштуваннях: там більше місця.
+%s is %dx%d; the port draws at most %d a side	%s має розмір %dx%d; порт малює щонайбільше %d на сторону
+the car files grew by %.1f MB, the game has %d MB of memory in the port and takes about %d MB itself (most: %s)	файли авто збільшилися на %.1f МБ, а гра в порті має %d МБ пам’яті, з них близько %d МБ займає сама (найбільше: %s)
+the game itself, about	сама гра, приблизно
+Game memory	Пам’ять гри
+the game itself and what the car files grew by	сама гра та приріст файлів авто
+the car is %.1f MB larger; in the port the game has %d MB of memory	авто збільшилося на %.1f МБ; у порті гра має %d МБ пам’яті
+%s grows by %d KB (in the port the game has %d MB of memory)	%s збільшується на %d КБ (у порті гра має %d МБ пам’яті)
+; the bodies drawn from further away
+%s: made of the near body, %d triangles	%s: зроблено з ближнього кузова, трикутників %d
+Far bodies	Дальні кузови
+Your body is in the near view only. From further away the game still draws the old one: %s.\n\nMake the far bodies of yours? They get about as many triangles as the old ones had.	Ваш кузов видно лише зблизька. Здалеку гра досі малює старий: %s.\n\nЗробити дальні кузови з вашого? Трикутників у них буде приблизно стільки ж, скільки було в старих.
+; mods put together with what is there
+%s: put together with what was changed there already	%s: поєднано з тим, що там уже було змінено
+%s: changed by both, the mod's is taken: %s	%s: змінено і там, і тут, узято з мода: %s
+%s: this mod's changes are out, the later ones stay	%s: зміни цього мода прибрано, пізніші залишилися
+together with a change	разом зі зміною
+\n\nChanged already, and put together with the mod: %d. What the mod changed goes in, the rest of your changes and of the other mods stays.	\n\nУже змінено й буде поєднано з модом: %d. Додасться те, що змінив мод, решта ваших змін та інших модів залишиться.
+; sharper pictures for the port
+sharper picture %s	чітка картинка %s
+%s: %dx%d in the port, the game's picture stays %dx%d (%s)	%s: %dx%d у порті, картинка гри залишається %dx%d (%s)
+the port draws a sharper one: %d x %d (data\\%s); click it to see both	порт малює чіткішу: %d x %d (data\\%s); клацніть, щоб порівняти
+These PNGs are not the size of their pictures:\n\n%s%s\n\nYes: the pictures take the new size (sharper, and the file grows; the game has %d MB of memory in the port).\nNo: leave these out.	Розмір цих PNG не такий, як у картинок гри:\n\n%s%s\n\nТак: картинки набудуть нового розміру (чіткіші, але файл збільшиться; у порті гра має %d МБ пам’яті).\nНі: не брати ці файли.
+take %d sharper pictures for the port	взяти чіткі картинки для порту: %d
+The port draws these pictures sharper; they lie in data\\replace. The PS2 does not see them.	Порт малює ці картинки чіткіше; вони лежать у data\\replace. PS2 їх не бачить.
+Take out the sharper pictures of %s, %d of them? The port draws the game's own again. This is done at once, without Save to game.	Прибрати чіткі картинки з %s (%d)? Порт знову малюватиме картинки самої гри. Це робиться одразу, без «Зберегти в гру».
+; a car's colours
+Black	Чорний
+White	Білий
+Silver	Сріблястий
+Orange	Помаранчевий
+Yellow	Жовтий
+Gold	Золотий
+Brown	Коричневий
+Light Green	Світло-зелений
+Light Blue	Блакитний
+%d of %d	%d з %d
+Not in the game	Немає в грі
+NFS Edition (PC)	NFS Edition (ПК)
+Extra (PC)	Додатково (ПК)
+Minimap:	Мінікарта:
+3D	3D
+2D	2D
+Fixed	Уся траса
+On	Увімк.
+At the bottom (PC port)	Унизу (порт ПК)
+The game's own code draws the minimap: it cannot be moved, its colours are on the right. The marks on it are an example. In the PC port it goes to the bottom by Options > HUD > Minimap Position.	Мінікарту малює власний код гри: пересунути її не можна, її кольори праворуч. Маркери на ній — для прикладу. У порті для ПК її переносить униз параметр Options > HUD > Minimap Position.
+MINIMAP COLOURS	КОЛЬОРИ МІНІКАРТИ
+Choose the colour	Вибрати колір
+Road	Дорога
+Ground	Підкладка
+You	Ви
+Rivals	Суперники
+Roadblocks	Загородження
+Start	Старт
+Ghost	Привид
+Player 2	Гравець 2
+You (cop)	Ви (коп)
+Chased car	Кого ловлять
+Original colours	Оригінальні кольори
+The road and the ground change on all tracks at once, on the PS2 too. The marks change in the PC port only, from version 0.21.	Дорога й підкладка змінюються на всіх трасах, на PS2 теж. Маркери змінюються лише в порті для ПК, починаючи з версії 0.21.
+They change on all tracks at once. The colours of the cars and the other marks are in the game's code: only the PC port can have others, and they are here when the mods are for the port.	Змінюються на всіх трасах одразу. Кольори авто та інших маркерів закладено в код гри: іншими вони можуть бути лише в порті для ПК. Вони з’являться тут, якщо вибрати режим порту.
+colour of the minimap	колір мінікарти
+the minimap in the game's own colours	оригінальні кольори мінікарти
+colour of the minimap's road	колір дороги на мінікарті
+colour of the minimap's ground	колір підкладки мінікарти
+colours of the minimap's marks	кольори маркерів мінікарти
+This game has no pictures of the minimap.	У цій грі немає картинок мінікарти.
+ (PC)	 (ПК)
+The PC port adds this colour: turn on Options > Extras > Extra Cars & Liveries in the game. A picture you change goes into data/replace.	Цей колір додає порт для ПК: увімкніть у грі Options > Extras > Extra Cars & Liveries. Змінена вами картинка потрапляє в data/replace.
+This skin is in the game's files, but no car shows it.	Цей скін є у файлах гри, але жодне авто його не показує.
+This car has %d colours already, the most the game takes.	У цього авто вже %d кольорів — більше гра не бере.
+Copy to the car's colours	Копіювати до кольорів авто
+Copy to the normal colours	Копіювати до звичайних кольорів
+Copy to the HP version	Копіювати до HP-версії
+You choose a copy in the car select, on the PS2 too, and the rivals drive in it.	Копію можна вибрати на екрані вибору авто, на PS2 теж, і суперники теж на ній їздять.
+This is the NFS Edition that the PC port adds: turn on Options > Extras > Extra Cars & Liveries in the game. A picture you change goes into data/replace.	Це NFS Edition, яку додає порт для ПК: увімкніть у грі Options > Extras > Extra Cars & Liveries. Змінена вами картинка потрапляє в data/replace.
+The NFS Edition that the PC port adds drives by these numbers too, with a little more power at high revs.	NFS Edition, яку додає порт для ПК, теж їздить за цими числами, лише трохи потужніша на високих обертах.
+Add a colour	Додати колір
+Add a colour: %d more fit	Додати колір: вміститься ще %d
+Auto	Типовий
+Gloss	Глянець
+Metallic	Металік
+Pearl	Перламутр
+Colour	Колір
+Colour %d	Колір %d
+The colours of this skin cannot be told apart.	Кольори цього скіна не вдалося розрізнити.
+No paint was found on this skin.	На цьому скіні не знайдено фарби кузова.
+Colours the police radio names:	Кольори, які називає поліцейське радіо:
+Shine	Блиск
+Police radio: %s	Поліцейське радіо: %s
+The police will not name this colour	Поліція не назве цей колір
+shine: %s	блиск: %s
+The port shows its own sharper picture of this skin instead: data/%s	Замість цього скіна порт показує власну чітку картинку: data/%s
+Delete this colour	Видалити цей колір
+Original colour	Оригінальний колір
+New colour	Новий колір
+Copy of the skin in view	Копія скіна на екрані
+It is made from the skin in view and can be changed afterwards. You choose it in the car select, and the rivals drive in it too.	Новий колір робиться зі скіна на екрані, потім його можна змінювати. Він з’явиться у виборі авто, і суперники теж на ньому їздитимуть.
+On the PS2 a game for two shows the first 8 colours of a car.	На PS2 у грі вдвох видно лише перші 8 кольорів авто.
+colour %d of %s	колір %d: %s
+new colour %d of %s	новий колір %d: %s
+one more colour of %s	ще один колір: %s
+colour %d of %s taken away	видалено колір %d: %s
+colour %d of %s as the original	оригінальний колір %d: %s
+%s: %d added colours taken away	%s: видалено доданих кольорів: %d
+%s has %d colours, the most the game takes	%s: кольорів уже %d, більше гра не бере
+%s takes no more colours	%s більше не приймає кольорів
+%s has a colour %d	%s уже має колір %d
+%s: colour %d is the game's own	%s: колір %d — із самої гри
+%s: no free number for one more colour	%s: немає вільного номера для ще одного кольору
+%s: no colours of cars in it	%s: у ньому немає кольорів авто
+%s: no such picture	%s: такої картинки немає

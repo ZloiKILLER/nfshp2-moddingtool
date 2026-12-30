@@ -1,0 +1,1357 @@
+Cars	Araçlar
+Textures	Dokular
+Physics	Fizik
+Tracks	Pistler
+Models	Modeller
+Texts & menus	Metin ve menüler
+Texts	Metinler
+Menu screens	Menü ekranları
+Sound & movies	Ses ve filmler
+Music	Müzik
+Sounds	Sesler
+Movies	Filmler
+Underground car	Underground aracı
+Disc image	Disk görüntüsü
+All files	Tüm dosyalar
+Changes & mods	Değişiklik ve mod
+Changes	Değişiklikler
+Mod packages	Mod paketleri
+Collapse menu (Ctrl+B)	Menüyü daralt (Ctrl+B)
+Expand menu (Ctrl+B)	Menüyü genişlet (Ctrl+B)
+Game	Oyun
+(none)	(yok)
+Change…	Değiştir…
+Reload	Yenile
+Settings	Ayarlar
+Help	Yardım
+About	Hakkında
+Filter	Filtre
+Log ▴	Günlük ▴
+Log ▾	Günlük ▾
+ · %d of %d	 · %d / %d
+%s%s · %d s	%s%s · %d sn
+● changed	● değiştirildi
+Save to game	Oyuna kaydet
+Discard changes	Değişiklikleri at
+Restore original	Orijinali geri yükle
+ · PS2 only, the port takes more	 · yalnızca PS2, port daha fazlasını alır
+   … and %d more	   … ve %d tane daha
+PS2 only: the PC port lifts this limit.	Yalnızca PS2: PC portunda bu sınır yok.
+THEME	TEMA
+ACCENT COLOUR	VURGU RENGİ
+Amber	Kehribar
+Blue	Mavi
+Green	Yeşil
+Red	Kırmızı
+Purple	Mor
+Teal	Camgöbeği
+UI SCALE	ÖLÇEK
+LANGUAGE	DİL
+GRAPHICS	GRAFİK
+Basic	Basit
+Advanced	Oyundaki gibi
+Previews draw as the game does: its lighting, materials and reflections.	Önizlemeler oyundaki gibi çizilir: oyunun ışığı, malzemeleri ve yansımalarıyla.
+Previews use simple lighting.	Önizlemelerde basit ışık kullanılır.
+Off	Kapalı
+Check now	Denetle
+Warns when the game's files pass the PS2's memory: picture sizes, sound memory, the jukebox, the cars' memory in a race.	Oyunun dosyaları PS2’nin belleğini aştığında uyarır: resim boyutları, ses belleği, müzik kutusu, yarıştaki araçların belleği.
+Close	Kapat
+Limits PS2	PS2 sınırları
+Nothing is over the PS2's limits.	Hiçbir şey PS2’nin sınırlarını aşmıyor.
+\n• … and %d more (in the log)	\n• … ve %d tane daha (günlükte)
+These are	Şunlar
+Now	Şimdi
+ (PS2 only; the port takes it)	 (yalnızca PS2; port bunu alır)
+%s is %dx%d; the PS2's GS draws at most %d a side	%s %dx%d boyutunda; PS2’nin GS yongası bir kenarı en fazla %d olan resimleri çizer
+%s (%dx%d, %d-bit) is over the game's texture memory for one picture (%d blocks)	%s (%dx%d, %d bit) oyunun tek bir resme ayırdığı doku belleğine sığmıyor (%d blok)
+engine bank of %d KB, a race's sound memory has room for %d KB (two players on the largest track)	motor bankası %d KB, yarışın ses belleğinde ise %d KB yer var (en büyük pistte iki oyuncu)
+grew by %d KB; the 2 MB of sound memory holds the disc's banks with little to spare	%d KB büyüdü; 2 MB’lık ses belleğine diskin bankaları ucu ucuna sığıyor
+%d genres; the game has room for %d	%d tür; oyunda %d tür için yer var
+%d tracks in %s; the game has room for %d a genre	%2$s türünde %1$d şarkı; oyunda tür başına %3$d şarkılık yer var
+%d tracks; the game has room for %d in all	%d şarkı; oyunda toplam %d şarkılık yer var
+the car files grew by %.1f MB, a race has about %d MB free for all the cars (most: %s)	araç dosyaları %.1f MB büyüdü, yarışta tüm araçlar için yaklaşık %d MB boş yer var (en çok: %s)
+not checked (%s)	denetlenmedi (%s)
+%.2f MB	%.2f MB
+%d KB	%d KB
+%s of %s%s	%s / %s%s
+system	sistem
+track %s	pist: %s
+engine %s	motor: %s
+Sound memory	Ses belleği
+largest track, two players on the two largest engines	en büyük pist, en büyük iki motorla iki oyuncu
+Jukebox	Müzik kutusu
+tracks	şarkı
+blocks	blok
+%d of %d genres, at most %d of %d in a genre	tür: %d / %d, bir türde en çok %d / %d
+Car files grown	Araç dosyalarının artışı
+a race's free memory, about	yarıştaki boş bellek, yaklaşık
+PS2 only: over the GS's %d a side	yalnızca PS2: GS’nin kenar sınırı %d aşılıyor
+sides up to %d	kenarlar en fazla %d
+largest %s %dx%d, %s	en büyüğü %s %dx%d, %s
+Pictures of %s	%s resimleri
+Pictures	Resimler
+Menu pictures	Menü resimleri
+Select the game folder (the one with speed.exe)	Oyunun klasörünü seçin (speed.exe’nin bulunduğu klasör)
+SKIN	KAPLAMA
+MODEL	MODEL
+Export OBJ…	OBJ dışa aktar…
+Engine sound	Motor sesi
+PART	PARÇA
+TRIANGLES	ÜÇGEN
+in the game	oyunda
+OBJ for %s	%s için OBJ
+Cancel	İptal
+Export %s	Dışa aktar: %s
+Each part is saved to %s.obj (the file to edit and import back),\nand the assembled car to %s_whole.obj.	Her parça %s.obj dosyasına kaydedilir (düzenleyip geri alacağınız dosya budur),\ntoplanmış araç ise %s_whole.obj dosyasına.
+Mesh only (UVs, normals, material names; no textures)	Yalnızca örgü (UV’ler, normaller, malzeme adları; dokusuz)
+With textures	Dokularla
+Default skin (%d)	Varsayılan kaplama (%d)
+Selected skins:	Seçili kaplamalar:
+All skins (%d), one folder each	Tüm kaplamalar (%d), her biri kendi klasöründe
+ (not in game)	 (oyunda yok)
+Level of detail for the whole car	Aracın tamamı için ayrıntı düzeyi
+Export…	Dışa aktar…
+File	Dosya
+List	Liste
+Tiles	Döşemeler
+SIZE	BOYUT
+BITS	BİT
+(no pixels of its own)	(kendi pikselleri yok)
+%s · %d x %d · %d bits	%s · %d x %d · %d bit
+same as original	orijinalle aynı
+  (too big for the game: skipped)	  (oyun için fazla büyük: atlandı)
+  (over the PS2's 1024 a side)	  (PS2’nin 1024 kenar sınırını aşıyor)
+Colours	Renkler
+model of %s	%s modeli
+texts: %s	metinler: %s
+menus	menüler
+bytes	bayt
+KB	KB
+MB	MB
+GB	GB
+Restore all originals…	Tüm orijinalleri geri yükle…
+CHANGED	DEĞİŞTİRİLDİ
+ORIGINAL	ORİJİNAL
+MOD	MOD
+FILE	DOSYA
+before a save	kayıttan önce
+before a restore	geri yüklemeden önce
+before a mod	moddan önce
+Restore all originals	Tüm orijinalleri geri yükle
+Name	Ad
+Author	Yazar
+Version	Sürüm
+Description	Açıklama
+NAME	AD
+VERSION	SÜRÜM
+AUTHOR	YAZAR
+INSTALLED	KURULU
+  by 	  yazar: 
+\n… and %d more	\n… ve %d tane daha
+\n\nInstall it?	\n\nKurulsun mu?
+over a change	değişikliğin üzerine
+over the original	orijinalin üzerine
+Power, bhp	Güç, bg
+0-60 mph, s	0-60 mph, sn
+Top speed, mph	Azami hız, mph
+Wheels and tyres	Tekerlek ve lastikler
+Lights	Farlar
+Discard	At
+%s in %s: reading its cars…	%s (%s): araçları okunuyor…
+in the menus: 	menülerde: 
+model	model
+physics	fizik
+ and 	 ve 
+collision	çarpışma
+Brakes	Frenler
+Steering	Direksiyon
+Final drive	Son aktarma
+Drag	Hava direnci
+Builds a PS2 disc image with all your changes, for PCSX2, OPL or a burned disc. The boot files, the PS2 logo and the system modules come from the original image; the game's archive is rebuilt from the installed game.	PCSX2, OPL veya diske yazmak için tüm değişikliklerinizi içeren bir PS2 disk görüntüsü oluşturur. Önyükleme dosyaları, PS2 logosu ve sistem modülleri orijinal görüntüden gelir; oyunun arşivi kurulu oyundan yeniden oluşturulur.
+Original image (.iso)	Orijinal görüntü (.iso)
+New image	Yeni görüntü
+Browse…	Gözat…
+Build disc image	Disk görüntüsünü oluştur
+The original must be the disc the game was installed from; it is only read. Only the game's own files go in: the port's translations, menu pages and settings stay in the port. Resized textures are not recommended on a disc yet (they are listed before the image is built); models much denser than the originals may lose parts of a frame on a PS2. The image is read back and checked after it is built. Try it in PCSX2 before you burn a disc.	Orijinal, oyunun kurulduğu diskin kendisi olmalıdır; yalnızca okunur. Görüntüye sadece oyunun kendi dosyaları girer: portun çevirileri, menü sayfaları ve ayarları portta kalır. Boyutu değişmiş dokular şimdilik disk için önerilmez (görüntü oluşturulmadan önce listelenirler); orijinallerden çok daha yoğun modeller PS2’de karenin bazı bölümlerini kaybedebilir. Görüntü oluşturulduktan sonra geri okunup denetlenir. Diske yazmadan önce PCSX2’de deneyin.
+The original disc image	Orijinal disk görüntüsü
+The new disc image	Yeni disk görüntüsü
+%s already exists. Replace it?	%s zaten var. Değiştirilsin mi?
+0-60 mph (s)	0-60 mph (sn)
+Top speed (mph)	Azami hız (mph)
+Top speed (km/h)	Azami hız (km/sa)
+Power (BHP)	Güç (BG)
+Full name	Tam ad
+Short name	Kısa ad
+car geometry	araç geometrisi
+texture pack	doku paketi
+bundle	paket
+texts	metinler
+movie	film
+sound bank index	ses bankası dizini
+sound bank	ses bankası
+music	müzik
+speech	konuşma
+sound (unused build file)	ses (kullanılmayan derleme dosyası)
+demo replay	demo tekrarı
+markers	işaretler
+cut-scene camera	ara sahne kamerası
+cut-scene	ara sahne
+engine sound curves	motor sesi eğrileri
+speech events	konuşma olayları
+PS2 module	PS2 modülü
+the game's program	oyunun programı
+disc tag	disk etiketi
+PS2 icon	PS2 simgesi
+speech table	konuşma tablosu
+the port: the game's file index	port: oyunun dosya dizini
+the port: its translations and text overrides	port: çevirileri ve metin değişiklikleri
+the port: its cursor	port: imleci
+written by the installer for reading; the game does not read it	kurulum programı okunması için yazmış; oyun okumuyor
+the program opens only JukeboxM.JBC (and the demo disc's)	program yalnızca JukeboxM.JBC dosyasını (ve demo diskindekini) açar
+a build file, no reference in the program	derleme dosyası, programda ona başvuru yok
+a note of the disc	diske ait bir not
+the program asks for PAL.TAG, not this	program bunu değil, PAL.TAG dosyasını istiyor
+backup: the original, kept by the mod tool	yedek: bu programın sakladığı orijinal
+not in the game's index: the game can't see it	oyunun dizininde yok: oyun onu göremez
+empty in the original	orijinalde boş
+used: the game asks for it by name	kullanılıyor: oyun onu adıyla istiyor
+used: read in the port's test runs	kullanılıyor: portun deneme çalıştırmalarında okundu
+used: its numbered family is read	kullanılıyor: numaralı grubu okunuyor
+not seen in the port's test runs (may still be used: cut-scenes, regions, demos)	portun deneme çalıştırmalarında görülmedi (yine de kullanılabilir: ara sahneler, bölgeler, demolar)
+Show	Göster
+all	tümü
+used	kullanılan
+unused or not seen	kullanılmayan veya görülmeyen
+port files and backups	port dosyaları ve yedekler
+empty	boş
+TYPE	TİP
+PAGE	SAYFA
+STATUS	DURUM
+Used: the game asks for the file by name, or the port read it in its test runs (the five recorded demos), or a file of the same numbered family was read. Unused: no name the game builds matches it. Files outside the index belong to the port.	Kullanılıyor: oyun dosyayı adıyla istiyor, port onu deneme çalıştırmalarında (kayıtlı beş demo) okudu ya da aynı numaralı gruptan bir dosya okundu. Kullanılmıyor: oyunun oluşturduğu hiçbir ad ona uymuyor. Dizin dışındaki dosyalar porta aittir.
+%d files: %d used, %d unused or not seen	%d dosya: %d kullanılıyor, %d kullanılmıyor veya görülmedi
+s	sn
+mph	mph
+bhp	bg
+Model	Model
+ENGINE TORQUE	MOTOR TORKU
+Play	Çal
+Stop	Durdur
+SOUND	SES
+SECONDS	SANİYE
+Normal	Normal
+HP version	HP sürümü
+idle %g · red line %g · max %g rpm	rölanti %g · kırmızı çizgi %g · en fazla %g d/dk
+no body	gövde yok
+no windscreen	ön cam yok
+no hood (foot %.2f m up, roof %.2f m)	kaput yok (alt kenar %.2f m, tavan %.2f m yukarıda)
+foot %.2f m ahead, %.2f m up	alt kenar %.2f m önde, %.2f m yukarıda
+the menus: platform, car cover, the track select's tracks	menüler: platform, araç örtüsü, pist seçimindeki pistler
+the race: spikes, smoke bomb, rocket, barrel, bushes, ticket book, markers, drivers	yarış: çivili şerit, sis bombası, roket, varil, çalılar, ceza defteri, işaretler, sürücüler
+the cut-scenes' drivers and cops	ara sahnelerdeki sürücüler ve polisler
+the %s's dashboard in the cockpit view	kokpit görünümünde %s ön paneli
+texture file	doku dosyası
+menu file	menü dosyası
+command	komut
+page	sayfa
+car	araç
+track	pist
+texture	doku
+sound	ses
+Open a disc image…	Disk görüntüsü aç…
+.iso of any region, or the A0.98 prototype	herhangi bir bölgenin .iso dosyası veya A0.98 prototipi
+Select a disc image of the game	Oyunun disk görüntüsünü seçin
+PS2 disc image	PS2 disk görüntüsü
+Not the game's disc	Oyunun diski değil
+%s is not a disc image of Hot Pursuit 2 (no NFSHP2\\ZZDATA.BIN, nor DATA.BIN at its root).	%s bir Hot Pursuit 2 disk görüntüsü değil (kökünde ne NFSHP2\\ZZDATA.BIN ne de DATA.BIN var).
+Open the disc image	Disk görüntüsünü aç
+The pages read the game's files from a folder: the image is unpacked once (about %.1f GB) into\n\n%s\n\nYour changes are saved there. Yes: unpack there. No: choose another folder.	Sayfalar oyunun dosyalarını bir klasörden okur: görüntü bir kez (yaklaşık %.1f GB) şuraya açılır:\n\n%s\n\nDeğişiklikleriniz de oraya kaydedilir. Evet: oraya aç. Hayır: başka bir klasör seç.
+Select an empty folder for the disc's files (about %.1f GB)	Diskin dosyaları için boş bir klasör seçin (yaklaşık %.1f GB)
+Folder not empty	Klasör boş değil
+%s already has a data folder: choose an empty one.	%s içinde zaten bir data klasörü var: boş bir klasör seçin.
+%s cannot be made: %s	%s oluşturulamıyor: %s
+Unpacking %s	%s açılıyor
+Settings…	Ayarlar…
+Show log	Günlüğü göster
+↑ ↓ select    Enter open    Esc close	↑ ↓ seç    Enter aç    Esc kapat
+changed	değiştirildi
+original	orijinal
+Wheels	Tekerlekler
+Body	Gövde
+Tyres	Lastikler
+Suspension	Süspansiyon
+Gearbox	Şanzıman
+Engine	Motor
+Aero	Aerodinamik
+Control	Kontrol
+General	Genel
+forward, m	ileri, m
+left, m	sola, m
+up, m	yukarı, m
+the drawn wheel moved sideways, m	çizilen tekerleğin yana kayması, m
+m, the box the physics uses	m, fiziğin kullandığı kutu
+grip when sliding	kayarken tutuş
+m, the wheel drawn	m, çizilen tekerlek
+part of the red line	kırmızı çizginin oranı
+rear's share: 1 rear drive, 0 front, between: four wheel	arkanın payı: 1 arkadan çekiş, 0 önden, arası dört çeker
+the limiter starts 100 below	sınırlayıcı 100 aşağıda başlar
+torque curve, idle to max RPM evenly	tork eğrisi, rölantiden azami devre eşit aralıklarla
+hand brake	el freni
+front's share	önün payı
+top speed, mph	azami hız, mph
+1 on the HP versions	HP sürümlerinde 1
+class 0..9	sınıf 0..9
+ port	 port
+Text %d	Metin %d
+Text	Metin
+SCREENS	EKRANLAR
+OBJECT	NESNE
+Layer (0–28)	Katman (0–28)
+Show hidden objects	Gizli nesneleri göster
+ [port: %s]	 [port: %s]
+text	metin
+picture	resim
+ (hidden)	 (gizli)
+The port's menus	Portun menüleri
+The game will start for a few seconds to load its menus, then close by itself. Continue?	Oyun, menülerini yüklemek için birkaç saniyeliğine başlayıp kendiliğinden kapanacak. Devam edilsin mi?
+Play original	Orijinali çal
+TRACKS	ŞARKILAR
+Move up	Yukarı taşı
+Move down	Aşağı taşı
+SOUND OF A TRACK	ŞARKININ SESİ
+ALL GAME SOUND	OYUNUN TÜM SESİ
+TRACK	ŞARKI
+genre	tür
+kind	tip
+size	boyut
+stereo	stereo
+mono	mono
+, loops	, döngülü
+bank %d  %s	banka %d  %s
+%d clips	%d klip
+clip %d	klip %d
+Artist	Sanatçı
+Title	Başlık
+Album	Albüm
+Genre	Tür
+Plays	Ne zaman
+Track %d	Şarkı %d
+New track: %s	Yeni şarkı: %s
+ (%d of %d)	 (%d / %d)
+reading %s…	%s okunuyor…
+a track of its own: not in the original	kendi şarkınız: orijinalde yok
+replaced: click a waveform to play it from there, or use Play / Play original	değiştirildi: oradan dinlemek için dalga biçimine tıklayın ya da “Çal” / “Orijinali çal” düğmesini kullanın
+can't read it: %s	okunamıyor: %s
+Select a movie	Bir film seçin
+MOVIE	FİLM
+Video for %s	%s için video
+Sound	Ses
+Quality	Kalite
+end (%d frames)	son (%d kare)
+frame %d of %d, %.1f s	kare %d / %d, %.1f sn
+Select a sound to see its waveform	Dalga biçimini görmek için bir ses seçin
+Current	Şimdiki
+Original	Orijinal
+Side by side	Yan yana
+Space: switch	Boşluk: değiştir
+Show transparency (A)	Saydamlığı göster (A)
+Wheel: zoom   Drag: pan	Tekerlek: yakınlaştır   Sürükle: kaydır
+ · original %d x %d	 · orijinal %d x %d
+%s — viewer	%s — görüntüleyici
+Detail	Ayrıntı
+Skin	Kaplama
+Wireframe	Tel kafes
+Hood camera	Kaput kamerası
+Behind the windscreen (m)	Ön camın gerisinde (m)
+Higher (m)	Daha yüksek (m)
+Looking down (deg)	Aşağı bakış (°)
+Lens across 16:9 (deg)	16:9 görüş açısı (°)
+The port's	Porttaki gibi
+Left drag: rotate   Right drag or wheel: zoom   Middle drag: pan	Sol tuşla sürükle: döndür   Sağ tuşla sürükle veya tekerlek: yakınlaştır   Orta tuşla sürükle: kaydır
+No hood view for this car (%s)	Bu araç için kaput görünümü yok (%s)
+eye %.2f m %s the middle, %.2f m up; lens %d (%s)	göz ortanın %.2f m %s, %.2f m yukarıda; mercek %d (%s)
+ahead of	önünde
+behind	gerisinde
+%s: %d triangles (body %d)	%s: %d üçgen (gövde %d)
+%d triangles	%d üçgen
+%s: %d triangles	%s: %d üçgen
+Racing routes	Yarış rotaları
+Road edges	Yol kenarları
+AI lines	YZ çizgileri
+Traffic lanes	Trafik şeritleri
+Top	Üstten
+Free	Serbest
+Driver	Sürücü
+Scene	Sahne
+Collision	Çarpışma
+Lanes	Rotalar
+Marks	İşaretler
+Starting grids	Başlangıç ızgaraları
+Start lines and split points	Başlangıç çizgileri ve ara noktalar
+Replay cameras	Tekrar kameraları
+Camera trigger zones (map views)	Kamera tetikleme bölgeleri (haritada)
+%s  —  %s triangles  ·  %s collision polygons  ·  %d routes, %d of them traffic	%s  —  %s üçgen  ·  %s çarpışma çokgeni  ·  %d rota, %d tanesi trafik
+1 view	1 görünüm
+4 views	4 görünüm
+Direction	Yön
+Forward	Düz
+Backward	Ters
+Grid position	Izgaradaki yer
+Go there	Oraya git
+Drive on collision	Çarpışma yüzeyinde sür
+Lanes layer	Rota katmanı
+Marks layer	İşaret katmanı
+Overview	Genel bakış
+Measure	Ölç
+LANES	ROTALAR
+COLLISION	ÇARPIŞMA
+Map: drag to pan   Wheel: zoom   W A S D: move   Right-click: place the driver	Harita: kaydırmak için sürükle   Tekerlek: yakınlaştır   W A S D: hareket   Sağ tık: sürücüyü yerleştir
+Left drag: rotate   Wheel or right drag: zoom   Middle drag: pan   W A S D Q E: fly (Shift: faster)	Sol tuşla sürükle: döndür   Tekerlek veya sağ tuşla sürükle: yakınlaştır   Orta tuşla sürükle: kaydır   W A S D Q E: uç (Shift: daha hızlı)
+Driver: W accelerate   S brake/reverse   A D steer   Shift: more power   Left drag: look around	Sürücü: W gaz   S fren/geri   A D direksiyon   Shift: daha fazla güç   Sol tuşla sürükle: etrafa bak
+Driver: W A S D move   Q E down/up   Shift: faster   Left drag: look around	Sürücü: W A S D hareket   Q E aşağı/yukarı   Shift: daha hızlı   Sol tuşla sürükle: etrafa bak
+Measuring: click to add a point   Backspace: remove the last point   Esc: clear	Ölçüm: nokta eklemek için tıkla   Backspace: son noktayı kaldır   Esc: temizle
+   ·   Click: inspect	   ·   Tık: incele
+   ·   Double-click: one view / four views	   ·   Çift tık: tek görünüm / dört görünüm
+no collision surface there	orada çarpışma yüzeyi yok
+x %.1f  y %.1f: no collision polygon there	x %.1f  y %.1f: orada çarpışma çokgeni yok
+wall	duvar
+underside	alt yüz
+infinitely high	sonsuz yükseklikte
+tall (heights x4)	yüksek (yükseklikler x4)
+polygon %d · %s (terrain %d) · flags 0x%02x%s · %d corners · slope %.0f° · x %.1f  y %.1f  z %.2f	çokgen %d · %s (zemin %d) · bayraklar 0x%02x%s · %d köşe · eğim %.0f° · x %.1f  y %.1f  z %.2f
+ruler: x %.1f  y %.1f  z %.2f — click the next point	cetvel: x %.1f  y %.1f  z %.2f — sonraki noktaya tıklayın
+ruler: %d points · last %.1f m · total %.1f m (%.1f m on the map) · height %+.1f m	cetvel: %d nokta · son %.1f m · toplam %.1f m (haritada %.1f m) · yükseklik %+.1f m
+Collision and lanes of %s	%s çarpışma yüzeyi ve rotaları
+can't save %s: %s	%s kaydedilemedi: %s
+saved %s (and %s.mtl), in the same space as the track's _world.obj	%s (ve %s.mtl) kaydedildi, koordinatlar pistin _world.obj dosyasıyla aynı
+this track has no %s starting grid	bu pistte başlangıç ızgarası yok (%s)
+no road under the driver: collision driving is off	sürücünün altında yol yok: çarpışma yüzeyinde sürüş kapalı
+the end of the road surface	yol yüzeyinin sonu
+%d km/h   x %.0f  y %.0f  z %.1f   %s	%d km/sa   x %.0f  y %.0f  z %.1f   %s
+none	yok
+road	yol
+dirt	toprak
+dirt road	toprak yol
+puddle	su birikintisi
+deep water	derin su
+grass	çimen
+sand	kum
+snow	kar
+dirt shoulder	toprak banket
+sand shoulder	kum banket
+snow shoulder	karlı banket
+sidewalk	kaldırım
+snow sidewalk	karlı kaldırım
+rock	kaya
+wood wall	ahşap duvar
+cactus wall	kaktüs duvarı
+solid wall	masif duvar
+boardwalk	ahşap yürüyüş yolu
+cobblestone	arnavut kaldırımı
+mud puddle	çamur birikintisi
+rough road	bozuk yol
+grass shoulder	çimen banket
+autumn leaves	sonbahar yaprakları
+autumn leaves shoulder	yapraklı banket
+mulch	malç
+mulch shoulder	malçlı banket
+road (autumn)	yol (sonbahar)
+plant	bitki
+post	direk
+metal grate	metal ızgara
+pothole	çukur
+How to use the modding suite	Program nasıl kullanılır
+OK	Tamam
+About - %s	Hakkında — %s
+Version %s\nMade by %s, %s	Sürüm %s\nYapan: %s, %s
+Home	Giriş
+What would you like to change?	Neyi değiştirmek istersiniz?
+The game: %s	Oyun: %s
+Repaint a car	Aracı yeniden boya
+Its skins, as pictures for any image editor	Kaplamaları, herhangi bir resim düzenleyici için resim olarak
+Replace a model	Model değiştir
+A car's shape from Blender or any 3D program	Blender veya herhangi bir 3D programdan araç şekli
+Speed and handling	Hız ve yol tutuş
+Power, grip, brakes, gears, top speed	Güç, tutuş, frenler, vitesler, azami hız
+Add music	Müzik ekle
+Your own tracks in the jukebox	Müzik kutusunda kendi şarkılarınız
+Install a mod	Mod kur
+A .hp2mod file; it can be taken out again	Bir .hp2mod dosyası; sonradan kaldırılabilir
+Make your own mod	Kendi modunuzu yapın
+Your changes as one file to share	Değişiklikleriniz paylaşılacak tek bir dosyada
+Changes wait at the bottom of the window until you press Save to game. The original files are always kept, so anything can be put back.	Siz “Oyuna kaydet” düğmesine basana kadar değişiklikler pencerenin altında bekler. Orijinal dosyalar her zaman saklanır, böylece her şey geri alınabilir.
+Which game do you want to change?	Hangi oyunu değiştirmek istiyorsunuz?
+Choose the game's folder…	Oyunun klasörünü seç…
+Open a disc image (.iso)…	Disk görüntüsü aç (.iso)…
+The folder is the PC port's, the one with speed.exe. A disc image of the PS2 game of any region is unpacked once into a folder beside it.	Gereken klasör PC portunun klasörüdür, yani speed.exe’nin bulunduğu klasör. PS2 oyununun herhangi bir bölgeye ait disk görüntüsü, yanındaki bir klasöre bir kez açılır.
+There is no game in %s any more.	%s içinde artık oyun yok.
+No game is open yet.	Henüz açık bir oyun yok.
+People & things	Kişi ve nesneler
+My changes	Değişikliklerim
+Mods	Modlar
+From Underground	Underground’dan
+Racing	Yarış
+Police	Polis
+Traffic	Trafik
++ From Underground…	+ Underground’dan…
+Skins	Kaplamalar
+In menus	Menülerde
+%s mph	%s mph
+folder %s	klasör %s
+%s BHP	%s BG
+0-60 in %s s	0-60: %s sn
+Restore the whole car	Tüm aracı geri yükle
+Put the original %s back: its model, skins, physics, engine and names in the menus?\n\nThe other cars stay as they are.	Orijinal %s geri yüklensin mi: modeli, kaplamaları, fiziği, motor sesi ve menülerdeki adları?\n\nDiğer araçlar olduğu gibi kalır.
+It is the original already.	Zaten orijinal.
+it is the original already	zaten orijinal
+the original %s	orijinal: %s
+Edit in an image editor	Düzenleyicide aç
+Take from a file…	Dosyadan al…
+Save as PNG…	PNG olarak kaydet…
+Every save in the image editor comes here by itself. A picture of another size is scaled to the skin's.	Resim düzenleyicideki her kayıt buraya kendiliğinden gelir. Başka boyuttaki bir resim kaplamanın boyutuna ölçeklenir.
+All pictures of this car…	Bu aracın tüm resimleri…
+← Back to the skins	← Kaplamalara dön
+(no picture)	(resim yok)
+Skin %d of %d	Kaplama %d / %d
+This skin has no picture of its own.	Bu kaplamanın kendi resmi yok.
+A picture for skin %d of %s	Kaplama %d için resim: %s
+skin %d of %s	kaplama %d: %s
+Save the skin as	Kaplamayı kaydet
+save %s	kaydet: %s
+saved %s	kaydedildi: %s
+Replace the model…	Modeli değiştir…
+Save as OBJ…	OBJ olarak kaydet…
+Original model	Orijinal model
+Open in a window	Pencerede aç
+Save the car as OBJ, change it in Blender or another 3D program, and take the same OBJ back: parts go to the parts of their names.	Aracı OBJ olarak kaydedin, Blender’da veya başka bir 3D programda değiştirin ve aynı OBJ dosyasını geri alın: parçalar adlarına göre yerlerine gider.
+Details: the car's parts ▾	Ayrıntılar: aracın parçaları ▾
+Details: the car's parts ▴	Ayrıntılar: aracın parçaları ▴
+Save selected parts…	Seçili parçaları kaydet…
+Changed parts: %d	Değişen parça: %d
+read %s	oku: %s
+Select parts first.	Önce parça seçin.
+Folder for the model	Model için klasör
+save the model of %s	modeli kaydet: %s
+saved in %s	kaydedildiği yer: %s
+Put the original model of %s back? Its skins and physics stay.	%s orijinal modeli geri yüklensin mi? Kaplamaları ve fiziği kalır.
+the original model of %s	orijinal model: %s
+Weight	Ağırlık
+kg	kg
+Engine power	Motor gücü
+× original	× orijinal
+Tyre grip	Lastik tutuşu
+Speed limiter	Hız sınırlayıcı
+Gears	Vitesler
+Air drag	Hava direnci
+NOW	ŞİMDİ
+COMPARE WITH	KARŞILAŞTIR
+Its original	Orijinali
+ALL NUMBERS	TÜM SAYILAR
+Show every number	Tüm sayıları göster
+Hide them	Gizle
+Original numbers	Orijinal sayılar
+Save to a file…	Dosyaya kaydet…
+Enter, or leaving the field, takes the number.	Sayı, Enter’a basınca veya alandan çıkınca kabul edilir.
+The game has no physics of this car.	Oyunda bu aracın fiziği yok.
+%s: a number is needed, not %s	%s: bir sayı gerekli, %s olmaz
+%s: from %g to %g	%s: en az %g, en çok %g
+%s: a whole number	%s: tam sayı gerekli
+%s (HP version)	%s (HP sürümü)
+Save the numbers as	Sayıları kaydet
+A file of car numbers	Araç sayıları dosyası
+%s is not a file of car numbers	%s bir araç sayıları dosyası değil
+%s: no such car type, skipped	%s: oyunda böyle bir araç yok, atlandı
+%s: no field %s, skipped	%s: %s alanı yok, atlandı
+take %s	al: %s
+ENGINE SOUND	MOTOR SESİ
+Replace with a file…	Dosyayla değiştir…
+Save selected as WAV…	Seçileni WAV olarak kaydet…
+Save all as WAV…	Tümünü WAV olarak kaydet…
+Take a folder of WAVs…	WAV klasörü al…
+Original sound	Orijinal ses
+Double-click a sound to hear it.	Dinlemek için sese çift tıklayın.
+This car has no engine sound of its own.	Bu aracın kendi motor sesi yok.
+The same sound is in: %s. A change is heard in all of them.	Aynı ses şunlarda da var: %s. Değişiklik hepsinde duyulur.
+Only this car has this sound.	Bu ses yalnızca bu araçta var.
+Put the original sounds back: %s?	Orijinal sesler geri yüklensin mi: %s?
+What the car select screen shows, in every language of the game. These are only words: the car itself is on the Physics tab.	Araç seçme ekranının oyunun her dilinde gösterdikleri. Bunlar yalnızca yazıdır: aracın kendisi “Fizik” sekmesinde değişir.
+The menus have no line for this car: the player never chooses it.	Menülerde bu araç için satır yok: oyuncu onu hiç seçmez.
+Sedan	Sedan
+Sedan 2	Sedan 2
+Ambulance	Ambulans
+Bus	Otobüs
+Coupe	Coupe
+Fire engine	İtfaiye aracı
+Hatchback	Hatchback
+Hatchback 2	Hatchback 2
+Minivan	Minivan
+Panel van	Panelvan
+Parcel van	Kargo aracı
+Pickup	Pikap
+Taxi	Taksi
+Taxi 2	Taksi 2
+%s (overcast)	%s (kapalı hava)
+%s (sunset)	%s (gün batımı)
+%s (dawn)	%s (şafak)
+%s (sunrise)	%s (gün doğumu)
+Track %s	Pist: %s
+pictures	resimler
+Not saved:	Kaydedilmedi:
+ and %d more	 ve %d tane daha
+%d changes	%d değişiklik
+Another job is still running:\n%s\n\nTry again when it is done.	Başka bir iş hâlâ sürüyor:\n%s\n\nBitince yeniden deneyin.
+One moment	Bir dakika
+%s cannot be written: the game is running. Close it and try again.	%s yazılamıyor: oyun çalışıyor. Oyunu kapatıp yeniden deneyin.
+%s cannot be written: Windows does not let this program write into the game's folder. Start the program as administrator, or move the game out of Program Files.	%s yazılamıyor: Windows bu programın oyunun klasörüne yazmasına izin vermiyor. Programı yönetici olarak çalıştırın veya oyunu Program Files dışına taşıyın.
+%s cannot be written: it is read-only, or another program has it open.	%s yazılamıyor: dosya salt okunur veya başka bir programda açık.
+The disk is full.	Disk dolu.
+Not done	Yapılmadı
+Nothing changed	Hiçbir şey değişmedi
+\n\nKeep the change?	\n\nDeğişiklik kalsın mı?
+Look at this first	Önce şuna bakın
+The game has it so already.	Oyunda zaten öyle.
+Not as typed	Yazıldığı gibi değil
+Discard everything that is not saved?\n\n%s	Kaydedilmemiş her şey atılsın mı?\n\n%s
+saved to the game: %d files	oyuna kaydedildi: %d dosya
+Saved	Kaydedildi
+The game is running: it shows the changes after you start it again.	Oyun çalışıyor: değişiklikler oyunu yeniden başlatınca görünür.
+save to the game	oyuna kaydet
+Not saved	Kaydedilmedi
+Save the changes to the game before closing?	Kapatmadan önce değişiklikler oyuna kaydedilsin mi?
+Save the changes to the game open now, before the other one is opened?	Diğeri açılmadan önce değişiklikler şu an açık olan oyuna kaydedilsin mi?
+open the game in %s	oyunu aç: %s
+%s: opened as unpacked before, %s	%s: önceden açılmış klasörden okundu, %s
+game: %s (%d cars)	oyun: %s (%d araç)
+choose the game's folder first	önce oyunun klasörünü seçin
+the game has no car type %s	oyunda %s adında araç yok
+physics of %s	%s fiziği
+%s %d: no such text id, skipped (new ids are not possible)	%s %d: böyle bir metin numarası yok, atlandı (yeni numara eklenemez)
+%d texts	%d metin
+1 text	1 metin
+menu texts of %s	%s menü metinleri
+%d skins of %s	%2$s: %1$d kaplama
+picture %s	resim: %s
+%d pictures of %s	%2$s: %1$d resim
+no PNG files there	orada PNG dosyası yok
+%s: cannot be read (%s)	%s: okunamıyor (%s)
+%s has no skin %d	%s: kaplama %d yok
+the layer is a number from %d to %d	katman %d ile %d arasında bir sayıdır
+menu screens in %s	%s içindeki menü ekranları
+models of %s	%s modelleri
+%s as the original	%s orijinaldeki gibi
+The program to edit pictures with	Resimleri düzenleyecek program
+Programs	Programlar
+%s is open in the image editor: every save there comes here by itself	%s resim düzenleyicide açık: oradaki her kayıt buraya kendiliğinden gelir
+Select a picture	Bir resim seçin
+Take from PNG files…	PNG dosyalarından al…
+Save selected as PNG…	Seçileni PNG olarak kaydet…
+Save all as PNG…	Tümünü PNG olarak kaydet…
+A PNG goes to the picture of its own name. One of another size gives the picture that size.	PNG, kendi adını taşıyan resmin yerine geçer. Boyutu farklıysa resim o boyutu alır.
+PICTURE	RESİM
+shares another picture's pixels	pikselleri başka bir resimle ortak
+changed (original: %d x %d); click it to see both	değiştirildi (orijinal: %d x %d); ikisini görmek için tıklayın
+Select one picture first.	Önce bir resim seçin.
+%s shows another picture's pixels: edit that one.	%s başka bir resmin piksellerini gösteriyor: onu düzenleyin.
+take %d pictures	%d resim al
+PNGs to take (each goes to the picture of its name)	Alınacak PNG dosyaları (her biri kendi adını taşıyan resmin yerine geçer)
+Not taken	Alınmadı
+There are no pictures of these names here:\n%s\n\nA PNG must have the picture's name, as Save as PNG gives it.	Burada bu adlarda resim yok:\n%s\n\nPNG dosyasının adı resmin adıyla aynı olmalı: “PNG olarak kaydet” tam bu adı verir.
+Another size	Farklı boyut
+These PNGs are not the size of their pictures:\n\n%s%s\n\nYes: the pictures take the new size (sharper, and the file grows; the game has about 5 MB of memory free for all the cars of a race).\nNo: leave these out.	Bu PNG dosyaları resimlerinin boyutunda değil:\n\n%s%s\n\nEvet: resimler yeni boyutu alır (daha keskin, ama dosya büyür; oyunda yarıştaki tüm araçlar için yaklaşık 5 MB boş bellek var).\nHayır: bu dosyalar alınmaz.
+%d of them have 16 colours in the game. Give them 256? They keep more detail and take twice the memory.	Bunların %d tanesi oyunda 16 renkli. 256 renk verilsin mi? Daha çok ayrıntı korunur, bellek kullanımı iki katına çıkar.
+Save as PNG	PNG olarak kaydet
+Select pictures first.	Önce resim seçin.
+Folder for the PNG files	PNG dosyaları için klasör
+save %d pictures	%d resmi kaydet
+%d pictures saved in %s	%d resim kaydedildi: %s
+Put the original %s back?\n\nIt holds: %s. Everything changed in it goes back, on other pages too.	Orijinal %s geri yüklensin mi?\n\nİçindekiler: %s. İçinde değişen her şey, başka sayfalarda da, geri döner.
+The PC port shows its own text instead in: %s.	PC portu bunun yerine kendi metnini gösterir: %s.
+Edit…	Düzenle…
+Double-click a line does the same.	Satıra çift tıklamak da aynı işi görür.
+AS A TABLE	TABLO OLARAK
+Save as a table…	Tablo olarak kaydet…
+Take a table…	Tablo al…
+For Excel, LibreOffice or any text editor (tab-separated, UTF-8). Only the letters the game has can be shown.	Excel, LibreOffice veya herhangi bir metin düzenleyici için (sekmeyle ayrılmış, UTF-8). Yalnızca oyunda bulunan harfler gösterilebilir.
+PC PORT	PC PORTU
+Show the port's texts	Portun metinlerini göster
+The PC port has texts of its own in data\\lang. They are only shown here, and they win over the game's.	PC portunun data\\lang içinde kendi metinleri var. Burada yalnızca gösterilirler ve oyunun metinlerinin yerine geçerler.
+ID	NO
+port	port
+Select a line first.	Önce bir satır seçin.
+This text is the PC port's own: it is in data\\lang, one file for each language.	Bu metin PC portunun kendisine ait: data\\lang içinde, her dil için ayrı bir dosyada.
+Save the table as	Tabloyu kaydet
+Table	Tablo
+%d texts saved in %s	%d metin kaydedildi: %s
+A table of texts	Metin tablosu
+%s is not a table of texts	%s bir metin tablosu değil
+Put the original texts back in every language? The cars' names and figures in the menus are texts too.	Orijinal metinler her dilde geri yüklensin mi? Araçların menülerdeki adları ve değerleri de metindir.
+the original texts	orijinal metinler
+ON THE SCREEN	EKRANDA
+Height ×	Yükseklik ×
+Width ×	Genişlik ×
+Colour (RGBA)	Renk (RGBA)
+Number of its text (0: the text above)	Metin numarası (0: yukarıdaki metin)
+Picture	Resim
+Visible	Görünür
+Save the picture of it…	Ekran resmini kaydet…
+THE PORT'S MENUS	PORTUN MENÜLERİ
+As the port draws them	Portun çizdiği gibi
+The game's files	Oyunun dosyaları
+Take them from the port…	Porttan al…
+The PC port moves some of these in its own code. This starts the game for a few seconds to see where; that view is only to look at.	PC portu bunların bazılarını kendi koduyla taşır. Nereye taşındıklarını görmek için oyun birkaç saniyeliğine başlatılır; o görünüm yalnızca bakmak içindir.
+Drag an object to move it. The game's own code still moves some of them (slides, the scrolling text, the car list) and fills in the texts it prints.	Taşımak için nesneyi sürükleyin. Bazılarını yine de oyunun kendi kodu hareket ettirir (kayarak girişler, kayan yazı, araç listesi) ve bastığı metinleri kendisi doldurur.
+The port's menus are not taken yet: press Take them from the port first.	Portun menüleri henüz alınmadı: önce “Porttan al” düğmesine basın.
+(no name)	(adsız)
+The number does not fit.	Sayı sığmıyor.
+The game's letters have no %s here.	Oyunun yazı tipinde %s karakteri yok.
+A colour is eight signs, RRGGBBAA: FF000080 is a full red.	Renk, RRGGBBAA biçiminde sekiz karakterdir: FF000080 tam kırmızıdır.
+There is no picture %s.	%s adında resim yok.
+A number is needed, not %s.	Bir sayı gerekli, %s olmaz.
+There is no speed.exe in this game's folder.	Bu oyunun klasöründe speed.exe yok.
+the game gave nothing: this needs the port 0.11 or newer	oyun hiçbir şey vermedi: portun 0.11 veya daha yeni sürümü gerekli
+the port's menus: %d screens	portun menüleri: %d ekran
+take the port's menus	portun menülerini al
+Save the picture as	Resmi kaydet
+New video for %s	%s için yeni video
+Small file	Küçük dosya
+Good	İyi
+Best	En iyi
+Choose a WAV…	WAV seç…
+None: the movie is silent.	Yok: film sessiz olur.
+Sound for the movie	Filmin sesi
+MOVIES	FİLMLER
+Replace with a video…	Videoyla değiştir…
+Save as AVI…	AVI olarak kaydet…
+Save all…	Tümünü kaydet…
+Any video will do (MP4, AVI, MKV…): it is made the movie's size at 30 frames a second. A movie saved as AVI plays in any player.	Her video olur (MP4, AVI, MKV…): filmin boyutuna ve saniyede 30 kareye dönüştürülür. AVI olarak kaydedilen film her oynatıcıda açılır.
+yes	evet
+Select one movie first.	Önce bir film seçin.
+Select movies first.	Önce filmleri seçin.
+Folder for the movies	Filmler için klasör
+%d movies saved in %s	%d film kaydedildi: %s
+save %d movies	%d filmi kaydet
+Video	Video
+movie %s	film: %s
+new video for %s	%s için yeni video
+Put the original %s back?	Orijinal %s geri yüklensin mi?
+sound: %s	ses: %s
+Look in 3D	3D olarak bak
+The chosen models, or all of them when none is chosen. A changed file shows the original beside it.	Seçili modeller, hiçbiri seçili değilse hepsi. Değişmiş bir dosyanın yanında orijinali de görünür.
+Replace from an OBJ…	OBJ ile değiştir…
+POINTS	NOKTA
+PICTURES	RESİM
+Only the models that are in the OBJ change, in any shape. Their pictures are on the Pictures page.	Yalnızca OBJ içindeki modeller değişir, şekilleri serbesttir. Resimleri “Resimler” sayfasındadır.
+Folder for the models	Modeller için klasör
+save the models of %s	%s modellerini kaydet
+backup	yedek
+look through the files	dosyalara göz at
+track viewer: double-click a view to enlarge it, right-click the map to place the driver	pist görüntüleyici: büyütmek için görünüme çift tıklayın, sürücüyü yerleştirmek için haritaya sağ tıklayın
+build the view of %s	görünümü hazırla: %s
+Track	Pist
+Open in 3D	3D olarak aç
+Four views with the collision, the computer cars' lanes, the starting grids and the replay cameras. It takes some seconds.	Çarpışma yüzeyi, bilgisayar araçlarının rotaları, başlangıç ızgaraları ve tekrar kameralarıyla dört görünüm. Açılması birkaç saniye sürer.
+Replace parts…	Parçaları değiştir…
+Save as OBJ, no pictures…	OBJ olarak, resimsiz…
+Only the parts that are in the OBJ change. The ground the cars drive on, the computer cars' lanes and the cameras stay, so move the road only a little.	Yalnızca OBJ içindeki parçalar değişir. Araçların üzerinde sürdüğü zemin, bilgisayar araçlarının rotaları ve kameralar aynı kalır, bu yüzden yolu çok az kaydırın.
+TRACKS/%s · %.1f MB	TRACKS/%s · %.1f MB
+Put the original %s back, its model and its pictures?	Orijinal %s, modeli ve resimleriyle geri yüklensin mi?
+IMAGE EDITOR	RESİM DÜZENLEYİCİ
+Choose…	Seç…
+As in Windows	Windows’taki gibi
+All files of the game…	Oyunun tüm dosyaları…
+advanced	oyundaki gibi
+Edit in an image editor opens %s.	“Düzenleyicide aç” şu programı açar: %s.
+Edit in an image editor opens the program Windows edits PNGs with.	“Düzenleyicide aç”, Windows’un PNG dosyalarını düzenlediği programı açar.
+%s: physics	%s: fizik
+Read the game again	Oyunu yeniden oku
+Another game folder…	Başka oyun klasörü…
+Light or dark window	Açık veya koyu pencere
+Fold the menu	Menüyü daralt
+Install a mod…	Mod kur…
+Open the car, the track or the model the OBJ is for, and drop it there.	OBJ hangi araç, pist veya model içinse onu açın ve dosyayı oraya bırakın.
+%s has no place here. What can be dropped: a model (OBJ), pictures (PNG), sounds, music, a video, a car's numbers (JSON), a table of texts (TSV), a mod (.hp2mod), a disc image (.iso) or a game's folder.	%s için burada yer yok. Bırakılabilecekler: model (OBJ), resimler (PNG), sesler, müzik, video, araç sayıları (JSON), metin tablosu (TSV), mod (.hp2mod), disk görüntüsü (.iso) veya bir oyunun klasörü.
+Another folder…	Başka klasör…
+Choose the folder…	Klasörü seç…
+INSTEAD OF	YERİNE GEÇTİĞİ
+WHAT COMES WITH IT	BİRLİKTE GELENLER
+Name and badge in the menus	Menülerdeki ad ve amblem
+Figures in the menus:	Menülerdeki değerler:
+figures in the menus	menülerdeki değerler
+Put it into the game	Oyuna koy
+Put it in again	Yeniden koy
+In Underground	Underground’da
+In your game now	Şu an oyununuzda
+The car it replaces	Yerine geçtiği araç
+%s instead of %s	%2$s yerine %1$s
+The folder of Need for Speed Underground (the one with speed.exe)	Need for Speed Underground klasörü (speed.exe’nin bulunduğu klasör)
+Cars come from the first Need for Speed Underground for PC.\nChoose its folder, the one with speed.exe.	Araçlar PC için ilk Need for Speed Underground oyunundan gelir.\nOnun speed.exe bulunan klasörünü seçin.
+There is no Need for Speed Underground in %s	%s içinde Need for Speed Underground yok
+That folder holds %s: only the first Underground can be read.	O klasörde %s var: yalnızca ilk Underground okunabilir.
+%s in %s · %d cars	%s: %s · %d araç
+%s: a number from %g to %g	%s: %g ile %g arasında bir sayı
+%s, paint %d	%s, boya %d
+as the original has it	orijinaldeki gibi
+instead of %s, not saved yet	%s yerine, henüz kaydedilmedi
+One moment…	Bir dakika…
+The horn, the wipers and the marks of blows stay %s's.	Korna, silecekler ve darbe izleri eski aracınki olarak kalır: %s.
+The engine sound, the wipers and the marks of blows stay %s's.	Motor sesi, silecekler ve darbe izleri eski aracınki olarak kalır: %s.
+The safest place: nothing in the game asks for this car by name.	En güvenli yer: oyunda hiçbir şey bu aracı adıyla istemez.
+Its HP version has the same model and changes too.	HP sürümü aynı modeli kullanır, o da değişir.
+Its own (the wheels move)	Kendi boyutu (tekerlekler kayar)
+On the wheels of %s	%s tekerleklerinde
+Physics (only in its own size)	Fizik (yalnızca kendi boyutunda)
+put %s in place of %s	%2$s yerine %1$s koy
+Put the original %s back?\n\nIts model, its skins and lights, its wheels, physics and sound, and its name and figures in the menus go back. The other cars stay.	Orijinal %s geri yüklensin mi?\n\nModeli, kaplamaları ve farları, tekerlekleri, fiziği ve sesi, menülerdeki adı ve değerleri geri döner. Diğer araçlar kalır.
+before a mod was removed	bir mod kaldırılmadan önce
+skins of all the cars	tüm araçların kaplamaları
+physics of all the cars, shared pictures	tüm araçların fiziği, ortak resimler
+the race's screens and models	yarışın ekranları ve modelleri
+NOT SAVED	KAYDEDİLMEDİ
+Open	Aç
+open	aç
+Put this version back	Bu sürüme geri dön
+Show in the folder	Klasörde göster
+EARLIER VERSIONS	ÖNCEKİ SÜRÜMLER
+Every save keeps the file it replaces, the newest %d of each, and the original apart, so any save can be undone.	Her kayıt, yerine geçtiği dosyayı saklar: her dosyanın en yeni %d sürümünü ve ayrıca orijinali. Böylece her kayıt geri alınabilir.
+Delete the earlier versions…	Önceki sürümleri sil…
+Delete the earlier versions	Önceki sürümleri sil
+FILE IN THE GAME	OYUNDAKİ DOSYA
+the original	orijinal
+earlier: %s	önceki: %s
+CHANGED IN THE GAME: %d	OYUNDA DEĞİŞENLER: %d
+NOTHING IS CHANGED IN THE GAME	OYUNDA DEĞİŞEN BİR ŞEY YOK
+They take %s now.	Şu an %s yer kaplıyorlar.
+Choose a file, or open its row to see its earlier versions.	Bir dosya seçin veya önceki sürümlerini görmek için satırını açın.
+The disc never had this file: it goes with the car or the mod that brought it.	Bu dosya diskte hiç yoktu: onu getiren araç veya modla birlikte gider.
+Earlier versions: %d	Önceki sürüm: %d
+an earlier %s	önceki sürüm: %s
+Nothing is changed in the game.	Oyunda değişen bir şey yok.
+Put the originals of all %d changed files back, and drop what is not saved?\n\nThe installed mods go too. The files as they are now stay among the earlier versions.	Değişen %d dosyanın hepsinin orijinali geri yüklensin ve kaydedilmeyenler atılsın mı?\n\nKurulu modlar da gider. Dosyaların şimdiki hâli önceki sürümler arasında kalır.
+all the originals	tüm orijinaller
+There are no earlier versions.	Önceki sürüm yok.
+Delete %s of earlier versions in %s?\n\nThis cannot be undone. The originals stay.	%2$s içindeki önceki sürümler (%1$s) silinsin mi?\n\nBu geri alınamaz. Orijinaller kalır.
+history	önceki sürümler
+Remove the mod…	Modu kaldır…
+Remove a mod	Modu kaldır
+MAKE A MOD OF YOUR CHANGES	DEĞİŞİKLİKLERİNİZDEN MOD YAPIN
+Save as a mod…	Mod olarak kaydet…
+The files that go in: click one to leave it out or take it back.	Moda girecek dosyalar: birini çıkarmak veya geri almak için tıklayın.
+WHAT IT IS	NEDİR
+A removed mod gives back what was in the game before it.	Kaldırılan mod, kendisinden önce oyunda olanı geri verir.
+Give the mod a name first.	Önce moda bir ad verin.
+Make a mod	Mod yap
+A mod is made of what is saved in the game. Save the changes now?	Mod, oyunda kayıtlı olanlardan yapılır. Değişiklikler şimdi kaydedilsin mi?
+Nothing is changed in the game, or every file is left out.	Oyunda değişen bir şey yok veya tüm dosyalar dışarıda bırakıldı.
+Save the mod as	Modu kaydet
+Modding suite package	Mod paketi (.hp2mod)
+make the mod %s	%s modunu yap
+mod saved: %s (%d files, %s)	mod kaydedildi: %s (%d dosya, %s)
+Mod to install	Kurulacak mod
+another version of the game	oyunun başka bir sürümü
+\n\nChanged by you or by another mod already: %d. The mod replaces them; removing it brings them back as they are now.	\n\nSizin veya başka bir modun önceden değiştirdiği: %d. Mod bunların yerine geçer; kaldırılınca şimdiki hâllerine dönerler.
+\n\nMade for another version of the game: %d. They may not work here.	\n\nOyunun başka bir sürümü için yapılmış: %d. Burada çalışmayabilirler.
+\n\nWhat is not saved stays, over the mod.	\n\nKaydedilmemiş olanlar modun üzerinde kalır.
+install %s	kur: %s
+Remove %s? Its %d files go back to what they were before it.	%s kaldırılsın mı? %d dosyası ondan önceki hâline döner.
+\n\nChanged after it was installed, and those changes go too: %s. They stay among the earlier versions.	\n\nKurulduktan sonra değişenler, bu değişiklikler de gider: %s. Önceki sürümler arasında kalırlar.
+remove %s	kaldır: %s
+%s can't be written: close the game and other programs that use it, or allow writing to its folder. Nothing was changed.	%s yazılamıyor: oyunu ve dosyayı kullanan diğer programları kapatın veya klasörüne yazılmasına izin verin. Hiçbir şey değiştirilmedi.
+Not enough room on the disk for %s. Nothing was changed.	Diskte %s için yeterli yer yok. Hiçbir şey değiştirilmedi.
+a file outside the game	oyunun dışındaki bir dosya
+not a file a mod may change	modun değiştirebileceği bir dosya değil
+%s is not a mod package, or it is damaged.	%s bir mod paketi değil veya bozuk.
+%s is of a newer format (%s): update the modding suite	%s daha yeni bir biçimde (%s): programı güncelleyin
+%s is damaged (%s).	%s bozuk (%s).
+%s: the package's copy is damaged	%s: paketteki kopya bozuk
+%s is damaged: nothing was installed.	%s bozuk: hiçbir şey kurulmadı.
+installed %s	kuruldu: %s
+no installed package %s	%s adında kurulu mod yok
+%s: stays as %s has it	%s: %s içindeki gibi kalır
+%s: its original is back already	%s: orijinali zaten yerinde
+restored %s	geri yüklendi: %s
+INSTALLED MODS	KURULU MODLAR
+RATE (HZ)	HIZ (HZ)
+Choose the original disc image first.	Önce orijinal disk görüntüsünü seçin.
+Choose where to save the new image.	Yeni görüntünün nereye kaydedileceğini seçin.
+The new image must be another file than the original.	Yeni görüntü orijinalden farklı bir dosya olmalı.
+The image is made of the game's saved files. Save your changes to the game first?\n\nNo: the image without them.	Görüntü, oyunun kayıtlı dosyalarından oluşturulur. Önce değişiklikleriniz oyuna kaydedilsin mi?\n\nHayır: görüntü onlarsız oluşturulur.
+%d files of the new image do not read back as they are in the game: do not use it. The log names them.	Yeni görüntüdeki %d dosya oyundaki gibi okunmuyor: onu kullanmayın. Adları günlükte.
+The image is built and checked:\n%s	Görüntü oluşturuldu ve denetlendi:\n%s
+\n\nIt is larger than a single-layer DVD (4.38 GB): fine for PCSX2 and OPL, but burning it needs a dual-layer disc.	\n\nTek katmanlı bir DVD’den (4,38 GB) büyük: PCSX2 ve OPL için sorun değil, ama yazmak için çift katmanlı disk gerekir.
+\n\nMay not work on a PS2:\n%s	\n\nPS2’de çalışmayabilir:\n%s
+disc image built: %s	disk görüntüsü oluşturuldu: %s
+build the disc image	disk görüntüsünü oluştur
+Every race	Tüm yarışlar
+Effects of a race	Yarış efektleri
+The menus	Menüler
+Alpine tracks	Alp pistleri
+Desert tracks	Çöl pistleri
+Mediterranean tracks	Akdeniz pistleri
+Parkland tracks	Park pistleri
+Tropical tracks	Tropikal pistler
+Speech: %s	Konuşma: %s
+Engine: %s	Motor: %s
+the music	müzik
+Select one sound first.	Önce bir ses seçin.
+Select one track first.	Önce bir şarkı seçin.
+Select sounds first.	Önce sesleri seçin.
+Select tracks first.	Önce şarkıları seçin.
+Folder for the WAV files	WAV dosyaları için klasör
+save sounds as WAV	sesleri WAV olarak kaydet
+%d WAV files saved in %s	%d WAV dosyası kaydedildi: %s
+Sound file for %s	%s için ses dosyası
+replace with %s	%s ile değiştir
+Folder with the WAV files	WAV dosyalarının klasörü
+%s: there is no sound of that name here	%s: burada bu adda ses yok
+%d replaced, %d are the same as they were.	Değiştirilen: %d, öncekiyle aynı: %d.
+Not taken:	Alınmadı:
+WAV files	WAV dosyaları
+take the WAV files of a folder	bir klasörün WAV dosyalarını al
+LISTEN	DİNLE
+WHOLE LIST	TÜM LİSTE
+CHANNELS	KANAL
+GENRE	TÜR
+PLAYS	NE ZAMAN
+A WAV goes to the sound of its own name, as saving them names the files.	WAV, kendi adını taşıyan sesin yerine geçer: kaydederken dosyalar bu adları alır.
+Save every sound…	Tüm sesleri kaydet…
+Take every sound…	Tüm sesleri al…
+BAN & DAT Rewrite…	BAN ve DAT yeniden yaz…
+Sounds of	Sesler:
+Folder for all the game's sounds	Oyunun tüm sesleri için klasör
+save every sound of the game	oyunun tüm seslerini kaydet
+Folder with Effects, Music and Speech	Effects, Music ve Speech klasörlerini içeren klasör
+sounds from %s	%s sesleri
+Folder with speech WAVs, or with Speech\\<LANGUAGE> in it	Konuşma WAV dosyalarının veya Speech\\<DİL> klasörlerinin bulunduğu klasör
+BAN & DAT Rewrite	BAN ve DAT yeniden yaz
+There are no speech WAVs in %s.\n\nThey need the names saving them gives (bank0003_19AddPrime_clip00.wav), right in the folder with a speech chosen on this page, or in Speech\\<LANGUAGE> folders.	%s içinde konuşma WAV dosyası yok.\n\nKaydederken verilen adları taşımaları gerekir (bank0003_19AddPrime_clip00.wav): bu sayfada konuşma seçiliyse doğrudan klasörde, değilse Speech\\<DİL> klasörlerinde.
+%s\n\nThe original speech is made again with these WAVs, each at its own length. What was replaced in it before goes: a clip that is not in the folder is the original one.	%s\n\nOrijinal konuşma bu WAV dosyalarıyla, her biri kendi uzunluğunda, yeniden oluşturulur. Daha önce değiştirilenler gider: klasörde olmayan klip orijinal hâliyle kalır.
+speech from %s	konuşma: %s
+%d sounds taken	%d ses alındı
+the original sounds: %s	orijinal sesler: %s
+Add music…	Müzik ekle…
+Name and where it plays…	Adı ve ne zaman çaldığı…
+Remove from the jukebox	Müzik kutusundan çıkar
+This game has no JUKEBOXM.JBC.	Bu oyunda JUKEBOXM.JBC yok.
+This game's jukebox is of another form: its tracks can be heard and saved, not changed.	Bu oyunun müzik kutusu başka biçimde: şarkılar dinlenip kaydedilebilir, ama değiştirilemez.
+Put the original music back? Your tracks leave the jukebox.	Orijinal müzik geri yüklensin mi? Şarkılarınız müzik kutusundan çıkar.
+Plays: %s (each player can change it on the Jukebox screen).\nThe game has room for %d letters of all the fields together, these take %d.	Ne zaman çalar: %s (her oyuncu bunu müzik kutusu ekranında değiştirebilir).\nOyunda tüm alanlar için toplam %d harflik yer var, bunlar %d harf.
+The jukebox is full: the game has room for %d tracks.	Müzik kutusu dolu: oyunda %d şarkılık yer var.
+Music files for new tracks	Yeni şarkılar için müzik dosyaları
+The game has room for %d more tracks: the first %d files are taken.	Oyunda %d şarkılık daha yer var: ilk %d dosya alınır.
+track %d: %s (%s)	şarkı %d: %s (%s)
+Not added:\n\n%s	Eklenmedi:\n\n%s
+add %s	ekle: %s
+add %d tracks	%d şarkı ekle
+The jukebox needs at least one track.	Müzik kutusunda en az bir şarkı olmalı.
+%s: not an installed game (no data\\index.txt with CARS\\ beside it)	%s: kurulu bir oyun değil (data\\index.txt ve yanında CARS\\ yok)
+Only the near body (%s) took the new shape: from further away the game draws %s, still the old ones. Name copies of your body so in the OBJ, simpler ones if you like	Yeni şekli yalnızca yakın gövde (%s) aldı: uzaktan oyun %s çizer, onlar hâlâ eski. OBJ içine gövdenizin bu adları taşıyan kopyalarını ekleyin, isterseniz daha basit olsunlar
+%s is the whole track put together (export only); import %s.obj, the parts	%s pistin birleştirilmiş tamamıdır (yalnızca dışa aktarma için); pistin parçalarını içeren %s.obj dosyasını alın
+the car is %.1f MB larger; a race keeps about 5 MB of the game's memory free for everything	araç %.1f MB büyüdü; yarışta oyunun her şey için yaklaşık 5 MB boş belleği var
+the collision, the AI's routes and the cameras stay as they were: cars drive on the old ground	çarpışma yüzeyi, YZ rotaları ve kameralar olduğu gibi kaldı: araçlar eski zeminde sürer
+the shape the car is hit by went with its body: %.2f x %.2f x %.2f m	aracın çarpışma şekli gövdesiyle birlikte değişti: %.2f x %.2f x %.2f m
+%s: %d faces have no picture coordinates (UV); the picture cannot lie on them right	%s: %d yüzün resim koordinatı (UV) yok; resim üzerlerine doğru oturamaz
+%s lies on its side: export it with Z up and Y forward, as the tool's own OBJ is	%s yan yatmış: bu programın OBJ dosyalarındaki gibi Z yukarı, Y ileri olacak şekilde dışa aktarın
+%s: %d faces have no material; they take the part's main picture	%s: %d yüzün malzemesi yok; parçanın ana resmini alırlar
+%s: the material %s is no picture of the game; its %d faces take the part's main picture	%s: %s malzemesi oyunun bir resmi değil; onu kullanan %d yüz parçanın ana resmini alır
+the model is in %s: brought back to the game's metres	modelin birimi %s: oyunun metresine çevrildi
+the model is %.3g times the size of what it replaces	model, yerine geçtiğinin %.3g katı büyüklüğünde
+%s went into %s with the object before it	%s, önündeki nesneyle birlikte %s içine girdi
+%s: the game has no part of that name here, left out	%s: oyunda bu adda parça yok, dışarıda bırakıldı
+%s: %d strips, more than a solid holds	%s: %d şerit, bir parçaya bu kadarı sığmaz
+%s: %d vertices, more than a solid's count holds	%s: %d köşe, bir parçaya bu kadarı sığmaz
+no field %s	%s alanı yok
+Mass: from %g to %g tonnes (1.35 is a car of 1350 kg)	Mass: %g ile %g ton arası (1.35, 1350 kg’lık bir araçtır)
+Gear%d: from %g to %g (the car has %d gears)	Gear%d: %g ile %g arası (araçta %d vites var)
+IdleRPM, RedLineRPM and MaxRPM: each larger than the one before	IdleRPM, RedLineRPM ve MaxRPM: her biri bir öncekinden büyük olmalı
+%s: left as it was: %s	%s: olduğu gibi bırakıldı: %s
+%s %d: the game's letters have no %s; left as it was	%s %d: oyunun yazı tipinde %s yok; olduğu gibi bırakıldı
+%s %d: the game puts %s in there, in that order; left as it was	%s %d: oyun buraya şunları bu sırayla koyar: %s; olduğu gibi bırakıldı
+nothing	hiçbir şey
+%s %d: %d letters, the game has room for %d; left as it was	%s %d: %d harf, oyunda %d harflik yer var; olduğu gibi bırakıldı
+%s %d: %s is left out: the game will not show it	%s %d: %s çıkarıldı: oyun onu göstermez
+%s: no such language file, skipped	%s: böyle bir dil dosyası yok, atlandı
+%s: %s is not the number of a text	%s: %s bir metin numarası değil
+%s holds %d characters	%s: %d karakter sığar
+%s: can't read it (%s)	%s: okunamıyor (%s)
+%s: no sound in it	%s: içinde ses yok
+%s: this video cannot be opened	%s: bu video açılamıyor
+%s: no frames	%s: hiç kare yok
+%s: no '-' in it (the game splits the name on '-')	%s: içinde “-” yok (oyun adı bu işaretten böler)
+%s: Latin letters only (the game's font has no others)	%s: yalnızca Latin harfleri (oyunun yazı tipinde başkası yok)
+A title is needed	Başlık gerekli
+A genre is needed: a tune without one is not on the Jukebox screen	Tür gerekli: türü olmayan şarkı müzik kutusu ekranında görünmez
+The whole name is %d letters; the game has room for %d	Adın tamamı %d harf; oyunda %d harflik yer var
+Track %d has this name already (the game takes two tracks of one name for one)	Şarkı %d zaten bu adı taşıyor (oyun aynı adlı iki şarkıyı tek şarkı sayar)
+The game has room for %d tracks	Oyunda %d şarkılık yer var
+%s borrows its pixels from another texture (hash %08x): change that one	%s piksellerini başka bir dokudan alıyor (numarası %08x): onu değiştirin
+%dx%d: a side from 8 to %d, the width even	%dx%d: kenar 8 ile %d arasında, genişlik çift sayı olmalı
+%s at %dx%d, %d-bit takes %d blocks of the GS's memory; the game copes with %d at most (the disc's largest texture). Make the picture smaller.	%s (%dx%d, %d bit) GS belleğinin %d bloğunu kaplar; oyun en fazla %d bloğu kaldırır (diskin en büyük dokusu). Resmi küçültün.
+%s at %dx%d, %d-bit takes %d blocks of the GS's memory; the game copes with %d at most (the disc's largest texture). Make the picture smaller or keep 16 colours.	%s (%dx%d, %d bit) GS belleğinin %d bloğunu kaplar; oyun en fazla %d bloğu kaldırır (diskin en büyük dokusu). Resmi küçültün veya 16 renkte bırakın.
+%s is not a disc image	%s bir disk görüntüsü değil
+%s: not the game's disc (no NFSHP2\\ZZDATA.BIN, nor DATA.BIN at its root)	%s: oyunun diski değil (kökünde ne NFSHP2\\ZZDATA.BIN ne de DATA.BIN var)
+%s already holds a game (data\\index.txt): choose an empty folder	%s içinde zaten bir oyun var (data\\index.txt): boş bir klasör seçin
+the game would be %.1f GB, more than its disc can hold (4 GB)	oyun %.1f GB olurdu, bu bir diskin alabileceğinden fazla (4 GB)
+%s has no skin of its own to paint	%s: boyanacak kendi kaplaması yok
+; the window
+Yes	Evet
+No	Hayır
+System	Sistem
+Light	Açık
+Dark	Koyu
+error	hata
+skin %d	kaplama %d
+forward	düz yön
+backward	ters yön
+The window cannot be opened: this program needs OpenGL 3.3.	Pencere açılamıyor: bu program OpenGL 3.3 gerektirir.
+An error in the program: it has to close. The game's files are as they were last saved.	Programda bir hata oluştu: kapanması gerekiyor. Oyunun dosyaları son kaydedildikleri gibi.
+cars: what is changed was not found (%s)	araçlar: nelerin değiştiği bulunamadı (%s)
+; the files
+%s: no such file	%s: böyle bir dosya yok
+no car %s (looked for %s)	%s adında araç yok (aranan: %s)
+no track %s	%s adında pist yok
+not a picture	resim değil
+%s is not there.	%s: böyle bir dosya yok.
+Stopped.	Durduruldu.
+The file is damaged, or not what it should be (%s).	Dosya bozuk veya olması gereken dosya değil (%s).
+damaged file	bozuk dosya
+no texts in this game	bu oyunda metin yok
+the file is not a table of cars	bu dosya bir araç tablosu değil
+not a language file (chunk %08x)	dil dosyası değil (blok %08x)
+chunk %08x at 0x%x runs past its parent	%08x bloğu (0x%x adresinde) kendi bölümünün dışına taşıyor
+chunk %08x in a solid list	model listesindeki %08x bloğu
+line %d of the OBJ cannot be read: %s	OBJ dosyasının %d. satırı okunamıyor: %s
+; a car out and in
+note: %s has no car type record in GLOBALB; the whole car has no wheels	not: %s için GLOBALB içinde araç kaydı yok; toplanmış araç tekerleksiz olur
+no pictures	resimsiz
+%d textures, skin %s	%d doku, kaplama %s
+%d textures	%d doku
+%s: %d parts, whole car of %d pieces, %s -> %s	%s: %d parça, toplanmış araç %d parçadan, %s -> %s
+%s: %d solids, %d placed, %d materials -> %s	%s: %d model, %d yerleştirildi, %d malzeme -> %s
+made just now	az önce yapıldı
+%s grows by %d KB (the game keeps the PS2's memory: a race has about 5 MB free for all the cars)	%s %d KB büyüyor (oyunun belleği PS2’deki kadar: yarışta tüm araçlar için yaklaşık 5 MB boş)
+  %s: light material %d past its table of %d, none used	  %s: ışık malzemesi %d, %d girişli tablosunun dışında; boş malzeme kullanıldı
+  %s: texture %08x added to its table	  %s: %08x dokusu tablosuna eklendi
+%s: %d pictures, more than a solid holds	%s: %d resim, bir parçaya bu kadarı sığmaz
+%s: %d triangles in %d strips, %d strip vertices (was %d)	%s: %d üçgen, %d şerit, şeritlerde %d köşe (önceden %d)
+object %s: a placed copy from the whole car (edit the part itself), skipped	%s nesnesi: toplanmış araçtan bir kopya (parçanın kendisini düzenleyin), atlandı
+object %s: no faces, skipped	%s nesnesi: yüzü yok, atlandı
+  %s: its damage info does not match its old vertices, left as it was (dents off)	  %s: hasar bilgisi eski köşelerine uymuyor, olduğu gibi bırakıldı (göçük olmaz)
+  %s: damage keys moved over to %d vertices	  %s: hasar bilgisi %d köşeye aktarıldı
+nothing imported	hiçbir şey alınmadı
+section %d: %d instance boxes grown	bölüm %d: %d görünürlük kutusu büyütüldü
+light material %d does not fit a strip	ışık malzemesi %d şeride sığmıyor
+; pictures
+%s: no texture of that name in %s	%s: %s içinde bu adda doku yok
+%s: %s is %dx%d, the picture %dx%d (without --keep-size the texture takes the picture's size)	%s: %s %dx%d boyutunda, resim %dx%d (--keep-size olmadan doku resmin boyutunu alır)
+%s: the game draws it at its size in pixels, so it stays %dx%d (yours is %dx%d)	%s: oyun onu piksel piksel çizer, bu yüzden %dx%d kalır (sizinki %dx%d)
+%s: the file has no transparency; the texture's own was kept	%s: dosyada saydamlık yok; dokunun kendi saydamlığı korundu
+%s: 256 colours at %dx%d would pass what the game's texture memory takes; kept at 16	%s: %dx%d boyutunda 256 renk, oyunun doku belleğine sığmaz; 16 renkte bırakıldı
+%s is %dx%d, the picture %dx%d	%s %dx%d boyutunda, resim %dx%d
+%s is in no texture pack	%s hiçbir doku paketinde yok
+%s: %d bits a texel	%s: piksel başına %d bit
+%s: %d bits a texel cannot become %d	%s: piksel başına %d bit, %d bite çevrilemez
+textures of more than one pack	birden fazla paketin dokuları
+unchanged	değişmedi
+palette kept	palet korundu
+new palette	yeni palet
+new pixels	yeni pikseller
+now %dx%d, %d-bit: %s	şimdi %dx%d, %d bit: %s
+%s; %d textures sharing its pixels keep their colours (%d with colours of their own)	%s; piksellerini paylaşan %d doku kendi renklerini korur (kendi renkleri olan: %d)
+%s; %d textures sharing its pixels keep their colours	%s; piksellerini paylaşan %d doku kendi renklerini korur
+new palette, %d colours kept for the textures that share it	yeni palet, onu paylaşan dokular için %d renk korundu
+; the original back
+%s: number plate back to the game's own	%s: plaka yine oyunun kendi plakası
+put back as the game has them: %s	oyundaki hâline döndürüldü: %s
+menus: %s put back	menüler: %s geri yüklendi
+%s: an earlier version of this tool gave it %s's wheels, physics and sound; it is a converted car itself: convert it again	%s: bu programın eski bir sürümü ona %s aracının tekerleklerini, fiziğini ve sesini vermiş; kendisi de aktarılmış bir araç: onu yeniden aktarın
+%s: an earlier version of this tool changed it with %s; it goes back to the game's own	%s: bu programın eski bir sürümü onu %s ile birlikte değiştirmiş; oyunun kendi hâline dönüyor
+%s: the game's font has no %s	%s: oyunun yazı tipinde %s yok
+%s: the table is empty	%s: tablo boş
+; texts and menus
+@ is a line break, \\x80.. are pad buttons, %s and %d are filled in by the game.	@ satır sonudur, \\x80.. gamepad tuşlarıdır, %s ve %d yerlerini oyun doldurur.
+added	eklendi
+moved	taşındı
+; people and things
+%s: %d models changed, %d -> %d bytes	%s: %d model değişti, %d -> %d bayt
+%s: %d models, %d pictures -> %s	%s: %d model, %d resim -> %s
+; sounds
+Music files	Müzik dosyaları
+There is no sound bank %s.	%s adında ses bankası yok.
+current	şimdiki
+%s · %.2f s	%s · %.2f sn
+World Racing	Yarışlar
+Hot Pursuit	Kovalamaca
+Menu	Menü
+Menu/Racing	Menü ve yarışlar
+Always	Her zaman
+never	asla
+races without cops	polissiz yarışlar
+races with cops	polisli yarışlar
+the menus	menüler
+menus and races without cops	menüler ve polissiz yarışlar
+menus and every race	menüler ve tüm yarışlar
+cut short	yarıda kesilmiş
+%s: %d-byte samples are not supported	%s: %d baytlık örnekler desteklenmiyor
+it is not an effects bank	bu bir efekt bankası değil
+it is not the jukebox's file	bu, müzik kutusunun dosyası değil
+This music file has more than one category: only its sounds can be changed	Bu müzik dosyasında birden fazla kategori var: yalnızca sesleri değiştirilebilir
+The mode is one of the six	Çalma zamanı altı seçenekten biridir
+it is not a speech file	bu bir konuşma dosyası değil
+the speech's two files do not go together	konuşmanın iki dosyası birbirine uymuyor
+bank at %d: a clip of it stands for another one (not supported)	%d konumundaki banka: bir klibi başka bir klibin yerine geçiyor (desteklenmiyor)
+bank at %d would be too long	%d konumundaki banka fazla uzun olurdu
+%s: %d WAVs	%s: %d WAV
+%d WAVs -> %s	%d WAV -> %s
+no speech WAVs in %s (bankNNNN_..._clipNN.wav, or Speech\\<LANGUAGE> folders)	%s içinde konuşma WAV dosyası yok (bankNNNN_..._clipNN.wav veya Speech\\<LANGUAGE> klasörleri)
+%s: %s is no clip of it	%s: içinde %s adında klip yok
+%s: %d clips put in, %d as on the disc; from the disc's %s; %s	%s: %d klip kondu, %d klip diskteki gibi; diskten alınan: %s; %s
+copy (.orig)	kopya (.orig)
+files	dosyalar
+the files were that already	dosyalar zaten öyleydi
+written %s	yazıldı: %s
+%s: %s is no sound of it	%s: içinde %s adında ses yok
+%s: nothing changed (%d as they were)	%s: hiçbir şey değişmedi (öncekiyle aynı: %d)
+; the bank %s by %d KB (the sound chip has 2 MB for every bank loaded at once, and a race leaves about 270 KB of it free)	; banka %2$d KB %1$s (ses yongasında aynı anda yüklü tüm bankalar için 2 MB var, bir yarış bunun yaklaşık 270 KB’sini boş bırakır)
+grows	büyüyor
+shrinks	küçülüyor
+%s: %d changed, %d as they were%s	%s: %d değişti, %d öncekiyle aynı%s
+%d sounds changed	%d ses değişti
+; movies
+%s: not an AVI	%s: AVI değil
+%s: frame %d does not decode	%s: %d. kare çözülemiyor
+%dx%d is not in macroblocks	%dx%d 16’nın katı değil
+%s: %dx%d is not in macroblocks	%s: %dx%d 16’nın katı değil
+a frame does not fit (%d bytes)	bir kare sığmıyor (%d bayt)
+, sound %.1f s	, ses %.1f sn
+%s: %d frames %dx%d at %.3f fps%s -> %s	%s: %d kare, %dx%d, %.3f kare/sn%s -> %s
+%s has no %s	%s: %s yok
+%s: %d frames at %.2f fps -> %d frames at %g fps, %dx%d	%s: %d kare, %.2f kare/sn -> %d kare, %g kare/sn, %dx%d
+no WAV given: the movie's sound is silence	WAV verilmedi: film sessiz olur
+%s: %d key frames, %.1f MB of picture%s	%s: %d anahtar kare, %.1f MB görüntü%s
+%s is damaged in the program	%s programın içinde bozuk
+%s does not load: %s	%s yüklenemiyor: %s
+Whole, with black bars	Tamamı, siyah şeritlerle
+Fill, edges cut	Doldur, kenarları kes
+Stretch	Uzat
+FRAMES	KARE
+; cars from Underground
+position markers the target has not, added: %s	araçta olmayan konum işaretleri eklendi: %s
+%d position markers moved (%d light sprites onto the donor's lamps)	%d konum işareti taşındı (%d ışık donörün lambalarına)
+middle brake light: its light sprite on %s's high centre brake lamp (%.2f, %.2f, %.2f)	orta fren lambası: ışığı %s aracının yüksek orta fren lambasında (%.2f, %.2f, %.2f)
+middle brake light: %s has no centre brake lamp, its light sprite left out	orta fren lambası: %s aracında orta fren lambası yok, ışığı kaldırıldı
+menus: no %s, the name pictures stay	menüler: %s yok, ad resimleri kalıyor
+%s show it too	bunu gösterenler: %s
+%s shows it too	bunu gösteren: %s
+menus: %s has no name picture in its game, %s stays	menüler: %s için kendi oyununda ad resmi yok, %s kalıyor
+menus: %s's maker (%s) has no badge in its game, %s stays	menüler: %s markasının (%s) kendi oyununda amblemi yok, %s kalıyor
+menus: the badge %s stays: %s	menüler: %s amblemi kalıyor: %s
+menus: the strip icon %s stays: %s	menüler: şeritteki %s simgesi kalıyor: %s
+menus: %s from %s's	menüler: %2$s aracından alınan: %1$s
+it shows another car's	başka bir aracınkini gösteriyor
+menus: %s has no texts of its own (%s), they stay	menüler: %s için kendi metni yok (%s), eskiler kalıyor
+menus: %s now: %s, in %d languages	menüler: %s artık şöyle: %s, %d dilde
+%s has no car type record	%s: araç tipi kaydı yok
+%s has no car record	%s: araç kaydı yok
+%s has no skin of its own	%s: kendi kaplaması yok
+donor %s: wheels from its car record: x %.3f and %.3f, half track %.3f, z %.3f, radius %.3f	donör %s: tekerlekler araç kaydından: x %.3f ve %.3f, yarı iz %.3f, z %.3f, yarıçap %.3f
+skins: the donor's first %d paints	kaplamalar: donörün ilk %d boyası
+fit: the donor scaled %.3f to the target's wheelbase %.2f m	boyut: donör, hedefin %2$.2f m dingil mesafesine göre %1$.3f ölçeklendi
+; the paint slot as U1 composes it (door lines, trim, grilles) at %dx%d	; boya, Underground’un oluşturduğu gibi (kapı çizgileri, çıtalar, ızgaralar), %dx%d
+skin atlas %dx%d: %d pictures, %d swatches%s	kaplama sayfası %dx%d: %d resim, %d renk örneği%s
+lamps: brake lights at the vertex level %d of 31, as %s's own	lambalar: fren lambalarının parlaklığı 31 üzerinden %d, %s aracındaki gibi
+brake: the donor's stock disc and calliper where U1 puts them (its wheel's brake marker, %.1f cm in from the outer face), the disc a solid circle	frenler: donörün standart diski ve kaliperi Underground’un koyduğu yerde (tekerleğin dış yüzünden %.1f cm içeride), disk dolu bir daire
+ (%s has one tyre model: the rear ones drawn %.0f mm wide too)	 (%s aracının tek lastik modeli var: arkadakiler de %.0f mm genişlikte çizilir)
+tyres: as U1 draws them: %.3f m radius, %.0f / %.0f mm wide, the outer faces at %.3f / %.3f m%s	lastikler Underground’daki gibi: yarıçap %.3f m, genişlik %.0f / %.0f mm, dış yüzler %.3f / %.3f m%s
+collision: %s from %.2f x %.2f x %.2f m to %.2f x %.2f x %.2f m, with the body's box	çarpışma: %s boyutu %.2f x %.2f x %.2f m iken gövdeye göre %.2f x %.2f x %.2f m oldu
+collision: %s has no collision volume, nothing to fit	çarpışma: %s aracının çarpışma şekli yok, uydurulacak bir şey yok
+wheels: the donor's stock wheel in the skin; its see-through inner disc drawn as a solid circle	tekerlekler: donörün standart tekerleği kaplamada; saydam iç diski dolu bir daire olarak çizildi
+pictures changed: %s	değişen resimler: %s
+plate: %s's own plate (%.2f x %.2f m) on the marker, tilted %.0f degrees back	plaka: %s kendi plakasıyla (%.2f x %.2f m) işaretli yerinde, %.0f derece geriye yatık
+headlights	farlar
+brake lights	fren lambaları
+lamps: %s's %s are part of its body's picture, they do not change	lambalar: %s aracında %s gövde resminin bir parçası, değişmezler
+lamps: %s's brake lights OFF and broken at %.2f, so they are as much darker than ON as %s's own	lambalar: %s aracının kapalı ve kırık fren lambaları %.2f değerine karartıldı, yanan hâlinden farkı %s aracındaki kadar
+lamps: no picture of broken %s for %s, its OFF one at %.2f	lambalar: kırık %s resmi %s aracında yok, kapalı olanı %.2f parlaklıkla alındı
+%s: the wheels back to the game's own (%d values)	%s: tekerlekler yine oyunun kendi ayarında (%d değer)
+physics: only with the original size, not taken	fizik: yalnızca orijinal boyutuyla birlikte, alınmadı
+physics: %s has no car record, %s's stays	fizik: %s aracının kaydı yok, %s fiziği kalıyor
+physics: %s's own, as U1 has it: tyres, mass, size, centre of gravity, suspension, gearbox (%s, %d gears), engine (%d-%d rpm, peak torque %.3f), drag and downforce, steering %.2f, brakes %.2f, %s	fizik: %s aracının kendi fiziği, Underground’daki gibi: lastikler, kütle, boyut, ağırlık merkezi, süspansiyon, şanzıman (%s, %d vites), motor (%d-%d d/dk, en yüksek tork %.3f), hava direnci ve yere basma kuvveti, direksiyon %.2f, frenler %.2f, %s
+rear drive	arkadan çekiş
+front drive	önden çekiş
+four-wheel drive	dört çeker
+no speed limiter	hız sınırlayıcı yok
+speed limiter %.0f mph	hız sınırlayıcı %.0f mph
+%s: %d values changed (the wheels moved to the donor's%s)	%s: %d değer değişti (tekerlekler donörünkilerin yerine taşındı%s)
+plate: %s has no plate picture of its own, it stays	plaka: %s aracının kendi plaka resmi yok, eskisi kalıyor
+plate: %s's number plate on %s (%s)	plaka: %s plakası %s üzerinde (%s)
+swatches: no SkinInfo for %s, the car select's colours stay	renk örnekleri: %s için SkinInfo yok, araç seçimindeki renkler kalıyor
+swatches: %s	renk örnekleri: %s
+engine sound: no %s record, not taken	motor sesi: %s kaydı yok, alınmadı
+engine sound: not taken (%s)	motor sesi: alınmadı (%s)
+engine sound: %s has no Underground engine bank, %s's stays	motor sesi: %s aracının Underground’da motor bankası yok, %s sesi kalıyor
+engine sound: %s's bank has fewer than four loops, not taken	motor sesi: %s bankasında dörtten az ses var, alınmadı
+engine sound: the middle bands play %s	motor sesi: orta devirlerde çalanlar: %s
+%s: vertices of %d bytes	%s: %d baytlık köşeler
+%s: not an engine table	%s: motor tablosu değil
+%s: no voice plays sample %d	%s: örnek %d hiçbir seste çalınmıyor
+no bank %s	%s adında banka yok
+%s has no %s%s	%s: %s%s yok
+%s: no pitch for %s	%s: %s için ses perdesi yok
+names %s / %s	adlar %s / %s
+specs %g bhp, 0-60 %s s, %g mph	değerler %g bg, 0-60: %s sn, %g mph
+%s has no body	%s: gövdesi yok
+at their own rate (%s Hz)	kendi örnekleme hızında (%s Hz)
+resampled to %d..%d Hz to fit the sound memory	ses belleğine sığması için örnekleme hızı %d..%d Hz’e düşürüldü
+%s the low loop	%s alt döngü
+%s the high loop	%s üst döngü
+engine sound: %s's (C%dU%d, %s and %s), %d loops, %d bytes of %d room, %s	motor sesi: %s (C%dU%d, %s ve %s), %d döngü, %d bayt, yer %d bayt, %s
+engine sound: the port plays Underground's own pitch (SOUND\\%s.PIT); the PS2's line in cents is off it by %.0f cents on average (worst voice %s %.0f): scale %d, detunes %s; gains %s	motor sesi: port, Underground’un kendi ses perdesini çalar (SOUND\\%s.PIT); PS2’ninki bundan ortalama %.0f sent sapar (en kötüsü %s, %.0f): ölçek %d, kaydırmalar %s; ses düzeyleri %s
+engine sound: %s -> SOUND\\%s for %s	motor sesi: %s -> SOUND\\%s, kullanan: %s
+%s: the file %08x lies past the archive's end	%s: %08x dosyası arşivin sonunun ötesinde
+car records not read (%s): names from the program only	araç kayıtları okunamadı (%s): adlar yalnızca programdan alındı
+%s: %d files, %d named, %d by what they hold	%s: %d dosya, %d tanesi adlı, %d tanesi içeriğine göre adlandırıldı
+it cannot be unpacked, it is damaged	açılamıyor, bozuk
+unpacked to %s	açıldığı yer: %s
+unused: %s	kullanılmıyor: %s
+%s is cut short	%s yarıda kesilmiş
+%s: its list of files is damaged	%s: dosya listesi bozuk
+the image's archive names other files than data\\index.txt: it is not the disc the game was installed from (%d entries against %d)	görüntünün arşivinde data\\index.txt içindekilerden başka dosyalar var: oyun bu diskten kurulmamış (%d kayıt, burada %d)
+%s is missing from data	%s: data içinde yok
+… and %d more	… ve %d tane daha
+the disc's list of files would be of another size (%d instead of %d)	diskin dosya listesinin boyutu farklı olurdu (%2$d yerine %1$d)
+; more than a single-layer DVD holds (%d)	; tek katmanlı bir DVD’nin alabileceğinden fazla (%d)
+archive: %d files, %d sectors (was %d); the image %d sectors (was %d)%s	arşiv: %d dosya, %d sektör (önceden %d); görüntü %d sektör (önceden %d)%s
+differs: %08x %s	farklı: %08x %s
+read back: %d archive entries, %d differ; boot files %s	geri okundu: %d arşiv kaydı, %d farklı; önyükleme dosyaları: %s
+%s: %s is %dx%d; a PS2 draws at most %d a side	%s: %s %dx%d boyutunda; PS2 bir kenarı en fazla %d olan resimleri çizer
+%s +%d KB	%s +%d KB
+%d of %s's pictures showed another's: they have pixels of their own now	%2$s aracının %1$d resmi başkasının piksellerini gösteriyordu: artık kendi pikselleri var
+%d pictures of other cars showed %s's: they have pixels of their own now and look as they did	diğer araçların %d resmi %s piksellerini gösteriyordu: artık kendi pikselleri var ve eskisi gibi görünüyorlar
+warning: %s	uyarı: %s
+Files: %d of %d	Dosyalar: %d / %d
+Search	Ara
+Nothing of that name	Bu adda bir şey yok
+; the PS2 and the PC port
+MODE	MOD TÜRÜ
+PC port	PC portu
+Port	Port
+The game has 128 MB of memory (port 0.20 and later), pictures go up to 2048 a side, the jukebox takes any number of tracks. Larger pictures of the menus and the HUD go into data\\replace: the port draws them sharper.	Oyunun 128 MB belleği var (port 0.20 ve sonrası), resimler kenar başına 2048’e kadar çıkar, müzik kutusu istediğiniz kadar şarkı alır. Menülerin ve HUD’un daha büyük resimleri data\\replace içine gider: port onları daha keskin çizer.
+check the limits	sınırları denetle
+Limits of the port	Portun sınırları
+Everything fits the PC port.	Her şey PC portuna sığıyor.
+limits: %s	sınırlar: %s
+limits: not checked (%s)	sınırlar: denetlenmedi (%s)
+memory bar: not counted (%s)	bellek çubuğu: hesaplanmadı (%s)
+%s over the limits of the PC port:\n\n%s%s	%s PC portunun sınırlarını aşıyor:\n\n%s%s
+%s over the PS2's limits:\n\n%s%s\n\nFor the PC port choose its mode in Settings: it has more room.	%s PS2’nin sınırlarını aşıyor:\n\n%s%s\n\nPC portu için Ayarlar’dan mod türünü değiştirin: orada daha çok yer var.
+%s is %dx%d; the port draws at most %d a side	%s %dx%d boyutunda; port bir kenarı en fazla %d olan resimleri çizer
+the car files grew by %.1f MB, the game has %d MB of memory in the port and takes about %d MB itself (most: %s)	araç dosyaları %.1f MB büyüdü; portta oyunun %d MB belleği var, yaklaşık %d MB’ını kendisi kullanır (en çok: %s)
+the game itself, about	oyunun kendisi, yaklaşık
+Game memory	Oyun belleği
+the game itself and what the car files grew by	oyunun kendisi ve araç dosyalarının artışı
+the car is %.1f MB larger; in the port the game has %d MB of memory	araç %.1f MB büyüdü; portta oyunun %d MB belleği var
+%s grows by %d KB (in the port the game has %d MB of memory)	%s %d KB büyüyor (portta oyunun %d MB belleği var)
+; the bodies drawn from further away
+%s: made of the near body, %d triangles	%s: yakın gövdeden yapıldı, %d üçgen
+Far bodies	Uzak gövdeler
+Your body is in the near view only. From further away the game still draws the old one: %s.\n\nMake the far bodies of yours? They get about as many triangles as the old ones had.	Gövdeniz yalnızca yakından görünür. Uzaktan oyun hâlâ eskisini çizer: %s.\n\nUzak gövdeler sizinkinden yapılsın mı? Üçgen sayıları yaklaşık eskilerinki kadar olur.
+; mods put together with what is there
+%s: put together with what was changed there already	%s: orada önceden değişenlerle birleştirildi
+%s: changed by both, the mod's is taken: %s	%s: ikisi de değiştirmiş, modunki alındı: %s
+%s: this mod's changes are out, the later ones stay	%s: bu modun değişiklikleri çıkarıldı, sonrakiler kaldı
+together with a change	bir değişiklikle birlikte
+\n\nChanged already, and put together with the mod: %d. What the mod changed goes in, the rest of your changes and of the other mods stays.	\n\nÖnceden değişmiş ve modla birleştirilecek: %d. Modun değiştirdikleri girer, kalan değişiklikleriniz ve diğer modlar kalır.
+; sharper pictures for the port
+sharper picture %s	keskin resim: %s
+%s: %dx%d in the port, the game's picture stays %dx%d (%s)	%s: portta %dx%d, oyunun resmi %dx%d kalıyor (%s)
+the port draws a sharper one: %d x %d (data\\%s); click it to see both	port daha keskinini çiziyor: %d x %d (data\\%s); ikisini görmek için tıklayın
+These PNGs are not the size of their pictures:\n\n%s%s\n\nYes: the pictures take the new size (sharper, and the file grows; the game has %d MB of memory in the port).\nNo: leave these out.	Bu PNG dosyaları resimlerinin boyutunda değil:\n\n%s%s\n\nEvet: resimler yeni boyutu alır (daha keskin, ama dosya büyür; portta oyunun %d MB belleği var).\nHayır: bu dosyalar alınmaz.
+take %d sharper pictures for the port	port için %d keskin resim al
+The port draws these pictures sharper; they lie in data\\replace. The PS2 does not see them.	Port bu resimleri daha keskin çizer; data\\replace içindedirler. PS2 onları görmez.
+Take out the sharper pictures of %s, %d of them? The port draws the game's own again. This is done at once, without Save to game.	%s içindeki keskin resimler (%d) çıkarılsın mı? Port yine oyunun kendi resimlerini çizer. Bu, “Oyuna kaydet” beklenmeden hemen yapılır.
+; a car's colours
+Black	Siyah
+White	Beyaz
+Silver	Gümüş
+Orange	Turuncu
+Yellow	Sarı
+Gold	Altın
+Brown	Kahverengi
+Light Green	Açık yeşil
+Light Blue	Açık mavi
+%d of %d	%d / %d
+Not in the game	Oyunda yok
+NFS Edition (PC)	NFS Edition (PC)
+Extra (PC)	Ek (PC)
+Minimap:	Mini harita:
+3D	3D
+2D	2D
+Fixed	Tüm pist
+On	Açık
+At the bottom (PC port)	Altta (PC portu)
+The game's own code draws the minimap: it cannot be moved, its colours are on the right. The marks on it are an example. In the PC port it goes to the bottom by Options > HUD > Minimap Position.	Mini haritayı oyunun kendi kodu çizer: taşınamaz, renkleri sağdadır. Üzerindeki işaretler örnektir. PC portunda Options > HUD > Minimap Position ile alta alınır.
+MINIMAP COLOURS	MİNİ HARİTA RENKLERİ
+Choose the colour	Rengi seç
+Road	Yol
+Ground	Zemin
+You	Siz
+Rivals	Rakipler
+Roadblocks	Barikatlar
+Start	Başlangıç
+Ghost	Hayalet
+Player 2	2. oyuncu
+You (cop)	Siz (polis)
+Chased car	Kovalanan araç
+Original colours	Orijinal renkler
+The road and the ground change on all tracks at once, on the PS2 too. The marks change in the PC port only, from version 0.21.	Yol ve zemin her pistte değişir, PS2’de de. İşaretler yalnızca PC portunda, 0.21 sürümünden itibaren değişir.
+They change on all tracks at once. The colours of the cars and the other marks are in the game's code: only the PC port can have others, and they are here when the mods are for the port.	Her pistte değişirler. Araçların ve diğer işaretlerin renkleri oyunun kodundadır: yalnızca PC portunda farklı olabilirler; mod türü PC portu olduğunda burada görünürler.
+colour of the minimap	mini harita rengi
+the minimap in the game's own colours	mini harita oyunun kendi renklerinde
+colour of the minimap's road	mini haritadaki yolun rengi
+colour of the minimap's ground	mini haritanın zemin rengi
+colours of the minimap's marks	mini haritadaki işaretlerin renkleri
+This game has no pictures of the minimap.	Bu oyunda mini haritanın resimleri yok.
+ (PC)	 (PC)
+The PC port adds this colour: turn on Options > Extras > Extra Cars & Liveries in the game. A picture you change goes into data/replace.	Bu rengi PC portu ekler: oyunda Options > Extras > Extra Cars & Liveries seçeneğini açın. Değiştirdiğiniz resim data/replace içine gider.
+This skin is in the game's files, but no car shows it.	Bu kaplama oyunun dosyalarında var, ama hiçbir araç onu göstermiyor.
+This car has %d colours already, the most the game takes.	Bu aracın zaten %d rengi var, oyun en fazla bu kadarını alır.
+Copy to the car's colours	Aracın renklerine kopyala
+Copy to the normal colours	Normal renklere kopyala
+Copy to the HP version	HP sürümüne kopyala
+You choose a copy in the car select, on the PS2 too, and the rivals drive in it.	Kopyayı araç seçiminde seçersiniz, PS2’de de; rakipler de onunla sürer.
+This is the NFS Edition that the PC port adds: turn on Options > Extras > Extra Cars & Liveries in the game. A picture you change goes into data/replace.	Bu, PC portunun eklediği NFS Edition: oyunda Options > Extras > Extra Cars & Liveries seçeneğini açın. Değiştirdiğiniz resim data/replace içine gider.
+The NFS Edition that the PC port adds drives by these numbers too, with a little more power at high revs.	PC portunun eklediği NFS Edition da bu sayılarla sürer, yalnızca yüksek devirde biraz daha güçlüdür.
+Add a colour	Renk ekle
+Add a colour: %d more fit	Renk ekle: %d tane daha sığar
+Auto	Otomatik
+Gloss	Parlak
+Metallic	Metalik
+Pearl	Sedef
+Colour	Renk
+Colour %d	Renk %d
+The colours of this skin cannot be told apart.	Bu kaplamanın renkleri ayırt edilemiyor.
+No paint was found on this skin.	Bu kaplamada gövde boyası bulunamadı.
+Colours the police radio names:	Polis telsizinin adını söylediği renkler:
+Shine	Işıltı
+Police radio: %s	Polis telsizi: %s
+The police will not name this colour	Polis bu rengin adını söylemez
+shine: %s	ışıltı: %s
+The port shows its own sharper picture of this skin instead: data/%s	Port bunun yerine bu kaplamanın kendi keskin resmini gösterir: data/%s
+Delete this colour	Bu rengi sil
+Original colour	Orijinal renk
+New colour	Yeni renk
+Copy of the skin in view	Ekrandaki kaplamanın kopyası
+It is made from the skin in view and can be changed afterwards. You choose it in the car select, and the rivals drive in it too.	Ekrandaki kaplamadan yapılır, sonradan değiştirilebilir. Onu araç seçiminde seçersiniz, rakipler de onunla sürer.
+On the PS2 a game for two shows the first 8 colours of a car.	PS2’de iki kişilik oyun bir aracın yalnızca ilk 8 rengini gösterir.
+colour %d of %s	renk %d: %s
+new colour %d of %s	yeni renk %d: %s
+one more colour of %s	bir renk daha: %s
+colour %d of %s taken away	silinen renk %d: %s
+colour %d of %s as the original	orijinal renk %d: %s
+%s: %d added colours taken away	%s: eklenen %d renk silindi
+%s has %d colours, the most the game takes	%s: %d rengi var, oyun en fazla bu kadarını alır
+%s takes no more colours	%s başka renk almaz
+%s has a colour %d	%s: renk %d zaten var
+%s: colour %d is the game's own	%s: renk %d oyunun kendi rengi
+%s: no free number for one more colour	%s: bir renk daha için boş numara yok
+%s: no colours of cars in it	%s: içinde araç rengi yok
+%s: no such picture	%s: böyle bir resim yok

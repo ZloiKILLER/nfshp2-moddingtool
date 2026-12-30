@@ -566,3 +566,224 @@ fn a_conversion_is_what_was_made_until_the_shared_files_change() {
     assert!(edits::car_back(data, "BMWM5", &["BMWM5".into()], &Of::default(), &mut |_| ()).unwrap());
     assert!(!c.keys().contains(&"convert|BMWM5".to_string()));
 }
+
+// ---- a car's colours -----------------------------------------------------------------------------------------------------------
+
+use hp2::colour::{self, Gloss};
+use hp2::edits::Paint;
+
+const DEEP_RED: [u8; 3] = [100, 10, 10];
+const TEAL: [u8; 3] = [10, 90, 90];
+impl Case {
+    fn main(&self, model: &str, n: i32) -> [u8; 3] {
+        edits::skins(&self.g.data, model).unwrap().mains(n)[0].rgb
+    }
+    /// A skin's main colour made another.
+    fn paint(&self, model: &str, n: i32, c: [u8; 3], gloss: Option<Gloss>) -> Option<hp2::stage::Laid> {
+        let from = edits::colour(&self.g.data, model, n).unwrap().mains[0].rgb;
+        edits::set_colour(&self.g.data, model, n, &Paint { to: vec![(from, c)], gloss }, &Of::default()).unwrap()
+    }
+    fn now(&self, rel: &str) -> stage::Bytes {
+        stage::read(&self.g.path(rel)).unwrap()
+    }
+    fn label(&self, t: &str, n: i32) -> colour::Label {
+        colour::label_of(&self.now(GLB), t, n).unwrap().unwrap()
+    }
+    fn list(&self, t: &str) -> Vec<i8> {
+        car::records(&self.now(GLB)).unwrap().into_iter().find(|r| r.name() == t).unwrap().available_skins()
+    }
+    fn changed(&self) -> BTreeMap<String, BTreeSet<What>> {
+        names::changed(&self.g.data, &names::cars(&self.g.data, Stats::load(&self.g.data, stage::read).ok().as_ref())).unwrap()
+    }
+    /// The pictures of every texture of a file but those of one skin.
+    fn others(&self, rel: &str, but: &str) -> Vec<(String, Option<Pic>)> {
+        let b = self.now(rel);
+        let all = tex::read_textures(&b).into_iter().filter(|t| t.name != but && t.name != format!("{but}B"));
+        all.map(|t| (t.name.clone(), tex::shown(&t, &b, 0))).collect()
+    }
+}
+
+#[test]
+fn a_ready_colour_painted_another() {
+    let Some(c) = case(&["BMWM5", "ELISE"]) else { return };
+    let (was, rest) = (c.main("BMWM5", 1), c.others(TEX, "BMWM5_SKIN1"));
+    c.paint("BMWM5", 1, DEEP_RED, None).unwrap();
+    assert_eq!((c.main("BMWM5", 1), c.label("BMWM5", 1).paint), (DEEP_RED, colour::UNSPOKEN));
+    assert!(c.others(TEX, "BMWM5_SKIN1") == rest);
+    // the small picture is of the same paint
+    let small = |c: &Case| { let b = c.now(TEX); tex::decode(tex::read_textures(&b).iter().find(|t| t.name == "BMWM5_SKIN1B").unwrap(), &b).unwrap() };
+    let near = |p: &Pic, to: [u8; 3]| p.pixels().filter(|x| (0..3).all(|k| x[k].abs_diff(to[k]) <= 4)).count() * 4 > p.w * p.h;
+    assert!(near(&small(&c), DEEP_RED));
+    // another try is made from the game's paint, not from the last one
+    let red = small(&c);
+    c.paint("BMWM5", 1, TEAL, Some(Gloss::Pearl)).unwrap();
+    assert_eq!((c.main("BMWM5", 1), Gloss::of(c.label("BMWM5", 1).light)), (TEAL, Some(Gloss::Pearl)));
+    let shown = edits::colour(&c.g.data, "BMWM5", 1).unwrap();
+    assert_eq!((shown.mains[0].rgb, &shown.paint.to[..], shown.paint.gloss), (was, &[(was, TEAL)][..], Some(Gloss::Pearl)));
+    c.paint("BMWM5", 1, DEEP_RED, None).unwrap();
+    assert!(small(&c) == red);
+    assert_eq!(c.keys(), ["paint|BMWM5|1"]);
+    assert_eq!(c.changed(), [("BMWM5".to_string(), [What::Pictures].into())].into());
+    // its own colour again: no edit
+    assert!(c.paint("BMWM5", 1, was, None).is_none());
+    assert!(c.keys().is_empty());
+}
+
+#[test]
+fn only_another_gloss() {
+    let Some(c) = case(&["BMWM5"]) else { return };
+    let was = c.label("BMWM5", 1);
+    edits::set_colour(&c.g.data, "BMWM5", 1, &Paint { to: vec![], gloss: Some(Gloss::Pearl) }, &Of::default()).unwrap().unwrap();
+    assert_eq!(c.label("BMWM5", 1), was.lit(Gloss::Pearl, [0; 3]));
+    assert!(!stage::changed(&c.g.path(TEX)));
+}
+
+/// A colour of one's own has no word on the police radio, whatever is done to it; one of the radio's has its own again.
+#[test]
+fn the_word_goes_and_comes_back_with_the_colour() {
+    let Some(c) = case(&["CLK_GTR"]) else { return };
+    let yellow = colour::RADIO.iter().find(|s| s.name == "Yellow").unwrap();
+    let was = c.label("CLK_GTR", 1);
+    let word = |n: i32| {
+        let s = edits::colour(&c.g.data, "CLK_GTR", n).unwrap();
+        (c.label("CLK_GTR", n).paint, s.named(&s.paint))
+    };
+    let n = edits::add_colour(&c.g.data, "CLK_GTR", 1, &Paint::default(), &Of::default()).unwrap();
+    assert_eq!(word(n).0, was.paint, "a copy is called as what it is a copy of");
+    c.paint("CLK_GTR", n, edits::unseen(yellow.rgb()), None).unwrap();
+    assert_eq!(word(n), (yellow.paint, Some("Yellow")));
+    c.paint("CLK_GTR", n, TEAL, None).unwrap();
+    assert_eq!(word(n), (colour::UNSPOKEN, None));
+    c.s.commit().unwrap();
+    // only the shine: still no word, and the light is a green one's, not the first at hand
+    edits::set_colour(&c.g.data, "CLK_GTR", n, &Paint { to: vec![], gloss: Some(Gloss::Plain) }, &Of::default()).unwrap().unwrap();
+    assert_eq!((word(n), c.label("CLK_GTR", n).light), ((colour::UNSPOKEN, None), colour::Label::new(&[edits::seen(TEAL)], Some(Gloss::Plain)).light));
+    c.paint("CLK_GTR", n, edits::unseen(yellow.rgb()), None).unwrap();
+    assert_eq!(word(n), (yellow.paint, Some("Yellow")));
+}
+
+#[test]
+fn a_colour_added_painted_and_taken_away() {
+    let Some(c) = case(&["CLK_GTR"]) else { return };
+    let from = data().unwrap();
+    let was = c.main("CLK_GTR", 1);
+    let add = |to: [u8; 3]| edits::add_colour(&c.g.data, "CLK_GTR", 1, &Paint { to: vec![(was, to)], gloss: None }, &Of::default()).unwrap();
+    assert_eq!((add(DEEP_RED), add(TEAL)), (3, 4));
+    assert_eq!((c.list("CLK_GTR"), c.list("CLK_GTRHP")), (vec![1, 3, 4], vec![2]));
+    assert_eq!((c.main("CLK_GTR", 3), c.main("CLK_GTR", 4)), (DEEP_RED, TEAL));
+    assert_eq!(c.label("CLK_GTR", 3).name, "Red");
+    // painted again it is the same edit, in its place, made of the skin it is a copy of
+    let shown = edits::colour(&c.g.data, "CLK_GTR", 3).unwrap();
+    assert_eq!((shown.of, shown.mains[0].rgb), (1, was));
+    c.paint("CLK_GTR", 3, [12, 100, 12], None).unwrap();
+    assert_eq!(c.keys(), ["colour|CLK_GTR|3", "colour|CLK_GTR|4"]);
+    assert_eq!((c.main("CLK_GTR", 3), c.main("CLK_GTR", 4)), ([12, 100, 12], TEAL));
+    assert_eq!(c.changed(), [("CLK_GTR".to_string(), [What::Pictures].into())].into());
+    c.s.commit().unwrap();
+    assert_eq!(changed_files(&c.g.data), [GLB]);
+    // a saved one is painted by an edit of its own, and taken away
+    c.paint("CLK_GTR", 4, DEEP_RED, None).unwrap();
+    assert_eq!((c.keys(), c.main("CLK_GTR", 4)), (vec!["paint|CLK_GTR|4".to_string()], DEEP_RED));
+    edits::drop_colour(&c.g.data, "CLK_GTR", 4, &Of::default()).unwrap();
+    assert_eq!((c.keys(), c.list("CLK_GTR")), (vec!["colour|CLK_GTR|4".to_string()], vec![1, 3]));
+    edits::drop_colour(&c.g.data, "CLK_GTR", 3, &Of::default()).unwrap();
+    c.s.commit().unwrap();
+    assert!(c.g.read(GLB).unwrap() == *disc(&from, GLB));
+    assert!(changed_files(&c.g.data).is_empty());
+    assert!(edits::drop_colour(&c.g.data, "CLK_GTR", 1, &Of::default()).is_ok(), "nothing added there: nothing done");
+    assert!(c.keys().is_empty());
+}
+
+#[test]
+fn an_added_colour_not_saved_goes_with_all_that_was_done_to_it() {
+    let Some(c) = case(&["CLK_GTR"]) else { return };
+    let n = edits::add_colour(&c.g.data, "CLK_GTR", 1, &Paint::default(), &Of::default()).unwrap();
+    // a copy as it is
+    let s = edits::skins(&c.g.data, "CLK_GTR").unwrap();
+    assert!(s.picture(n) == s.picture(1));
+    // a picture from a file lies in GLOBALB, over the paint
+    edits::skin(&c.g.data, "CLK_GTR", n, &c.png("X", RED, 512, 320), &Of::default()).unwrap().unwrap();
+    assert!(!stage::changed(&c.g.path(TEX)));
+    let shown = edits::colour(&c.g.data, "CLK_GTR", n).unwrap();
+    assert_eq!((shown.of, shown.mains[0].rgb), (n, [200, 10, 10]));
+    // painted over it
+    c.paint("CLK_GTR", n, TEAL, None).unwrap();
+    assert_eq!((c.main("CLK_GTR", n), c.keys().len()), (TEAL, 3));
+    edits::drop_colour(&c.g.data, "CLK_GTR", n, &Of::default()).unwrap();
+    assert!(c.keys().is_empty());
+    c.s.undo();
+    assert_eq!((c.main("CLK_GTR", n), c.keys().len()), (TEAL, 3));
+}
+
+#[test]
+fn a_skin_another_shows_is_painted_alone() {
+    let Some(c) = case(&["VAUXHALL"]) else { return };
+    let rest = c.others(TEX, "VAUXHALL_SKIN3");
+    c.paint("VAUXHALL", 3, TEAL, None).unwrap();
+    assert!(c.others(TEX, "VAUXHALL_SKIN3") == rest);
+    let rest = c.others(TEX, "VAUXHALL_SKIN9");
+    c.paint("VAUXHALL", 9, DEEP_RED, None).unwrap();
+    assert!(c.others(TEX, "VAUXHALL_SKIN9") == rest);
+    assert_eq!((c.main("VAUXHALL", 3), c.main("VAUXHALL", 9)), (TEAL, DEEP_RED));
+    c.s.commit().unwrap();
+    assert!(c.back("VAUXHALL", &["VAUXHALL", "VAUXHALLHP"]));
+    c.s.commit().unwrap();
+    assert!(changed_files(&c.g.data).is_empty());
+}
+
+#[test]
+fn a_colour_or_a_whole_car_as_the_original() {
+    let Some(c) = case(&["CLK_GTR", "DIABLO"]) else { return };
+    let from = data().unwrap();
+    // (the Diablo's second is its NFS Edition's too)
+    c.paint("DIABLO", 2, TEAL, None).unwrap();
+    c.paint("DIABLO", 1, DEEP_RED, None).unwrap();
+    assert_eq!((c.label("DIABLO", 2), c.label("DIABLO", 2).name), (c.label("DIABLOHP", 2), "Green".to_string()));
+    c.set("DIABLO", "x", &[("Mass", 1.9)]).unwrap();
+    edits::add_colour(&c.g.data, "CLK_GTR", 1, &Paint::default(), &Of::default()).unwrap();
+    edits::add_colour(&c.g.data, "DIABLO", 1, &Paint::default(), &Of::default()).unwrap();
+    c.s.commit().unwrap();
+    let is = |m: &str, n: i32| edits::colour_changed(&c.g.data, m, n).unwrap();
+    assert!(is("DIABLO", 2) && is("DIABLO", 1) && !is("DIABLO", 3));
+    // one
+    assert!(edits::colour_back(&c.g.data, "DIABLO", 2, &Of::default()).unwrap());
+    assert!(!is("DIABLO", 2) && is("DIABLO", 1));
+    assert!(!edits::colour_back(&c.g.data, "DIABLO", 3, &Of::default()).unwrap());
+    c.s.commit().unwrap();
+    // the whole car: the other's added colour stays
+    assert!(c.back("DIABLO", &["DIABLO", "DIABLOHP"]));
+    c.s.commit().unwrap();
+    assert_eq!((c.list("DIABLO").len(), c.list("CLK_GTR")), (6, vec![1, 3]));
+    assert_eq!((changed_files(&c.g.data), c.mass("DIABLO")), (vec![GLB.to_string()], hp2::physics::Values::read(&car::records(&disc(&from, GLB)).unwrap().into_iter().find(|r| r.name() == "DIABLO").unwrap().raw).get("Mass")));
+    assert!(c.back("CLK_GTR", &["CLK_GTR", "CLK_GTRHP"]));
+    c.s.commit().unwrap();
+    assert!(changed_files(&c.g.data).is_empty());
+}
+
+#[test]
+fn the_police_and_the_traffic_are_only_painted() {
+    let Some(c) = case(&["CROWNVIC", "PICKUP"]) else { return };
+    for m in ["CROWNVIC", "PICKUP"] {
+        let was = c.label(m, 1);
+        c.paint(m, 1, DEEP_RED, Some(Gloss::Metallic)).unwrap();
+        let is = c.label(m, 1);
+        assert_eq!((c.main(m, 1), is.paint, is.square, &is.name), (DEEP_RED, was.paint, was.square, &was.name));
+        assert_eq!(Gloss::of(is.light), Some(Gloss::Metallic));
+        assert!(edits::add_colour(&c.g.data, m, 1, &Paint::default(), &Of::default()).is_err());
+    }
+    assert_eq!(c.keys().len(), 2);
+}
+
+#[test]
+fn who_shows_a_cars_lamps_gets_its_own_look_back_with_them() {
+    let Some(c) = case(&["BMWZ8", "BMWM5"]) else { return };
+    // (the Elise's headlight is the Z8's in a palette of its own)
+    let elise = |c: &Case| { let b = c.now(TEX); tex::shown(tex::read_textures(&b).iter().find(|t| t.name == "ELISE_HEADLIGHT").unwrap(), &b, 0).unwrap() };
+    let was = elise(&c);
+    c.put_pictures(&[c.png("BMWZ8_HEADLIGHT", RED, 32, 32)]).unwrap();
+    c.paint("BMWM5", 1, TEAL, None).unwrap();
+    c.s.commit().unwrap();
+    assert!(c.back("BMWZ8", &["BMWZ8", "BMWZ8HP"]));
+    assert!(elise(&c) == was);
+    assert_eq!(c.main("BMWM5", 1), TEAL);
+}

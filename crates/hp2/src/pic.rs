@@ -33,6 +33,11 @@ impl Pic {
     pub fn map(&self, f: impl Fn([u8; 4]) -> [u8; 4]) -> Pic {
         Pic { w: self.w, h: self.h, px: self.pixels().flat_map(f).collect() }
     }
+    /// With the alpha of another picture, at this one's size.
+    pub fn alpha_of(&mut self, of: &Pic) {
+        let alpha = of.map(|c| [c[3]; 4]).scaled(self.w, self.h);
+        self.px.iter_mut().skip(3).step_by(4).zip(alpha.px.iter().skip(3).step_by(4)).for_each(|(a, b)| *a = *b);
+    }
     pub fn min_alpha(&self) -> u8 {
         self.px.iter().skip(3).step_by(4).copied().min().unwrap_or(255)
     }

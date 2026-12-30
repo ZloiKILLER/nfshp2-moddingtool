@@ -1,8 +1,9 @@
 //! Two changes of one game file put together: a mod holds whole files, and two skins of different cars are both a whole
 //! CARS/TEXTURES.tex. What each changed is told from the original they were both made over: a picture by picture, a text by
-//! text, and the rest chunk by chunk.
+//! text, the colours added to cars one by one, a texture pack one of them added as a whole, and the rest chunk by chunk.
 
 use crate::chunk::*;
+use crate::colour;
 use crate::restore::picture_back;
 use crate::tex::{self, Texture};
 use crate::text::LangFile;
@@ -33,6 +34,21 @@ pub fn merge(base: &[u8], mine: &[u8], theirs: &[u8], wins: Wins) -> Option<Merg
     if let (Ok(b), Ok(m), Ok(t)) = (LangFile::read(base), LangFile::read(mine), LangFile::read(theirs)) {
         return Some(texts(&b, m, &t, wins));
     }
+    // colours added to cars make a file longer: they are put aside, and laid into what comes out
+    let lifted = [base, mine, theirs].map(colour::lift);
+    if lifted.iter().any(Option::is_some) {
+        let [base, mine, theirs] = std::array::from_fn(|i| lifted[i].clone().unwrap_or_else(|| colour::Lifted::none([base, mine, theirs][i])));
+        let mut m = merge(&base.plain, &mine.plain, &theirs.plain, wins)?;
+        let (bytes, lost) = colour::lay_back(m.bytes, &base, mine, theirs).ok()?;
+        m.both.extend(lost);
+        return Some(Merged { bytes, ..m });
+    }
+    if let Some(aside) = packs_aside([base, mine, theirs]) {
+        let ([base, mine, theirs], packs) = aside?;
+        let mut m = merge(base, mine, theirs, wins)?;
+        lay_packs(&mut m, packs, wins);
+        return Some(m);
+    }
     let mut both = Vec::new();
     let mut out = Vec::with_capacity(mine.len());
     chunks_of(&mut Sides { base, mine, theirs, wins, both: &mut both }, [(0, base.len()), (0, mine.len()), (0, theirs.len())], &mut out)?;
@@ -56,6 +72,83 @@ fn texts(base: &LangFile, mut mine: LangFile, theirs: &LangFile, wins: Wins) -> 
     }
     Merged { bytes: mine.build(), both }
 }
+
+// ---- texture packs a mod added -------------------------------------------------------------------------------------------------
+
+/// Packs are laid at round places of a file: an empty chunk smaller than that before each.
+const ROUND: usize = 128;
+const EMPTY: u32 = 0;
+
+/// A texture pack at the end of a file: its name, its place in a line of ROUND bytes, and all of it.
+type AtEnd<'a> = (String, usize, &'a [u8]);
+
+/// Three files without the packs at their ends that not all of them have (a mod's own pictures), and those packs. None: there
+/// are no such packs. Some(None): there are, and they cannot be told from the rest.
+#[allow(clippy::type_complexity)]
+fn packs_aside<'a>(files: [&'a [u8]; 3]) -> Option<Option<([&'a [u8]; 3], [Vec<AtEnd<'a>>; 3])>> {
+    // each file's chunks, and which of them are the packs at its end (a file of nothing but packs has none)
+    let read = |b: &[u8]| {
+        let all = all_chunks(b).ok().filter(|c| c.last().is_some_and(|c| c.end() == b.len()))?;
+        let from = all.iter().rposition(|c| c.id != tex::PACK && c.id != EMPTY).map_or(all.len(), |i| i + 1);
+        let ends: Vec<(usize, String)> = (from..all.len()).filter(|i| all[*i].id == tex::PACK).map(|i| Some((i, tex::pack_name(b, &all[i])?))).collect::<Option<_>>()?;
+        Some((all, ends))
+    };
+    let read = [read(files[0])?, read(files[1])?, read(files[2])?];
+    let in_all = |name: &str| read.iter().all(|r| r.1.iter().any(|e| e.1 == name));
+    // where the first of those that go aside lies
+    let first = read.each_ref().map(|r| r.1.iter().position(|e| !in_all(&e.1)));
+    if first.iter().all(Option::is_none) {
+        return None;
+    }
+    let mut packs = [const { Vec::new() }; 3];
+    let mut left = read.each_ref().map(|r| r.0.len());
+    for (k, (all, ends)) in read.iter().enumerate() {
+        let Some(from) = first[k] else { continue };
+        for (i, name) in &ends[from..] {
+            if in_all(name) || packs[k].iter().any(|p: &AtEnd| p.0 == *name) {
+                return Some(None);
+            }
+            packs[k].push((name.clone(), all[*i].at % ROUND, &files[k][all[*i].at..all[*i].end()]));
+        }
+        left[k] = ends[from].0;
+    }
+    // the empty chunk before the first of them is the packs' too, unless the file has it without them
+    let filler = |k: usize| left[k] > 0 && first[k].is_some() && matches!(read[k].0[left[k] - 1], c if c.id == EMPTY && c.size < ROUND);
+    let without = |k: usize| left[k] - filler(k) as usize;
+    let own = (0..3).filter(|k| first[*k].is_none()).map(|k| left[k]).min().unwrap_or_else(|| (0..3).map(without).min().unwrap());
+    let cut = std::array::from_fn(|k| {
+        let n = if left[k] > own { without(k) } else { left[k] };
+        &files[k][..n.checked_sub(1).map_or(0, |i| read[k].0[i].end())]
+    });
+    Some(Some((cut, packs)))
+}
+
+/// The packs that stay, laid at the end again: what one of the two added, changed or took away goes.
+fn lay_packs(m: &mut Merged, [base, mine, theirs]: [Vec<AtEnd>; 3], wins: Wins) {
+    let of = |all: &[AtEnd], name: &str| all.iter().position(|p| p.0 == name);
+    let news = theirs.iter().filter(|p| of(&mine, &p.0).is_none());
+    for (name, ..) in mine.iter().chain(news) {
+        let [b, x, y] = [&base, &mine, &theirs].map(|all| of(all, name).map(|i| &all[i]));
+        let same = |p: Option<&AtEnd>, q: Option<&AtEnd>| p.map(|p| p.2) == q.map(|q| q.2);
+        let stays = if same(y, b) || same(x, y) {
+            x
+        } else if same(x, b) {
+            y
+        } else {
+            m.both.push(name.clone());
+            if wins == Wins::Mine { x } else { y }
+        };
+        if let Some((_, at, bytes)) = stays {
+            let end = m.bytes.len() + 8;
+            let mut w = Writer::new(m.bytes.len());
+            w.leaf(EMPTY, &vec![0; (at + ROUND - end % ROUND) % ROUND]);
+            w.raw(bytes);
+            m.bytes.extend(w.out);
+        }
+    }
+}
+
+// ---- chunk by chunk ------------------------------------------------------------------------------------------------------------
 
 struct Sides<'a> {
     base: &'a [u8],

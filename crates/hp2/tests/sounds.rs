@@ -87,8 +87,18 @@ fn every_source_is_read_changed_and_built_the_same() {
     let (engines, aliases, jobs): (Value, BTreeMap<String, String>, Vec<Value>) = golden("sounds");
     stage::originals(vec![], || {
         assert_eq!(json!(sound::engine_banks(&data).into_iter().collect::<BTreeMap<_, _>>()), engines);
-        let was: BTreeMap<String, String> = sound::banks(&data).into_iter().filter_map(|b| Some((b.name, b.was?))).collect();
-        assert_eq!(was, aliases);
+        // a game installed before that bank's name was known has it under its hash: the list says the name all the same
+        let was = |data: &Path| sound::banks(data).into_iter().filter_map(|b| Some((b.name, b.was?))).collect::<BTreeMap<_, _>>();
+        let old = tempfile::tempdir().unwrap();
+        std::fs::create_dir_all(old.path().join("GLOBAL")).unwrap();
+        std::fs::create_dir_all(old.path().join("SOUND")).unwrap();
+        std::fs::write(old.path().join("GLOBAL/GLOBALB.BUN"), &*disc(&data, "GLOBAL/GLOBALB.BUN")).unwrap();
+        for (name, file) in &aliases {
+            ["MSH", "MSB"].iter().for_each(|e| std::fs::write(old.path().join(format!("SOUND/{file}.{e}")), b"").unwrap());
+            assert!(sound::banks(&data).iter().any(|b| b.name == *name));
+        }
+        assert_eq!(was(old.path()), aliases);
+        assert!(was(&data).is_empty() || was(&data) == aliases);
     });
     let bad = jobs.par_iter().filter_map(|want| {
         let (what, name) = (want[0].as_str().unwrap(), want[1].as_str().unwrap());

@@ -38,6 +38,8 @@ impl Prefs {
         self.open &= stays;
     }
 }
+/// How wide the list of languages is.
+const LIST: f32 = 200.0;
 fn gap(ui: &mut Ui) {
     ui.add_space(8.0);
 }
@@ -86,11 +88,17 @@ fn look(core: &mut Core, ui: &mut Ui) {
     }
     gap(ui);
     ui::head(ui, "LANGUAGE");
-    let mut l = if lang::russian() { "ru" } else { "en" };
-    if ui::choice(ui, &mut l, &lang::LANGS, false) {
-        core.settings.set("lang", l);
-        lang::set(l);
-    }
+    let chosen = lang::LANGS.iter().position(|l| l.code == core.settings.text("lang"));
+    let mut at = chosen.map_or(0, |k| k + 1);
+    let names: Vec<String> = [tr("As in Windows")].into_iter().chain(lang::LANGS.iter().map(|l| l.name)).map(String::from).collect();
+    ui.scope(|ui| {
+        ui.set_max_width(LIST);
+        if ui::combo(ui, "language", &mut at, &names) {
+            let code = at.checked_sub(1).map_or("", |k| lang::LANGS[k].code);
+            core.settings.set("lang", code);
+            lang::set(code);
+        }
+    });
 }
 fn work(core: &mut Core, ui: &mut Ui) {
     ui::head(ui, "GRAPHICS");

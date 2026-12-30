@@ -1,0 +1,1357 @@
+Cars	Autók
+Textures	Textúrák
+Physics	Fizika
+Tracks	Pályák
+Models	Modellek
+Texts & menus	Szövegek és menük
+Texts	Szövegek
+Menu screens	Menüképernyők
+Sound & movies	Hang és filmek
+Music	Zene
+Sounds	Hangok
+Movies	Filmek
+Underground car	Underground-autó
+Disc image	Lemezkép
+All files	Minden fájl
+Changes & mods	Módosítások és modok
+Changes	Módosítások
+Mod packages	Modcsomagok
+Collapse menu (Ctrl+B)	Menü összecsukása (Ctrl+B)
+Expand menu (Ctrl+B)	Menü kinyitása (Ctrl+B)
+Game	Játék
+(none)	(nincs)
+Change…	Mappa…
+Reload	Újratöltés
+Settings	Beállítások
+Help	Súgó
+About	Névjegy
+Filter	Szűrő
+Log ▴	Napló ▴
+Log ▾	Napló ▾
+ · %d of %d	 · %d / %d
+%s%s · %d s	%s%s · %d s
+● changed	● módosítva
+Save to game	Mentés a játékba
+Discard changes	Módosítások elvetése
+Restore original	Eredeti visszaállítása
+ · PS2 only, the port takes more	 · csak PS2, a portba több is belefér
+   … and %d more	   … és még %d
+PS2 only: the PC port lifts this limit.	Csak PS2: a PC-portban nincs ilyen korlát.
+THEME	TÉMA
+ACCENT COLOUR	KIEMELŐSZÍN
+Amber	Borostyán
+Blue	Kék
+Green	Zöld
+Red	Piros
+Purple	Lila
+Teal	Türkiz
+UI SCALE	NAGYÍTÁS
+LANGUAGE	NYELV
+GRAPHICS	GRAFIKA
+Basic	Egyszerű
+Advanced	Mint a játékban
+Previews draw as the game does: its lighting, materials and reflections.	Az előnézet úgy rajzol, ahogy a játék: annak fényeivel, anyagaival és tükröződéseivel.
+Previews use simple lighting.	Az előnézet egyszerű megvilágítást használ.
+Off	Ki
+Check now	Ellenőrzés
+Warns when the game's files pass the PS2's memory: picture sizes, sound memory, the jukebox, the cars' memory in a race.	Figyelmeztet, ha a játék fájljai nem férnek el a PS2 memóriájában: képméretek, hangmemória, zenegép, az autók memóriája a versenyen.
+Close	Bezárás
+Limits PS2	PS2-korlátok
+Nothing is over the PS2's limits.	Minden belefér a PS2 korlátaiba.
+\n• … and %d more (in the log)	\n• … és még %d (a naplóban)
+These are	Ez
+Now	Most
+ (PS2 only; the port takes it)	 (csak PS2; a portba belefér)
+%s is %dx%d; the PS2's GS draws at most %d a side	%s mérete %dx%d; a PS2 GS-e oldalanként legfeljebb %d képpontot rajzol
+%s (%dx%d, %d-bit) is over the game's texture memory for one picture (%d blocks)	%s (%dx%d, %d bit) nem fér be a játék egy képre szánt textúramemóriájába (%d blokk)
+engine bank of %d KB, a race's sound memory has room for %d KB (two players on the largest track)	a motorhangbank %d KB, a verseny hangmemóriájában viszont %d KB hely van (két játékos a legnagyobb pályán)
+grew by %d KB; the 2 MB of sound memory holds the disc's banks with little to spare	%d KB-tal nőtt; a 2 MB hangmemóriába a lemez bankjai is épphogy beleférnek
+%d genres; the game has room for %d	%d műfaj; a játékban %d fér el
+%d tracks in %s; the game has room for %d a genre	%d zeneszám ebben a műfajban: %s; a játékban műfajonként %d fér el
+%d tracks; the game has room for %d in all	%d zeneszám; a játékban összesen %d fér el
+the car files grew by %.1f MB, a race has about %d MB free for all the cars (most: %s)	az autófájlok %.1f MB-tal nőttek, egy versenyen az összes autónak kb. %d MB szabad memória jut (a legtöbb: %s)
+not checked (%s)	nincs ellenőrizve (%s)
+%.2f MB	%.2f MB
+%d KB	%d KB
+%s of %s%s	%s / %s%s
+system	rendszer
+track %s	pálya: %s
+engine %s	motor: %s
+Sound memory	Hangmemória
+largest track, two players on the two largest engines	a legnagyobb pálya, két játékos a két legnagyobb motorral
+Jukebox	Zenegép
+tracks	zeneszám
+blocks	blokk
+%d of %d genres, at most %d of %d in a genre	műfajok: %d / %d, egy műfajban legfeljebb %d / %d
+Car files grown	Autófájlok növekedése
+a race's free memory, about	a verseny szabad memóriája, kb.
+PS2 only: over the GS's %d a side	csak PS2: %d fölötti oldal a GS-nek
+sides up to %d	oldalak legfeljebb %d
+largest %s %dx%d, %s	legnagyobb: %s %dx%d, %s
+Pictures of %s	Képek: %s
+Pictures	Képek
+Menu pictures	Menüképek
+Select the game folder (the one with speed.exe)	Válaszd ki a játék mappáját (ahol a speed.exe van)
+SKIN	SKIN
+MODEL	MODELL
+Export OBJ…	OBJ exportálása…
+Engine sound	Motorhang
+PART	ALKATRÉSZ
+TRIANGLES	HÁROMSZÖGEK
+in the game	a játékban
+OBJ for %s	OBJ ehhez: %s
+Cancel	Mégse
+Export %s	Exportálás: %s
+Each part is saved to %s.obj (the file to edit and import back),\nand the assembled car to %s_whole.obj.	Minden alkatrész ide kerül: %s.obj (ezt kell szerkeszteni és visszaimportálni),\naz összerakott autó pedig ide: %s_whole.obj.
+Mesh only (UVs, normals, material names; no textures)	Csak háló (UV-k, normálok, anyagnevek; textúrák nélkül)
+With textures	Textúrákkal
+Default skin (%d)	Alapértelmezett skin (%d)
+Selected skins:	Kijelölt skinek:
+All skins (%d), one folder each	Minden skin (%d), mindegyik külön mappában
+ (not in game)	 (nincs a játékban)
+Level of detail for the whole car	Az egész autó részletességi szintje
+Export…	Exportálás…
+File	Fájl
+List	Lista
+Tiles	Csempék
+SIZE	MÉRET
+BITS	BIT
+(no pixels of its own)	(nincsenek saját képpontjai)
+%s · %d x %d · %d bits	%s · %d x %d · %d bit
+same as original	azonos az eredetivel
+  (too big for the game: skipped)	  (túl nagy a játéknak: kihagyva)
+  (over the PS2's 1024 a side)	  (1024 fölötti oldal: PS2-höz túl nagy)
+Colours	Színek
+model of %s	%s modellje
+texts: %s	szövegek: %s
+menus	menük
+bytes	bájt
+KB	KB
+MB	MB
+GB	GB
+Restore all originals…	Minden eredeti visszaállítása…
+CHANGED	MÓDOSÍTVA
+ORIGINAL	EREDETI
+MOD	MOD
+FILE	FÁJL
+before a save	mentés előtt
+before a restore	visszaállítás előtt
+before a mod	mod előtt
+Restore all originals	Minden eredeti visszaállítása
+Name	Név
+Author	Szerző
+Version	Verzió
+Description	Leírás
+NAME	NÉV
+VERSION	VERZIÓ
+AUTHOR	SZERZŐ
+INSTALLED	TELEPÍTVE
+  by 	  készítette: 
+\n… and %d more	\n… és még %d
+\n\nInstall it?	\n\nTelepíted?
+over a change	módosítást cserél le
+over the original	az eredetit cseréli le
+Power, bhp	Teljesítmény, LE
+0-60 mph, s	0-60 mph, s
+Top speed, mph	Végsebesség, mph
+Wheels and tyres	Kerekek és gumik
+Lights	Lámpák
+Discard	Elvetés
+%s in %s: reading its cars…	%s itt: %s, autók beolvasása…
+in the menus: 	a menükben: 
+model	modell
+physics	fizika
+ and 	 és 
+collision	ütközés
+Brakes	Fékek
+Steering	Kormányzás
+Final drive	Végáttétel
+Drag	Légellenállás
+Builds a PS2 disc image with all your changes, for PCSX2, OPL or a burned disc. The boot files, the PS2 logo and the system modules come from the original image; the game's archive is rebuilt from the installed game.	PS2-lemezképet készít az összes módosításoddal, PCSX2-höz, OPL-hez vagy lemezre íráshoz. A rendszerindító fájlok, a PS2-logó és a rendszermodulok az eredeti lemezképből származnak; a játék archívuma a telepített játékból épül fel újra.
+Original image (.iso)	Eredeti lemezkép (.iso)
+New image	Új lemezkép
+Browse…	Tallózás…
+Build disc image	Lemezkép készítése
+The original must be the disc the game was installed from; it is only read. Only the game's own files go in: the port's translations, menu pages and settings stay in the port. Resized textures are not recommended on a disc yet (they are listed before the image is built); models much denser than the originals may lose parts of a frame on a PS2. The image is read back and checked after it is built. Try it in PCSX2 before you burn a disc.	Az eredetinek annak a lemeznek kell lennie, amelyről a játékot telepítették; a program csak olvassa. Csak a játék saját fájljai kerülnek bele: a port fordításai, menüoldalai és beállításai a portban maradnak. Az átméretezett textúrák lemezen egyelőre nem ajánlottak (a készítés előtt megjelenik a listájuk); az eredetinél sokkal sűrűbb modellekből PS2-n eltűnhetnek részletek. A kész lemezképet a program visszaolvassa és ellenőrzi. Próbáld ki PCSX2-ben, mielőtt lemezre írod.
+The original disc image	Az eredeti lemezkép
+The new disc image	Az új lemezkép
+%s already exists. Replace it?	%s már létezik. Lecseréled?
+0-60 mph (s)	0-60 mph (s)
+Top speed (mph)	Végsebesség (mph)
+Top speed (km/h)	Végsebesség (km/h)
+Power (BHP)	Teljesítmény (LE)
+Full name	Teljes név
+Short name	Rövid név
+car geometry	autógeometria
+texture pack	textúracsomag
+bundle	csomag
+texts	szövegek
+movie	film
+sound bank index	hangbank indexe
+sound bank	hangbank
+music	zene
+speech	beszéd
+sound (unused build file)	hang (nem használt munkafájl)
+demo replay	demófelvétel
+markers	jelölők
+cut-scene camera	átvezető kamerája
+cut-scene	átvezető
+engine sound curves	motorhanggörbék
+speech events	beszédesemények
+PS2 module	PS2-modul
+the game's program	a játék programja
+disc tag	lemezjelölő
+PS2 icon	PS2-ikon
+speech table	beszédtáblázat
+the port: the game's file index	port: a játék fájlindexe
+the port: its translations and text overrides	port: a fordításai és szövegcseréi
+the port: its cursor	port: az egérmutatója
+written by the installer for reading; the game does not read it	a telepítő írta tájékoztatásul; a játék nem olvassa
+the program opens only JukeboxM.JBC (and the demo disc's)	a program csak a JukeboxM.JBC fájlt nyitja meg (és a demólemezét)
+a build file, no reference in the program	munkafájl, a program nem hivatkozik rá
+a note of the disc	megjegyzés a lemezen
+the program asks for PAL.TAG, not this	a program a PAL.TAG fájlt keresi, nem ezt
+backup: the original, kept by the mod tool	másolat: az eredeti, amelyet ez a program őrzött meg
+not in the game's index: the game can't see it	nincs a játék indexében: a játék nem látja
+empty in the original	az eredetiben is üres
+used: the game asks for it by name	használt: a játék név szerint megnyitja
+used: read in the port's test runs	használt: a port próbafutásai beolvasták
+used: its numbered family is read	használt: a számozott sorozatát beolvassa a játék
+not seen in the port's test runs (may still be used: cut-scenes, regions, demos)	a port próbafutásaiban nem fordult elő (ettől még lehet használt: átvezetők, régiók, demók)
+Show	Megjelenítés
+all	mind
+used	használt
+unused or not seen	nem használt vagy nem látott
+port files and backups	a port fájljai és másolatok
+empty	üres
+TYPE	TÍPUS
+PAGE	OLDAL
+STATUS	ÁLLAPOT
+Used: the game asks for the file by name, or the port read it in its test runs (the five recorded demos), or a file of the same numbered family was read. Unused: no name the game builds matches it. Files outside the index belong to the port.	Használt: a játék név szerint megnyitja, vagy a port beolvasta a próbafutásokban (az öt felvett demóban), vagy ugyanannak a számozott sorozatnak egy fájlját beolvasta. Nem használt: a játék által összeállított nevek egyike sem illik rá. Az indexen kívüli fájlok a porthoz tartoznak.
+%d files: %d used, %d unused or not seen	%d fájl: %d használt, %d nem használt vagy nem látott
+s	s
+mph	mph
+bhp	LE
+Model	Modell
+ENGINE TORQUE	FORGATÓNYOMATÉK
+Play	Lejátszás
+Stop	Stop
+SOUND	HANG
+SECONDS	MÁSODPERC
+Normal	Normál
+HP version	HP változat
+idle %g · red line %g · max %g rpm	alapjárat %g · piros mező %g · max. %g ford./perc
+no body	nincs karosszéria
+no windscreen	nincs szélvédő
+no hood (foot %.2f m up, roof %.2f m)	nincs motorháztető (a szélvédő alja %.2f m, a tető %.2f m magasan)
+foot %.2f m ahead, %.2f m up	a szélvédő alja %.2f m-rel előrébb, %.2f m magasan
+the menus: platform, car cover, the track select's tracks	menük: dobogó, autóponyva, a pályaválasztó pályái
+the race: spikes, smoke bomb, rocket, barrel, bushes, ticket book, markers, drivers	verseny: szögesszalag, füstbomba, rakéta, hordó, bokrok, bírságtömb, jelölők, vezetők
+the cut-scenes' drivers and cops	az átvezetők vezetői és rendőrei
+the %s's dashboard in the cockpit view	%s műszerfala a belső nézetben
+texture file	textúrafájl
+menu file	menüfájl
+command	parancs
+page	oldal
+car	autó
+track	pálya
+texture	textúra
+sound	hang
+Open a disc image…	Lemezkép megnyitása…
+.iso of any region, or the A0.98 prototype	bármely régió .iso fájlja vagy az A0.98 prototípus
+Select a disc image of the game	Válaszd ki a játék lemezképét
+PS2 disc image	PS2-lemezkép
+Not the game's disc	Ez nem a játék lemeze
+%s is not a disc image of Hot Pursuit 2 (no NFSHP2\\ZZDATA.BIN, nor DATA.BIN at its root).	%s nem a Hot Pursuit 2 lemezképe (nincs a gyökérben sem NFSHP2\\ZZDATA.BIN, sem DATA.BIN).
+Open the disc image	Lemezkép megnyitása
+The pages read the game's files from a folder: the image is unpacked once (about %.1f GB) into\n\n%s\n\nYour changes are saved there. Yes: unpack there. No: choose another folder.	A program mappából olvassa a játék fájljait: a lemezképet egyszer kicsomagolja (kb. %.1f GB) ide:\n\n%s\n\nA módosításaid is oda kerülnek. Igen: kicsomagolás oda. Nem: másik mappa választása.
+Select an empty folder for the disc's files (about %.1f GB)	Válassz egy üres mappát a lemez fájljainak (kb. %.1f GB)
+Folder not empty	A mappa nem üres
+%s already has a data folder: choose an empty one.	%s: itt már van data mappa, válassz egy üreset.
+%s cannot be made: %s	%s nem hozható létre: %s
+Unpacking %s	Kicsomagolás: %s
+Settings…	Beállítások…
+Show log	Napló megnyitása
+↑ ↓ select    Enter open    Esc close	↑ ↓ választás    Enter megnyitás    Esc bezárás
+changed	módosítva
+original	eredeti
+Wheels	Kerekek
+Body	Karosszéria
+Tyres	Gumik
+Suspension	Felfüggesztés
+Gearbox	Sebességváltó
+Engine	Motor
+Aero	Aerodinamika
+Control	Irányítás
+General	Általános
+forward, m	előre, m
+left, m	balra, m
+up, m	felfelé, m
+the drawn wheel moved sideways, m	a kirajzolt kerék eltolása oldalra, m
+m, the box the physics uses	m, a fizika által használt test
+grip when sliding	tapadás csúszáskor
+m, the wheel drawn	m, a kirajzolt kerék
+part of the red line	a piros mező hányada
+rear's share: 1 rear drive, 0 front, between: four wheel	a hátsó rész aránya: 1 hátsókerék-hajtás, 0 első, köztes: összkerék
+the limiter starts 100 below	a korlátozó 100-zal lejjebb kezd
+torque curve, idle to max RPM evenly	nyomatékgörbe, egyenletesen alapjárattól a maximális fordulatig
+hand brake	kézifék
+front's share	az első rész aránya
+top speed, mph	végsebesség, mph
+1 on the HP versions	1 a HP változatoknál
+class 0..9	osztály: 0..9
+ port	 port
+Text %d	%d. szöveg
+Text	Szöveg
+SCREENS	KÉPERNYŐK
+OBJECT	OBJEKTUM
+Layer (0–28)	Réteg (0–28)
+Show hidden objects	Rejtett objektumok megjelenítése
+ [port: %s]	 [port: %s]
+text	szöveg
+picture	kép
+ (hidden)	 (rejtett)
+The port's menus	A port menüi
+The game will start for a few seconds to load its menus, then close by itself. Continue?	A játék néhány másodpercre elindul, hogy betöltse a menüit, aztán magától bezárul. Folytatod?
+Play original	Eredeti lejátszása
+TRACKS	ZENESZÁMOK
+Move up	Feljebb
+Move down	Lejjebb
+SOUND OF A TRACK	A ZENESZÁM HANGJA
+ALL GAME SOUND	A JÁTÉK ÖSSZES HANGJA
+TRACK	ZENESZÁM
+genre	műfaj
+kind	fajta
+size	méret
+stereo	sztereó
+mono	monó
+, loops	, ismétlődik
+bank %d  %s	%d. bank  %s
+%d clips	%d klip
+clip %d	%d. klip
+Artist	Előadó
+Title	Cím
+Album	Album
+Genre	Műfaj
+Plays	Mikor szól
+Track %d	%d. zeneszám
+New track: %s	Új zeneszám: %s
+ (%d of %d)	 (%d / %d)
+reading %s…	olvasás: %s…
+a track of its own: not in the original	saját zeneszám: az eredetiben nincs meg
+replaced: click a waveform to play it from there, or use Play / Play original	lecserélve: kattints a hullámformára, hogy onnan szóljon, vagy használd a „Lejátszás” / „Eredeti lejátszása” gombot
+can't read it: %s	nem olvasható: %s
+Select a movie	Válassz egy filmet
+MOVIE	FILM
+Video for %s	Videó ehhez: %s
+Sound	Hang
+Quality	Minőség
+end (%d frames)	vége (%d képkocka)
+frame %d of %d, %.1f s	képkocka: %d / %d, %.1f s
+Select a sound to see its waveform	Válassz egy hangot, hogy lásd a hullámformáját
+Current	Jelenlegi
+Original	Eredeti
+Side by side	Egymás mellett
+Space: switch	Szóköz: váltás
+Show transparency (A)	Átlátszóság megjelenítése (A)
+Wheel: zoom   Drag: pan	Görgő: nagyítás   Húzás: mozgatás
+ · original %d x %d	 · eredeti %d x %d
+%s — viewer	%s – megtekintés
+Detail	Részletesség
+Skin	Skin
+Wireframe	Drótváz
+Hood camera	Motorháztető-kamera
+Behind the windscreen (m)	A szélvédő mögött (m)
+Higher (m)	Magasabban (m)
+Looking down (deg)	Lefelé döntés (°)
+Lens across 16:9 (deg)	Látószög 16:9-nél (°)
+The port's	Mint a portban
+Left drag: rotate   Right drag or wheel: zoom   Middle drag: pan	Bal gombbal húzás: forgatás   Jobb gomb vagy görgő: nagyítás   Középső gomb: mozgatás
+No hood view for this car (%s)	Ennek az autónak nincs motorháztető-nézete (%s)
+eye %.2f m %s the middle, %.2f m up; lens %d (%s)	a kamera a középponthoz képest %.2f m-rel %s, %.2f m magasan; látószög %d (%s)
+ahead of	előrébb
+behind	hátrébb
+%s: %d triangles (body %d)	%s: %d háromszög (karosszéria: %d)
+%d triangles	%d háromszög
+%s: %d triangles	%s: %d háromszög
+Racing routes	Versenyútvonalak
+Road edges	Útszélek
+AI lines	AI-vonalak
+Traffic lanes	Forgalmi sávok
+Top	Felülről
+Free	Szabad
+Driver	Vezető
+Scene	Jelenet
+Collision	Ütközés
+Lanes	Sávok
+Marks	Jelölők
+Starting grids	Rajtrácsok
+Start lines and split points	Rajtvonalak és részidőpontok
+Replay cameras	Visszajátszás kamerái
+Camera trigger zones (map views)	Kameraváltó zónák (térképnézeten)
+%s  —  %s triangles  ·  %s collision polygons  ·  %d routes, %d of them traffic	%s  —  %s háromszög  ·  %s ütközési sokszög  ·  %d útvonal, ebből %d forgalmi
+1 view	1 nézet
+4 views	4 nézet
+Direction	Irány
+Forward	Normál
+Backward	Fordított
+Grid position	Rajthely
+Go there	Odaugrás
+Drive on collision	Vezetés az ütközési felületen
+Lanes layer	Sávok rétege
+Marks layer	Jelölők rétege
+Overview	Áttekintés
+Measure	Mérés
+LANES	SÁVOK
+COLLISION	ÜTKÖZÉS
+Map: drag to pan   Wheel: zoom   W A S D: move   Right-click: place the driver	Térkép: húzással mozgatható   Görgő: nagyítás   W A S D: mozgás   Jobb kattintás: a vezető elhelyezése
+Left drag: rotate   Wheel or right drag: zoom   Middle drag: pan   W A S D Q E: fly (Shift: faster)	Bal gombbal húzás: forgatás   Görgő vagy jobb gomb: nagyítás   Középső gomb: mozgatás   W A S D Q E: repülés (Shift: gyorsabban)
+Driver: W accelerate   S brake/reverse   A D steer   Shift: more power   Left drag: look around	Vezető: W gáz   S fék/hátramenet   A D kormány   Shift: több erő   Bal gombbal húzás: körülnézés
+Driver: W A S D move   Q E down/up   Shift: faster   Left drag: look around	Vezető: W A S D mozgás   Q E le/fel   Shift: gyorsabban   Bal gombbal húzás: körülnézés
+Measuring: click to add a point   Backspace: remove the last point   Esc: clear	Mérés: kattintással új pont   Backspace: az utolsó pont törlése   Esc: mindent töröl
+   ·   Click: inspect	   ·   Kattintás: vizsgálat
+   ·   Double-click: one view / four views	   ·   Dupla kattintás: egy nézet / négy nézet
+no collision surface there	ott nincs ütközési felület
+x %.1f  y %.1f: no collision polygon there	x %.1f  y %.1f: ott nincs ütközési sokszög
+wall	fal
+underside	alsó oldal
+infinitely high	végtelenül magas
+tall (heights x4)	magas (magasság x4)
+polygon %d · %s (terrain %d) · flags 0x%02x%s · %d corners · slope %.0f° · x %.1f  y %.1f  z %.2f	%d. sokszög · %s (terep: %d) · jelzők: 0x%02x%s · %d sarok · lejtés: %.0f° · x %.1f  y %.1f  z %.2f
+ruler: x %.1f  y %.1f  z %.2f — click the next point	vonalzó: x %.1f  y %.1f  z %.2f – kattints a következő pontra
+ruler: %d points · last %.1f m · total %.1f m (%.1f m on the map) · height %+.1f m	vonalzó: %d pont · utolsó szakasz %.1f m · összesen %.1f m (a térképen %.1f m) · magasság %+.1f m
+Collision and lanes of %s	Ütközés és sávok: %s
+can't save %s: %s	%s nem menthető: %s
+saved %s (and %s.mtl), in the same space as the track's _world.obj	mentve: %s (és %s.mtl), ugyanabban a térben, mint a pálya _world.obj fájlja
+this track has no %s starting grid	ezen a pályán nincs rajtrács (%s)
+no road under the driver: collision driving is off	a vezető alatt nincs út: az ütközési felületen vezetés kikapcsolva
+the end of the road surface	az útfelület vége
+%d km/h   x %.0f  y %.0f  z %.1f   %s	%d km/h   x %.0f  y %.0f  z %.1f   %s
+none	nincs
+road	út
+dirt	föld
+dirt road	földút
+puddle	pocsolya
+deep water	mély víz
+grass	fű
+sand	homok
+snow	hó
+dirt shoulder	földes útpadka
+sand shoulder	homokos útpadka
+snow shoulder	havas útpadka
+sidewalk	járda
+snow sidewalk	havas járda
+rock	szikla
+wood wall	fafal
+cactus wall	kaktuszfal
+solid wall	tömör fal
+boardwalk	fapalló
+cobblestone	macskakő
+mud puddle	sáros pocsolya
+rough road	göröngyös út
+grass shoulder	füves útpadka
+autumn leaves	őszi falevelek
+autumn leaves shoulder	leveles útpadka
+mulch	mulcs
+mulch shoulder	mulcsos útpadka
+road (autumn)	út (ősz)
+plant	növény
+post	oszlop
+metal grate	fémrács
+pothole	kátyú
+How to use the modding suite	A program használata
+OK	OK
+About - %s	Névjegy – %s
+Version %s\nMade by %s, %s	Verzió: %s\nKészítette: %s, %s
+Home	Kezdőlap
+What would you like to change?	Mit szeretnél módosítani?
+The game: %s	A játék: %s
+Repaint a car	Autó átfestése
+Its skins, as pictures for any image editor	A skinjei képként, bármilyen képszerkesztőhöz
+Replace a model	Modell cseréje
+A car's shape from Blender or any 3D program	Az autó formája Blenderből vagy más 3D-programból
+Speed and handling	Sebesség és irányíthatóság
+Power, grip, brakes, gears, top speed	Teljesítmény, tapadás, fékek, fokozatok, végsebesség
+Add music	Zene hozzáadása
+Your own tracks in the jukebox	Saját zeneszámok a zenegépben
+Install a mod	Mod telepítése
+A .hp2mod file; it can be taken out again	Egy .hp2mod fájl; bármikor eltávolítható
+Make your own mod	Saját mod készítése
+Your changes as one file to share	A módosításaid egy megosztható fájlban
+Changes wait at the bottom of the window until you press Save to game. The original files are always kept, so anything can be put back.	A módosítások az ablak alján várnak, amíg meg nem nyomod a „Mentés a játékba” gombot. Az eredeti fájlok mindig megmaradnak, így bármi visszaállítható.
+Which game do you want to change?	Melyik játékot szeretnéd módosítani?
+Choose the game's folder…	A játék mappájának kiválasztása…
+Open a disc image (.iso)…	Lemezkép (.iso) megnyitása…
+The folder is the PC port's, the one with speed.exe. A disc image of the PS2 game of any region is unpacked once into a folder beside it.	A PC-port mappája kell, amelyben a speed.exe van. A PS2-es játék bármely régiójú lemezképét a program egyszer kicsomagolja egy mellette lévő mappába.
+There is no game in %s any more.	Itt már nincs játék: %s.
+No game is open yet.	Még nincs megnyitva játék.
+People & things	Emberek és tárgyak
+My changes	Módosításaim
+Mods	Modok
+From Underground	Undergroundból
+Racing	Verseny
+Police	Rendőrség
+Traffic	Forgalom
++ From Underground…	+ Undergroundból…
+Skins	Skinek
+In menus	A menükben
+%s mph	%s mph
+folder %s	mappa: %s
+%s BHP	%s LE
+0-60 in %s s	0-60: %s s
+Restore the whole car	Az egész autó visszaállítása
+Put the original %s back: its model, skins, physics, engine and names in the menus?\n\nThe other cars stay as they are.	Visszaállítod az eredetit: %s? A modellje, a skinjei, a fizikája, a motorhangja és a menükben látható nevei állnak vissza.\n\nA többi autó nem változik.
+It is the original already.	Ez már az eredeti.
+it is the original already	ez már az eredeti
+the original %s	eredeti: %s
+Edit in an image editor	Szerkesztés képszerkesztőben
+Take from a file…	Betöltés fájlból…
+Save as PNG…	Mentés PNG-ként…
+Every save in the image editor comes here by itself. A picture of another size is scaled to the skin's.	A képszerkesztőben végzett minden mentés magától megjelenik itt. Az eltérő méretű kép a skin méretére igazodik.
+All pictures of this car…	Az autó összes képe…
+← Back to the skins	← Vissza a skinekhez
+(no picture)	(nincs kép)
+Skin %d of %d	Skin: %d / %d
+This skin has no picture of its own.	Ennek a skinnek nincs saját képe.
+A picture for skin %d of %s	Kép a következőhöz: %d. skin (%s)
+skin %d of %s	%d. skin (%s)
+Save the skin as	Skin mentése másként
+save %s	mentés: %s
+saved %s	mentve: %s
+Replace the model…	Modell cseréje…
+Save as OBJ…	Mentés OBJ-ként…
+Original model	Eredeti modell
+Open in a window	Megnyitás ablakban
+Save the car as OBJ, change it in Blender or another 3D program, and take the same OBJ back: parts go to the parts of their names.	Mentsd el az autót OBJ-ként, módosítsd Blenderben vagy más 3D-programban, majd töltsd vissza ugyanazt az OBJ-t: az alkatrészek a nevük szerint kerülnek a helyükre.
+Details: the car's parts ▾	Részletek: az autó alkatrészei ▾
+Details: the car's parts ▴	Részletek: az autó alkatrészei ▴
+Save selected parts…	Kijelölt alkatrészek mentése…
+Changed parts: %d	Módosított alkatrészek: %d
+read %s	olvasás: %s
+Select parts first.	Előbb jelölj ki alkatrészeket.
+Folder for the model	Mappa a modellnek
+save the model of %s	modell mentése (%s)
+saved in %s	mentve ide: %s
+Put the original model of %s back? Its skins and physics stay.	Visszaállítod az eredeti modellt (%s)? A skinek és a fizika megmaradnak.
+the original model of %s	eredeti modell (%s)
+Weight	Tömeg
+kg	kg
+Engine power	Motorteljesítmény
+× original	× az eredeti
+Tyre grip	Gumik tapadása
+Speed limiter	Sebességkorlátozó
+Gears	Fokozatok
+Air drag	Légellenállás
+NOW	MOST
+COMPARE WITH	ÖSSZEHASONLÍTÁS
+Its original	A saját eredetije
+ALL NUMBERS	MINDEN SZÁM
+Show every number	Minden szám megjelenítése
+Hide them	Elrejtés
+Original numbers	Eredeti számok
+Save to a file…	Mentés fájlba…
+Enter, or leaving the field, takes the number.	A szám az Enter lenyomásakor vagy a mező elhagyásakor lép életbe.
+The game has no physics of this car.	A játékban nincs fizika ehhez az autóhoz.
+%s: a number is needed, not %s	%s: szám kell, nem ez: %s
+%s: from %g to %g	%s: %g és %g között
+%s: a whole number	%s: egész szám
+%s (HP version)	%s (HP változat)
+Save the numbers as	Számok mentése másként
+A file of car numbers	Autó számait tartalmazó fájl
+%s is not a file of car numbers	%s nem egy autó számait tartalmazó fájl
+%s: no such car type, skipped	%s: ilyen autó nincs a játékban, kihagyva
+%s: no field %s, skipped	%s: nincs %s mező, kihagyva
+take %s	betöltés: %s
+ENGINE SOUND	MOTORHANG
+Replace with a file…	Csere fájlra…
+Save selected as WAV…	Kijelöltek WAV-ként…
+Save all as WAV…	Összes WAV-ként…
+Take a folder of WAVs…	WAV-mappa betöltése…
+Original sound	Eredeti hang
+Double-click a sound to hear it.	Kattints duplán egy hangra a meghallgatásához.
+This car has no engine sound of its own.	Ennek az autónak nincs saját motorhangja.
+The same sound is in: %s. A change is heard in all of them.	Ugyanez a hang szól itt is: %s. A módosítás mindegyikben hallatszik.
+Only this car has this sound.	Ez a hang csak ennél az autónál szól.
+Put the original sounds back: %s?	Visszaállítod az eredeti hangokat: %s?
+What the car select screen shows, in every language of the game. These are only words: the car itself is on the Physics tab.	Amit az autóválasztó képernyő mutat, a játék minden nyelvén. Ezek csak feliratok: maga az autó a Fizika lapon módosítható.
+The menus have no line for this car: the player never chooses it.	A menükben nincs sor ehhez az autóhoz: a játékos sosem választja ki.
+Sedan	Szedán
+Sedan 2	Szedán 2
+Ambulance	Mentőautó
+Bus	Busz
+Coupe	Kupé
+Fire engine	Tűzoltóautó
+Hatchback	Ferdehátú
+Hatchback 2	Ferdehátú 2
+Minivan	Egyterű
+Panel van	Furgon
+Parcel van	Csomagszállító furgon
+Pickup	Pickup
+Taxi	Taxi
+Taxi 2	Taxi 2
+%s (overcast)	%s (borult)
+%s (sunset)	%s (napnyugta)
+%s (dawn)	%s (hajnal)
+%s (sunrise)	%s (napkelte)
+Track %s	Pálya: %s
+pictures	képek
+Not saved:	Nincs mentve:
+ and %d more	 és még %d
+%d changes	%d módosítás
+Another job is still running:\n%s\n\nTry again when it is done.	Még fut egy másik feladat:\n%s\n\nPróbáld újra, ha befejeződött.
+One moment	Egy pillanat
+%s cannot be written: the game is running. Close it and try again.	%s nem írható: a játék fut. Zárd be, és próbáld újra.
+%s cannot be written: Windows does not let this program write into the game's folder. Start the program as administrator, or move the game out of Program Files.	%s nem írható: a Windows nem engedi, hogy a program a játék mappájába írjon. Indítsd a programot rendszergazdaként, vagy helyezd át a játékot a Program Files mappából.
+%s cannot be written: it is read-only, or another program has it open.	%s nem írható: írásvédett, vagy egy másik program megnyitotta.
+The disk is full.	A lemez megtelt.
+Not done	Nem sikerült
+Nothing changed	Semmi sem változott
+\n\nKeep the change?	\n\nMegtartod a módosítást?
+Look at this first	Előbb nézd meg ezt
+The game has it so already.	A játékban már így van.
+Not as typed	Nem úgy, ahogy beírtad
+Discard everything that is not saved?\n\n%s	Elvetsz mindent, ami nincs mentve?\n\n%s
+saved to the game: %d files	mentve a játékba: %d fájl
+Saved	Mentve
+The game is running: it shows the changes after you start it again.	A játék fut: a módosítások az újraindítása után látszanak.
+save to the game	mentés a játékba
+Not saved	Nincs mentve
+Save the changes to the game before closing?	Mented a módosításokat a játékba bezárás előtt?
+Save the changes to the game open now, before the other one is opened?	Mented a módosításokat a most megnyitott játékba, mielőtt egy másik megnyílik?
+open the game in %s	játék megnyitása: %s
+%s: opened as unpacked before, %s	%s: a korábbi kicsomagolásból megnyitva, %s
+game: %s (%d cars)	játék: %s (%d autó)
+choose the game's folder first	előbb válaszd ki a játék mappáját
+the game has no car type %s	a játékban nincs ilyen autó: %s
+physics of %s	fizika (%s)
+%s %d: no such text id, skipped (new ids are not possible)	%s %d: nincs ilyen számú szöveg, kihagyva (új számot nem lehet hozzáadni)
+%d texts	%d szöveg
+1 text	1 szöveg
+menu texts of %s	menüszövegek (%s)
+%d skins of %s	%d skin (%s)
+picture %s	kép: %s
+%d pictures of %s	%d kép (%s)
+no PNG files there	ott nincsenek PNG-fájlok
+%s: cannot be read (%s)	%s: nem olvasható (%s)
+%s has no skin %d	%s: nincs %d. skinje
+the layer is a number from %d to %d	a réteg egy szám %d és %d között
+menu screens in %s	menüképernyők (%s)
+models of %s	modellek (%s)
+%s as the original	%s: az eredeti szerint
+The program to edit pictures with	Program a képek szerkesztéséhez
+Programs	Programok
+%s is open in the image editor: every save there comes here by itself	%s: megnyitva a képszerkesztőben, ott minden mentés magától ide kerül
+Select a picture	Válassz egy képet
+Take from PNG files…	Betöltés PNG-fájlokból…
+Save selected as PNG…	Kijelöltek PNG-ként…
+Save all as PNG…	Összes PNG-ként…
+A PNG goes to the picture of its own name. One of another size gives the picture that size.	A PNG az azonos nevű képhez kerül. Ha más a mérete, a kép is akkora lesz.
+PICTURE	KÉP
+shares another picture's pixels	egy másik kép képpontjait használja
+changed (original: %d x %d); click it to see both	módosítva (eredeti: %d x %d); kattints rá, ha mindkettőt látni szeretnéd
+Select one picture first.	Előbb válassz ki egy képet.
+%s shows another picture's pixels: edit that one.	%s egy másik kép képpontjait mutatja: azt szerkeszd.
+take %d pictures	%d kép betöltése
+PNGs to take (each goes to the picture of its name)	PNG-fájlok (mindegyik az azonos nevű képhez kerül)
+Not taken	Nincs betöltve
+There are no pictures of these names here:\n%s\n\nA PNG must have the picture's name, as Save as PNG gives it.	Nincsenek itt ilyen nevű képek:\n%s\n\nA PNG neve a kép neve legyen, ahogy a „Mentés PNG-ként” adja.
+Another size	Eltérő méret
+These PNGs are not the size of their pictures:\n\n%s%s\n\nYes: the pictures take the new size (sharper, and the file grows; the game has about 5 MB of memory free for all the cars of a race).\nNo: leave these out.	Ezeknek a PNG-knek más a mérete, mint a képeiknek:\n\n%s%s\n\nIgen: a képek átveszik az új méretet (élesebbek lesznek, a fájl pedig nő; a játékban egy verseny összes autójának kb. 5 MB szabad memória jut).\nNem: ezek kimaradnak.
+%d of them have 16 colours in the game. Give them 256? They keep more detail and take twice the memory.	%d kép ezek közül 16 színű a játékban. Legyenek 256 színűek? Több részlet marad meg, és kétszer annyi memóriát foglalnak.
+Save as PNG	Mentés PNG-ként
+Select pictures first.	Előbb jelölj ki képeket.
+Folder for the PNG files	Mappa a PNG-fájloknak
+save %d pictures	%d kép mentése
+%d pictures saved in %s	%d kép mentve ide: %s
+Put the original %s back?\n\nIt holds: %s. Everything changed in it goes back, on other pages too.	Visszaállítod az eredetit: %s?\n\nTartalma: %s. Minden visszaáll, ami módosult benne, a többi oldalon is.
+The PC port shows its own text instead in: %s.	A PC-port ehelyett a saját szövegét mutatja ezeken a nyelveken: %s.
+Edit…	Szerkesztés…
+Double-click a line does the same.	Ugyanezt teszi, ha duplán kattintasz egy sorra.
+AS A TABLE	TÁBLÁZATKÉNT
+Save as a table…	Mentés táblázatként…
+Take a table…	Táblázat betöltése…
+For Excel, LibreOffice or any text editor (tab-separated, UTF-8). Only the letters the game has can be shown.	Excelhez, LibreOffice-hoz vagy bármilyen szövegszerkesztőhöz (tabulátorral tagolt, UTF-8). Csak a játék betűkészletében meglévő betűk jeleníthetők meg.
+PC PORT	PC-PORT
+Show the port's texts	A port szövegeinek megjelenítése
+The PC port has texts of its own in data\\lang. They are only shown here, and they win over the game's.	A PC-portnak saját szövegei vannak a data\\lang mappában. Itt csak láthatók, és a játékban elsőbbséget élveznek az eredeti szövegekkel szemben.
+ID	ID
+port	port
+Select a line first.	Előbb válassz ki egy sort.
+This text is the PC port's own: it is in data\\lang, one file for each language.	Ez a szöveg a PC-porté: a data\\lang mappában van, nyelvenként egy fájlban.
+Save the table as	Táblázat mentése másként
+Table	Táblázat
+%d texts saved in %s	%d szöveg mentve ide: %s
+A table of texts	Szövegtáblázat
+%s is not a table of texts	%s nem szövegtáblázat
+Put the original texts back in every language? The cars' names and figures in the menus are texts too.	Visszaállítod az eredeti szövegeket minden nyelven? Az autók nevei és adatai a menükben szintén szövegek.
+the original texts	eredeti szövegek
+ON THE SCREEN	A KÉPERNYŐN
+Height ×	Magasság ×
+Width ×	Szélesség ×
+Colour (RGBA)	Szín (RGBA)
+Number of its text (0: the text above)	A szövegének száma (0: a fenti szöveg)
+Picture	Kép
+Visible	Látható
+Save the picture of it…	Képernyőkép mentése…
+THE PORT'S MENUS	A PORT MENÜI
+As the port draws them	Ahogy a port rajzolja
+The game's files	A játék fájljai
+Take them from the port…	Átvétel a portból…
+The PC port moves some of these in its own code. This starts the game for a few seconds to see where; that view is only to look at.	A PC-port ezek egy részét saját kóddal mozgatja. Ez néhány másodpercre elindítja a játékot, hogy kiderüljön, hová; az a nézet csak megtekintésre való.
+Drag an object to move it. The game's own code still moves some of them (slides, the scrolling text, the car list) and fills in the texts it prints.	Az objektumok húzással mozgathatók. Egy részüket továbbra is a játék saját kódja mozgatja (beúszások, futó szöveg, autólista), és az általa kiírt szövegeket is az tölti ki.
+The port's menus are not taken yet: press Take them from the port first.	A port menüi még nincsenek átvéve: előbb nyomd meg az „Átvétel a portból” gombot.
+(no name)	(nincs név)
+The number does not fit.	A szám nem fér el.
+The game's letters have no %s here.	A játék betűkészletében itt nincs ilyen jel: %s.
+A colour is eight signs, RRGGBBAA: FF000080 is a full red.	A szín nyolc jel, RRGGBBAA: az FF000080 a telített piros.
+There is no picture %s.	Nincs ilyen kép: %s.
+A number is needed, not %s.	Szám kell, nem ez: %s.
+There is no speed.exe in this game's folder.	Ennek a játéknak a mappájában nincs speed.exe.
+the game gave nothing: this needs the port 0.11 or newer	a játék nem adott semmit: ehhez 0.11-es vagy újabb port kell
+the port's menus: %d screens	a port menüi: %d képernyő
+take the port's menus	a port menüinek átvétele
+Save the picture as	Kép mentése másként
+New video for %s	Új videó ehhez: %s
+Small file	Kis fájl
+Good	Jó
+Best	Legjobb
+Choose a WAV…	WAV kiválasztása…
+None: the movie is silent.	Nincs: a film néma lesz.
+Sound for the movie	Hang a filmhez
+MOVIES	FILMEK
+Replace with a video…	Csere videóra…
+Save as AVI…	Mentés AVI-ként…
+Save all…	Összes mentése…
+Any video will do (MP4, AVI, MKV…): it is made the movie's size at 30 frames a second. A movie saved as AVI plays in any player.	Bármilyen videó megfelel (MP4, AVI, MKV…): a program a film méretére alakítja, másodpercenként 30 képkockával. Az AVI-ként mentett filmet bármelyik lejátszó lejátssza.
+yes	igen
+Select one movie first.	Előbb válassz ki egy filmet.
+Select movies first.	Előbb jelölj ki filmeket.
+Folder for the movies	Mappa a filmeknek
+%d movies saved in %s	%d film mentve ide: %s
+save %d movies	%d film mentése
+Video	Videó
+movie %s	film: %s
+new video for %s	új videó ehhez: %s
+Put the original %s back?	Visszaállítod az eredetit: %s?
+sound: %s	hang: %s
+Look in 3D	Megtekintés 3D-ben
+The chosen models, or all of them when none is chosen. A changed file shows the original beside it.	A kijelölt modellek, vagy ha egy sincs kijelölve, az összes. A módosított fájl mellett az eredeti is látszik.
+Replace from an OBJ…	Csere OBJ-fájlból…
+POINTS	PONTOK
+PICTURES	KÉPEK
+Only the models that are in the OBJ change, in any shape. Their pictures are on the Pictures page.	Csak azok a modellek változnak, amelyek benne vannak az OBJ-ben, a formájuk bármilyen lehet. A képeik a Képek oldalon vannak.
+Folder for the models	Mappa a modelleknek
+save the models of %s	modellek mentése (%s)
+backup	másolat
+look through the files	fájlok átnézése
+track viewer: double-click a view to enlarge it, right-click the map to place the driver	pályanézegető: dupla kattintás nagyítja a nézetet, a térképen a jobb gomb helyezi el a vezetőt
+build the view of %s	nézet előkészítése: %s
+Track	Pálya
+Open in 3D	Megnyitás 3D-ben
+Four views with the collision, the computer cars' lanes, the starting grids and the replay cameras. It takes some seconds.	Négy nézet az ütközéssel, a gépi autók sávjaival, a rajtrácsokkal és a visszajátszás kameráival. Néhány másodpercig tart.
+Replace parts…	Részek cseréje…
+Save as OBJ, no pictures…	OBJ mentése képek nélkül…
+Only the parts that are in the OBJ change. The ground the cars drive on, the computer cars' lanes and the cameras stay, so move the road only a little.	Csak azok a részek változnak, amelyek benne vannak az OBJ-ben. A felület, amelyen az autók haladnak, a gépi autók sávjai és a kamerák maradnak, ezért az utat csak kicsit mozgasd el.
+TRACKS/%s · %.1f MB	TRACKS/%s · %.1f MB
+Put the original %s back, its model and its pictures?	Visszaállítod az eredetit: %s, a modelljével és a képeivel együtt?
+IMAGE EDITOR	KÉPSZERKESZTŐ
+Choose…	Kiválasztás…
+As in Windows	Mint a Windowsban
+All files of the game…	A játék összes fájlja…
+advanced	mint a játékban
+Edit in an image editor opens %s.	A „Szerkesztés képszerkesztőben” ezt nyitja meg: %s.
+Edit in an image editor opens the program Windows edits PNGs with.	A „Szerkesztés képszerkesztőben” azt a programot nyitja meg, amellyel a Windows a PNG-ket szerkeszti.
+%s: physics	%s: fizika
+Read the game again	A játék újraolvasása
+Another game folder…	Másik játékmappa…
+Light or dark window	Világos vagy sötét ablak
+Fold the menu	Menü összecsukása
+Install a mod…	Mod telepítése…
+Open the car, the track or the model the OBJ is for, and drop it there.	Nyisd meg azt az autót, pályát vagy modellt, amelyhez ez az OBJ tartozik, és oda húzd be.
+%s has no place here. What can be dropped: a model (OBJ), pictures (PNG), sounds, music, a video, a car's numbers (JSON), a table of texts (TSV), a mod (.hp2mod), a disc image (.iso) or a game's folder.	Ennek itt nincs helye: %s. Amit be lehet húzni: modell (OBJ), képek (PNG), hangok, zene, videó, egy autó számai (JSON), szövegtáblázat (TSV), mod (.hp2mod), lemezkép (.iso) vagy egy játék mappája.
+Another folder…	Másik mappa…
+Choose the folder…	Mappa kiválasztása…
+INSTEAD OF	EZ HELYETT
+WHAT COMES WITH IT	MI KERÜL ÁT VELE
+Name and badge in the menus	Név és embléma a menükben
+Figures in the menus:	Adatok a menükben:
+figures in the menus	adatok a menükben
+Put it into the game	Berakás a játékba
+Put it in again	Berakás újra
+In Underground	Az Undergroundban
+In your game now	Most a játékodban
+The car it replaces	A lecserélt autó
+%s instead of %s	%s ehelyett: %s
+The folder of Need for Speed Underground (the one with speed.exe)	A Need for Speed Underground mappája (ahol a speed.exe van)
+Cars come from the first Need for Speed Underground for PC.\nChoose its folder, the one with speed.exe.	Az autók az első, PC-s Need for Speed Undergroundból jönnek.\nVálaszd ki a mappáját, amelyben a speed.exe van.
+There is no Need for Speed Underground in %s	Itt nincs Need for Speed Underground: %s
+That folder holds %s: only the first Underground can be read.	Ebben a mappában ez van: %s. Csak az első Underground olvasható.
+%s in %s · %d cars	%s itt: %s · %d autó
+%s: a number from %g to %g	%s: egy szám %g és %g között
+%s, paint %d	%s, %d. fényezés
+as the original has it	az eredeti szerint
+instead of %s, not saved yet	ehelyett: %s, még nincs mentve
+One moment…	Egy pillanat…
+The horn, the wipers and the marks of blows stay %s's.	A duda, az ablaktörlők és az ütésnyomok a régi autóéi maradnak (%s).
+The engine sound, the wipers and the marks of blows stay %s's.	A motorhang, az ablaktörlők és az ütésnyomok a régi autóéi maradnak (%s).
+The safest place: nothing in the game asks for this car by name.	A legbiztonságosabb hely: a játékban semmi sem hivatkozik név szerint erre az autóra.
+Its HP version has the same model and changes too.	A HP változatának ugyanez a modellje, ezért az is változik.
+Its own (the wheels move)	Saját (a kerekek elmozdulnak)
+On the wheels of %s	A régi kerekek helyén (%s)
+Physics (only in its own size)	Fizika (csak a saját méretében)
+put %s in place of %s	%s ehelyett: %s
+Put the original %s back?\n\nIts model, its skins and lights, its wheels, physics and sound, and its name and figures in the menus go back. The other cars stay.	Visszaállítod az eredetit: %s?\n\nA modellje, a skinjei és a lámpái, a kerekei, a fizikája és a hangja, valamint a menükben látható neve és adatai állnak vissza. A többi autó marad.
+before a mod was removed	mod eltávolítása előtt
+skins of all the cars	az összes autó skinjei
+physics of all the cars, shared pictures	az összes autó fizikája, közös képek
+the race's screens and models	a verseny képernyői és modelljei
+NOT SAVED	NINCS MENTVE
+Open	Megnyitás
+open	megnyitás
+Put this version back	Verzió visszaállítása
+Show in the folder	Megjelenítés a mappában
+EARLIER VERSIONS	KORÁBBI VERZIÓK
+Every save keeps the file it replaces, the newest %d of each, and the original apart, so any save can be undone.	Minden mentés megőrzi a lecserélt fájlt (fájlonként a legújabb %d verziót), és külön az eredetit is, így bármelyik mentés visszavonható.
+Delete the earlier versions…	Korábbi verziók törlése…
+Delete the earlier versions	Korábbi verziók törlése
+FILE IN THE GAME	FÁJL A JÁTÉKBAN
+the original	eredeti
+earlier: %s	korábbi: %s
+CHANGED IN THE GAME: %d	MÓDOSÍTVA A JÁTÉKBAN: %d
+NOTHING IS CHANGED IN THE GAME	A JÁTÉKBAN SEMMI SINCS MÓDOSÍTVA
+They take %s now.	Jelenlegi helyfoglalásuk: %s.
+Choose a file, or open its row to see its earlier versions.	Válassz egy fájlt, vagy nyisd le a sorát a korábbi verziókhoz.
+The disc never had this file: it goes with the car or the mod that brought it.	Ez a fájl sosem volt a lemezen: azzal az autóval vagy moddal együtt tűnik el, amelyik hozta.
+Earlier versions: %d	Korábbi verziók: %d
+an earlier %s	korábbi verzió: %s
+Nothing is changed in the game.	A játékban semmi sincs módosítva.
+Put the originals of all %d changed files back, and drop what is not saved?\n\nThe installed mods go too. The files as they are now stay among the earlier versions.	Visszaállítod mind a(z) %d módosított fájl eredetijét, és elveted, ami nincs mentve?\n\nA telepített modok is eltűnnek. A fájlok mostani állapota megmarad a korábbi verziók között.
+all the originals	minden eredeti
+There are no earlier versions.	Nincsenek korábbi verziók.
+Delete %s of earlier versions in %s?\n\nThis cannot be undone. The originals stay.	Törlöd a korábbi verziókat (%s) innen: %s?\n\nEz nem vonható vissza. Az eredetik megmaradnak.
+history	korábbi verziók
+Remove the mod…	Mod eltávolítása…
+Remove a mod	Mod eltávolítása
+MAKE A MOD OF YOUR CHANGES	MOD KÉSZÍTÉSE A MÓDOSÍTÁSAIDBÓL
+Save as a mod…	Mentés modként…
+The files that go in: click one to leave it out or take it back.	A modba kerülő fájlok: kattintással kihagyhatsz vagy visszavehetsz egyet.
+WHAT IT IS	MI EZ
+A removed mod gives back what was in the game before it.	Az eltávolított mod visszaadja azt, ami előtte volt a játékban.
+Give the mod a name first.	Előbb adj nevet a modnak.
+Make a mod	Mod készítése
+A mod is made of what is saved in the game. Save the changes now?	A mod abból készül, ami el van mentve a játékban. Mented most a módosításokat?
+Nothing is changed in the game, or every file is left out.	A játékban semmi sincs módosítva, vagy minden fájl ki van hagyva.
+Save the mod as	Mod mentése másként
+Modding suite package	Mod (.hp2mod)
+make the mod %s	mod készítése: %s
+mod saved: %s (%d files, %s)	mod mentve: %s (%d fájl, %s)
+Mod to install	Telepítendő mod
+another version of the game	a játék másik verziója
+\n\nChanged by you or by another mod already: %d. The mod replaces them; removing it brings them back as they are now.	\n\nMár módosítva általad vagy egy másik mod által: %d. A mod lecseréli ezeket; az eltávolításakor a mostani állapotuk áll vissza.
+\n\nMade for another version of the game: %d. They may not work here.	\n\nA játék másik verziójához készült: %d. Lehet, hogy itt nem működnek.
+\n\nWhat is not saved stays, over the mod.	\n\nAmi nincs mentve, megmarad, a mod fölött.
+install %s	telepítés: %s
+Remove %s? Its %d files go back to what they were before it.	Eltávolítod: %s? %d fájlja visszaáll a mod előtti állapotára.
+\n\nChanged after it was installed, and those changes go too: %s. They stay among the earlier versions.	\n\nA telepítés után módosultak, és ezek a módosítások is eltűnnek: %s. A korábbi verziók között megmaradnak.
+remove %s	eltávolítás: %s
+%s can't be written: close the game and other programs that use it, or allow writing to its folder. Nothing was changed.	%s nem írható: zárd be a játékot és a fájlt használó többi programot, vagy engedélyezd az írást a mappájába. Semmi sem változott.
+Not enough room on the disk for %s. Nothing was changed.	Nincs elég hely a lemezen ehhez: %s. Semmi sem változott.
+a file outside the game	a játékon kívüli fájl
+not a file a mod may change	ezt a fájlt mod nem módosíthatja
+%s is not a mod package, or it is damaged.	%s nem mod, vagy sérült.
+%s is of a newer format (%s): update the modding suite	%s újabb formátumú (%s): frissítsd ezt a programot
+%s is damaged (%s).	%s sérült (%s).
+%s: the package's copy is damaged	%s: a modban lévő példány sérült
+%s is damaged: nothing was installed.	%s sérült: semmi sem lett telepítve.
+installed %s	telepítve: %s
+no installed package %s	nincs telepítve ilyen mod: %s
+%s: stays as %s has it	%s: úgy marad, ahogy ebben van: %s
+%s: its original is back already	%s: az eredetije már visszaállt
+restored %s	visszaállítva: %s
+INSTALLED MODS	TELEPÍTETT MODOK
+RATE (HZ)	FREKVENCIA (HZ)
+Choose the original disc image first.	Előbb válaszd ki az eredeti lemezképet.
+Choose where to save the new image.	Válaszd ki, hová kerüljön az új lemezkép.
+The new image must be another file than the original.	Az új lemezkép nem lehet ugyanaz a fájl, mint az eredeti.
+The image is made of the game's saved files. Save your changes to the game first?\n\nNo: the image without them.	A lemezkép a játék mentett fájljaiból készül. Mented előbb a módosításaidat a játékba?\n\nNem: a lemezkép ezek nélkül készül el.
+%d files of the new image do not read back as they are in the game: do not use it. The log names them.	Az új lemezkép %d fájlja nem úgy olvasható vissza, ahogy a játékban van: ne használd. A nevük a naplóban van.
+The image is built and checked:\n%s	A lemezkép elkészült, és az ellenőrzés is megtörtént:\n%s
+\n\nIt is larger than a single-layer DVD (4.38 GB): fine for PCSX2 and OPL, but burning it needs a dual-layer disc.	\n\nNagyobb, mint egy egyrétegű DVD (4,38 GB): PCSX2-höz és OPL-hez megfelel, de az íráshoz kétrétegű lemez kell.
+\n\nMay not work on a PS2:\n%s	\n\nPS2-n lehet, hogy nem működik:\n%s
+disc image built: %s	lemezkép elkészült: %s
+build the disc image	lemezkép készítése
+Every race	Minden verseny
+Effects of a race	A verseny effektjei
+The menus	A menük
+Alpine tracks	Alpesi pályák
+Desert tracks	Sivatagi pályák
+Mediterranean tracks	Mediterrán pályák
+Parkland tracks	Erdei pályák
+Tropical tracks	Trópusi pályák
+Speech: %s	Beszéd: %s
+Engine: %s	Motor: %s
+the music	zene
+Select one sound first.	Előbb válassz ki egy hangot.
+Select one track first.	Előbb válassz ki egy zeneszámot.
+Select sounds first.	Előbb jelölj ki hangokat.
+Select tracks first.	Előbb jelölj ki zeneszámokat.
+Folder for the WAV files	Mappa a WAV-fájloknak
+save sounds as WAV	hangok mentése WAV-ként
+%d WAV files saved in %s	%d WAV-fájl mentve ide: %s
+Sound file for %s	Hangfájl ehhez: %s
+replace with %s	csere erre: %s
+Folder with the WAV files	A WAV-fájlok mappája
+%s: there is no sound of that name here	%s: ilyen nevű hang itt nincs
+%d replaced, %d are the same as they were.	Lecserélve: %d, változatlan: %d.
+Not taken:	Nincs betöltve:
+WAV files	WAV-fájlok
+take the WAV files of a folder	WAV-fájlok betöltése mappából
+LISTEN	MEGHALLGATÁS
+WHOLE LIST	TELJES LISTA
+CHANNELS	CSATORNÁK
+GENRE	MŰFAJ
+PLAYS	MIKOR SZÓL
+A WAV goes to the sound of its own name, as saving them names the files.	A WAV az azonos nevű hanghoz kerül; mentéskor a fájlok ilyen nevet kapnak.
+Save every sound…	Minden hang mentése…
+Take every sound…	Minden hang betöltése…
+BAN & DAT Rewrite…	BAN és DAT újraépítése…
+Sounds of	Hangok:
+Folder for all the game's sounds	Mappa a játék összes hangjának
+save every sound of the game	a játék összes hangjának mentése
+Folder with Effects, Music and Speech	Az Effects, Music és Speech mappát tartalmazó mappa
+sounds from %s	hangok innen: %s
+Folder with speech WAVs, or with Speech\\<LANGUAGE> in it	Beszéd-WAV-okat vagy Speech\\<NYELV> mappákat tartalmazó mappa
+BAN & DAT Rewrite	BAN és DAT újraépítése
+There are no speech WAVs in %s.\n\nThey need the names saving them gives (bank0003_19AddPrime_clip00.wav), right in the folder with a speech chosen on this page, or in Speech\\<LANGUAGE> folders.	Nincsenek beszéd-WAV-ok itt: %s.\n\nOlyan név kell nekik, amilyet mentéskor kapnak (bank0003_19AddPrime_clip00.wav), és közvetlenül a mappában legyenek, ha ezen az oldalon beszéd van kiválasztva, vagy Speech\\<NYELV> mappákban.
+%s\n\nThe original speech is made again with these WAVs, each at its own length. What was replaced in it before goes: a clip that is not in the folder is the original one.	%s\n\nAz eredeti beszéd újra elkészül ezekkel a WAV-okkal, mindegyik a saját hosszában. A korábbi cserék elvesznek: amelyik klip nincs a mappában, az az eredeti lesz.
+speech from %s	beszéd innen: %s
+%d sounds taken	%d hang betöltve
+the original sounds: %s	eredeti hangok: %s
+Add music…	Zene hozzáadása…
+Name and where it plays…	Név, és hogy mikor szól…
+Remove from the jukebox	Törlés a zenegépből
+This game has no JUKEBOXM.JBC.	Ebben a játékban nincs JUKEBOXM.JBC.
+This game's jukebox is of another form: its tracks can be heard and saved, not changed.	Ennek a játéknak a zenegépe más felépítésű: a zeneszámai meghallgathatók és menthetők, de nem módosíthatók.
+Put the original music back? Your tracks leave the jukebox.	Visszaállítod az eredeti zenét? A saját zeneszámaid eltűnnek a zenegépből.
+Plays: %s (each player can change it on the Jukebox screen).\nThe game has room for %d letters of all the fields together, these take %d.	Mikor szól: %s (a játékosok ezt a Jukebox képernyőn átállíthatják).\nA játékban az összes mezőnek együtt %d betű hely van, ezek most %d betűt foglalnak.
+The jukebox is full: the game has room for %d tracks.	A zenegép tele van: a játékban %d zeneszámnak van hely.
+Music files for new tracks	Zenefájlok az új zeneszámokhoz
+The game has room for %d more tracks: the first %d files are taken.	A játékban még %d zeneszámnak van hely: csak az első %d fájl töltődik be.
+track %d: %s (%s)	%d. zeneszám: %s (%s)
+Not added:\n\n%s	Nincs hozzáadva:\n\n%s
+add %s	hozzáadás: %s
+add %d tracks	%d zeneszám hozzáadása
+The jukebox needs at least one track.	A zenegépben legalább egy zeneszámnak lennie kell.
+%s: not an installed game (no data\\index.txt with CARS\\ beside it)	%s: itt nincs telepített játék (hiányzik a data\\index.txt és mellőle a CARS\\ mappa)
+Only the near body (%s) took the new shape: from further away the game draws %s, still the old ones. Name copies of your body so in the OBJ, simpler ones if you like	Csak a közeli karosszéria (%s) kapta meg az új formát: távolabbról a játék ezeket rajzolja: %s, és ezek még a régiek. Tedd az OBJ-be a karosszériád másolatait ezeken a neveken, lehetnek egyszerűbbek is
+%s is the whole track put together (export only); import %s.obj, the parts	%s az egész, összerakott pálya (csak megtekintésre); a részeket tartalmazó %s.obj fájlt importáld
+the car is %.1f MB larger; a race keeps about 5 MB of the game's memory free for everything	az autó %.1f MB-tal nagyobb; versenyen a játéknak mindenre kb. 5 MB szabad memóriája van
+the collision, the AI's routes and the cameras stay as they were: cars drive on the old ground	az ütközés, a gépi autók sávjai és a kamerák változatlanok: az autók a régi felületen haladnak
+the shape the car is hit by went with its body: %.2f x %.2f x %.2f m	az ütközésekhez használt forma a karosszériával együtt változott: %.2f x %.2f x %.2f m
+%s: %d faces have no picture coordinates (UV); the picture cannot lie on them right	%s: %d lapnak nincsenek képkoordinátái (UV); a kép nem fekszik fel rájuk jól
+%s lies on its side: export it with Z up and Y forward, as the tool's own OBJ is	%s az oldalán fekszik: úgy exportáld, hogy a Z felfelé, az Y előre mutasson, mint a program saját OBJ-jában
+%s: %d faces have no material; they take the part's main picture	%s: %d lapnak nincs anyaga; a rész fő képét kapják
+%s: the material %s is no picture of the game; its %d faces take the part's main picture	%s: a(z) %s anyag nem a játék képe; a hozzá tartozó %d lap a rész fő képét kapja
+the model is in %s: brought back to the game's metres	a modell mértékegysége: %s; átszámítva a játék métereire
+the model is %.3g times the size of what it replaces	a modell méretaránya a lecserélthez képest: %.3g
+%s went into %s with the object before it	%s az előző objektummal együtt ide került: %s
+%s: the game has no part of that name here, left out	%s: ilyen nevű rész itt nincs a játékban, kihagyva
+%s: %d strips, more than a solid holds	%s: %d sáv, több, mint amennyi egy testbe belefér
+%s: %d vertices, more than a solid's count holds	%s: %d csúcspont, több, mint amennyi egy testbe belefér
+no field %s	nincs ilyen mező: %s
+Mass: from %g to %g tonnes (1.35 is a car of 1350 kg)	Mass: %g és %g tonna között (az 1.35 egy 1350 kg-os autó)
+Gear%d: from %g to %g (the car has %d gears)	Gear%d: %g és %g között (az autó fokozatainak száma: %d)
+IdleRPM, RedLineRPM and MaxRPM: each larger than the one before	IdleRPM, RedLineRPM és MaxRPM: mindegyik nagyobb az előzőnél
+%s: left as it was: %s	%s: változatlan maradt: %s
+%s %d: the game's letters have no %s; left as it was	%s %d: a játék betűkészletében nincs ilyen jel: %s; változatlan maradt
+%s %d: the game puts %s in there, in that order; left as it was	%s %d: a játék ezt helyettesíti be ide: %s, ebben a sorrendben; változatlan maradt
+nothing	semmi
+%s %d: %d letters, the game has room for %d; left as it was	%s %d: %d betű, a játékban %d fér el; változatlan maradt
+%s %d: %s is left out: the game will not show it	%s %d: kihagyva: %s, a játék nem jeleníti meg
+%s: no such language file, skipped	%s: nincs ilyen nyelvi fájl, kihagyva
+%s: %s is not the number of a text	%s: %s nem egy szöveg száma
+%s holds %d characters	%s: legfeljebb %d karakter
+%s: can't read it (%s)	%s: nem olvasható (%s)
+%s: no sound in it	%s: nincs benne hang
+%s: this video cannot be opened	%s: ez a videó nem nyitható meg
+%s: no frames	%s: nincsenek képkockák
+%s: no '-' in it (the game splits the name on '-')	%s: ne legyen benne „-” (a játék ennél választja szét a nevet)
+%s: Latin letters only (the game's font has no others)	%s: csak latin betűk (a játék betűkészletében nincs más)
+A title is needed	Cím kell
+A genre is needed: a tune without one is not on the Jukebox screen	Műfaj kell: a műfaj nélküli zeneszám nem jelenik meg a Jukebox képernyőn
+The whole name is %d letters; the game has room for %d	A teljes név %d betű; a játékban %d fér el
+Track %d has this name already (the game takes two tracks of one name for one)	Ez a neve már a(z) %d. zeneszámnak (két azonos nevű zeneszámot a játék egynek vesz)
+The game has room for %d tracks	A játékban %d zeneszámnak van hely
+%s borrows its pixels from another texture (hash %08x): change that one	%s egy másik textúra képpontjait használja (hash: %08x): azt módosítsd
+%dx%d: a side from 8 to %d, the width even	%dx%d: az oldal 8 és %d között legyen, a szélesség páros
+%s at %dx%d, %d-bit takes %d blocks of the GS's memory; the game copes with %d at most (the disc's largest texture). Make the picture smaller.	%s mérete %dx%d, %d bit, ez %d blokkot foglal a GS memóriájából; a játék legfeljebb ennyivel boldogul: %d (a lemez legnagyobb textúrája). Kicsinyítsd le a képet.
+%s at %dx%d, %d-bit takes %d blocks of the GS's memory; the game copes with %d at most (the disc's largest texture). Make the picture smaller or keep 16 colours.	%s mérete %dx%d, %d bit, ez %d blokkot foglal a GS memóriájából; a játék legfeljebb ennyivel boldogul: %d (a lemez legnagyobb textúrája). Kicsinyítsd le a képet, vagy hagyd 16 színűnek.
+%s is not a disc image	%s nem lemezkép
+%s: not the game's disc (no NFSHP2\\ZZDATA.BIN, nor DATA.BIN at its root)	%s: ez nem a játék lemeze (nincs a gyökérben sem NFSHP2\\ZZDATA.BIN, sem DATA.BIN)
+%s already holds a game (data\\index.txt): choose an empty folder	%s: itt már van egy játék (data\\index.txt), válassz egy üres mappát
+the game would be %.1f GB, more than its disc can hold (4 GB)	a játék %.1f GB lenne, több, mint amennyi a lemezére fér (4 GB)
+%s has no skin of its own to paint	%s: nincs saját skinje, amelyet festeni lehetne
+; the window
+Yes	Igen
+No	Nem
+System	Rendszer
+Light	Világos
+Dark	Sötét
+error	hiba
+skin %d	%d. skin
+forward	normál irány
+backward	fordított irány
+The window cannot be opened: this program needs OpenGL 3.3.	Az ablak nem nyitható meg: a programhoz OpenGL 3.3 kell.
+An error in the program: it has to close. The game's files are as they were last saved.	Hiba történt a programban, ezért bezárul. A játék fájljai a legutóbbi mentés szerinti állapotban vannak.
+cars: what is changed was not found (%s)	autók: nem sikerült kideríteni, mi módosult (%s)
+; the files
+%s: no such file	%s: nincs ilyen fájl
+no car %s (looked for %s)	nincs ilyen autó: %s (keresve: %s)
+no track %s	nincs ilyen pálya: %s
+not a picture	nem kép
+%s is not there.	Nincs ilyen fájl: %s.
+Stopped.	Leállítva.
+The file is damaged, or not what it should be (%s).	A fájl sérült, vagy nem az, aminek lennie kellene (%s).
+damaged file	sérült fájl
+no texts in this game	nincsenek szövegek a játékban
+the file is not a table of cars	a fájl nem autótáblázat
+not a language file (chunk %08x)	nem nyelvi fájl (%08x blokk)
+chunk %08x at 0x%x runs past its parent	a(z) %08x blokk (címe 0x%x) túlnyúlik a szülőblokkján
+chunk %08x in a solid list	%08x blokk egy testlistában
+line %d of the OBJ cannot be read: %s	az OBJ %d. sora nem olvasható: %s
+; a car out and in
+note: %s has no car type record in GLOBALB; the whole car has no wheels	megjegyzés: %s – nincs autótípus-bejegyzése a GLOBALB-ben; az összerakott autó kerekek nélküli
+no pictures	nincsenek képek
+%d textures, skin %s	%d textúra, skin: %s
+%d textures	%d textúra
+%s: %d parts, whole car of %d pieces, %s -> %s	%s: %d alkatrész, az összerakott autó %d darabból áll, %s -> %s
+%s: %d solids, %d placed, %d materials -> %s	%s: %d test, %d elhelyezve, %d anyag -> %s
+made just now	épp most készült
+%s grows by %d KB (the game keeps the PS2's memory: a race has about 5 MB free for all the cars)	%s %d KB-tal nő (a játéknak annyi memóriája van, mint a PS2-n: egy versenyen az összes autónak kb. 5 MB szabad)
+  %s: light material %d past its table of %d, none used	  %s: a(z) %d. fényanyag kívül esik a táblázatán (%d), üres lett helyette
+  %s: texture %08x added to its table	  %s: %08x textúra hozzáadva a táblázatához
+%s: %d pictures, more than a solid holds	%s: %d kép, több, mint amennyi egy testbe belefér
+%s: %d triangles in %d strips, %d strip vertices (was %d)	%s: %d háromszög %d sávban, a sávok csúcspontjai: %d (eddig %d)
+object %s: a placed copy from the whole car (edit the part itself), skipped	%s objektum: másolat az összerakott autóból, kihagyva (magát az alkatrészt szerkeszd)
+object %s: no faces, skipped	%s objektum: nincsenek lapjai, kihagyva
+  %s: its damage info does not match its old vertices, left as it was (dents off)	  %s: a sérülési adatai nem illenek a régi csúcspontokhoz, változatlanok maradtak (nem lesznek horpadások)
+  %s: damage keys moved over to %d vertices	  %s: sérülések átvíve %d csúcspontra
+nothing imported	nincs importált elem
+section %d: %d instance boxes grown	%d. szakasz: %d objektumkeret megnövelve
+light material %d does not fit a strip	a(z) %d. fényanyag nem fér be egy sávba
+; pictures
+%s: no texture of that name in %s	%s: ilyen nevű textúra nincs itt: %s
+%s: %s is %dx%d, the picture %dx%d (without --keep-size the texture takes the picture's size)	%s: %s mérete %dx%d, a képé %dx%d (--keep-size nélkül a textúra átveszi a kép méretét)
+%s: the game draws it at its size in pixels, so it stays %dx%d (yours is %dx%d)	%s: a játék képpontra pontosan rajzolja, ezért %dx%d marad (a tiéd %dx%d)
+%s: the file has no transparency; the texture's own was kept	%s: a fájlban nincs átlátszóság; a textúráé megmaradt
+%s: 256 colours at %dx%d would pass what the game's texture memory takes; kept at 16	%s: 256 szín %dx%d méretben nem férne be a játék textúramemóriájába; 16 maradt
+%s is %dx%d, the picture %dx%d	%s mérete %dx%d, a képé %dx%d
+%s is in no texture pack	%s egyik textúracsomagban sincs benne
+%s: %d bits a texel	%s: képpontonként %d bit
+%s: %d bits a texel cannot become %d	%s: képpontonként %d bitből nem lehet %d
+textures of more than one pack	több csomagból való textúrák
+unchanged	változatlan
+palette kept	a paletta megmaradt
+new palette	új paletta
+new pixels	új képpontok
+now %dx%d, %d-bit: %s	mostantól %dx%d, %d bit: %s
+%s; %d textures sharing its pixels keep their colours (%d with colours of their own)	%s; %d textúra, amely ugyanezeket a képpontokat használja, megtartja a színeit (%d saját színekkel)
+%s; %d textures sharing its pixels keep their colours	%s; %d textúra, amely ugyanezeket a képpontokat használja, megtartja a színeit
+new palette, %d colours kept for the textures that share it	új paletta, %d szín megmaradt a közös palettájú textúráknak
+; the original back
+%s: number plate back to the game's own	%s: a rendszám újra a játék sajátja
+put back as the game has them: %s	visszaállítva az eredetire: %s
+menus: %s put back	menük: visszaállítva: %s
+%s: an earlier version of this tool gave it %s's wheels, physics and sound; it is a converted car itself: convert it again	%s: a program egy korábbi verziója erről az autóról vitt át rá kerekeket, fizikát és hangot: %s; az viszont maga is átalakított autó: alakítsd át újra
+%s: an earlier version of this tool changed it with %s; it goes back to the game's own	%s: a program egy korábbi verziója ezzel együtt módosította: %s; visszaáll a játék eredetijére
+%s: the game's font has no %s	%s: a játék betűkészletében nincs %s
+%s: the table is empty	%s: a táblázat üres
+; texts and menus
+@ is a line break, \\x80.. are pad buttons, %s and %d are filled in by the game.	A @ sortörés, a \\x80.. a gamepad gombjai, a %s és a %d helyére a játék ír be valamit.
+added	hozzáadva
+moved	áthelyezve
+; people and things
+%s: %d models changed, %d -> %d bytes	%s: %d modell módosult, %d -> %d bájt
+%s: %d models, %d pictures -> %s	%s: %d modell, %d kép -> %s
+; sounds
+Music files	Zenefájlok
+There is no sound bank %s.	Nincs ilyen hangbank: %s.
+current	jelenlegi
+%s · %.2f s	%s · %.2f s
+World Racing	World Racing
+Hot Pursuit	Hot Pursuit
+Menu	Menü
+Menu/Racing	Menü és versenyek
+Always	Mindig
+never	soha
+races without cops	versenyek rendőrök nélkül
+races with cops	versenyek rendőrökkel
+the menus	a menük
+menus and races without cops	menük és versenyek rendőrök nélkül
+menus and every race	menük és minden verseny
+cut short	a fájl csonka
+%s: %d-byte samples are not supported	%s: a %d bájtos minták nem támogatottak
+it is not an effects bank	ez nem effektbank
+it is not the jukebox's file	ez nem a zenegép fájlja
+This music file has more than one category: only its sounds can be changed	Ebben a zenefájlban több kategória van: csak a hangjai cserélhetők
+The mode is one of the six	A mód a hat közül az egyik lehet
+it is not a speech file	ez nem beszédfájl
+the speech's two files do not go together	a két beszédfájl nem tartozik össze
+bank at %d: a clip of it stands for another one (not supported)	bank (%d): az egyik klipje egy másikat helyettesít (nem támogatott)
+bank at %d would be too long	a bank (%d) túl hosszú lenne
+%s: %d WAVs	%s: %d WAV
+%d WAVs -> %s	%d WAV -> %s
+no speech WAVs in %s (bankNNNN_..._clipNN.wav, or Speech\\<LANGUAGE> folders)	nincsenek beszéd-WAV-ok itt: %s (bankNNNN_..._clipNN.wav vagy Speech\\<NYELV> mappák)
+%s: %s is no clip of it	%s: nincs ilyen klipje: %s
+%s: %d clips put in, %d as on the disc; from the disc's %s; %s	%s: %d klip berakva, %d olyan, mint a lemezen; a lemezről: %s; %s
+copy (.orig)	másolat (.orig)
+files	fájlok
+the files were that already	a fájlok már ilyenek voltak
+written %s	kiírva: %s
+%s: %s is no sound of it	%s: nincs ilyen hangja: %s
+%s: nothing changed (%d as they were)	%s: semmi sem változott (változatlan: %d)
+; the bank %s by %d KB (the sound chip has 2 MB for every bank loaded at once, and a race leaves about 270 KB of it free)	; a bank %s %d KB-tal (a hangchipnek 2 MB-ja van az összes betöltött bankra, ebből versenyen kb. 270 KB marad szabadon)
+grows	nő
+shrinks	csökken
+%s: %d changed, %d as they were%s	%s: %d módosult, %d változatlan%s
+%d sounds changed	%d hang módosult
+; movies
+%s: not an AVI	%s: nem AVI
+%s: frame %d does not decode	%s: a(z) %d. képkocka nem dekódolható
+%dx%d is not in macroblocks	%dx%d nem osztható makroblokkokra
+%s: %dx%d is not in macroblocks	%s: %dx%d nem osztható makroblokkokra
+a frame does not fit (%d bytes)	egy képkocka nem fér el (%d bájt)
+, sound %.1f s	, hang %.1f s
+%s: %d frames %dx%d at %.3f fps%s -> %s	%s: %d képkocka %dx%d, %.3f képkocka/s%s -> %s
+%s has no %s	%s: hiányzik: %s
+%s: %d frames at %.2f fps -> %d frames at %g fps, %dx%d	%s: %d képkocka, %.2f képkocka/s -> %d képkocka, %g képkocka/s, %dx%d
+no WAV given: the movie's sound is silence	nincs megadva WAV: a film néma lesz
+%s: %d key frames, %.1f MB of picture%s	%s: %d kulcskocka, %.1f MB kép%s
+%s is damaged in the program	%s magában a programban sérült
+%s does not load: %s	%s nem tölthető be: %s
+Whole, with black bars	Teljes kép, fekete sávokkal
+Fill, edges cut	Kitöltés, levágott szélekkel
+Stretch	Nyújtás
+FRAMES	KÉPKOCKÁK
+; cars from Underground
+position markers the target has not, added: %s	a lecserélt autóból hiányzó helyzetjelölők hozzáadva: %s
+%d position markers moved (%d light sprites onto the donor's lamps)	%d helyzetjelölő áthelyezve (ebből %d fény az új autó lámpáira)
+middle brake light: its light sprite on %s's high centre brake lamp (%.2f, %.2f, %.2f)	középső féklámpa: a fénye az új autó felső féklámpáján van: %s (%.2f, %.2f, %.2f)
+middle brake light: %s has no centre brake lamp, its light sprite left out	középső féklámpa: %s, ennek nincs, a fénye kimaradt
+menus: no %s, the name pictures stay	menük: nincs %s, a névképek maradnak
+%s show it too	ezek is ezt mutatják: %s
+%s shows it too	ez is ezt mutatja: %s
+menus: %s has no name picture in its game, %s stays	menük: %s, a saját játékában nincs névképe; %s marad
+menus: %s's maker (%s) has no badge in its game, %s stays	menük: %s márkájának (%s) nincs emblémája a saját játékában; %s marad
+menus: the badge %s stays: %s	menük: %s embléma marad: %s
+menus: the strip icon %s stays: %s	menük: a sáv ikonja, %s marad: %s
+menus: %s from %s's	menük: %s átvéve innen: %s
+it shows another car's	egy másik autó szövegeit mutatja
+menus: %s has no texts of its own (%s), they stay	menük: %s: nincsenek saját szövegei (%s), a mostaniak maradnak
+menus: %s now: %s, in %d languages	menük: %s mostantól: %s, %d nyelven
+%s has no car type record	%s: nincs autótípus-bejegyzése
+%s has no car record	%s: nincs autóbejegyzése
+%s has no skin of its own	%s: nincs saját skinje
+donor %s: wheels from its car record: x %.3f and %.3f, half track %.3f, z %.3f, radius %.3f	új autó: %s, kerekek az autóbejegyzése szerint: x %.3f és %.3f, fél nyomtáv %.3f, z %.3f, sugár %.3f
+skins: the donor's first %d paints	skinek: az új autó első %d fényezése
+fit: the donor scaled %.3f to the target's wheelbase %.2f m	illesztés: az új autó méretaránya %.3f, a lecserélt autó tengelytávjához igazítva (%.2f m)
+; the paint slot as U1 composes it (door lines, trim, grilles) at %dx%d	; a fényezés úgy összeállítva, ahogy az Underground teszi (ajtórések, díszlécek, rácsok), %dx%d
+skin atlas %dx%d: %d pictures, %d swatches%s	skinlap %dx%d: %d kép, %d színminta%s
+lamps: brake lights at the vertex level %d of 31, as %s's own	lámpák: a féklámpák fényereje %d a 31-ből, mint ennél: %s
+brake: the donor's stock disc and calliper where U1 puts them (its wheel's brake marker, %.1f cm in from the outer face), the disc a solid circle	fék: az új autó gyári tárcsája és nyerge ott, ahová az Underground teszi (a kerék fékjelölője, %.1f cm-rel beljebb a külső szélénél), a tárcsa tömör kör
+ (%s has one tyre model: the rear ones drawn %.0f mm wide too)	 (%s, ennek egy gumimodellje van: a hátsók is %.0f mm szélesek)
+tyres: as U1 draws them: %.3f m radius, %.0f / %.0f mm wide, the outer faces at %.3f / %.3f m%s	gumik: ahogy az Underground rajzolja: sugár %.3f m, szélesség %.0f / %.0f mm, külső szélük %.3f / %.3f m-nél%s
+collision: %s from %.2f x %.2f x %.2f m to %.2f x %.2f x %.2f m, with the body's box	ütközés: %s, eddig %.2f x %.2f x %.2f m, mostantól %.2f x %.2f x %.2f m, a karosszéria mérete szerint
+collision: %s has no collision volume, nothing to fit	ütközés: %s, nincs ütközési teste, nincs mit illeszteni
+wheels: the donor's stock wheel in the skin; its see-through inner disc drawn as a solid circle	kerekek: az új autó gyári kereke a skinben; az átlátszó belső tárcsája tömör körként rajzolva
+pictures changed: %s	módosított képek: %s
+plate: %s's own plate (%.2f x %.2f m) on the marker, tilted %.0f degrees back	rendszám: %s saját rendszáma (%.2f x %.2f m) a jelölőn, %.0f fokkal hátradöntve
+headlights	fényszórók
+brake lights	féklámpák
+lamps: %s's %s are part of its body's picture, they do not change	lámpák: %s: %s a karosszéria képének részei, nem változnak
+lamps: %s's brake lights OFF and broken at %.2f, so they are as much darker than ON as %s's own	lámpák: %s kikapcsolt és törött féklámpái %.2f fényerőn, hogy annyival legyenek sötétebbek a bekapcsoltnál, mint ennél: %s
+lamps: no picture of broken %s for %s, its OFF one at %.2f	lámpák: nincs kép a törött lámpákról (%s) ehhez: %s, helyette a kikapcsolt látszik %.2f fényerőn
+%s: the wheels back to the game's own (%d values)	%s: a kerekek újra a játék sajátjai (%d érték)
+physics: only with the original size, not taken	fizika: csak az eredeti mérettel együtt, nincs átvéve
+physics: %s has no car record, %s's stays	fizika: %s, nincs autóbejegyzése; %s fizikája marad
+physics: %s's own, as U1 has it: tyres, mass, size, centre of gravity, suspension, gearbox (%s, %d gears), engine (%d-%d rpm, peak torque %.3f), drag and downforce, steering %.2f, brakes %.2f, %s	fizika: %s sajátja, ahogy az Undergroundban: gumik, tömeg, méret, tömegközéppont, felfüggesztés, sebességváltó (%s, %d fokozat), motor (%d-%d ford./perc, legnagyobb nyomaték %.3f), légellenállás és leszorítóerő, kormányzás %.2f, fékek %.2f, %s
+rear drive	hátsókerék-hajtás
+front drive	elsőkerék-hajtás
+four-wheel drive	összkerékhajtás
+no speed limiter	nincs sebességkorlátozó
+speed limiter %.0f mph	sebességkorlátozó: %.0f mph
+%s: %d values changed (the wheels moved to the donor's%s)	%s: %d érték módosult (a kerekek az új autó kerekeinek helyén%s)
+plate: %s has no plate picture of its own, it stays	rendszám: %s, nincs saját rendszámképe, a mostani marad
+plate: %s's number plate on %s (%s)	rendszám: %s rendszáma ezen az autón: %s (%s)
+swatches: no SkinInfo for %s, the car select's colours stay	színminták: nincs SkinInfo ehhez: %s, az autóválasztó színei maradnak
+swatches: %s	színminták: %s
+engine sound: no %s record, not taken	motorhang: nincs %s bejegyzés, nincs átvéve
+engine sound: not taken (%s)	motorhang: nincs átvéve (%s)
+engine sound: %s has no Underground engine bank, %s's stays	motorhang: %s, nincs motorhangbankja az Undergroundban; %s hangja marad
+engine sound: %s's bank has fewer than four loops, not taken	motorhang: %s bankjában négynél kevesebb hurok van, nincs átvéve
+engine sound: the middle bands play %s	motorhang: a középső fordulatokon ez szól: %s
+%s: vertices of %d bytes	%s: %d bájtos csúcspontok
+%s: not an engine table	%s: nem motortáblázat
+%s: no voice plays sample %d	%s: egyik szólam sem játssza a(z) %d. mintát
+no bank %s	nincs ilyen bank: %s
+%s has no %s%s	%s: hiányzik: %s%s
+%s: no pitch for %s	%s: nincs hangmagasság ehhez: %s
+names %s / %s	nevek: %s / %s
+specs %g bhp, 0-60 %s s, %g mph	adatok: %g LE, 0-60 %s s, %g mph
+%s has no body	%s: nincs karosszériája
+at their own rate (%s Hz)	a saját frekvenciáján (%s Hz)
+resampled to %d..%d Hz to fit the sound memory	átalakítva %d..%d Hz-re, hogy beférjen a hangmemóriába
+%s the low loop	%s alsó hurok
+%s the high loop	%s felső hurok
+engine sound: %s's (C%dU%d, %s and %s), %d loops, %d bytes of %d room, %s	motorhang: %s hangja (C%dU%d, %s és %s), %d hurok, %d bájt a rendelkezésre álló %d bájtból, %s
+engine sound: the port plays Underground's own pitch (SOUND\\%s.PIT); the PS2's line in cents is off it by %.0f cents on average (worst voice %s %.0f): scale %d, detunes %s; gains %s	motorhang: a port magának az Undergroundnak a hangmagasságát játssza (SOUND\\%s.PIT); a PS2 centben mért egyenese ettől átlagosan %.0f centtel tér el (a legrosszabb szólam: %s, %.0f): skála %d, elhangolások %s; hangerő %s
+engine sound: %s -> SOUND\\%s for %s	motorhang: %s -> SOUND\\%s, ehhez: %s
+%s: the file %08x lies past the archive's end	%s: a(z) %08x fájl az archívum vége után van
+car records not read (%s): names from the program only	az autóbejegyzések nem olvashatók (%s): a nevek csak a programból származnak
+%s: %d files, %d named, %d by what they hold	%s: %d fájl, %d névvel, %d a tartalma alapján
+it cannot be unpacked, it is damaged	nem csomagolható ki, sérült
+unpacked to %s	kicsomagolva ide: %s
+unused: %s	nem használt: %s
+%s is cut short	%s csonka
+%s: its list of files is damaged	%s: sérült a fájllistája
+the image's archive names other files than data\\index.txt: it is not the disc the game was installed from (%d entries against %d)	a lemezkép archívumában más fájlok vannak, mint a data\\index.txt szerint: a játékot nem erről a lemezről telepítették (%d bejegyzés %d helyett)
+%s is missing from data	%s hiányzik a data mappából
+… and %d more	… és még %d
+the disc's list of files would be of another size (%d instead of %d)	a lemez fájllistája más méretű lenne (%d a mostani %d helyett)
+; more than a single-layer DVD holds (%d)	; több, mint amennyi egy egyrétegű DVD-re fér (%d)
+archive: %d files, %d sectors (was %d); the image %d sectors (was %d)%s	archívum: %d fájl, %d szektor (eddig %d); a lemezkép %d szektor (eddig %d)%s
+differs: %08x %s	eltér: %08x %s
+read back: %d archive entries, %d differ; boot files %s	visszaolvasva: %d archívumbejegyzés, %d eltér; rendszerindító fájlok: %s
+%s: %s is %dx%d; a PS2 draws at most %d a side	%s: %s mérete %dx%d; a PS2 oldalanként legfeljebb %d képpontot rajzol
+%s +%d KB	%s +%d KB
+%d of %s's pictures showed another's: they have pixels of their own now	%d kép ennél: %s, másik autó képpontjait mutatta: mostantól saját képpontjaik vannak
+%d pictures of other cars showed %s's: they have pixels of their own now and look as they did	%d kép más autóknál ennek a képpontjait mutatta: %s; mostantól saját képpontjaik vannak, és ugyanúgy néznek ki, mint eddig
+warning: %s	figyelem: %s
+Files: %d of %d	Fájlok: %d / %d
+Search	Keresés
+Nothing of that name	Nincs ilyen nevű találat
+; the PS2 and the PC port
+MODE	MÓD
+PC port	PC-port
+Port	Port
+The game has 128 MB of memory (port 0.20 and later), pictures go up to 2048 a side, the jukebox takes any number of tracks. Larger pictures of the menus and the HUD go into data\\replace: the port draws them sharper.	A játéknak 128 MB memóriája van (0.20-as és újabb port), a képek oldala legfeljebb 2048 lehet, a zenegépbe akárhány zeneszám befér. A menük és a HUD nagyobb képei a data\\replace mappába kerülnek: a port élesebben rajzolja őket.
+check the limits	korlátok ellenőrzése
+Limits of the port	A port korlátai
+Everything fits the PC port.	Minden belefér a PC-portba.
+limits: %s	korlátok: %s
+limits: not checked (%s)	korlátok: nincs ellenőrizve (%s)
+memory bar: not counted (%s)	memóriasáv: nincs kiszámítva (%s)
+%s over the limits of the PC port:\n\n%s%s	%s túllépi a PC-port korlátait:\n\n%s%s
+%s over the PS2's limits:\n\n%s%s\n\nFor the PC port choose its mode in Settings: it has more room.	%s túllépi a PS2 korlátait:\n\n%s%s\n\nA PC-porthoz válaszd annak a módját a Beállításokban: ott több a hely.
+%s is %dx%d; the port draws at most %d a side	%s mérete %dx%d; a port oldalanként legfeljebb %d képpontot rajzol
+the car files grew by %.1f MB, the game has %d MB of memory in the port and takes about %d MB itself (most: %s)	az autófájlok %.1f MB-tal nőttek, a játéknak a portban %d MB memóriája van, ebből maga kb. %d MB-ot foglal (a legtöbb: %s)
+the game itself, about	maga a játék, kb.
+Game memory	A játék memóriája
+the game itself and what the car files grew by	maga a játék és az autófájlok növekedése
+the car is %.1f MB larger; in the port the game has %d MB of memory	az autó %.1f MB-tal nagyobb; a portban a játéknak %d MB memóriája van
+%s grows by %d KB (in the port the game has %d MB of memory)	%s %d KB-tal nő (a portban a játéknak %d MB memóriája van)
+; the bodies drawn from further away
+%s: made of the near body, %d triangles	%s: a közeli karosszériából készült, %d háromszög
+Far bodies	Távoli karosszériák
+Your body is in the near view only. From further away the game still draws the old one: %s.\n\nMake the far bodies of yours? They get about as many triangles as the old ones had.	A karosszériád csak közelről látszik. Távolabbról a játék még a régit rajzolja: %s.\n\nElkészüljenek a távoli karosszériák a tiédből? Nagyjából annyi háromszögük lesz, mint a régieknek.
+; mods put together with what is there
+%s: put together with what was changed there already	%s: egyesítve azzal, ami ott már módosítva volt
+%s: changed by both, the mod's is taken: %s	%s: mindkettő módosította, a modé érvényes: %s
+%s: this mod's changes are out, the later ones stay	%s: ennek a modnak a módosításai kikerültek, a későbbiek maradnak
+together with a change	egy módosítással együtt
+\n\nChanged already, and put together with the mod: %d. What the mod changed goes in, the rest of your changes and of the other mods stays.	\n\nMár módosítva, és egyesül a moddal: %d. Bekerül, amit a mod módosított, a többi módosításod és a többi mod módosításai megmaradnak.
+; sharper pictures for the port
+sharper picture %s	élesebb kép: %s
+%s: %dx%d in the port, the game's picture stays %dx%d (%s)	%s: a portban %dx%d, a játék képe %dx%d marad (%s)
+the port draws a sharper one: %d x %d (data\\%s); click it to see both	a port élesebbet rajzol: %d x %d (data\\%s); kattints rá, ha mindkettőt látni szeretnéd
+These PNGs are not the size of their pictures:\n\n%s%s\n\nYes: the pictures take the new size (sharper, and the file grows; the game has %d MB of memory in the port).\nNo: leave these out.	Ezeknek a PNG-knek más a mérete, mint a képeiknek:\n\n%s%s\n\nIgen: a képek átveszik az új méretet (élesebbek lesznek, a fájl pedig nő; a portban a játéknak %d MB memóriája van).\nNem: ezek kimaradnak.
+take %d sharper pictures for the port	%d élesebb kép betöltése a porthoz
+The port draws these pictures sharper; they lie in data\\replace. The PS2 does not see them.	A port élesebben rajzolja ezeket a képeket; a data\\replace mappában vannak. A PS2 nem látja őket.
+Take out the sharper pictures of %s, %d of them? The port draws the game's own again. This is done at once, without Save to game.	Eltávolítod az élesebb képeket: %s, összesen %d? A port újra a játék saját képeit rajzolja. Ez azonnal megtörténik, a „Mentés a játékba” nélkül.
+; a car's colours
+Black	Fekete
+White	Fehér
+Silver	Ezüst
+Orange	Narancs
+Yellow	Sárga
+Gold	Arany
+Brown	Barna
+Light Green	Világoszöld
+Light Blue	Világoskék
+%d of %d	%d / %d
+Not in the game	Nincs a játékban
+NFS Edition (PC)	NFS Edition (PC)
+Extra (PC)	További (PC)
+Minimap:	Minitérkép:
+3D	3D
+2D	2D
+Fixed	Rögzített
+On	Be
+At the bottom (PC port)	Alul (PC-port)
+The game's own code draws the minimap: it cannot be moved, its colours are on the right. The marks on it are an example. In the PC port it goes to the bottom by Options > HUD > Minimap Position.	A minitérképet a játék saját kódja rajzolja: nem mozgatható, a színei jobb oldalt vannak. A rajta lévő jelölők csak példák. A PC-portban az Options > HUD > Minimap Position viszi le alulra.
+MINIMAP COLOURS	A MINITÉRKÉP SZÍNEI
+Choose the colour	Szín kiválasztása
+Road	Út
+Ground	Háttér
+You	Te
+Rivals	Ellenfelek
+Roadblocks	Útzárak
+Start	Rajt
+Ghost	Szellem
+Player 2	2. játékos
+You (cop)	Te (rendőr)
+Chased car	Üldözött autó
+Original colours	Eredeti színek
+The road and the ground change on all tracks at once, on the PS2 too. The marks change in the PC port only, from version 0.21.	Az út és a háttér minden pályán megváltozik, PS2-n is. A jelölők csak a PC-portban változnak, a 0.21-es verziótól.
+They change on all tracks at once. The colours of the cars and the other marks are in the game's code: only the PC port can have others, and they are here when the mods are for the port.	Minden pályán megváltoznak. Az autók és a többi jelölő színe a játék kódjában van: ezek csak a PC-portban lehetnek mások, és akkor jelennek meg itt, ha a modok a porthoz készülnek.
+colour of the minimap	a minitérkép színe
+the minimap in the game's own colours	a minitérkép a játék saját színeivel
+colour of the minimap's road	az út színe a minitérképen
+colour of the minimap's ground	a minitérkép hátterének színe
+colours of the minimap's marks	a minitérkép jelölőinek színei
+This game has no pictures of the minimap.	Ebben a játékban nincsenek képek a minitérképhez.
+ (PC)	 (PC)
+The PC port adds this colour: turn on Options > Extras > Extra Cars & Liveries in the game. A picture you change goes into data/replace.	Ezt a színt a PC-port adja hozzá: kapcsold be a játékban: Options > Extras > Extra Cars & Liveries. A módosított kép a data/replace mappába kerül.
+This skin is in the game's files, but no car shows it.	Ez a skin benne van a játék fájljaiban, de egyik autó sem mutatja.
+This car has %d colours already, the most the game takes.	Ennek az autónak már %d színe van, a játék ennél többet nem fogad.
+Copy to the car's colours	Másolás az autó színei közé
+Copy to the normal colours	Másolás a normál színek közé
+Copy to the HP version	Másolás a HP változathoz
+You choose a copy in the car select, on the PS2 too, and the rivals drive in it.	A másolat az autóválasztóban választható, PS2-n is, és az ellenfelek is járnak vele.
+This is the NFS Edition that the PC port adds: turn on Options > Extras > Extra Cars & Liveries in the game. A picture you change goes into data/replace.	Ez az az NFS Edition, amelyet a PC-port ad hozzá: kapcsold be a játékban: Options > Extras > Extra Cars & Liveries. A módosított kép a data/replace mappába kerül.
+The NFS Edition that the PC port adds drives by these numbers too, with a little more power at high revs.	A PC-port által hozzáadott NFS Edition is ezekkel a számokkal megy, csak magas fordulaton kicsivel erősebb.
+Add a colour	Szín hozzáadása
+Add a colour: %d more fit	Szín hozzáadása: még %d fér el
+Auto	Auto
+Gloss	Fényes
+Metallic	Metál
+Pearl	Gyöngyház
+Colour	Szín
+Colour %d	%d. szín
+The colours of this skin cannot be told apart.	Ennek a skinnek a színeit nem sikerült szétválasztani.
+No paint was found on this skin.	Ezen a skinen nem található fényezés.
+Colours the police radio names:	A rendőrségi rádió által megnevezett színek:
+Shine	Csillogás
+Police radio: %s	Rendőrségi rádió: %s
+The police will not name this colour	A rendőrség ezt a színt nem nevezi meg
+shine: %s	csillogás: %s
+The port shows its own sharper picture of this skin instead: data/%s	A port ehelyett a skin helyett a saját, élesebb képét mutatja: data/%s
+Delete this colour	Szín törlése
+Original colour	Eredeti szín
+New colour	Új szín
+Copy of the skin in view	A látható skin másolata
+It is made from the skin in view and can be changed afterwards. You choose it in the car select, and the rivals drive in it too.	A látható skinből készül, és utána módosítható. Az autóválasztóban választhatod ki, és az ellenfelek is járnak vele.
+On the PS2 a game for two shows the first 8 colours of a car.	PS2-n a kétszemélyes játék az autónak csak az első 8 színét mutatja.
+colour %d of %s	%d. szín (%s)
+new colour %d of %s	új szín: %d. (%s)
+one more colour of %s	még egy szín (%s)
+colour %d of %s taken away	%d. szín törölve (%s)
+colour %d of %s as the original	%d. szín az eredeti szerint (%s)
+%s: %d added colours taken away	%s: %d hozzáadott szín eltávolítva
+%s has %d colours, the most the game takes	%s: már %d színe van, a játék ennél többet nem fogad
+%s takes no more colours	%s: több színt nem fogad
+%s has a colour %d	%s: már van %d. színe
+%s: colour %d is the game's own	%s: a(z) %d. szín a játék sajátja
+%s: no free number for one more colour	%s: nincs szabad szám még egy színhez
+%s: no colours of cars in it	%s: nincsenek benne autószínek
+%s: no such picture	%s: nincs ilyen kép

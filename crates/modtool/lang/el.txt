@@ -1,0 +1,1357 @@
+Cars	Αυτοκίνητα
+Textures	Υφές
+Physics	Φυσική
+Tracks	Πίστες
+Models	Μοντέλα
+Texts & menus	Κείμενα και μενού
+Texts	Κείμενα
+Menu screens	Οθόνες μενού
+Sound & movies	Ήχος και βίντεο
+Music	Μουσική
+Sounds	Ήχοι
+Movies	Βίντεο
+Underground car	Αυτοκίνητο Underground
+Disc image	Εικόνα δίσκου
+All files	Όλα τα αρχεία
+Changes & mods	Αλλαγές και mod
+Changes	Αλλαγές
+Mod packages	Πακέτα mod
+Collapse menu (Ctrl+B)	Σύμπτυξη μενού (Ctrl+B)
+Expand menu (Ctrl+B)	Ανάπτυξη μενού (Ctrl+B)
+Game	Παιχνίδι
+(none)	(κανένα)
+Change…	Αλλαγή…
+Reload	Επαναφόρτωση
+Settings	Ρυθμίσεις
+Help	Βοήθεια
+About	Πληροφορίες
+Filter	Φίλτρο
+Log ▴	Καταγραφή ▴
+Log ▾	Καταγραφή ▾
+ · %d of %d	 · %d από %d
+%s%s · %d s	%s%s · %d s
+● changed	● άλλαξε
+Save to game	Αποθήκευση στο παιχνίδι
+Discard changes	Απόρριψη αλλαγών
+Restore original	Επαναφορά αρχικού
+ · PS2 only, the port takes more	 · μόνο στο PS2, στο port χωράνε περισσότερα
+   … and %d more	   … και άλλα %d
+PS2 only: the PC port lifts this limit.	Μόνο στο PS2: το port για PC δεν έχει αυτό το όριο.
+THEME	ΘΕΜΑ
+ACCENT COLOUR	ΧΡΩΜΑ ΕΜΦΑΣΗΣ
+Amber	Κεχριμπάρι
+Blue	Μπλε
+Green	Πράσινο
+Red	Κόκκινο
+Purple	Μοβ
+Teal	Πετρόλ
+UI SCALE	ΚΛΙΜΑΚΑ
+LANGUAGE	ΓΛΩΣΣΑ
+GRAPHICS	ΓΡΑΦΙΚΑ
+Basic	Απλά
+Advanced	Προηγμένα
+Previews draw as the game does: its lighting, materials and reflections.	Οι προεπισκοπήσεις σχεδιάζονται όπως στο παιχνίδι: με τον φωτισμό, τα υλικά και τις αντανακλάσεις του.
+Previews use simple lighting.	Οι προεπισκοπήσεις έχουν απλό φωτισμό.
+Off	Όχι
+Check now	Έλεγχος
+Warns when the game's files pass the PS2's memory: picture sizes, sound memory, the jukebox, the cars' memory in a race.	Προειδοποιεί όταν τα αρχεία του παιχνιδιού ξεπερνούν τη μνήμη του PS2: μέγεθος εικόνων, μνήμη ήχου, jukebox, μνήμη των αυτοκινήτων σε αγώνα.
+Close	Κλείσιμο
+Limits PS2	Όρια PS2
+Nothing is over the PS2's limits.	Τίποτα δεν ξεπερνά τα όρια του PS2.
+\n• … and %d more (in the log)	\n• … και άλλα %d (στην καταγραφή)
+These are	Αυτά
+Now	Τώρα
+ (PS2 only; the port takes it)	 (μόνο στο PS2· το port το δέχεται)
+%s is %dx%d; the PS2's GS draws at most %d a side	Η εικόνα %s είναι %dx%d· το GS του PS2 σχεδιάζει το πολύ %d ανά πλευρά
+%s (%dx%d, %d-bit) is over the game's texture memory for one picture (%d blocks)	Η εικόνα %s (%dx%d, %d bit) δεν χωράει στη μνήμη υφών του παιχνιδιού για μία εικόνα (%d μπλοκ)
+engine bank of %d KB, a race's sound memory has room for %d KB (two players on the largest track)	τράπεζα κινητήρα %d KB· στη μνήμη ήχου ενός αγώνα χωράνε %d KB (δύο παίκτες στη μεγαλύτερη πίστα)
+grew by %d KB; the 2 MB of sound memory holds the disc's banks with little to spare	μεγάλωσε κατά %d KB· στα 2 MB της μνήμης ήχου οι τράπεζες του δίσκου χωράνε οριακά
+%d genres; the game has room for %d	είδη: %d· στο παιχνίδι χωράνε %d
+%d tracks in %s; the game has room for %d a genre	κομμάτια στο είδος %2$s: %1$d· στο παιχνίδι χωράνε %3$d ανά είδος
+%d tracks; the game has room for %d in all	κομμάτια: %d· στο παιχνίδι χωράνε %d συνολικά
+the car files grew by %.1f MB, a race has about %d MB free for all the cars (most: %s)	τα αρχεία των αυτοκινήτων μεγάλωσαν κατά %.1f MB· σε έναν αγώνα μένουν ελεύθερα περίπου %d MB για όλα τα αυτοκίνητα (τα μεγαλύτερα: %s)
+not checked (%s)	δεν ελέγχθηκε (%s)
+%.2f MB	%.2f MB
+%d KB	%d KB
+%s of %s%s	%s από %s%s
+system	σύστημα
+track %s	πίστα %s
+engine %s	κινητήρας %s
+Sound memory	Μνήμη ήχου
+largest track, two players on the two largest engines	η μεγαλύτερη πίστα και δύο παίκτες με τους δύο μεγαλύτερους κινητήρες
+Jukebox	Jukebox
+tracks	κομμάτια
+blocks	μπλοκ
+%d of %d genres, at most %d of %d in a genre	είδη: %d από %d· κομμάτια ανά είδος: το πολύ %d από %d
+Car files grown	Αύξηση αρχείων
+a race's free memory, about	ελεύθερη μνήμη σε αγώνα, περίπου
+PS2 only: over the GS's %d a side	μόνο στο PS2: πάνω από %d ανά πλευρά, το όριο του GS
+sides up to %d	πλευρές έως %d
+largest %s %dx%d, %s	η μεγαλύτερη: %s %dx%d, %s
+Pictures of %s	Εικόνες: %s
+Pictures	Εικόνες
+Menu pictures	Εικόνες μενού
+Select the game folder (the one with speed.exe)	Επιλέξτε τον φάκελο του παιχνιδιού (εκεί όπου βρίσκεται το speed.exe)
+SKIN	ΒΑΦΗ
+MODEL	ΜΟΝΤΕΛΟ
+Export OBJ…	Εξαγωγή OBJ…
+Engine sound	Ήχος κινητήρα
+PART	ΕΞΑΡΤΗΜΑ
+TRIANGLES	ΤΡΙΓΩΝΑ
+in the game	στο παιχνίδι
+OBJ for %s	OBJ για %s
+Cancel	Άκυρο
+Export %s	Εξαγωγή %s
+Each part is saved to %s.obj (the file to edit and import back),\nand the assembled car to %s_whole.obj.	Κάθε εξάρτημα αποθηκεύεται στο %s.obj (το αρχείο που επεξεργάζεστε και εισάγετε ξανά),\nκαι το συναρμολογημένο αυτοκίνητο στο %s_whole.obj.
+Mesh only (UVs, normals, material names; no textures)	Μόνο το πλέγμα (UV, κάθετα διανύσματα, ονόματα υλικών· χωρίς υφές)
+With textures	Με υφές
+Default skin (%d)	Προεπιλεγμένη βαφή (%d)
+Selected skins:	Επιλεγμένες βαφές:
+All skins (%d), one folder each	Όλες οι βαφές (%d), ένας φάκελος για καθεμία
+ (not in game)	 (όχι στο παιχνίδι)
+Level of detail for the whole car	Επίπεδο λεπτομέρειας για όλο το αυτοκίνητο
+Export…	Εξαγωγή…
+File	Αρχείο
+List	Λίστα
+Tiles	Πλακίδια
+SIZE	ΜΕΓΕΘΟΣ
+BITS	BIT
+(no pixels of its own)	(χωρίς δικά της pixel)
+%s · %d x %d · %d bits	%s · %d x %d · %d bit
+same as original	όπως το αρχικό
+  (too big for the game: skipped)	  (πολύ μεγάλη για το παιχνίδι: παραλείπεται)
+  (over the PS2's 1024 a side)	  (πάνω από 1024 ανά πλευρά, το όριο του PS2)
+Colours	Χρώματα
+model of %s	μοντέλο: %s
+texts: %s	κείμενα: %s
+menus	μενού
+bytes	byte
+KB	KB
+MB	MB
+GB	GB
+Restore all originals…	Επαναφορά όλων των αρχικών…
+CHANGED	ΑΛΛΑΞΕ
+ORIGINAL	ΑΡΧΙΚΟ
+MOD	MOD
+FILE	ΑΡΧΕΙΟ
+before a save	πριν από αποθήκευση
+before a restore	πριν από επαναφορά
+before a mod	πριν από mod
+Restore all originals	Επαναφορά όλων των αρχικών
+Name	Όνομα
+Author	Δημιουργός
+Version	Έκδοση
+Description	Περιγραφή
+NAME	ΟΝΟΜΑ
+VERSION	ΕΚΔΟΣΗ
+AUTHOR	ΔΗΜΙΟΥΡΓΟΣ
+INSTALLED	ΕΓΚΑΤΑΣΤΑΣΗ
+  by 	  από 
+\n… and %d more	\n… και άλλα %d
+\n\nInstall it?	\n\nΝα εγκατασταθεί;
+over a change	πάνω σε αλλαγή
+over the original	πάνω στο αρχικό
+Power, bhp	Ισχύς, bhp
+0-60 mph, s	0-60 mph, s
+Top speed, mph	Τελική ταχύτητα, mph
+Wheels and tyres	Τροχοί και ελαστικά
+Lights	Φώτα
+Discard	Απόρριψη
+%s in %s: reading its cars…	%s στο %s: ανάγνωση των αυτοκινήτων…
+in the menus: 	στα μενού: 
+model	μοντέλο
+physics	φυσική
+ and 	 και 
+collision	συγκρούσεις
+Brakes	Φρένα
+Steering	Τιμόνι
+Final drive	Τελική σχέση
+Drag	Αντίσταση
+Builds a PS2 disc image with all your changes, for PCSX2, OPL or a burned disc. The boot files, the PS2 logo and the system modules come from the original image; the game's archive is rebuilt from the installed game.	Δημιουργεί μια εικόνα δίσκου PS2 με όλες τις αλλαγές σας, για το PCSX2, το OPL ή έναν εγγεγραμμένο δίσκο. Τα αρχεία εκκίνησης, το λογότυπο του PS2 και οι μονάδες συστήματος προέρχονται από την αρχική εικόνα· το μεγάλο αρχείο δεδομένων του παιχνιδιού φτιάχνεται ξανά από το εγκατεστημένο παιχνίδι.
+Original image (.iso)	Αρχική εικόνα (.iso)
+New image	Νέα εικόνα
+Browse…	Αναζήτηση…
+Build disc image	Δημιουργία εικόνας δίσκου
+The original must be the disc the game was installed from; it is only read. Only the game's own files go in: the port's translations, menu pages and settings stay in the port. Resized textures are not recommended on a disc yet (they are listed before the image is built); models much denser than the originals may lose parts of a frame on a PS2. The image is read back and checked after it is built. Try it in PCSX2 before you burn a disc.	Η αρχική πρέπει να είναι του δίσκου από τον οποίο εγκαταστάθηκε το παιχνίδι· μόνο διαβάζεται. Μπαίνουν μόνο τα αρχεία του ίδιου του παιχνιδιού: οι μεταφράσεις, οι σελίδες μενού και οι ρυθμίσεις του port μένουν στο port. Προς το παρόν δεν συνιστώνται σε δίσκο υφές με άλλο μέγεθος (εμφανίζονται σε λίστα πριν από τη δημιουργία της εικόνας)· μοντέλα πολύ πιο πυκνά από τα αρχικά μπορεί να χάνουν μέρη του καρέ σε PS2. Μετά τη δημιουργία η εικόνα διαβάζεται ξανά και ελέγχεται. Δοκιμάστε την στο PCSX2 πριν γράψετε δίσκο.
+The original disc image	Η αρχική εικόνα δίσκου
+The new disc image	Η νέα εικόνα δίσκου
+%s already exists. Replace it?	Το %s υπάρχει ήδη. Να αντικατασταθεί;
+0-60 mph (s)	0-60 mph (s)
+Top speed (mph)	Τελική ταχύτητα (mph)
+Top speed (km/h)	Τελική ταχύτητα (km/h)
+Power (BHP)	Ισχύς (bhp)
+Full name	Πλήρες όνομα
+Short name	Σύντομο όνομα
+car geometry	γεωμετρία αυτοκινήτου
+texture pack	πακέτο υφών
+bundle	πακέτο
+texts	κείμενα
+movie	βίντεο
+sound bank index	ευρετήριο τράπεζας ήχων
+sound bank	τράπεζα ήχων
+music	μουσική
+speech	ομιλία
+sound (unused build file)	ήχος (αρχείο ανάπτυξης, δεν χρησιμοποιείται)
+demo replay	επανάληψη demo
+markers	δείκτες
+cut-scene camera	κάμερα ενδιάμεσης σκηνής
+cut-scene	ενδιάμεση σκηνή
+engine sound curves	καμπύλες ήχου κινητήρα
+speech events	συμβάντα ομιλίας
+PS2 module	μονάδα PS2
+the game's program	πρόγραμμα του παιχνιδιού
+disc tag	ετικέτα δίσκου
+PS2 icon	εικονίδιο PS2
+speech table	πίνακας ομιλίας
+the port: the game's file index	το port: ευρετήριο των αρχείων του παιχνιδιού
+the port: its translations and text overrides	το port: οι μεταφράσεις και τα δικά του κείμενα
+the port: its cursor	το port: ο κέρσοράς του
+written by the installer for reading; the game does not read it	γράφτηκε από το πρόγραμμα εγκατάστασης για ενημέρωση· το παιχνίδι δεν το διαβάζει
+the program opens only JukeboxM.JBC (and the demo disc's)	το πρόγραμμα ανοίγει μόνο το JukeboxM.JBC (και αυτό του δίσκου demo)
+a build file, no reference in the program	αρχείο ανάπτυξης, το πρόγραμμα δεν το αναφέρει
+a note of the disc	μια σημείωση του δίσκου
+the program asks for PAL.TAG, not this	το πρόγραμμα ζητά το PAL.TAG, όχι αυτό
+backup: the original, kept by the mod tool	αντίγραφο: το αρχικό, που το κρατά αυτό το εργαλείο
+not in the game's index: the game can't see it	δεν υπάρχει στο ευρετήριο του παιχνιδιού: το παιχνίδι δεν το βλέπει
+empty in the original	κενό στο αρχικό
+used: the game asks for it by name	χρησιμοποιείται: το παιχνίδι το ζητά με το όνομά του
+used: read in the port's test runs	χρησιμοποιείται: διαβάστηκε στις δοκιμές του port
+used: its numbered family is read	χρησιμοποιείται: διαβάζεται η αριθμημένη σειρά του
+not seen in the port's test runs (may still be used: cut-scenes, regions, demos)	δεν εμφανίστηκε στις δοκιμές του port (ίσως όμως χρησιμοποιείται: ενδιάμεσες σκηνές, περιοχές, demo)
+Show	Εμφάνιση
+all	όλα
+used	σε χρήση
+unused or not seen	εκτός χρήσης ή αθέατα
+port files and backups	αρχεία του port και αντίγραφα
+empty	κενά
+TYPE	ΤΥΠΟΣ
+PAGE	ΣΕΛΙΔΑ
+STATUS	ΚΑΤΑΣΤΑΣΗ
+Used: the game asks for the file by name, or the port read it in its test runs (the five recorded demos), or a file of the same numbered family was read. Unused: no name the game builds matches it. Files outside the index belong to the port.	Σε χρήση: το παιχνίδι ζητά το αρχείο με το όνομά του ή το port το διάβασε στις δοκιμές του (τα πέντε εγγεγραμμένα demo) ή διαβάστηκε αρχείο της ίδιας αριθμημένης σειράς. Εκτός χρήσης: κανένα όνομα που σχηματίζει το παιχνίδι δεν του ταιριάζει. Τα αρχεία εκτός ευρετηρίου ανήκουν στο port.
+%d files: %d used, %d unused or not seen	Αρχεία: %d· σε χρήση: %d· εκτός χρήσης ή αθέατα: %d
+s	s
+mph	mph
+bhp	bhp
+Model	Μοντέλο
+ENGINE TORQUE	ΡΟΠΗ ΚΙΝΗΤΗΡΑ
+Play	Αναπαραγωγή
+Stop	Διακοπή
+SOUND	ΗΧΟΣ
+SECONDS	ΔΕΥΤ.
+Normal	Κανονική
+HP version	Έκδοση HP
+idle %g · red line %g · max %g rpm	ρελαντί %g · κόκκινη γραμμή %g · μέγ. %g rpm
+no body	χωρίς αμάξωμα
+no windscreen	χωρίς παρμπρίζ
+no hood (foot %.2f m up, roof %.2f m)	χωρίς καπό (βάση στα %.2f m, οροφή στα %.2f m)
+foot %.2f m ahead, %.2f m up	βάση %.2f m μπροστά, στα %.2f m ύψος
+the menus: platform, car cover, the track select's tracks	τα μενού: πλατφόρμα, κάλυμμα αυτοκινήτου, πίστες της οθόνης επιλογής
+the race: spikes, smoke bomb, rocket, barrel, bushes, ticket book, markers, drivers	ο αγώνας: καρφιά, καπνογόνο, ρουκέτα, βαρέλι, θάμνοι, μπλοκ κλήσεων, δείκτες, οδηγοί
+the cut-scenes' drivers and cops	οι οδηγοί και οι αστυνομικοί των ενδιάμεσων σκηνών
+the %s's dashboard in the cockpit view	το ταμπλό του %s στην προβολή από το πιλοτήριο
+texture file	αρχείο υφών
+menu file	αρχείο μενού
+command	εντολή
+page	σελίδα
+car	αυτοκίνητο
+track	πίστα
+texture	υφή
+sound	ήχος
+Open a disc image…	Άνοιγμα εικόνας δίσκου…
+.iso of any region, or the A0.98 prototype	.iso οποιασδήποτε περιοχής ή το πρωτότυπο A0.98
+Select a disc image of the game	Επιλέξτε μια εικόνα δίσκου του παιχνιδιού
+PS2 disc image	Εικόνα δίσκου PS2
+Not the game's disc	Δεν είναι ο σωστός δίσκος
+%s is not a disc image of Hot Pursuit 2 (no NFSHP2\\ZZDATA.BIN, nor DATA.BIN at its root).	Το %s δεν είναι εικόνα δίσκου του Hot Pursuit 2 (δεν έχει NFSHP2\\ZZDATA.BIN ούτε DATA.BIN στη ρίζα).
+Open the disc image	Άνοιγμα της εικόνας δίσκου
+The pages read the game's files from a folder: the image is unpacked once (about %.1f GB) into\n\n%s\n\nYour changes are saved there. Yes: unpack there. No: choose another folder.	Οι σελίδες διαβάζουν τα αρχεία του παιχνιδιού από φάκελο, γι’ αυτό η εικόνα αποσυμπιέζεται μία φορά (περίπου %.1f GB) στον φάκελο\n\n%s\n\nΕκεί αποθηκεύονται και οι αλλαγές σας. Ναι: αποσυμπίεση εκεί. Όχι: επιλογή άλλου φακέλου.
+Select an empty folder for the disc's files (about %.1f GB)	Επιλέξτε έναν κενό φάκελο για τα αρχεία του δίσκου (περίπου %.1f GB)
+Folder not empty	Μη κενός φάκελος
+%s already has a data folder: choose an empty one.	Στο %s υπάρχει ήδη φάκελος data: επιλέξτε έναν κενό.
+%s cannot be made: %s	Δεν είναι δυνατή η δημιουργία του %s: %s
+Unpacking %s	Αποσυμπίεση του %s
+Settings…	Ρυθμίσεις…
+Show log	Άνοιγμα καταγραφής
+↑ ↓ select    Enter open    Esc close	↑ ↓ επιλογή    Enter άνοιγμα    Esc κλείσιμο
+changed	άλλαξε
+original	αρχικό
+Wheels	Τροχοί
+Body	Αμάξωμα
+Tyres	Ελαστικά
+Suspension	Ανάρτηση
+Gearbox	Κιβώτιο ταχυτήτων
+Engine	Κινητήρας
+Aero	Αεροδυναμική
+Control	Έλεγχος
+General	Γενικά
+forward, m	μπροστά, m
+left, m	αριστερά, m
+up, m	πάνω, m
+the drawn wheel moved sideways, m	πλευρική μετατόπιση του τροχού στην εικόνα, m
+m, the box the physics uses	m, το κουτί που χρησιμοποιεί η φυσική
+grip when sliding	πρόσφυση στην ολίσθηση
+m, the wheel drawn	m, ο τροχός στην εικόνα
+part of the red line	ποσοστό της κόκκινης γραμμής
+rear's share: 1 rear drive, 0 front, between: four wheel	μερίδιο πίσω τροχών: 1 πίσω κίνηση, 0 μπροστινή, ενδιάμεσα: τετρακίνηση
+the limiter starts 100 below	ο κόφτης ξεκινά 100 πιο κάτω
+torque curve, idle to max RPM evenly	καμπύλη ροπής, σε ίσα διαστήματα από το ρελαντί έως τις μέγιστες RPM
+hand brake	χειρόφρενο
+front's share	μερίδιο μπροστά
+top speed, mph	τελική ταχύτητα, mph
+1 on the HP versions	1 στις εκδόσεις HP
+class 0..9	κλάση 0..9
+ port	 port
+Text %d	Κείμενο %d
+Text	Κείμενο
+SCREENS	ΟΘΟΝΕΣ
+OBJECT	ΑΝΤΙΚΕΙΜΕΝΟ
+Layer (0–28)	Επίπεδο (0–28)
+Show hidden objects	Εμφάνιση κρυφών αντικειμένων
+ [port: %s]	 [port: %s]
+text	κείμενο
+picture	εικόνα
+ (hidden)	 (κρυφό)
+The port's menus	Τα μενού του port
+The game will start for a few seconds to load its menus, then close by itself. Continue?	Το παιχνίδι θα ανοίξει για λίγα δευτερόλεπτα για να φορτώσει τα μενού του και θα κλείσει μόνο του. Συνέχεια;
+Play original	Αναπαραγωγή αρχικού
+TRACKS	ΚΟΜΜΑΤΙΑ
+Move up	Πιο πάνω
+Move down	Πιο κάτω
+SOUND OF A TRACK	ΗΧΟΣ ΚΟΜΜΑΤΙΟΥ
+ALL GAME SOUND	ΟΛΟΣ Ο ΗΧΟΣ
+TRACK	ΚΟΜΜΑΤΙ
+genre	είδος
+kind	τύπος
+size	μέγεθος
+stereo	στέρεο
+mono	μονό
+, loops	, βρόχος
+bank %d  %s	τράπεζα %d  %s
+%d clips	κλιπ: %d
+clip %d	κλιπ %d
+Artist	Καλλιτέχνης
+Title	Τίτλος
+Album	Άλμπουμ
+Genre	Είδος
+Plays	Παίζει
+Track %d	Κομμάτι %d
+New track: %s	Νέο κομμάτι: %s
+ (%d of %d)	 (%d από %d)
+reading %s…	ανάγνωση %s…
+a track of its own: not in the original	δικό του κομμάτι: δεν υπάρχει στο αρχικό
+replaced: click a waveform to play it from there, or use Play / Play original	αντικαταστάθηκε: κάντε κλικ σε μια κυματομορφή για αναπαραγωγή από εκείνο το σημείο ή χρησιμοποιήστε «Αναπαραγωγή» / «Αναπαραγωγή αρχικού»
+can't read it: %s	δεν διαβάζεται: %s
+Select a movie	Επιλέξτε ένα βίντεο
+MOVIE	ΒΙΝΤΕΟ
+Video for %s	Βίντεο για %s
+Sound	Ήχος
+Quality	Ποιότητα
+end (%d frames)	τέλος (καρέ: %d)
+frame %d of %d, %.1f s	καρέ %d από %d, %.1f s
+Select a sound to see its waveform	Επιλέξτε έναν ήχο για να δείτε την κυματομορφή του
+Current	Τρέχουσα
+Original	Αρχική
+Side by side	Δίπλα δίπλα
+Space: switch	Διάστημα: εναλλαγή
+Show transparency (A)	Εμφάνιση διαφάνειας (A)
+Wheel: zoom   Drag: pan	Τροχός: ζουμ   Σύρσιμο: μετακίνηση
+ · original %d x %d	 · αρχική %d x %d
+%s — viewer	%s — προβολή
+Detail	Λεπτομέρεια
+Skin	Βαφή
+Wireframe	Πλέγμα
+Hood camera	Κάμερα στο καπό
+Behind the windscreen (m)	Πίσω από το παρμπρίζ (m)
+Higher (m)	Πιο ψηλά (m)
+Looking down (deg)	Κλίση προς τα κάτω (°)
+Lens across 16:9 (deg)	Φακός σε 16:9 (°)
+The port's	Όπως στο port
+Left drag: rotate   Right drag or wheel: zoom   Middle drag: pan	Αριστερό σύρσιμο: περιστροφή   Δεξί σύρσιμο ή τροχός: ζουμ   Μεσαίο σύρσιμο: μετακίνηση
+No hood view for this car (%s)	Αυτό το αυτοκίνητο δεν έχει προβολή από το καπό (%s)
+eye %.2f m %s the middle, %.2f m up; lens %d (%s)	μάτι %.2f m %s από το κέντρο, στα %.2f m ύψος· φακός %d (%s)
+ahead of	μπροστά
+behind	πίσω
+%s: %d triangles (body %d)	%s: τρίγωνα %d (αμάξωμα %d)
+%d triangles	τρίγωνα: %d
+%s: %d triangles	%s: τρίγωνα %d
+Racing routes	Διαδρομές αγώνα
+Road edges	Άκρες δρόμου
+AI lines	Γραμμές ΤΝ
+Traffic lanes	Λωρίδες κίνησης
+Top	Κάτοψη
+Free	Ελεύθερη
+Driver	Οδηγός
+Scene	Σκηνή
+Collision	Συγκρούσεις
+Lanes	Διαδρομές
+Marks	Σημεία
+Starting grids	Θέσεις εκκίνησης
+Start lines and split points	Γραμμές εκκίνησης και ενδιάμεσων χρόνων
+Replay cameras	Κάμερες επανάληψης
+Camera trigger zones (map views)	Ζώνες ενεργοποίησης καμερών (στον χάρτη)
+%s  —  %s triangles  ·  %s collision polygons  ·  %d routes, %d of them traffic	%s  —  τρίγωνα %s  ·  πολύγωνα συγκρούσεων %s  ·  διαδρομές %d, από τις οποίες κίνησης %d
+1 view	1 προβολή
+4 views	4 προβολές
+Direction	Φορά
+Forward	Κανονική
+Backward	Αντίστροφη
+Grid position	Θέση στην εκκίνηση
+Go there	Μετάβαση
+Drive on collision	Οδήγηση στο έδαφος συγκρούσεων
+Lanes layer	Επίπεδο διαδρομών
+Marks layer	Επίπεδο σημείων
+Overview	Επισκόπηση
+Measure	Μέτρηση
+LANES	ΔΙΑΔΡΟΜΕΣ
+COLLISION	ΣΥΓΚΡΟΥΣΕΙΣ
+Map: drag to pan   Wheel: zoom   W A S D: move   Right-click: place the driver	Χάρτης: σύρσιμο για μετακίνηση   Τροχός: ζουμ   W A S D: κίνηση   Δεξί κλικ: τοποθέτηση του οδηγού
+Left drag: rotate   Wheel or right drag: zoom   Middle drag: pan   W A S D Q E: fly (Shift: faster)	Αριστερό σύρσιμο: περιστροφή   Τροχός ή δεξί σύρσιμο: ζουμ   Μεσαίο σύρσιμο: μετακίνηση   W A S D Q E: πτήση (Shift: πιο γρήγορα)
+Driver: W accelerate   S brake/reverse   A D steer   Shift: more power   Left drag: look around	Οδηγός: W γκάζι   S φρένο/όπισθεν   A D τιμόνι   Shift: περισσότερη ισχύς   Αριστερό σύρσιμο: κοίταγμα γύρω
+Driver: W A S D move   Q E down/up   Shift: faster   Left drag: look around	Οδηγός: W A S D κίνηση   Q E κάτω/πάνω   Shift: πιο γρήγορα   Αριστερό σύρσιμο: κοίταγμα γύρω
+Measuring: click to add a point   Backspace: remove the last point   Esc: clear	Μέτρηση: κλικ για προσθήκη σημείου   Backspace: αφαίρεση του τελευταίου   Esc: καθαρισμός
+   ·   Click: inspect	   ·   Κλικ: πληροφορίες
+   ·   Double-click: one view / four views	   ·   Διπλό κλικ: μία προβολή / τέσσερις προβολές
+no collision surface there	δεν υπάρχει επιφάνεια σύγκρουσης εκεί
+x %.1f  y %.1f: no collision polygon there	x %.1f  y %.1f: δεν υπάρχει πολύγωνο συγκρούσεων εκεί
+wall	τοίχος
+underside	κάτω πλευρά
+infinitely high	άπειρο ύψος
+tall (heights x4)	ψηλός (ύψη x4)
+polygon %d · %s (terrain %d) · flags 0x%02x%s · %d corners · slope %.0f° · x %.1f  y %.1f  z %.2f	πολύγωνο %d · %s (έδαφος %d) · σημαίες 0x%02x%s · γωνίες: %d · κλίση %.0f° · x %.1f  y %.1f  z %.2f
+ruler: x %.1f  y %.1f  z %.2f — click the next point	χάρακας: x %.1f  y %.1f  z %.2f — κάντε κλικ στο επόμενο σημείο
+ruler: %d points · last %.1f m · total %.1f m (%.1f m on the map) · height %+.1f m	χάρακας: σημεία: %d · τελευταίο %.1f m · σύνολο %.1f m (%.1f m στον χάρτη) · ύψος %+.1f m
+Collision and lanes of %s	Συγκρούσεις και διαδρομές: %s
+can't save %s: %s	δεν είναι δυνατή η αποθήκευση του %s: %s
+saved %s (and %s.mtl), in the same space as the track's _world.obj	αποθηκεύτηκε το %s (και το %s.mtl), στον ίδιο χώρο με το _world.obj της πίστας
+this track has no %s starting grid	αυτή η πίστα δεν έχει θέσεις εκκίνησης στην %s
+no road under the driver: collision driving is off	δεν υπάρχει δρόμος κάτω από τον οδηγό: η οδήγηση στο έδαφος συγκρούσεων απενεργοποιήθηκε
+the end of the road surface	το τέλος της επιφάνειας του δρόμου
+%d km/h   x %.0f  y %.0f  z %.1f   %s	%d km/h   x %.0f  y %.0f  z %.1f   %s
+none	κανένα
+road	δρόμος
+dirt	χώμα
+dirt road	χωματόδρομος
+puddle	νερόλακκος
+deep water	βαθύ νερό
+grass	γρασίδι
+sand	άμμος
+snow	χιόνι
+dirt shoulder	χωμάτινο έρεισμα
+sand shoulder	αμμώδες έρεισμα
+snow shoulder	χιονισμένο έρεισμα
+sidewalk	πεζοδρόμιο
+snow sidewalk	χιονισμένο πεζοδρόμιο
+rock	βράχος
+wood wall	ξύλινος τοίχος
+cactus wall	τοίχος από κάκτους
+solid wall	συμπαγής τοίχος
+boardwalk	ξύλινη προβλήτα
+cobblestone	πλακόστρωτο
+mud puddle	λασπόλακκος
+rough road	ανώμαλος δρόμος
+grass shoulder	έρεισμα με γρασίδι
+autumn leaves	φθινοπωρινά φύλλα
+autumn leaves shoulder	έρεισμα με φύλλα
+mulch	φλοιός δέντρων
+mulch shoulder	έρεισμα με φλοιό
+road (autumn)	δρόμος (φθινόπωρο)
+plant	φυτό
+post	στύλος
+metal grate	μεταλλική σχάρα
+pothole	λακκούβα
+How to use the modding suite	Πώς χρησιμοποιείται το εργαλείο
+OK	OK
+About - %s	Πληροφορίες - %s
+Version %s\nMade by %s, %s	Έκδοση %s\nΔημιουργία: %s, %s
+Home	Αρχική
+What would you like to change?	Τι θέλετε να αλλάξετε;
+The game: %s	Παιχνίδι: %s
+Repaint a car	Βάψιμο αυτοκινήτου
+Its skins, as pictures for any image editor	Οι βαφές του, ως εικόνες για κάθε πρόγραμμα επεξεργασίας
+Replace a model	Αντικατάσταση μοντέλου
+A car's shape from Blender or any 3D program	Το σχήμα ενός αυτοκινήτου από το Blender ή άλλο πρόγραμμα 3D
+Speed and handling	Ταχύτητα και οδήγηση
+Power, grip, brakes, gears, top speed	Ισχύς, πρόσφυση, φρένα, ταχύτητες, τελική
+Add music	Προσθήκη μουσικής
+Your own tracks in the jukebox	Τα δικά σας κομμάτια στο jukebox
+Install a mod	Εγκατάσταση mod
+A .hp2mod file; it can be taken out again	Ένα αρχείο .hp2mod· μπορεί να αφαιρεθεί ξανά
+Make your own mod	Δημιουργία δικού σας mod
+Your changes as one file to share	Οι αλλαγές σας σε ένα αρχείο για κοινή χρήση
+Changes wait at the bottom of the window until you press Save to game. The original files are always kept, so anything can be put back.	Οι αλλαγές περιμένουν στο κάτω μέρος του παραθύρου μέχρι να πατήσετε «Αποθήκευση στο παιχνίδι». Τα αρχικά αρχεία διατηρούνται πάντα, οπότε όλα μπορούν να επανέλθουν.
+Which game do you want to change?	Ποιο παιχνίδι θέλετε να αλλάξετε;
+Choose the game's folder…	Επιλογή φακέλου παιχνιδιού…
+Open a disc image (.iso)…	Άνοιγμα εικόνας δίσκου (.iso)…
+The folder is the PC port's, the one with speed.exe. A disc image of the PS2 game of any region is unpacked once into a folder beside it.	Ο φάκελος είναι του port για PC, εκεί όπου βρίσκεται το speed.exe. Μια εικόνα δίσκου του παιχνιδιού για PS2, οποιασδήποτε περιοχής, αποσυμπιέζεται μία φορά σε φάκελο δίπλα της.
+There is no game in %s any more.	Δεν υπάρχει πια παιχνίδι στο %s.
+No game is open yet.	Δεν έχει ανοίξει ακόμη κανένα παιχνίδι.
+People & things	Άτομα και αντικείμενα
+My changes	Οι αλλαγές μου
+Mods	Mod
+From Underground	Από το Underground
+Racing	Αγωνιστικά
+Police	Αστυνομία
+Traffic	Κίνηση
++ From Underground…	+ Από το Underground…
+Skins	Βαφές
+In menus	Στα μενού
+%s mph	%s mph
+folder %s	φάκελος %s
+%s BHP	%s bhp
+0-60 in %s s	0-60 σε %s s
+Restore the whole car	Επαναφορά όλου του αυτοκινήτου
+Put the original %s back: its model, skins, physics, engine and names in the menus?\n\nThe other cars stay as they are.	Να επανέλθει το αρχικό %s: μοντέλο, βαφές, φυσική, κινητήρας και ονόματα στα μενού;\n\nΤα άλλα αυτοκίνητα μένουν όπως είναι.
+It is the original already.	Είναι ήδη το αρχικό.
+it is the original already	είναι ήδη το αρχικό
+the original %s	το αρχικό %s
+Edit in an image editor	Επεξεργασία εικόνας
+Take from a file…	Φόρτωση από αρχείο…
+Save as PNG…	Αποθήκευση ως PNG…
+Every save in the image editor comes here by itself. A picture of another size is scaled to the skin's.	Κάθε αποθήκευση στο πρόγραμμα επεξεργασίας εικόνας έρχεται εδώ μόνη της. Μια εικόνα άλλου μεγέθους προσαρμόζεται στο μέγεθος της βαφής.
+All pictures of this car…	Όλες οι εικόνες του αυτοκινήτου…
+← Back to the skins	← Πίσω στις βαφές
+(no picture)	(χωρίς εικόνα)
+Skin %d of %d	Βαφή %d από %d
+This skin has no picture of its own.	Αυτή η βαφή δεν έχει δική της εικόνα.
+A picture for skin %d of %s	Εικόνα για τη βαφή %d: %s
+skin %d of %s	βαφή %d: %s
+Save the skin as	Αποθήκευση της βαφής ως
+save %s	αποθήκευση: %s
+saved %s	αποθηκεύτηκε: %s
+Replace the model…	Αντικατάσταση μοντέλου…
+Save as OBJ…	Αποθήκευση ως OBJ…
+Original model	Αρχικό μοντέλο
+Open in a window	Άνοιγμα σε παράθυρο
+Save the car as OBJ, change it in Blender or another 3D program, and take the same OBJ back: parts go to the parts of their names.	Αποθηκεύστε το αυτοκίνητο ως OBJ, αλλάξτε το στο Blender ή σε άλλο πρόγραμμα 3D και φορτώστε ξανά το ίδιο OBJ: κάθε εξάρτημα μπαίνει στη θέση εκείνου που έχει το όνομά του.
+Details: the car's parts ▾	Λεπτομέρειες: τα εξαρτήματα ▾
+Details: the car's parts ▴	Λεπτομέρειες: τα εξαρτήματα ▴
+Save selected parts…	Αποθήκευση επιλεγμένων…
+Changed parts: %d	Αλλαγμένα εξαρτήματα: %d
+read %s	ανάγνωση: %s
+Select parts first.	Επιλέξτε πρώτα εξαρτήματα.
+Folder for the model	Φάκελος για το μοντέλο
+save the model of %s	αποθήκευση του μοντέλου: %s
+saved in %s	αποθηκεύτηκε στο %s
+Put the original model of %s back? Its skins and physics stay.	Να επανέλθει το αρχικό μοντέλο του %s; Οι βαφές και η φυσική του δεν αλλάζουν.
+the original model of %s	το αρχικό μοντέλο: %s
+Weight	Βάρος
+kg	kg
+Engine power	Ισχύς κινητήρα
+× original	× αρχικό
+Tyre grip	Πρόσφυση ελαστικών
+Speed limiter	Κόφτης ταχύτητας
+Gears	Ταχύτητες
+Air drag	Αντίσταση αέρα
+NOW	ΤΩΡΑ
+COMPARE WITH	ΣΥΓΚΡΙΣΗ ΜΕ
+Its original	Το αρχικό του
+ALL NUMBERS	ΟΛΕΣ ΟΙ ΤΙΜΕΣ
+Show every number	Εμφάνιση όλων των τιμών
+Hide them	Απόκρυψή τους
+Original numbers	Αρχικές τιμές
+Save to a file…	Αποθήκευση σε αρχείο…
+Enter, or leaving the field, takes the number.	Ο αριθμός ισχύει με το Enter ή όταν βγείτε από το πεδίο.
+The game has no physics of this car.	Το παιχνίδι δεν έχει φυσική για αυτό το αυτοκίνητο.
+%s: a number is needed, not %s	%s: χρειάζεται αριθμός, όχι %s
+%s: from %g to %g	%s: από %g έως %g
+%s: a whole number	%s: ακέραιος αριθμός
+%s (HP version)	%s (έκδοση HP)
+Save the numbers as	Αποθήκευση των τιμών ως
+A file of car numbers	Αρχείο τιμών αυτοκινήτου
+%s is not a file of car numbers	Το %s δεν είναι αρχείο τιμών αυτοκινήτου
+%s: no such car type, skipped	%s: το παιχνίδι δεν έχει τέτοιο αυτοκίνητο, παραλείφθηκε
+%s: no field %s, skipped	%s: δεν υπάρχει το πεδίο %s, παραλείφθηκε
+take %s	φόρτωση: %s
+ENGINE SOUND	ΗΧΟΣ ΚΙΝΗΤΗΡΑ
+Replace with a file…	Αντικατάσταση με αρχείο…
+Save selected as WAV…	Επιλεγμένα ως WAV…
+Save all as WAV…	Όλα ως WAV…
+Take a folder of WAVs…	Φόρτωση φακέλου με WAV…
+Original sound	Αρχικός ήχος
+Double-click a sound to hear it.	Κάντε διπλό κλικ σε έναν ήχο για να τον ακούσετε.
+This car has no engine sound of its own.	Αυτό το αυτοκίνητο δεν έχει δικό του ήχο κινητήρα.
+The same sound is in: %s. A change is heard in all of them.	Τον ίδιο ήχο έχουν: %s. Η αλλαγή ακούγεται σε όλα.
+Only this car has this sound.	Μόνο αυτό το αυτοκίνητο έχει αυτόν τον ήχο.
+Put the original sounds back: %s?	Να επανέλθουν οι αρχικοί ήχοι: %s;
+What the car select screen shows, in every language of the game. These are only words: the car itself is on the Physics tab.	Ό,τι δείχνει η οθόνη επιλογής αυτοκινήτου, σε όλες τις γλώσσες του παιχνιδιού. Είναι μόνο κείμενα: το ίδιο το αυτοκίνητο αλλάζει στην καρτέλα «Φυσική».
+The menus have no line for this car: the player never chooses it.	Τα μενού δεν έχουν γραμμή για αυτό το αυτοκίνητο: ο παίκτης δεν το επιλέγει ποτέ.
+Sedan	Σεντάν
+Sedan 2	Σεντάν 2
+Ambulance	Ασθενοφόρο
+Bus	Λεωφορείο
+Coupe	Κουπέ
+Fire engine	Πυροσβεστικό
+Hatchback	Χάτσμπακ
+Hatchback 2	Χάτσμπακ 2
+Minivan	Πολυμορφικό
+Panel van	Κλειστό βαν
+Parcel van	Βαν δεμάτων
+Pickup	Αγροτικό
+Taxi	Ταξί
+Taxi 2	Ταξί 2
+%s (overcast)	%s (συννεφιά)
+%s (sunset)	%s (δύση)
+%s (dawn)	%s (χάραμα)
+%s (sunrise)	%s (ανατολή)
+Track %s	Πίστα %s
+pictures	εικόνες
+Not saved:	Δεν αποθηκεύτηκαν:
+ and %d more	 και άλλα %d
+%d changes	αλλαγές: %d
+Another job is still running:\n%s\n\nTry again when it is done.	Εκτελείται ακόμη άλλη εργασία:\n%s\n\nΔοκιμάστε ξανά όταν τελειώσει.
+One moment	Μια στιγμή
+%s cannot be written: the game is running. Close it and try again.	Δεν είναι δυνατή η εγγραφή του %s: το παιχνίδι είναι ανοιχτό. Κλείστε το και δοκιμάστε ξανά.
+%s cannot be written: Windows does not let this program write into the game's folder. Start the program as administrator, or move the game out of Program Files.	Δεν είναι δυνατή η εγγραφή του %s: τα Windows δεν επιτρέπουν σε αυτό το πρόγραμμα να γράψει στον φάκελο του παιχνιδιού. Ανοίξτε το πρόγραμμα ως διαχειριστής ή μεταφέρετε το παιχνίδι έξω από το Program Files.
+%s cannot be written: it is read-only, or another program has it open.	Δεν είναι δυνατή η εγγραφή του %s: είναι μόνο για ανάγνωση ή το έχει ανοιχτό άλλο πρόγραμμα.
+The disk is full.	Ο δίσκος είναι γεμάτος.
+Not done	Δεν έγινε
+Nothing changed	Δεν άλλαξε τίποτα
+\n\nKeep the change?	\n\nΝα διατηρηθεί η αλλαγή;
+Look at this first	Δείτε πρώτα αυτό
+The game has it so already.	Στο παιχνίδι είναι ήδη έτσι.
+Not as typed	Διαφέρει από ό,τι γράψατε
+Discard everything that is not saved?\n\n%s	Να απορριφθεί ό,τι δεν έχει αποθηκευτεί;\n\n%s
+saved to the game: %d files	αποθηκεύτηκαν στο παιχνίδι, αρχεία: %d
+Saved	Αποθηκεύτηκε
+The game is running: it shows the changes after you start it again.	Το παιχνίδι είναι ανοιχτό: θα δείξει τις αλλαγές όταν το κλείσετε και το ανοίξετε ξανά.
+save to the game	αποθήκευση στο παιχνίδι
+Not saved	Δεν αποθηκεύτηκε
+Save the changes to the game before closing?	Να αποθηκευτούν οι αλλαγές στο παιχνίδι πριν από το κλείσιμο;
+Save the changes to the game open now, before the other one is opened?	Να αποθηκευτούν οι αλλαγές στο παιχνίδι που είναι ανοιχτό τώρα, πριν ανοίξει το άλλο;
+open the game in %s	άνοιγμα του παιχνιδιού: %s
+%s: opened as unpacked before, %s	%s: άνοιξε από την προηγούμενη αποσυμπίεση, %s
+game: %s (%d cars)	παιχνίδι: %s (αυτοκίνητα: %d)
+choose the game's folder first	επιλέξτε πρώτα τον φάκελο του παιχνιδιού
+the game has no car type %s	το παιχνίδι δεν έχει το αυτοκίνητο %s
+physics of %s	φυσική: %s
+%s %d: no such text id, skipped (new ids are not possible)	%s %d: δεν υπάρχει κείμενο με αυτό το ID, παραλείφθηκε (νέα ID δεν μπορούν να προστεθούν)
+%d texts	κείμενα: %d
+1 text	1 κείμενο
+menu texts of %s	κείμενα μενού: %s
+%d skins of %s	βαφές (%d): %s
+picture %s	εικόνα %s
+%d pictures of %s	εικόνες (%d): %s
+no PNG files there	δεν υπάρχουν εκεί PNG
+%s: cannot be read (%s)	%s: δεν διαβάζεται (%s)
+%s has no skin %d	το %s δεν έχει βαφή %d
+the layer is a number from %d to %d	το επίπεδο είναι αριθμός από %d έως %d
+menu screens in %s	οθόνες μενού στο %s
+models of %s	μοντέλα: %s
+%s as the original	%s όπως το αρχικό
+The program to edit pictures with	Το πρόγραμμα επεξεργασίας των εικόνων
+Programs	Προγράμματα
+%s is open in the image editor: every save there comes here by itself	Η εικόνα %s είναι ανοιχτή στο πρόγραμμα επεξεργασίας: κάθε αποθήκευση εκεί έρχεται εδώ μόνη της
+Select a picture	Επιλέξτε μια εικόνα
+Take from PNG files…	Φόρτωση αρχείων PNG…
+Save selected as PNG…	Επιλεγμένες ως PNG…
+Save all as PNG…	Όλες ως PNG…
+A PNG goes to the picture of its own name. One of another size gives the picture that size.	Κάθε PNG πηγαίνει στην εικόνα με το ίδιο όνομα. Αν το μέγεθός του είναι άλλο, η εικόνα παίρνει αυτό το μέγεθος.
+PICTURE	ΕΙΚΟΝΑ
+shares another picture's pixels	χρησιμοποιεί τα pixel άλλης εικόνας
+changed (original: %d x %d); click it to see both	άλλαξε (αρχική: %d x %d)· κάντε κλικ για να δείτε και τις δύο
+Select one picture first.	Επιλέξτε πρώτα μία εικόνα.
+%s shows another picture's pixels: edit that one.	Η εικόνα %s δείχνει τα pixel άλλης εικόνας: επεξεργαστείτε εκείνη.
+take %d pictures	φόρτωση εικόνων: %d
+PNGs to take (each goes to the picture of its name)	Αρχεία PNG για φόρτωση (καθένα πηγαίνει στην εικόνα με το όνομά του)
+Not taken	Δεν φορτώθηκαν
+There are no pictures of these names here:\n%s\n\nA PNG must have the picture's name, as Save as PNG gives it.	Δεν υπάρχουν εδώ εικόνες με αυτά τα ονόματα:\n%s\n\nΤο PNG πρέπει να έχει το όνομα της εικόνας, όπως το δίνει η «Αποθήκευση ως PNG».
+Another size	Άλλο μέγεθος
+These PNGs are not the size of their pictures:\n\n%s%s\n\nYes: the pictures take the new size (sharper, and the file grows; the game has about 5 MB of memory free for all the cars of a race).\nNo: leave these out.	Αυτά τα PNG δεν έχουν το μέγεθος των εικόνων τους:\n\n%s%s\n\nΝαι: οι εικόνες παίρνουν το νέο μέγεθος (πιο καθαρές, αλλά το αρχείο μεγαλώνει· το παιχνίδι έχει περίπου 5 MB ελεύθερης μνήμης για όλα τα αυτοκίνητα ενός αγώνα).\nΌχι: αυτά μένουν έξω.
+%d of them have 16 colours in the game. Give them 256? They keep more detail and take twice the memory.	Στο παιχνίδι έχουν 16 χρώματα (εικόνες: %d). Να πάρουν 256; Κρατούν περισσότερη λεπτομέρεια και πιάνουν διπλάσια μνήμη.
+Save as PNG	Αποθήκευση ως PNG
+Select pictures first.	Επιλέξτε πρώτα εικόνες.
+Folder for the PNG files	Φάκελος για τα αρχεία PNG
+save %d pictures	αποθήκευση εικόνων: %d
+%d pictures saved in %s	εικόνες που αποθηκεύτηκαν: %d, στο %s
+Put the original %s back?\n\nIt holds: %s. Everything changed in it goes back, on other pages too.	Να επανέλθει το αρχικό αρχείο %s;\n\nΠεριέχει: %s. Επανέρχεται ό,τι άλλαξε μέσα του, και σε άλλες σελίδες.
+The PC port shows its own text instead in: %s.	Το port για PC δείχνει το δικό του κείμενο αντί για αυτό στα: %s.
+Edit…	Επεξεργασία…
+Double-click a line does the same.	Το ίδιο κάνει και το διπλό κλικ σε μια γραμμή.
+AS A TABLE	ΩΣ ΠΙΝΑΚΑΣ
+Save as a table…	Αποθήκευση ως πίνακα…
+Take a table…	Φόρτωση πίνακα…
+For Excel, LibreOffice or any text editor (tab-separated, UTF-8). Only the letters the game has can be shown.	Για Excel, LibreOffice ή οποιοδήποτε πρόγραμμα κειμένου (διαχωρισμός με στηλοθέτες, UTF-8). Μπορούν να εμφανιστούν μόνο τα γράμματα που έχει το παιχνίδι.
+PC PORT	PORT ΓΙΑ PC
+Show the port's texts	Εμφάνιση των κειμένων του port
+The PC port has texts of its own in data\\lang. They are only shown here, and they win over the game's.	Το port για PC έχει δικά του κείμενα στο data\\lang. Εδώ μόνο εμφανίζονται, και υπερισχύουν των κειμένων του παιχνιδιού.
+ID	ID
+port	port
+Select a line first.	Επιλέξτε πρώτα μια γραμμή.
+This text is the PC port's own: it is in data\\lang, one file for each language.	Αυτό το κείμενο είναι του ίδιου του port για PC: βρίσκεται στο data\\lang, ένα αρχείο για κάθε γλώσσα.
+Save the table as	Αποθήκευση του πίνακα ως
+Table	Πίνακας
+%d texts saved in %s	κείμενα που αποθηκεύτηκαν: %d, στο %s
+A table of texts	Πίνακας κειμένων
+%s is not a table of texts	Το %s δεν είναι πίνακας κειμένων
+Put the original texts back in every language? The cars' names and figures in the menus are texts too.	Να επανέλθουν τα αρχικά κείμενα σε όλες τις γλώσσες; Τα ονόματα και οι αριθμοί των αυτοκινήτων στα μενού είναι κι αυτά κείμενα.
+the original texts	τα αρχικά κείμενα
+ON THE SCREEN	ΣΤΗΝ ΟΘΟΝΗ
+Height ×	Ύψος ×
+Width ×	Πλάτος ×
+Colour (RGBA)	Χρώμα (RGBA)
+Number of its text (0: the text above)	Αριθμός του κειμένου του (0: το παραπάνω κείμενο)
+Picture	Εικόνα
+Visible	Ορατό
+Save the picture of it…	Αποθήκευση στιγμιότυπου…
+THE PORT'S MENUS	ΤΑ ΜΕΝΟΥ ΤΟΥ PORT
+As the port draws them	Όπως τα σχεδιάζει το port
+The game's files	Αρχεία παιχνιδιού
+Take them from the port…	Φόρτωση από το port…
+The PC port moves some of these in its own code. This starts the game for a few seconds to see where; that view is only to look at.	Το port για PC μετακινεί μερικά από αυτά με δικό του κώδικα. Αυτό το κουμπί ανοίγει το παιχνίδι για λίγα δευτερόλεπτα για να φανεί πού τα πηγαίνει· εκείνη η προβολή είναι μόνο για να βλέπετε.
+Drag an object to move it. The game's own code still moves some of them (slides, the scrolling text, the car list) and fills in the texts it prints.	Σύρετε ένα αντικείμενο για να το μετακινήσετε. Ο κώδικας του ίδιου του παιχνιδιού εξακολουθεί να μετακινεί μερικά (ολισθήσεις, κυλιόμενο κείμενο, λίστα αυτοκινήτων) και συμπληρώνει τα κείμενα που γράφει.
+The port's menus are not taken yet: press Take them from the port first.	Τα μενού του port δεν έχουν φορτωθεί ακόμη: πατήστε πρώτα «Φόρτωση από το port».
+(no name)	(χωρίς όνομα)
+The number does not fit.	Ο αριθμός δεν χωράει.
+The game's letters have no %s here.	Η γραμματοσειρά του παιχνιδιού δεν έχει %s εδώ.
+A colour is eight signs, RRGGBBAA: FF000080 is a full red.	Ένα χρώμα είναι οκτώ ψηφία, RRGGBBAA: το FF000080 είναι καθαρό κόκκινο.
+There is no picture %s.	Δεν υπάρχει εικόνα %s.
+A number is needed, not %s.	Χρειάζεται αριθμός, όχι %s.
+There is no speed.exe in this game's folder.	Δεν υπάρχει speed.exe στον φάκελο αυτού του παιχνιδιού.
+the game gave nothing: this needs the port 0.11 or newer	το παιχνίδι δεν έδωσε τίποτα: χρειάζεται το port 0.11 ή νεότερο
+the port's menus: %d screens	τα μενού του port, οθόνες: %d
+take the port's menus	φόρτωση των μενού του port
+Save the picture as	Αποθήκευση της εικόνας ως
+New video for %s	Νέο βίντεο για %s
+Small file	Μικρό αρχείο
+Good	Καλή
+Best	Άριστη
+Choose a WAV…	Επιλογή WAV…
+None: the movie is silent.	Κανένας: το βίντεο θα είναι χωρίς ήχο.
+Sound for the movie	Ήχος για το βίντεο
+MOVIES	ΒΙΝΤΕΟ
+Replace with a video…	Αντικατάσταση με βίντεο…
+Save as AVI…	Αποθήκευση ως AVI…
+Save all…	Αποθήκευση όλων…
+Any video will do (MP4, AVI, MKV…): it is made the movie's size at 30 frames a second. A movie saved as AVI plays in any player.	Κάνει οποιοδήποτε βίντεο (MP4, AVI, MKV…): παίρνει το μέγεθος του αρχικού, στα 30 καρέ το δευτερόλεπτο. Ένα βίντεο αποθηκευμένο ως AVI παίζει σε κάθε πρόγραμμα αναπαραγωγής.
+yes	ναι
+Select one movie first.	Επιλέξτε πρώτα ένα βίντεο.
+Select movies first.	Επιλέξτε πρώτα τα βίντεο.
+Folder for the movies	Φάκελος για τα βίντεο
+%d movies saved in %s	βίντεο που αποθηκεύτηκαν: %d, στο %s
+save %d movies	αποθήκευση βίντεο: %d
+Video	Βίντεο
+movie %s	βίντεο %s
+new video for %s	νέο βίντεο για %s
+Put the original %s back?	Να επανέλθει το αρχικό %s;
+sound: %s	ήχος: %s
+Look in 3D	Προβολή σε 3D
+The chosen models, or all of them when none is chosen. A changed file shows the original beside it.	Τα επιλεγμένα μοντέλα, ή όλα αν δεν έχει επιλεγεί κανένα. Αν το αρχείο έχει αλλάξει, δίπλα φαίνεται το αρχικό.
+Replace from an OBJ…	Αντικατάσταση από OBJ…
+POINTS	ΚΟΡΥΦΕΣ
+PICTURES	ΕΙΚΟΝΕΣ
+Only the models that are in the OBJ change, in any shape. Their pictures are on the Pictures page.	Αλλάζουν μόνο τα μοντέλα που υπάρχουν στο OBJ, με οποιοδήποτε σχήμα. Οι εικόνες τους είναι στη σελίδα «Εικόνες».
+Folder for the models	Φάκελος για τα μοντέλα
+save the models of %s	αποθήκευση των μοντέλων: %s
+backup	αντίγραφο
+look through the files	εξέταση των αρχείων
+track viewer: double-click a view to enlarge it, right-click the map to place the driver	προβολή πίστας: διπλό κλικ σε μια προβολή τη μεγεθύνει, δεξί κλικ στον χάρτη τοποθετεί τον οδηγό
+build the view of %s	προετοιμασία της προβολής: %s
+Track	Πίστα
+Open in 3D	Άνοιγμα σε 3D
+Four views with the collision, the computer cars' lanes, the starting grids and the replay cameras. It takes some seconds.	Τέσσερις προβολές με τις συγκρούσεις, τις διαδρομές των αυτοκινήτων του υπολογιστή, τις θέσεις εκκίνησης και τις κάμερες επανάληψης. Χρειάζεται μερικά δευτερόλεπτα.
+Replace parts…	Αντικατάσταση τμημάτων…
+Save as OBJ, no pictures…	OBJ χωρίς εικόνες…
+Only the parts that are in the OBJ change. The ground the cars drive on, the computer cars' lanes and the cameras stay, so move the road only a little.	Αλλάζουν μόνο τα τμήματα που υπάρχουν στο OBJ. Το έδαφος όπου κινούνται τα αυτοκίνητα, οι διαδρομές των αυτοκινήτων του υπολογιστή και οι κάμερες μένουν ίδια, γι’ αυτό μετακινήστε τον δρόμο μόνο λίγο.
+TRACKS/%s · %.1f MB	TRACKS/%s · %.1f MB
+Put the original %s back, its model and its pictures?	Να επανέλθει η αρχική %s, με το μοντέλο και τις εικόνες της;
+IMAGE EDITOR	ΠΡΟΓΡΑΜΜΑ ΕΠΕΞΕΡΓΑΣΙΑΣ
+Choose…	Επιλογή…
+As in Windows	Όπως στα Windows
+All files of the game…	Όλα τα αρχεία του παιχνιδιού…
+advanced	προηγμένα
+Edit in an image editor opens %s.	Η «Επεξεργασία εικόνας» ανοίγει το %s.
+Edit in an image editor opens the program Windows edits PNGs with.	Η «Επεξεργασία εικόνας» ανοίγει το πρόγραμμα με το οποίο τα Windows επεξεργάζονται τα PNG.
+%s: physics	%s: φυσική
+Read the game again	Νέα ανάγνωση του παιχνιδιού
+Another game folder…	Άλλος φάκελος παιχνιδιού…
+Light or dark window	Φωτεινό ή σκούρο παράθυρο
+Fold the menu	Σύμπτυξη του μενού
+Install a mod…	Εγκατάσταση mod…
+Open the car, the track or the model the OBJ is for, and drop it there.	Ανοίξτε το αυτοκίνητο, την πίστα ή το μοντέλο για το οποίο είναι το OBJ και αφήστε το εκεί.
+%s has no place here. What can be dropped: a model (OBJ), pictures (PNG), sounds, music, a video, a car's numbers (JSON), a table of texts (TSV), a mod (.hp2mod), a disc image (.iso) or a game's folder.	Το %s δεν έχει θέση εδώ. Μπορείτε να αφήσετε: μοντέλο (OBJ), εικόνες (PNG), ήχους, μουσική, βίντεο, τιμές αυτοκινήτου (JSON), πίνακα κειμένων (TSV), mod (.hp2mod), εικόνα δίσκου (.iso) ή φάκελο παιχνιδιού.
+Another folder…	Άλλος φάκελος…
+Choose the folder…	Επιλογή φακέλου…
+INSTEAD OF	ΣΤΗ ΘΕΣΗ ΤΟΥ
+WHAT COMES WITH IT	ΤΙ ΜΕΤΑΦΕΡΕΤΑΙ
+Name and badge in the menus	Όνομα και σήμα στα μενού
+Figures in the menus:	Αριθμοί στα μενού:
+figures in the menus	αριθμοί στα μενού
+Put it into the game	Τοποθέτηση στο παιχνίδι
+Put it in again	Νέα τοποθέτηση
+In Underground	Στο Underground
+In your game now	Τώρα στο παιχνίδι σας
+The car it replaces	Ποιο αντικαθιστά
+%s instead of %s	%s στη θέση του %s
+The folder of Need for Speed Underground (the one with speed.exe)	Ο φάκελος του Need for Speed Underground (εκεί όπου βρίσκεται το speed.exe)
+Cars come from the first Need for Speed Underground for PC.\nChoose its folder, the one with speed.exe.	Τα αυτοκίνητα προέρχονται από το πρώτο Need for Speed Underground για PC.\nΕπιλέξτε τον φάκελό του, εκεί όπου βρίσκεται το speed.exe.
+There is no Need for Speed Underground in %s	Δεν υπάρχει Need for Speed Underground στο %s
+That folder holds %s: only the first Underground can be read.	Σε αυτόν τον φάκελο βρίσκεται το %s: διαβάζεται μόνο το πρώτο Underground.
+%s in %s · %d cars	%s στο %s · αυτοκίνητα: %d
+%s: a number from %g to %g	%s: αριθμός από %g έως %g
+%s, paint %d	%s, βαφή %d
+as the original has it	όπως στο αρχικό
+instead of %s, not saved yet	στη θέση του %s, δεν έχει αποθηκευτεί ακόμη
+One moment…	Μια στιγμή…
+The horn, the wipers and the marks of blows stay %s's.	Η κόρνα, οι υαλοκαθαριστήρες και τα σημάδια από χτυπήματα μένουν όπως στο %s.
+The engine sound, the wipers and the marks of blows stay %s's.	Ο ήχος κινητήρα, οι υαλοκαθαριστήρες και τα σημάδια από χτυπήματα μένουν όπως στο %s.
+The safest place: nothing in the game asks for this car by name.	Η πιο ασφαλής θέση: τίποτα στο παιχνίδι δεν ζητά αυτό το αυτοκίνητο με το όνομά του.
+Its HP version has the same model and changes too.	Η έκδοση HP έχει το ίδιο μοντέλο και αλλάζει κι αυτή.
+Its own (the wheels move)	Δικό του (μετακινούνται οι τροχοί)
+On the wheels of %s	Στους τροχούς του %s
+Physics (only in its own size)	Φυσική (μόνο στο δικό του μέγεθος)
+put %s in place of %s	τοποθέτηση: %s στη θέση του %s
+Put the original %s back?\n\nIts model, its skins and lights, its wheels, physics and sound, and its name and figures in the menus go back. The other cars stay.	Να επανέλθει το αρχικό %s;\n\nΕπανέρχονται το μοντέλο, οι βαφές και τα φώτα, οι τροχοί, η φυσική και ο ήχος, και το όνομα και οι αριθμοί στα μενού. Τα άλλα αυτοκίνητα δεν αλλάζουν.
+before a mod was removed	πριν από αφαίρεση mod
+skins of all the cars	βαφές όλων των αυτοκινήτων
+physics of all the cars, shared pictures	φυσική όλων των αυτοκινήτων, κοινές εικόνες
+the race's screens and models	οι οθόνες και τα μοντέλα του αγώνα
+NOT SAVED	ΔΕΝ ΑΠΟΘΗΚΕΥΤΗΚΑΝ
+Open	Άνοιγμα
+open	άνοιγμα
+Put this version back	Επαναφορά αυτής της έκδοσης
+Show in the folder	Εμφάνιση στον φάκελο
+EARLIER VERSIONS	ΠΡΟΗΓΟΥΜΕΝΕΣ ΕΚΔΟΣΕΙΣ
+Every save keeps the file it replaces, the newest %d of each, and the original apart, so any save can be undone.	Κάθε αποθήκευση κρατά το αρχείο που αντικαθιστά (τις %d νεότερες εκδόσεις του καθενός) και χωριστά το αρχικό, οπότε κάθε αποθήκευση μπορεί να αναιρεθεί.
+Delete the earlier versions…	Διαγραφή παλιών εκδόσεων…
+Delete the earlier versions	Διαγραφή προηγούμενων εκδόσεων
+FILE IN THE GAME	ΑΡΧΕΙΟ ΣΤΟ ΠΑΙΧΝΙΔΙ
+the original	το αρχικό
+earlier: %s	προηγούμενη: %s
+CHANGED IN THE GAME: %d	ΑΛΛΑΞΑΝ ΣΤΟ ΠΑΙΧΝΙΔΙ: %d
+NOTHING IS CHANGED IN THE GAME	ΔΕΝ ΕΧΕΙ ΑΛΛΑΞΕΙ ΤΙΠΟΤΑ ΣΤΟ ΠΑΙΧΝΙΔΙ
+They take %s now.	Τώρα καταλαμβάνουν %s.
+Choose a file, or open its row to see its earlier versions.	Επιλέξτε ένα αρχείο ή ανοίξτε τη γραμμή του για να δείτε τις προηγούμενες εκδόσεις του.
+The disc never had this file: it goes with the car or the mod that brought it.	Ο δίσκος δεν είχε ποτέ αυτό το αρχείο: φεύγει μαζί με το αυτοκίνητο ή το mod που το έφερε.
+Earlier versions: %d	Προηγούμενες εκδόσεις: %d
+an earlier %s	προηγούμενη έκδοση: %s
+Nothing is changed in the game.	Δεν έχει αλλάξει τίποτα στο παιχνίδι.
+Put the originals of all %d changed files back, and drop what is not saved?\n\nThe installed mods go too. The files as they are now stay among the earlier versions.	Να επανέλθουν τα αρχικά όλων των αλλαγμένων αρχείων (%d) και να απορριφθεί ό,τι δεν έχει αποθηκευτεί;\n\nΦεύγουν και τα εγκατεστημένα mod. Τα αρχεία, όπως είναι τώρα, μένουν στις προηγούμενες εκδόσεις.
+all the originals	όλα τα αρχικά
+There are no earlier versions.	Δεν υπάρχουν προηγούμενες εκδόσεις.
+Delete %s of earlier versions in %s?\n\nThis cannot be undone. The originals stay.	Να διαγραφούν προηγούμενες εκδόσεις μεγέθους %s στο %s;\n\nΑυτό δεν αναιρείται. Τα αρχικά μένουν.
+history	προηγούμενες εκδόσεις
+Remove the mod…	Αφαίρεση του mod…
+Remove a mod	Αφαίρεση mod
+MAKE A MOD OF YOUR CHANGES	ΔΗΜΙΟΥΡΓΙΑ MOD ΑΠΟ ΤΙΣ ΑΛΛΑΓΕΣ ΣΑΣ
+Save as a mod…	Αποθήκευση ως mod…
+The files that go in: click one to leave it out or take it back.	Τα αρχεία που μπαίνουν: κάντε κλικ σε ένα για να το αφήσετε έξω ή να το βάλετε ξανά.
+WHAT IT IS	ΤΙ ΕΙΝΑΙ
+A removed mod gives back what was in the game before it.	Όταν αφαιρείται ένα mod, επιστρέφει ό,τι υπήρχε στο παιχνίδι πριν από αυτό.
+Give the mod a name first.	Δώστε πρώτα όνομα στο mod.
+Make a mod	Δημιουργία mod
+A mod is made of what is saved in the game. Save the changes now?	Το mod φτιάχνεται από ό,τι έχει αποθηκευτεί στο παιχνίδι. Να αποθηκευτούν τώρα οι αλλαγές;
+Nothing is changed in the game, or every file is left out.	Δεν έχει αλλάξει τίποτα στο παιχνίδι ή όλα τα αρχεία έμειναν έξω.
+Save the mod as	Αποθήκευση του mod ως
+Modding suite package	Mod (.hp2mod)
+make the mod %s	δημιουργία του mod %s
+mod saved: %s (%d files, %s)	το mod αποθηκεύτηκε: %s (αρχεία: %d, %s)
+Mod to install	Mod για εγκατάσταση
+another version of the game	άλλη έκδοση του παιχνιδιού
+\n\nChanged by you or by another mod already: %d. The mod replaces them; removing it brings them back as they are now.	\n\nΈχουν ήδη αλλάξει από εσάς ή από άλλο mod: %d. Το mod τα αντικαθιστά· αν αφαιρεθεί, επιστρέφουν όπως είναι τώρα.
+\n\nMade for another version of the game: %d. They may not work here.	\n\nΦτιάχτηκαν για άλλη έκδοση του παιχνιδιού: %d. Ίσως να μη λειτουργούν εδώ.
+\n\nWhat is not saved stays, over the mod.	\n\nΌ,τι δεν έχει αποθηκευτεί μένει, πάνω από το mod.
+install %s	εγκατάσταση: %s
+Remove %s? Its %d files go back to what they were before it.	Να αφαιρεθεί το %s; Τα αρχεία του (%d) γίνονται όπως ήταν πριν από αυτό.
+\n\nChanged after it was installed, and those changes go too: %s. They stay among the earlier versions.	\n\nΆλλαξαν μετά την εγκατάσταση, και φεύγουν κι αυτές οι αλλαγές: %s. Μένουν στις προηγούμενες εκδόσεις.
+remove %s	αφαίρεση: %s
+%s can't be written: close the game and other programs that use it, or allow writing to its folder. Nothing was changed.	Δεν είναι δυνατή η εγγραφή του %s: κλείστε το παιχνίδι και τα άλλα προγράμματα που το χρησιμοποιούν ή επιτρέψτε την εγγραφή στον φάκελό του. Δεν άλλαξε τίποτα.
+Not enough room on the disk for %s. Nothing was changed.	Δεν υπάρχει αρκετός χώρος στον δίσκο για το %s. Δεν άλλαξε τίποτα.
+a file outside the game	αρχείο έξω από το παιχνίδι
+not a file a mod may change	δεν είναι αρχείο που μπορεί να αλλάξει ένα mod
+%s is not a mod package, or it is damaged.	Το %s δεν είναι mod ή είναι κατεστραμμένο.
+%s is of a newer format (%s): update the modding suite	Το %s έχει νεότερη μορφή (%s): ενημερώστε αυτό το εργαλείο
+%s is damaged (%s).	Το %s είναι κατεστραμμένο (%s).
+%s: the package's copy is damaged	%s: το αντίγραφο μέσα στο mod είναι κατεστραμμένο
+%s is damaged: nothing was installed.	Το %s είναι κατεστραμμένο: δεν εγκαταστάθηκε τίποτα.
+installed %s	εγκαταστάθηκε: %s
+no installed package %s	το mod %s δεν είναι εγκατεστημένο
+%s: stays as %s has it	%s: μένει όπως το έχει το %s
+%s: its original is back already	%s: το αρχικό του έχει ήδη επανέλθει
+restored %s	επανήλθε: %s
+INSTALLED MODS	ΕΓΚΑΤΕΣΤΗΜΕΝΑ MOD
+RATE (HZ)	ΣΥΧΝΟΤΗΤΑ (HZ)
+Choose the original disc image first.	Επιλέξτε πρώτα την αρχική εικόνα δίσκου.
+Choose where to save the new image.	Επιλέξτε πού θα αποθηκευτεί η νέα εικόνα.
+The new image must be another file than the original.	Η νέα εικόνα πρέπει να είναι άλλο αρχείο από την αρχική.
+The image is made of the game's saved files. Save your changes to the game first?\n\nNo: the image without them.	Η εικόνα φτιάχνεται από τα αποθηκευμένα αρχεία του παιχνιδιού. Να αποθηκευτούν πρώτα οι αλλαγές σας στο παιχνίδι;\n\nΌχι: η εικόνα θα είναι χωρίς αυτές.
+%d files of the new image do not read back as they are in the game: do not use it. The log names them.	Στη νέα εικόνα υπάρχουν αρχεία (%d) που δεν διαβάζονται όπως στο παιχνίδι: μην τη χρησιμοποιήσετε. Τα ονόματά τους είναι στην καταγραφή.
+The image is built and checked:\n%s	Η εικόνα δημιουργήθηκε και ελέγχθηκε:\n%s
+\n\nIt is larger than a single-layer DVD (4.38 GB): fine for PCSX2 and OPL, but burning it needs a dual-layer disc.	\n\nΕίναι μεγαλύτερη από DVD μίας στρώσης (4,38 GB): κάνει για το PCSX2 και το OPL, αλλά για εγγραφή χρειάζεται δίσκος διπλής στρώσης.
+\n\nMay not work on a PS2:\n%s	\n\nΊσως να μη λειτουργήσει σε PS2:\n%s
+disc image built: %s	εικόνα δίσκου έτοιμη: %s
+build the disc image	δημιουργία της εικόνας δίσκου
+Every race	Κάθε αγώνας
+Effects of a race	Εφέ ενός αγώνα
+The menus	Τα μενού
+Alpine tracks	Αλπικές πίστες
+Desert tracks	Πίστες της ερήμου
+Mediterranean tracks	Μεσογειακές πίστες
+Parkland tracks	Δασικές πίστες
+Tropical tracks	Τροπικές πίστες
+Speech: %s	Ομιλία: %s
+Engine: %s	Κινητήρας: %s
+the music	η μουσική
+Select one sound first.	Επιλέξτε πρώτα έναν ήχο.
+Select one track first.	Επιλέξτε πρώτα ένα κομμάτι.
+Select sounds first.	Επιλέξτε πρώτα ήχους.
+Select tracks first.	Επιλέξτε πρώτα κομμάτια.
+Folder for the WAV files	Φάκελος για τα αρχεία WAV
+save sounds as WAV	αποθήκευση ήχων ως WAV
+%d WAV files saved in %s	αρχεία WAV που αποθηκεύτηκαν: %d, στο %s
+Sound file for %s	Αρχείο ήχου για %s
+replace with %s	αντικατάσταση με %s
+Folder with the WAV files	Φάκελος με τα αρχεία WAV
+%s: there is no sound of that name here	%s: δεν υπάρχει εδώ ήχος με αυτό το όνομα
+%d replaced, %d are the same as they were.	Αντικαταστάθηκαν: %d· ίδια με πριν: %d.
+Not taken:	Δεν φορτώθηκαν:
+WAV files	Αρχεία WAV
+take the WAV files of a folder	φόρτωση των αρχείων WAV ενός φακέλου
+LISTEN	ΑΚΡΟΑΣΗ
+WHOLE LIST	ΟΛΗ Η ΛΙΣΤΑ
+CHANNELS	ΚΑΝΑΛΙΑ
+GENRE	ΕΙΔΟΣ
+PLAYS	ΠΑΙΖΕΙ
+A WAV goes to the sound of its own name, as saving them names the files.	Κάθε WAV πηγαίνει στον ήχο με το ίδιο όνομα, αυτό που παίρνουν τα αρχεία όταν αποθηκεύονται.
+Save every sound…	Αποθήκευση όλων των ήχων…
+Take every sound…	Φόρτωση όλων των ήχων…
+BAN & DAT Rewrite…	Επανεγγραφή BAN και DAT…
+Sounds of	Ήχοι:
+Folder for all the game's sounds	Φάκελος για όλους τους ήχους του παιχνιδιού
+save every sound of the game	αποθήκευση όλων των ήχων του παιχνιδιού
+Folder with Effects, Music and Speech	Φάκελος με Effects, Music και Speech
+sounds from %s	ήχοι από %s
+Folder with speech WAVs, or with Speech\\<LANGUAGE> in it	Φάκελος με WAV ομιλίας ή με Speech\\<ΓΛΩΣΣΑ> μέσα του
+BAN & DAT Rewrite	Επανεγγραφή BAN και DAT
+There are no speech WAVs in %s.\n\nThey need the names saving them gives (bank0003_19AddPrime_clip00.wav), right in the folder with a speech chosen on this page, or in Speech\\<LANGUAGE> folders.	Δεν υπάρχουν WAV ομιλίας στο %s.\n\nΧρειάζονται τα ονόματα που παίρνουν όταν αποθηκεύονται (bank0003_19AddPrime_clip00.wav): απευθείας στον φάκελο, αν σε αυτή τη σελίδα έχει επιλεγεί ομιλία, ή σε φακέλους Speech\\<ΓΛΩΣΣΑ>.
+%s\n\nThe original speech is made again with these WAVs, each at its own length. What was replaced in it before goes: a clip that is not in the folder is the original one.	%s\n\nΗ αρχική ομιλία φτιάχνεται ξανά με αυτά τα WAV, το καθένα με τη δική του διάρκεια. Ό,τι είχε αντικατασταθεί πριν χάνεται: ένα κλιπ που δεν υπάρχει στον φάκελο θα είναι το αρχικό.
+speech from %s	ομιλία από %s
+%d sounds taken	ήχοι που φορτώθηκαν: %d
+the original sounds: %s	οι αρχικοί ήχοι: %s
+Add music…	Προσθήκη μουσικής…
+Name and where it plays…	Όνομα και πού παίζει…
+Remove from the jukebox	Αφαίρεση από το jukebox
+This game has no JUKEBOXM.JBC.	Αυτό το παιχνίδι δεν έχει JUKEBOXM.JBC.
+This game's jukebox is of another form: its tracks can be heard and saved, not changed.	Το jukebox αυτού του παιχνιδιού έχει άλλη μορφή: τα κομμάτια του ακούγονται και αποθηκεύονται, αλλά δεν αλλάζουν.
+Put the original music back? Your tracks leave the jukebox.	Να επανέλθει η αρχική μουσική; Τα κομμάτια σας φεύγουν από το jukebox.
+Plays: %s (each player can change it on the Jukebox screen).\nThe game has room for %d letters of all the fields together, these take %d.	Παίζει: %s (κάθε παίκτης μπορεί να το αλλάξει στην οθόνη Jukebox).\nΤο παιχνίδι έχει χώρο για %d γράμματα σε όλα τα πεδία μαζί, εδώ είναι %d.
+The jukebox is full: the game has room for %d tracks.	Το jukebox είναι γεμάτο: στο παιχνίδι χωράνε %d κομμάτια.
+Music files for new tracks	Αρχεία μουσικής για νέα κομμάτια
+The game has room for %d more tracks: the first %d files are taken.	Κομμάτια που χωράνε ακόμη στο παιχνίδι: %d. Φορτώνονται τα πρώτα αρχεία (%d).
+track %d: %s (%s)	κομμάτι %d: %s (%s)
+Not added:\n\n%s	Δεν προστέθηκαν:\n\n%s
+add %s	προσθήκη: %s
+add %d tracks	προσθήκη κομματιών: %d
+The jukebox needs at least one track.	Το jukebox χρειάζεται τουλάχιστον ένα κομμάτι.
+%s: not an installed game (no data\\index.txt with CARS\\ beside it)	%s: δεν είναι εγκατεστημένο παιχνίδι (λείπει το data\\index.txt με το CARS\\ δίπλα του)
+Only the near body (%s) took the new shape: from further away the game draws %s, still the old ones. Name copies of your body so in the OBJ, simpler ones if you like	Μόνο το κοντινό αμάξωμα (%s) πήρε το νέο σχήμα: από πιο μακριά το παιχνίδι σχεδιάζει τα %s, που είναι ακόμη τα παλιά. Βάλτε στο OBJ αντίγραφα του αμαξώματός σας με αυτά τα ονόματα, πιο απλά αν θέλετε
+%s is the whole track put together (export only); import %s.obj, the parts	το %s είναι όλη η πίστα συναρμολογημένη (μόνο για εξαγωγή)· εισαγάγετε το %s.obj, που έχει τα τμήματα
+the car is %.1f MB larger; a race keeps about 5 MB of the game's memory free for everything	το αυτοκίνητο είναι κατά %.1f MB μεγαλύτερο· σε έναν αγώνα το παιχνίδι αφήνει ελεύθερα περίπου 5 MB μνήμης για όλα
+the collision, the AI's routes and the cameras stay as they were: cars drive on the old ground	οι συγκρούσεις, οι διαδρομές της ΤΝ και οι κάμερες έμειναν όπως ήταν: τα αυτοκίνητα κινούνται στο παλιό έδαφος
+the shape the car is hit by went with its body: %.2f x %.2f x %.2f m	το σχήμα με το οποίο συγκρούεται το αυτοκίνητο άλλαξε μαζί με το αμάξωμα: %.2f x %.2f x %.2f m
+%s: %d faces have no picture coordinates (UV); the picture cannot lie on them right	%s: %d έδρες δεν έχουν συντεταγμένες εικόνας (UV)· η εικόνα δεν μπορεί να καθίσει σωστά πάνω τους
+%s lies on its side: export it with Z up and Y forward, as the tool's own OBJ is	το %s είναι ξαπλωμένο στο πλάι: εξαγάγετέ το με Z προς τα πάνω και Y προς τα μπροστά, όπως τα OBJ αυτού του εργαλείου
+%s: %d faces have no material; they take the part's main picture	%s: %d έδρες δεν έχουν υλικό· παίρνουν την κύρια εικόνα του εξαρτήματος
+%s: the material %s is no picture of the game; its %d faces take the part's main picture	%s: το υλικό %s δεν είναι εικόνα του παιχνιδιού· οι έδρες του (%d) παίρνουν την κύρια εικόνα του εξαρτήματος
+the model is in %s: brought back to the game's metres	το μοντέλο είναι σε %s: μετατράπηκε στα μέτρα του παιχνιδιού
+the model is %.3g times the size of what it replaces	το μοντέλο είναι %.3g φορές το μέγεθος αυτού που αντικαθιστά
+%s went into %s with the object before it	το %s μπήκε στο %s μαζί με το προηγούμενο αντικείμενο
+%s: the game has no part of that name here, left out	%s: το παιχνίδι δεν έχει εδώ εξάρτημα με αυτό το όνομα, παραλείφθηκε
+%s: %d strips, more than a solid holds	%s: %d λωρίδες, περισσότερες από όσες χωράει ένα εξάρτημα
+%s: %d vertices, more than a solid's count holds	%s: %d κορυφές, περισσότερες από όσες χωράει ένα εξάρτημα
+no field %s	δεν υπάρχει πεδίο %s
+Mass: from %g to %g tonnes (1.35 is a car of 1350 kg)	Mass: από %g έως %g τόνοι (1.35 είναι αυτοκίνητο 1350 kg)
+Gear%d: from %g to %g (the car has %d gears)	Gear%d: από %g έως %g (το αυτοκίνητο έχει %d ταχύτητες)
+IdleRPM, RedLineRPM and MaxRPM: each larger than the one before	IdleRPM, RedLineRPM και MaxRPM: κάθε τιμή μεγαλύτερη από την προηγούμενη
+%s: left as it was: %s	%s: έμεινε όπως ήταν: %s
+%s %d: the game's letters have no %s; left as it was	%s %d: η γραμματοσειρά του παιχνιδιού δεν έχει %s· έμεινε όπως ήταν
+%s %d: the game puts %s in there, in that order; left as it was	%s %d: το παιχνίδι βάζει εκεί %s, με αυτή τη σειρά· έμεινε όπως ήταν
+nothing	τίποτα
+%s %d: %d letters, the game has room for %d; left as it was	%s %d: γράμματα %d, στο παιχνίδι χωράνε %d· έμεινε όπως ήταν
+%s %d: %s is left out: the game will not show it	%s %d: το %s παραλείπεται: το παιχνίδι δεν θα το δείξει
+%s: no such language file, skipped	%s: δεν υπάρχει τέτοιο αρχείο γλώσσας, παραλείφθηκε
+%s: %s is not the number of a text	%s: το %s δεν είναι αριθμός κειμένου
+%s holds %d characters	%s: χωράνε %d χαρακτήρες
+%s: can't read it (%s)	%s: δεν διαβάζεται (%s)
+%s: no sound in it	%s: δεν περιέχει ήχο
+%s: this video cannot be opened	%s: αυτό το βίντεο δεν ανοίγει
+%s: no frames	%s: δεν έχει καρέ
+%s: no '-' in it (the game splits the name on '-')	%s: δεν έχει «-» (το παιχνίδι χωρίζει το όνομα στο «-»)
+%s: Latin letters only (the game's font has no others)	%s: μόνο λατινικά γράμματα (η γραμματοσειρά του παιχνιδιού δεν έχει άλλα)
+A title is needed	Χρειάζεται τίτλος
+A genre is needed: a tune without one is not on the Jukebox screen	Χρειάζεται είδος: κομμάτι χωρίς είδος δεν εμφανίζεται στην οθόνη Jukebox
+The whole name is %d letters; the game has room for %d	Το πλήρες όνομα έχει %d γράμματα· στο παιχνίδι χωράνε %d
+Track %d has this name already (the game takes two tracks of one name for one)	Το κομμάτι %d έχει ήδη αυτό το όνομα (το παιχνίδι θεωρεί δύο κομμάτια με το ίδιο όνομα ως ένα)
+The game has room for %d tracks	Στο παιχνίδι χωράνε %d κομμάτια
+%s borrows its pixels from another texture (hash %08x): change that one	Η εικόνα %s δανείζεται τα pixel της από άλλη υφή (hash %08x): αλλάξτε εκείνη
+%dx%d: a side from 8 to %d, the width even	%dx%d: κάθε πλευρά από 8 έως %d, το πλάτος ζυγό
+%s at %dx%d, %d-bit takes %d blocks of the GS's memory; the game copes with %d at most (the disc's largest texture). Make the picture smaller.	Η εικόνα %s στα %dx%d, %d bit, πιάνει %d μπλοκ από τη μνήμη του GS· το παιχνίδι αντέχει το πολύ %d (η μεγαλύτερη υφή του δίσκου). Μικρύνετε την εικόνα.
+%s at %dx%d, %d-bit takes %d blocks of the GS's memory; the game copes with %d at most (the disc's largest texture). Make the picture smaller or keep 16 colours.	Η εικόνα %s στα %dx%d, %d bit, πιάνει %d μπλοκ από τη μνήμη του GS· το παιχνίδι αντέχει το πολύ %d (η μεγαλύτερη υφή του δίσκου). Μικρύνετε την εικόνα ή κρατήστε τα 16 χρώματα.
+%s is not a disc image	Το %s δεν είναι εικόνα δίσκου
+%s: not the game's disc (no NFSHP2\\ZZDATA.BIN, nor DATA.BIN at its root)	%s: δεν είναι ο δίσκος του παιχνιδιού (δεν έχει NFSHP2\\ZZDATA.BIN ούτε DATA.BIN στη ρίζα)
+%s already holds a game (data\\index.txt): choose an empty folder	Στο %s υπάρχει ήδη παιχνίδι (data\\index.txt): επιλέξτε κενό φάκελο
+the game would be %.1f GB, more than its disc can hold (4 GB)	το παιχνίδι θα έπιανε %.1f GB, περισσότερα από όσα χωράει ο δίσκος του (4 GB)
+%s has no skin of its own to paint	το %s δεν έχει δική του βαφή για αλλαγή
+; the window
+Yes	Ναι
+No	Όχι
+System	Σύστημα
+Light	Φωτεινό
+Dark	Σκούρο
+error	σφάλμα
+skin %d	βαφή %d
+forward	κανονική φορά
+backward	αντίστροφη φορά
+The window cannot be opened: this program needs OpenGL 3.3.	Το παράθυρο δεν ανοίγει: το πρόγραμμα χρειάζεται OpenGL 3.3.
+An error in the program: it has to close. The game's files are as they were last saved.	Σφάλμα στο πρόγραμμα: πρέπει να κλείσει. Τα αρχεία του παιχνιδιού είναι όπως αποθηκεύτηκαν την τελευταία φορά.
+cars: what is changed was not found (%s)	αυτοκίνητα: δεν βρέθηκε τι έχει αλλάξει (%s)
+; the files
+%s: no such file	%s: δεν υπάρχει τέτοιο αρχείο
+no car %s (looked for %s)	δεν υπάρχει αυτοκίνητο %s (αναζήτηση: %s)
+no track %s	δεν υπάρχει πίστα %s
+not a picture	δεν είναι εικόνα
+%s is not there.	Το %s δεν υπάρχει.
+Stopped.	Διακόπηκε.
+The file is damaged, or not what it should be (%s).	Το αρχείο είναι κατεστραμμένο ή δεν είναι αυτό που θα έπρεπε (%s).
+damaged file	κατεστραμμένο αρχείο
+no texts in this game	το παιχνίδι δεν έχει κείμενα
+the file is not a table of cars	το αρχείο δεν είναι πίνακας αυτοκινήτων
+not a language file (chunk %08x)	δεν είναι αρχείο γλώσσας (τμήμα %08x)
+chunk %08x at 0x%x runs past its parent	το τμήμα %08x στο 0x%x ξεπερνά αυτό που το περιέχει
+chunk %08x in a solid list	τμήμα %08x σε λίστα μοντέλων
+line %d of the OBJ cannot be read: %s	η γραμμή %d του OBJ δεν διαβάζεται: %s
+; a car out and in
+note: %s has no car type record in GLOBALB; the whole car has no wheels	σημείωση: το %s δεν έχει εγγραφή αυτοκινήτου στο GLOBALB· το συναρμολογημένο αυτοκίνητο βγαίνει χωρίς τροχούς
+no pictures	χωρίς εικόνες
+%d textures, skin %s	υφές: %d, βαφή %s
+%d textures	υφές: %d
+%s: %d parts, whole car of %d pieces, %s -> %s	%s: εξαρτήματα %d, συναρμολογημένο αυτοκίνητο από %d κομμάτια, %s -> %s
+%s: %d solids, %d placed, %d materials -> %s	%s: μοντέλα %d, τοποθετημένα %d, υλικά %d -> %s
+made just now	μόλις δημιουργήθηκε
+%s grows by %d KB (the game keeps the PS2's memory: a race has about 5 MB free for all the cars)	το %s μεγαλώνει κατά %d KB (το παιχνίδι κρατά τη μνήμη του PS2: σε έναν αγώνα μένουν ελεύθερα περίπου 5 MB για όλα τα αυτοκίνητα)
+  %s: light material %d past its table of %d, none used	  %s: το υλικό φωτισμού %d δεν υπάρχει στον πίνακά του με %d, δεν χρησιμοποιείται κανένα
+  %s: texture %08x added to its table	  %s: η υφή %08x προστέθηκε στον πίνακά του
+%s: %d pictures, more than a solid holds	%s: %d εικόνες, περισσότερες από όσες χωράει ένα εξάρτημα
+%s: %d triangles in %d strips, %d strip vertices (was %d)	%s: τρίγωνα %d σε %d λωρίδες, κορυφές στις λωρίδες %d (πριν %d)
+object %s: a placed copy from the whole car (edit the part itself), skipped	αντικείμενο %s: τοποθετημένο αντίγραφο από το συναρμολογημένο αυτοκίνητο (επεξεργαστείτε το ίδιο το εξάρτημα), παραλείφθηκε
+object %s: no faces, skipped	αντικείμενο %s: δεν έχει έδρες, παραλείφθηκε
+  %s: its damage info does not match its old vertices, left as it was (dents off)	  %s: τα δεδομένα ζημιών δεν ταιριάζουν με τις παλιές κορυφές, έμειναν όπως ήταν (χωρίς βαθουλώματα)
+  %s: damage keys moved over to %d vertices	  %s: τα δεδομένα ζημιών μεταφέρθηκαν σε %d κορυφές
+nothing imported	δεν εισήχθη τίποτα
+section %d: %d instance boxes grown	τομέας %d: μεγάλωσαν πλαίσια ορατότητας: %d
+light material %d does not fit a strip	το υλικό φωτισμού %d δεν χωράει σε λωρίδα
+; pictures
+%s: no texture of that name in %s	%s: δεν υπάρχει υφή με αυτό το όνομα στο %s
+%s: %s is %dx%d, the picture %dx%d (without --keep-size the texture takes the picture's size)	%s: η υφή %s είναι %dx%d και η εικόνα %dx%d (χωρίς το --keep-size η υφή παίρνει το μέγεθος της εικόνας)
+%s: the game draws it at its size in pixels, so it stays %dx%d (yours is %dx%d)	%s: το παιχνίδι τη σχεδιάζει στο μέγεθός της σε pixel, γι’ αυτό μένει %dx%d (η δική σας είναι %dx%d)
+%s: the file has no transparency; the texture's own was kept	%s: το αρχείο δεν έχει διαφάνεια· κρατήθηκε της υφής
+%s: 256 colours at %dx%d would pass what the game's texture memory takes; kept at 16	%s: 256 χρώματα στα %dx%d δεν χωράνε στη μνήμη υφών του παιχνιδιού· έμειναν 16
+%s is %dx%d, the picture %dx%d	η υφή %s είναι %dx%d και η εικόνα %dx%d
+%s is in no texture pack	το %s δεν υπάρχει σε κανένα πακέτο υφών
+%s: %d bits a texel	%s: %d bit ανά pixel
+%s: %d bits a texel cannot become %d	%s: τα %d bit ανά pixel δεν γίνονται %d
+textures of more than one pack	υφές από περισσότερα πακέτα
+unchanged	χωρίς αλλαγές
+palette kept	ίδια παλέτα
+new palette	νέα παλέτα
+new pixels	νέα pixel
+now %dx%d, %d-bit: %s	τώρα %dx%d, %d bit: %s
+%s; %d textures sharing its pixels keep their colours (%d with colours of their own)	%s· οι υφές που έχουν τα ίδια pixel (%d) κρατούν τα χρώματά τους (με δικά τους χρώματα: %d)
+%s; %d textures sharing its pixels keep their colours	%s· οι υφές που έχουν τα ίδια pixel (%d) κρατούν τα χρώματά τους
+new palette, %d colours kept for the textures that share it	νέα παλέτα, κρατήθηκαν %d χρώματα για τις υφές που τη μοιράζονται
+; the original back
+%s: number plate back to the game's own	%s: επανήλθε η πινακίδα του παιχνιδιού
+put back as the game has them: %s	επανήλθαν όπως στο παιχνίδι: %s
+menus: %s put back	μενού: επανήλθε το %s
+%s: an earlier version of this tool gave it %s's wheels, physics and sound; it is a converted car itself: convert it again	%s: μια παλιότερη έκδοση αυτού του εργαλείου του έδωσε τους τροχούς, τη φυσική και τον ήχο του %s· είναι και το ίδιο αυτοκίνητο από μετατροπή: μετατρέψτε το ξανά
+%s: an earlier version of this tool changed it with %s; it goes back to the game's own	%s: μια παλιότερη έκδοση αυτού του εργαλείου το άλλαξε μαζί με το %s· επιστρέφει αυτό του παιχνιδιού
+%s: the game's font has no %s	%s: η γραμματοσειρά του παιχνιδιού δεν έχει %s
+%s: the table is empty	%s: ο πίνακας είναι κενός
+; texts and menus
+@ is a line break, \\x80.. are pad buttons, %s and %d are filled in by the game.	Το @ είναι αλλαγή γραμμής, τα \\x80.. είναι κουμπιά του χειριστηρίου, τα %s και %d τα συμπληρώνει το παιχνίδι.
+added	προστέθηκε
+moved	μετακινήθηκε
+; people and things
+%s: %d models changed, %d -> %d bytes	%s: άλλαξαν μοντέλα: %d, %d -> %d byte
+%s: %d models, %d pictures -> %s	%s: μοντέλα %d, εικόνες %d -> %s
+; sounds
+Music files	Αρχεία μουσικής
+There is no sound bank %s.	Δεν υπάρχει τράπεζα ήχων %s.
+current	τώρα
+%s · %.2f s	%s · %.2f s
+World Racing	World Racing
+Hot Pursuit	Hot Pursuit
+Menu	Μενού
+Menu/Racing	Μενού/Αγώνες
+Always	Πάντα
+never	ποτέ
+races without cops	αγώνες χωρίς αστυνομία
+races with cops	αγώνες με αστυνομία
+the menus	τα μενού
+menus and races without cops	μενού και αγώνες χωρίς αστυνομία
+menus and every race	μενού και όλοι οι αγώνες
+cut short	κόβεται στη μέση
+%s: %d-byte samples are not supported	%s: δεν υποστηρίζονται δείγματα των %d byte
+it is not an effects bank	δεν είναι τράπεζα εφέ
+it is not the jukebox's file	δεν είναι το αρχείο του jukebox
+This music file has more than one category: only its sounds can be changed	Αυτό το αρχείο μουσικής έχει πάνω από μία κατηγορία: μπορούν να αλλάξουν μόνο οι ήχοι του
+The mode is one of the six	Η λειτουργία είναι μία από τις έξι
+it is not a speech file	δεν είναι αρχείο ομιλίας
+the speech's two files do not go together	τα δύο αρχεία της ομιλίας δεν ταιριάζουν μεταξύ τους
+bank at %d: a clip of it stands for another one (not supported)	τράπεζα στο %d: ένα κλιπ της αντικαθιστά άλλο (δεν υποστηρίζεται)
+bank at %d would be too long	η τράπεζα στο %d θα γινόταν πολύ μεγάλη
+%s: %d WAVs	%s: αρχεία WAV: %d
+%d WAVs -> %s	αρχεία WAV: %d -> %s
+no speech WAVs in %s (bankNNNN_..._clipNN.wav, or Speech\\<LANGUAGE> folders)	δεν υπάρχουν WAV ομιλίας στο %s (bankNNNN_..._clipNN.wav ή φάκελοι Speech\\<ΓΛΩΣΣΑ>)
+%s: %s is no clip of it	%s: το %s δεν είναι δικό της κλιπ
+%s: %d clips put in, %d as on the disc; from the disc's %s; %s	%s: κλιπ που μπήκαν: %d, όπως στον δίσκο: %d· από τον δίσκο: %s· %s
+copy (.orig)	αντίγραφο (.orig)
+files	αρχεία
+the files were that already	τα αρχεία ήταν ήδη έτσι
+written %s	γράφτηκε: %s
+%s: %s is no sound of it	%s: το %s δεν είναι δικός της ήχος
+%s: nothing changed (%d as they were)	%s: δεν άλλαξε τίποτα (όπως ήταν: %d)
+; the bank %s by %d KB (the sound chip has 2 MB for every bank loaded at once, and a race leaves about 270 KB of it free)	· η τράπεζα %s κατά %d KB (το τσιπ ήχου έχει 2 MB για όλες τις τράπεζες που είναι φορτωμένες μαζί, και ένας αγώνας αφήνει ελεύθερα περίπου 270 KB)
+grows	μεγαλώνει
+shrinks	μικραίνει
+%s: %d changed, %d as they were%s	%s: άλλαξαν: %d, όπως ήταν: %d%s
+%d sounds changed	ήχοι που άλλαξαν: %d
+; movies
+%s: not an AVI	%s: δεν είναι AVI
+%s: frame %d does not decode	%s: το καρέ %d δεν αποκωδικοποιείται
+%dx%d is not in macroblocks	το %dx%d δεν είναι πολλαπλάσιο του 16
+%s: %dx%d is not in macroblocks	%s: το %dx%d δεν είναι πολλαπλάσιο του 16
+a frame does not fit (%d bytes)	ένα καρέ δεν χωράει (%d byte)
+, sound %.1f s	, ήχος %.1f s
+%s: %d frames %dx%d at %.3f fps%s -> %s	%s: καρέ %d, %dx%d στα %.3f fps%s -> %s
+%s has no %s	το %s δεν έχει %s
+%s: %d frames at %.2f fps -> %d frames at %g fps, %dx%d	%s: καρέ %d στα %.2f fps -> καρέ %d στα %g fps, %dx%d
+no WAV given: the movie's sound is silence	δεν δόθηκε WAV: το βίντεο θα είναι χωρίς ήχο
+%s: %d key frames, %.1f MB of picture%s	%s: βασικά καρέ %d, εικόνα %.1f MB%s
+%s is damaged in the program	το %s είναι κατεστραμμένο μέσα στο πρόγραμμα
+%s does not load: %s	το %s δεν φορτώνεται: %s
+Whole, with black bars	Ολόκληρο, με μαύρες μπάρες
+Fill, edges cut	Γέμισμα, κομμένες άκρες
+Stretch	Τέντωμα
+FRAMES	ΚΑΡΕ
+; cars from Underground
+position markers the target has not, added: %s	προστέθηκαν δείκτες θέσης που δεν είχε το αυτοκίνητο που αντικαθίσταται: %s
+%d position markers moved (%d light sprites onto the donor's lamps)	μετακινήθηκαν δείκτες θέσης: %d (από αυτούς %d φώτα, πάνω στα φώτα του νέου αυτοκινήτου)
+middle brake light: its light sprite on %s's high centre brake lamp (%.2f, %.2f, %.2f)	τρίτο φως φρένων: το φως του είναι στο ψηλό κεντρικό φως φρένων του %s (%.2f, %.2f, %.2f)
+middle brake light: %s has no centre brake lamp, its light sprite left out	τρίτο φως φρένων: το %s δεν έχει κεντρικό φως φρένων, παραλείπεται
+menus: no %s, the name pictures stay	μενού: δεν υπάρχει %s, οι εικόνες με το όνομα μένουν
+%s show it too	το δείχνουν και τα %s
+%s shows it too	το δείχνει και το %s
+menus: %s has no name picture in its game, %s stays	μενού: το %s δεν έχει εικόνα με το όνομα στο παιχνίδι του, μένει του %s
+menus: %s's maker (%s) has no badge in its game, %s stays	μενού: η μάρκα του %s (%s) δεν έχει σήμα στο παιχνίδι της, μένει του %s
+menus: the badge %s stays: %s	μενού: το σήμα %s μένει: %s
+menus: the strip icon %s stays: %s	μενού: το εικονίδιο της σειράς %s μένει: %s
+menus: %s from %s's	μενού: %s, από το %s
+it shows another car's	δείχνει άλλου αυτοκινήτου
+menus: %s has no texts of its own (%s), they stay	μενού: το %s δεν έχει δικά του κείμενα (%s), μένουν τα υπάρχοντα
+menus: %s now: %s, in %d languages	μενού: %s τώρα: %s, γλώσσες: %d
+%s has no car type record	το %s δεν έχει εγγραφή τύπου αυτοκινήτου
+%s has no car record	το %s δεν έχει εγγραφή αυτοκινήτου
+%s has no skin of its own	το %s δεν έχει δική του βαφή
+donor %s: wheels from its car record: x %.3f and %.3f, half track %.3f, z %.3f, radius %.3f	αυτοκίνητο προέλευσης %s: τροχοί από την εγγραφή του: x %.3f και %.3f, μισό μετατρόχιο %.3f, z %.3f, ακτίνα %.3f
+skins: the donor's first %d paints	βαφές: οι πρώτες %d του αυτοκινήτου προέλευσης
+fit: the donor scaled %.3f to the target's wheelbase %.2f m	προσαρμογή: το αυτοκίνητο προέλευσης σε κλίμακα %.3f για μεταξόνιο %.2f m
+; the paint slot as U1 composes it (door lines, trim, grilles) at %dx%d	· η περιοχή βαφής όπως τη συνθέτει το Underground (αρμοί πορτών, διακοσμητικά, γρίλιες) στα %dx%d
+skin atlas %dx%d: %d pictures, %d swatches%s	φύλλο βαφής %dx%d: εικόνες %d, δείγματα χρώματος %d%s
+lamps: brake lights at the vertex level %d of 31, as %s's own	φώτα: φώτα φρένων σε φωτεινότητα κορυφών %d από 31, όπως του %s
+brake: the donor's stock disc and calliper where U1 puts them (its wheel's brake marker, %.1f cm in from the outer face), the disc a solid circle	φρένα: ο εργοστασιακός δίσκος και η δαγκάνα του αυτοκινήτου προέλευσης εκεί όπου τα βάζει το Underground (στον δείκτη φρένου του τροχού, %.1f cm μέσα από την έξω όψη), ο δίσκος συμπαγής
+ (%s has one tyre model: the rear ones drawn %.0f mm wide too)	 (το %s έχει ένα μοντέλο ελαστικού: και τα πίσω σχεδιάζονται με πλάτος %.0f mm)
+tyres: as U1 draws them: %.3f m radius, %.0f / %.0f mm wide, the outer faces at %.3f / %.3f m%s	ελαστικά: όπως τα σχεδιάζει το Underground: ακτίνα %.3f m, πλάτος %.0f / %.0f mm, έξω όψεις στα %.3f / %.3f m%s
+collision: %s from %.2f x %.2f x %.2f m to %.2f x %.2f x %.2f m, with the body's box	συγκρούσεις: %s από %.2f x %.2f x %.2f m σε %.2f x %.2f x %.2f m, σύμφωνα με το κουτί του αμαξώματος
+collision: %s has no collision volume, nothing to fit	συγκρούσεις: το %s δεν έχει όγκο σύγκρουσης, δεν υπάρχει τίποτα για προσαρμογή
+wheels: the donor's stock wheel in the skin; its see-through inner disc drawn as a solid circle	τροχοί: ο εργοστασιακός τροχός του αυτοκινήτου προέλευσης μέσα στη βαφή· ο διάφανος εσωτερικός δίσκος του σχεδιάζεται ως συμπαγής κύκλος
+pictures changed: %s	εικόνες που άλλαξαν: %s
+plate: %s's own plate (%.2f x %.2f m) on the marker, tilted %.0f degrees back	πινακίδα: η δική του πινακίδα του %s (%.2f x %.2f m) στον δείκτη, με κλίση προς τα πίσω %.0f μοίρες
+headlights	προβολείς
+brake lights	φώτα φρένων
+lamps: %s's %s are part of its body's picture, they do not change	φώτα: στο %s τα στοιχεία «%s» είναι μέρος της εικόνας του αμαξώματος, δεν αλλάζουν
+lamps: %s's brake lights OFF and broken at %.2f, so they are as much darker than ON as %s's own	φώτα: τα φώτα φρένων του %s, σβηστά και σπασμένα, στο %.2f, ώστε να διαφέρουν από τα αναμμένα όσο και του %s
+lamps: no picture of broken %s for %s, its OFF one at %.2f	φώτα: δεν υπάρχει εικόνα για σπασμένα «%s» για το %s, χρησιμοποιείται η σβηστή στο %.2f
+%s: the wheels back to the game's own (%d values)	%s: επανήλθαν οι τροχοί του παιχνιδιού (τιμές: %d)
+physics: only with the original size, not taken	φυσική: μόνο με το δικό του αρχικό μέγεθος, δεν μεταφέρθηκε
+physics: %s has no car record, %s's stays	φυσική: το %s δεν έχει εγγραφή αυτοκινήτου, μένει του %s
+physics: %s's own, as U1 has it: tyres, mass, size, centre of gravity, suspension, gearbox (%s, %d gears), engine (%d-%d rpm, peak torque %.3f), drag and downforce, steering %.2f, brakes %.2f, %s	φυσική: η δική του φυσική του %s, όπως στο Underground: ελαστικά, μάζα, μέγεθος, κέντρο βάρους, ανάρτηση, κιβώτιο (%s, ταχύτητες %d), κινητήρας (%d-%d rpm, μέγιστη ροπή %.3f), αντίσταση και κάθετη δύναμη, τιμόνι %.2f, φρένα %.2f, %s
+rear drive	πίσω κίνηση
+front drive	μπροστινή κίνηση
+four-wheel drive	τετρακίνηση
+no speed limiter	χωρίς κόφτη ταχύτητας
+speed limiter %.0f mph	κόφτης ταχύτητας στα %.0f mph
+%s: %d values changed (the wheels moved to the donor's%s)	%s: τιμές που άλλαξαν: %d (οι τροχοί στη θέση του αυτοκινήτου προέλευσης%s)
+plate: %s has no plate picture of its own, it stays	πινακίδα: το %s δεν έχει δική του εικόνα πινακίδας, μένει η υπάρχουσα
+plate: %s's number plate on %s (%s)	πινακίδα: η πινακίδα του %s στο %s (%s)
+swatches: no SkinInfo for %s, the car select's colours stay	δείγματα χρώματος: δεν υπάρχει SkinInfo για το %s, μένουν τα χρώματα της επιλογής αυτοκινήτου
+swatches: %s	δείγματα χρώματος: %s
+engine sound: no %s record, not taken	ήχος κινητήρα: δεν υπάρχει εγγραφή %s, δεν μεταφέρθηκε
+engine sound: not taken (%s)	ήχος κινητήρα: δεν μεταφέρθηκε (%s)
+engine sound: %s has no Underground engine bank, %s's stays	ήχος κινητήρα: το %s δεν έχει τράπεζα κινητήρα στο Underground, μένει του %s
+engine sound: %s's bank has fewer than four loops, not taken	ήχος κινητήρα: η τράπεζα του %s έχει λιγότερους από τέσσερις βρόχους, δεν μεταφέρθηκε
+engine sound: the middle bands play %s	ήχος κινητήρα: στις μεσαίες στροφές παίζουν %s
+%s: vertices of %d bytes	%s: κορυφές των %d byte
+%s: not an engine table	%s: δεν είναι πίνακας κινητήρα
+%s: no voice plays sample %d	%s: καμία φωνή δεν παίζει το δείγμα %d
+no bank %s	δεν υπάρχει τράπεζα %s
+%s has no %s%s	το %s δεν έχει %s%s
+%s: no pitch for %s	%s: δεν υπάρχει τονικό ύψος για %s
+names %s / %s	ονόματα %s / %s
+specs %g bhp, 0-60 %s s, %g mph	στοιχεία %g bhp, 0-60 σε %s s, %g mph
+%s has no body	το %s δεν έχει αμάξωμα
+at their own rate (%s Hz)	στη δική τους συχνότητα (%s Hz)
+resampled to %d..%d Hz to fit the sound memory	αλλαγή συχνότητας σε %d..%d Hz για να χωρέσουν στη μνήμη ήχου
+%s the low loop	%s ο χαμηλός βρόχος
+%s the high loop	%s ο ψηλός βρόχος
+engine sound: %s's (C%dU%d, %s and %s), %d loops, %d bytes of %d room, %s	ήχος κινητήρα: του %s (C%dU%d, %s και %s), βρόχοι %d, byte %d από τα %d που χωράνε, %s
+engine sound: the port plays Underground's own pitch (SOUND\\%s.PIT); the PS2's line in cents is off it by %.0f cents on average (worst voice %s %.0f): scale %d, detunes %s; gains %s	ήχος κινητήρα: το port παίζει το τονικό ύψος του ίδιου του Underground (SOUND\\%s.PIT)· η γραμμή του PS2 σε cent αποκλίνει κατά μέσο όρο %.0f cent (χειρότερη φωνή %s, %.0f): κλίμακα %d, αποκλίσεις %s· εντάσεις %s
+engine sound: %s -> SOUND\\%s for %s	ήχος κινητήρα: %s -> SOUND\\%s για %s
+%s: the file %08x lies past the archive's end	%s: το αρχείο %08x βρίσκεται πέρα από το τέλος του αρχείου δεδομένων
+car records not read (%s): names from the program only	οι εγγραφές των αυτοκινήτων δεν διαβάστηκαν (%s): τα ονόματα είναι μόνο από το πρόγραμμα
+%s: %d files, %d named, %d by what they hold	%s: αρχεία %d, με όνομα %d, από το περιεχόμενό τους %d
+it cannot be unpacked, it is damaged	δεν αποσυμπιέζεται, είναι κατεστραμμένο
+unpacked to %s	αποσυμπιέστηκε στο %s
+unused: %s	εκτός χρήσης: %s
+%s is cut short	το %s κόβεται στη μέση
+%s: its list of files is damaged	%s: η λίστα αρχείων του είναι κατεστραμμένη
+the image's archive names other files than data\\index.txt: it is not the disc the game was installed from (%d entries against %d)	το αρχείο δεδομένων της εικόνας έχει άλλα αρχεία από το data\\index.txt: δεν είναι ο δίσκος από τον οποίο εγκαταστάθηκε το παιχνίδι (%d εγγραφές έναντι %d)
+%s is missing from data	το %s λείπει από το data
+… and %d more	… και άλλα %d
+the disc's list of files would be of another size (%d instead of %d)	η λίστα αρχείων του δίσκου θα είχε άλλο μέγεθος (%d αντί για %d)
+; more than a single-layer DVD holds (%d)	· περισσότερα από όσα χωράει DVD μίας στρώσης (%d)
+archive: %d files, %d sectors (was %d); the image %d sectors (was %d)%s	αρχείο δεδομένων: αρχεία %d, τομείς %d (πριν %d)· η εικόνα: τομείς %d (πριν %d)%s
+differs: %08x %s	διαφέρει: %08x %s
+read back: %d archive entries, %d differ; boot files %s	έλεγχος ανάγνωσης: εγγραφές %d, διαφέρουν %d· αρχεία εκκίνησης %s
+%s: %s is %dx%d; a PS2 draws at most %d a side	%s: η εικόνα %s είναι %dx%d· ένα PS2 σχεδιάζει το πολύ %d ανά πλευρά
+%s +%d KB	%s +%d KB
+%d of %s's pictures showed another's: they have pixels of their own now	%d εικόνες του %s έδειχναν άλλου αυτοκινήτου: τώρα έχουν δικά τους pixel
+%d pictures of other cars showed %s's: they have pixels of their own now and look as they did	%d εικόνες άλλων αυτοκινήτων έδειχναν του %s: τώρα έχουν δικά τους pixel και φαίνονται όπως πριν
+warning: %s	προειδοποίηση: %s
+Files: %d of %d	Αρχεία: %d από %d
+Search	Αναζήτηση
+Nothing of that name	Κανένα αποτέλεσμα
+; the PS2 and the PC port
+MODE	ΛΕΙΤΟΥΡΓΙΑ
+PC port	Port για PC
+Port	Port
+The game has 128 MB of memory (port 0.20 and later), pictures go up to 2048 a side, the jukebox takes any number of tracks. Larger pictures of the menus and the HUD go into data\\replace: the port draws them sharper.	Το παιχνίδι έχει 128 MB μνήμης (port 0.20 και νεότερα), οι εικόνες φτάνουν τα 2048 ανά πλευρά και το jukebox παίρνει όσα κομμάτια θέλετε. Οι μεγαλύτερες εικόνες των μενού και του HUD πηγαίνουν στο data\\replace: το port τις σχεδιάζει πιο καθαρές.
+check the limits	έλεγχος των ορίων
+Limits of the port	Όρια του port
+Everything fits the PC port.	Όλα χωράνε στο port για PC.
+limits: %s	όρια: %s
+limits: not checked (%s)	όρια: δεν ελέγχθηκαν (%s)
+memory bar: not counted (%s)	γραμμή μνήμης: δεν υπολογίστηκε (%s)
+%s over the limits of the PC port:\n\n%s%s	%s ξεπερνούν τα όρια του port για PC:\n\n%s%s
+%s over the PS2's limits:\n\n%s%s\n\nFor the PC port choose its mode in Settings: it has more room.	%s ξεπερνούν τα όρια του PS2:\n\n%s%s\n\nΓια το port για PC επιλέξτε τη λειτουργία του στις Ρυθμίσεις: εκεί χωράνε περισσότερα.
+%s is %dx%d; the port draws at most %d a side	Η εικόνα %s είναι %dx%d· το port σχεδιάζει το πολύ %d ανά πλευρά
+the car files grew by %.1f MB, the game has %d MB of memory in the port and takes about %d MB itself (most: %s)	τα αρχεία των αυτοκινήτων μεγάλωσαν κατά %.1f MB· στο port το παιχνίδι έχει %d MB μνήμης και το ίδιο πιάνει περίπου %d MB (τα μεγαλύτερα: %s)
+the game itself, about	το ίδιο το παιχνίδι, περίπου
+Game memory	Μνήμη παιχνιδιού
+the game itself and what the car files grew by	το ίδιο το παιχνίδι και όσο μεγάλωσαν τα αρχεία των αυτοκινήτων
+the car is %.1f MB larger; in the port the game has %d MB of memory	το αυτοκίνητο είναι κατά %.1f MB μεγαλύτερο· στο port το παιχνίδι έχει %d MB μνήμης
+%s grows by %d KB (in the port the game has %d MB of memory)	το %s μεγαλώνει κατά %d KB (στο port το παιχνίδι έχει %d MB μνήμης)
+; the bodies drawn from further away
+%s: made of the near body, %d triangles	%s: φτιάχτηκε από το κοντινό αμάξωμα, τρίγωνα %d
+Far bodies	Μακρινά αμαξώματα
+Your body is in the near view only. From further away the game still draws the old one: %s.\n\nMake the far bodies of yours? They get about as many triangles as the old ones had.	Το αμάξωμά σας φαίνεται μόνο από κοντά. Από πιο μακριά το παιχνίδι σχεδιάζει ακόμη το παλιό: %s.\n\nΝα φτιαχτούν τα μακρινά αμαξώματα από το δικό σας; Θα έχουν περίπου όσα τρίγωνα είχαν και τα παλιά.
+; mods put together with what is there
+%s: put together with what was changed there already	%s: συνδυάστηκε με ό,τι είχε ήδη αλλάξει εκεί
+%s: changed by both, the mod's is taken: %s	%s: άλλαξε και από τα δύο, κρατήθηκε του mod: %s
+%s: this mod's changes are out, the later ones stay	%s: οι αλλαγές αυτού του mod έφυγαν, οι μεταγενέστερες μένουν
+together with a change	μαζί με αλλαγή
+\n\nChanged already, and put together with the mod: %d. What the mod changed goes in, the rest of your changes and of the other mods stays.	\n\nΈχουν ήδη αλλάξει και συνδυάζονται με το mod: %d. Μπαίνει ό,τι άλλαξε το mod, ενώ οι υπόλοιπες αλλαγές σας και των άλλων mod μένουν.
+; sharper pictures for the port
+sharper picture %s	πιο καθαρή εικόνα %s
+%s: %dx%d in the port, the game's picture stays %dx%d (%s)	%s: %dx%d στο port, η εικόνα του παιχνιδιού μένει %dx%d (%s)
+the port draws a sharper one: %d x %d (data\\%s); click it to see both	το port σχεδιάζει μια πιο καθαρή: %d x %d (data\\%s)· κάντε κλικ για να δείτε και τις δύο
+These PNGs are not the size of their pictures:\n\n%s%s\n\nYes: the pictures take the new size (sharper, and the file grows; the game has %d MB of memory in the port).\nNo: leave these out.	Αυτά τα PNG δεν έχουν το μέγεθος των εικόνων τους:\n\n%s%s\n\nΝαι: οι εικόνες παίρνουν το νέο μέγεθος (πιο καθαρές, αλλά το αρχείο μεγαλώνει· στο port το παιχνίδι έχει %d MB μνήμης).\nΌχι: αυτά μένουν έξω.
+take %d sharper pictures for the port	φόρτωση πιο καθαρών εικόνων για το port: %d
+The port draws these pictures sharper; they lie in data\\replace. The PS2 does not see them.	Το port σχεδιάζει αυτές τις εικόνες πιο καθαρές· βρίσκονται στο data\\replace. Το PS2 δεν τις βλέπει.
+Take out the sharper pictures of %s, %d of them? The port draws the game's own again. This is done at once, without Save to game.	Να αφαιρεθούν οι πιο καθαρές εικόνες του %s (%d); Το port θα σχεδιάζει ξανά τις εικόνες του παιχνιδιού. Αυτό γίνεται αμέσως, χωρίς «Αποθήκευση στο παιχνίδι».
+; a car's colours
+Black	Μαύρο
+White	Άσπρο
+Silver	Ασημί
+Orange	Πορτοκαλί
+Yellow	Κίτρινο
+Gold	Χρυσό
+Brown	Καφέ
+Light Green	Ανοιχτό πράσινο
+Light Blue	Γαλάζιο
+%d of %d	%d από %d
+Not in the game	Δεν είναι στο παιχνίδι
+NFS Edition (PC)	NFS Edition (PC)
+Extra (PC)	Έξτρα (PC)
+Minimap:	Μίνι χάρτης:
+3D	3D
+2D	2D
+Fixed	Όλη η πίστα
+On	Ναι
+At the bottom (PC port)	Κάτω (port για PC)
+The game's own code draws the minimap: it cannot be moved, its colours are on the right. The marks on it are an example. In the PC port it goes to the bottom by Options > HUD > Minimap Position.	Τον μίνι χάρτη τον σχεδιάζει ο κώδικας του ίδιου του παιχνιδιού: δεν μετακινείται, τα χρώματά του είναι δεξιά. Οι ενδείξεις πάνω του είναι παράδειγμα. Στο port για PC πηγαίνει κάτω με το Options > HUD > Minimap Position.
+MINIMAP COLOURS	ΧΡΩΜΑΤΑ ΜΙΝΙ ΧΑΡΤΗ
+Choose the colour	Επιλογή χρώματος
+Road	Δρόμος
+Ground	Φόντο
+You	Εσείς
+Rivals	Αντίπαλοι
+Roadblocks	Μπλόκα
+Start	Εκκίνηση
+Ghost	Φάντασμα
+Player 2	Παίκτης 2
+You (cop)	Εσείς (αστυν.)
+Chased car	Καταδιωκόμενος
+Original colours	Αρχικά χρώματα
+The road and the ground change on all tracks at once, on the PS2 too. The marks change in the PC port only, from version 0.21.	Ο δρόμος και το φόντο αλλάζουν σε όλες τις πίστες μαζί, και στο PS2. Οι ενδείξεις αλλάζουν μόνο στο port για PC, από την έκδοση 0.21.
+They change on all tracks at once. The colours of the cars and the other marks are in the game's code: only the PC port can have others, and they are here when the mods are for the port.	Αλλάζουν σε όλες τις πίστες μαζί. Τα χρώματα των αυτοκινήτων και των άλλων ενδείξεων είναι στον κώδικα του παιχνιδιού: μόνο το port για PC μπορεί να έχει άλλα, και εμφανίζονται εδώ όταν τα mod είναι για το port.
+colour of the minimap	χρώμα του μίνι χάρτη
+the minimap in the game's own colours	ο μίνι χάρτης με τα χρώματα του παιχνιδιού
+colour of the minimap's road	χρώμα του δρόμου στον μίνι χάρτη
+colour of the minimap's ground	χρώμα του φόντου στον μίνι χάρτη
+colours of the minimap's marks	χρώματα των ενδείξεων του μίνι χάρτη
+This game has no pictures of the minimap.	Αυτό το παιχνίδι δεν έχει εικόνες του μίνι χάρτη.
+ (PC)	 (PC)
+The PC port adds this colour: turn on Options > Extras > Extra Cars & Liveries in the game. A picture you change goes into data/replace.	Αυτό το χρώμα το προσθέτει το port για PC: ενεργοποιήστε στο παιχνίδι το Options > Extras > Extra Cars & Liveries. Αν αλλάξετε μια εικόνα, αποθηκεύεται στο data/replace.
+This skin is in the game's files, but no car shows it.	Αυτή η βαφή υπάρχει στα αρχεία του παιχνιδιού, αλλά κανένα αυτοκίνητο δεν τη δείχνει.
+This car has %d colours already, the most the game takes.	Αυτό το αυτοκίνητο έχει ήδη %d χρώματα, τα περισσότερα που δέχεται το παιχνίδι.
+Copy to the car's colours	Αντιγραφή στα χρώματά του
+Copy to the normal colours	Αντιγραφή στα κανονικά χρώματα
+Copy to the HP version	Αντιγραφή στην έκδοση HP
+You choose a copy in the car select, on the PS2 too, and the rivals drive in it.	Το αντίγραφο το διαλέγετε στην επιλογή αυτοκινήτου, και στο PS2, και οι αντίπαλοι το χρησιμοποιούν στους αγώνες.
+This is the NFS Edition that the PC port adds: turn on Options > Extras > Extra Cars & Liveries in the game. A picture you change goes into data/replace.	Αυτή είναι η NFS Edition που προσθέτει το port για PC: ενεργοποιήστε στο παιχνίδι το Options > Extras > Extra Cars & Liveries. Αν αλλάξετε μια εικόνα, αποθηκεύεται στο data/replace.
+The NFS Edition that the PC port adds drives by these numbers too, with a little more power at high revs.	Η NFS Edition που προσθέτει το port για PC έχει κι αυτή αυτές τις τιμές, με λίγο περισσότερη ισχύ στις ψηλές στροφές.
+Add a colour	Προσθήκη χρώματος
+Add a colour: %d more fit	Προσθήκη χρώματος (χωράνε ακόμη: %d)
+Auto	Αυτόματο
+Gloss	Γυαλιστερό
+Metallic	Μεταλλικό
+Pearl	Περλέ
+Colour	Χρώμα
+Colour %d	Χρώμα %d
+The colours of this skin cannot be told apart.	Τα χρώματα αυτής της βαφής δεν μπορούν να ξεχωριστούν.
+No paint was found on this skin.	Δεν βρέθηκε χρώμα αμαξώματος σε αυτή τη βαφή.
+Colours the police radio names:	Χρώματα που λέει ο ασύρματος:
+Shine	Φινίρισμα
+Police radio: %s	Ασύρματος αστυνομίας: %s
+The police will not name this colour	Η αστυνομία δεν θα πει αυτό το χρώμα
+shine: %s	φινίρισμα: %s
+The port shows its own sharper picture of this skin instead: data/%s	Αντί για αυτή τη βαφή, το port δείχνει τη δική του, πιο καθαρή εικόνα: data/%s
+Delete this colour	Διαγραφή χρώματος
+Original colour	Αρχικό χρώμα
+New colour	Νέο χρώμα
+Copy of the skin in view	Αντίγραφο της βαφής που βλέπετε
+It is made from the skin in view and can be changed afterwards. You choose it in the car select, and the rivals drive in it too.	Φτιάχνεται από τη βαφή που βλέπετε και μετά μπορεί να αλλάξει. Το διαλέγετε στην επιλογή αυτοκινήτου, και οι αντίπαλοι το χρησιμοποιούν κι αυτοί στους αγώνες.
+On the PS2 a game for two shows the first 8 colours of a car.	Στο PS2, ένα παιχνίδι για δύο δείχνει τα πρώτα 8 χρώματα ενός αυτοκινήτου.
+colour %d of %s	χρώμα %d: %s
+new colour %d of %s	νέο χρώμα %d: %s
+one more colour of %s	ένα ακόμη χρώμα: %s
+colour %d of %s taken away	διαγράφηκε το χρώμα %d: %s
+colour %d of %s as the original	το χρώμα %d όπως το αρχικό: %s
+%s: %d added colours taken away	%s: πρόσθετα χρώματα που διαγράφηκαν: %d
+%s has %d colours, the most the game takes	Το %s έχει %d χρώματα, τα περισσότερα που δέχεται το παιχνίδι
+%s takes no more colours	Το %s δεν δέχεται άλλα χρώματα
+%s has a colour %d	Το %s έχει ήδη χρώμα %d
+%s: colour %d is the game's own	%s: το χρώμα %d είναι του ίδιου του παιχνιδιού
+%s: no free number for one more colour	%s: δεν υπάρχει ελεύθερος αριθμός για άλλο χρώμα
+%s: no colours of cars in it	%s: δεν περιέχει χρώματα αυτοκινήτων
+%s: no such picture	%s: δεν υπάρχει τέτοια εικόνα

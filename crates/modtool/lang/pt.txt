@@ -1,0 +1,1357 @@
+Cars	Carros
+Textures	Texturas
+Physics	Física
+Tracks	Pistas
+Models	Modelos
+Texts & menus	Textos e menus
+Texts	Textos
+Menu screens	Ecrãs de menu
+Sound & movies	Som e vídeos
+Music	Música
+Sounds	Sons
+Movies	Vídeos
+Underground car	Carro do Underground
+Disc image	Imagem de disco
+All files	Todos os ficheiros
+Changes & mods	Alterações e mods
+Changes	Alterações
+Mod packages	Pacotes de mods
+Collapse menu (Ctrl+B)	Recolher menu (Ctrl+B)
+Expand menu (Ctrl+B)	Expandir menu (Ctrl+B)
+Game	Jogo
+(none)	(nenhum)
+Change…	Mudar…
+Reload	Recarregar
+Settings	Definições
+Help	Ajuda
+About	Acerca de
+Filter	Filtro
+Log ▴	Registo ▴
+Log ▾	Registo ▾
+ · %d of %d	 · %d de %d
+%s%s · %d s	%s%s · %d s
+● changed	● alterado
+Save to game	Guardar no jogo
+Discard changes	Descartar alterações
+Restore original	Repor original
+ · PS2 only, the port takes more	 · só na PS2, no port cabe mais
+   … and %d more	   … e mais %d
+PS2 only: the PC port lifts this limit.	Só na PS2: o port para PC não tem este limite.
+THEME	TEMA
+ACCENT COLOUR	COR DE DESTAQUE
+Amber	Âmbar
+Blue	Azul
+Green	Verde
+Red	Vermelho
+Purple	Roxo
+Teal	Turquesa
+UI SCALE	ESCALA
+LANGUAGE	IDIOMA
+GRAPHICS	GRÁFICOS
+Basic	Básicos
+Advanced	Avançados
+Previews draw as the game does: its lighting, materials and reflections.	As pré-visualizações são desenhadas como no jogo: com a iluminação, os materiais e os reflexos dele.
+Previews use simple lighting.	As pré-visualizações usam uma iluminação simples.
+Off	Desligado
+Check now	Verificar
+Warns when the game's files pass the PS2's memory: picture sizes, sound memory, the jukebox, the cars' memory in a race.	Avisa quando os ficheiros do jogo ultrapassam a memória da PS2: tamanho das imagens, memória de som, jukebox e memória dos carros numa corrida.
+Close	Fechar
+Limits PS2	Limites da PS2
+Nothing is over the PS2's limits.	Nada ultrapassa os limites da PS2.
+\n• … and %d more (in the log)	\n• … e mais %d (no registo)
+These are	Isto
+Now	Agora
+ (PS2 only; the port takes it)	 (só na PS2; o port aceita)
+%s is %dx%d; the PS2's GS draws at most %d a side	%s tem %dx%d; o GS da PS2 desenha no máximo %d por lado
+%s (%dx%d, %d-bit) is over the game's texture memory for one picture (%d blocks)	%s (%dx%d, %d bits) não cabe na memória de texturas do jogo para uma só imagem (%d blocos)
+engine bank of %d KB, a race's sound memory has room for %d KB (two players on the largest track)	banco de motor com %d KB; na memória de som de uma corrida cabem %d KB (dois jogadores na maior pista)
+grew by %d KB; the 2 MB of sound memory holds the disc's banks with little to spare	cresceu %d KB; nos 2 MB de memória de som os bancos do disco cabem à justa
+%d genres; the game has room for %d	géneros: %d; no jogo cabem %d
+%d tracks in %s; the game has room for %d a genre	faixas em %2$s: %1$d; no jogo cabem %3$d por género
+%d tracks; the game has room for %d in all	faixas: %d; no jogo cabem %d no total
+the car files grew by %.1f MB, a race has about %d MB free for all the cars (most: %s)	os ficheiros dos carros cresceram %.1f MB; numa corrida ficam livres cerca de %d MB para todos os carros (o que mais cresceu: %s)
+not checked (%s)	não verificado (%s)
+%.2f MB	%.2f MB
+%d KB	%d KB
+%s of %s%s	%s de %s%s
+system	sistema
+track %s	pista %s
+engine %s	motor %s
+Sound memory	Memória de som
+largest track, two players on the two largest engines	a maior pista e dois jogadores com os dois maiores motores
+Jukebox	Jukebox
+tracks	faixas
+blocks	blocos
+%d of %d genres, at most %d of %d in a genre	géneros: %d de %d; faixas por género: %d de %d no máximo
+Car files grown	Aumento dos carros
+a race's free memory, about	memória livre numa corrida, aprox.
+PS2 only: over the GS's %d a side	só na PS2: mais de %d por lado, o limite do GS
+sides up to %d	lados até %d
+largest %s %dx%d, %s	a maior, %s: %dx%d, %s
+Pictures of %s	Imagens de %s
+Pictures	Imagens
+Menu pictures	Imagens dos menus
+Select the game folder (the one with speed.exe)	Seleciona a pasta do jogo (a que tem o speed.exe)
+SKIN	PINTURA
+MODEL	MODELO
+Export OBJ…	Exportar OBJ…
+Engine sound	Som do motor
+PART	PEÇA
+TRIANGLES	TRIÂNGULOS
+in the game	no jogo
+OBJ for %s	OBJ para %s
+Cancel	Cancelar
+Export %s	Exportar %s
+Each part is saved to %s.obj (the file to edit and import back),\nand the assembled car to %s_whole.obj.	Cada peça é guardada em %s.obj (o ficheiro a editar e a voltar a importar),\ne o carro montado em %s_whole.obj.
+Mesh only (UVs, normals, material names; no textures)	Só a malha (UV, normais e nomes dos materiais; sem texturas)
+With textures	Com texturas
+Default skin (%d)	Pintura predefinida (%d)
+Selected skins:	Pinturas selecionadas:
+All skins (%d), one folder each	Todas as pinturas (%d), uma pasta para cada
+ (not in game)	 (não está no jogo)
+Level of detail for the whole car	Nível de detalhe do carro inteiro
+Export…	Exportar…
+File	Ficheiro
+List	Lista
+Tiles	Mosaicos
+SIZE	TAMANHO
+BITS	BITS
+(no pixels of its own)	(sem píxeis próprios)
+%s · %d x %d · %d bits	%s · %d x %d · %d bits
+same as original	igual ao original
+  (too big for the game: skipped)	  (demasiado grande para o jogo: ignorada)
+  (over the PS2's 1024 a side)	  (mais de 1024 por lado, o limite da PS2)
+Colours	Cores
+model of %s	modelo de %s
+texts: %s	textos: %s
+menus	menus
+bytes	bytes
+KB	KB
+MB	MB
+GB	GB
+Restore all originals…	Repor todos os originais…
+CHANGED	ALTERADO
+ORIGINAL	ORIGINAL
+MOD	MOD
+FILE	FICHEIRO
+before a save	antes de guardar
+before a restore	antes de repor
+before a mod	antes de um mod
+Restore all originals	Repor todos os originais
+Name	Nome
+Author	Autor
+Version	Versão
+Description	Descrição
+NAME	NOME
+VERSION	VERSÃO
+AUTHOR	AUTOR
+INSTALLED	INSTALADO
+  by 	  de 
+\n… and %d more	\n… e mais %d
+\n\nInstall it?	\n\nInstalar?
+over a change	sobre uma alteração
+over the original	sobre o original
+Power, bhp	Potência, cv
+0-60 mph, s	0-60 mph, s
+Top speed, mph	Velocidade máxima, mph
+Wheels and tyres	Rodas e pneus
+Lights	Luzes
+Discard	Descartar
+%s in %s: reading its cars…	%s em %s: a ler os carros…
+in the menus: 	nos menus: 
+model	modelo
+physics	física
+ and 	 e 
+collision	colisão
+Brakes	Travões
+Steering	Direção
+Final drive	Relação final
+Drag	Resistência
+Builds a PS2 disc image with all your changes, for PCSX2, OPL or a burned disc. The boot files, the PS2 logo and the system modules come from the original image; the game's archive is rebuilt from the installed game.	Cria uma imagem de disco de PS2 com todas as tuas alterações, para o PCSX2, o OPL ou um disco gravado. Os ficheiros de arranque, o logótipo da PS2 e os módulos do sistema vêm da imagem original; o grande ficheiro de dados do jogo é refeito a partir do jogo instalado.
+Original image (.iso)	Imagem original (.iso)
+New image	Nova imagem
+Browse…	Procurar…
+Build disc image	Criar imagem de disco
+The original must be the disc the game was installed from; it is only read. Only the game's own files go in: the port's translations, menu pages and settings stay in the port. Resized textures are not recommended on a disc yet (they are listed before the image is built); models much denser than the originals may lose parts of a frame on a PS2. The image is read back and checked after it is built. Try it in PCSX2 before you burn a disc.	A original tem de ser a do disco de onde o jogo foi instalado; só é lida. Entram apenas os ficheiros do próprio jogo: as traduções, as páginas de menu e as definições do port ficam no port. Por agora não se recomendam num disco texturas com outro tamanho (a lista aparece antes de criar a imagem); modelos muito mais densos do que os originais podem perder partes de um fotograma numa PS2. Depois de criada, a imagem é lida de novo e verificada. Experimenta-a no PCSX2 antes de gravares um disco.
+The original disc image	A imagem de disco original
+The new disc image	A nova imagem de disco
+%s already exists. Replace it?	%s já existe. Substituir?
+0-60 mph (s)	0-60 mph (s)
+Top speed (mph)	Velocidade máxima (mph)
+Top speed (km/h)	Velocidade máxima (km/h)
+Power (BHP)	Potência (cv)
+Full name	Nome completo
+Short name	Nome curto
+car geometry	geometria do carro
+texture pack	pacote de texturas
+bundle	pacote
+texts	textos
+movie	vídeo
+sound bank index	índice de banco de sons
+sound bank	banco de sons
+music	música
+speech	vozes
+sound (unused build file)	som (ficheiro de compilação não usado)
+demo replay	repetição da demo
+markers	marcadores
+cut-scene camera	câmara de cinemática
+cut-scene	cinemática
+engine sound curves	curvas de som do motor
+speech events	eventos de voz
+PS2 module	módulo da PS2
+the game's program	o programa do jogo
+disc tag	etiqueta do disco
+PS2 icon	ícone da PS2
+speech table	tabela de vozes
+the port: the game's file index	o port: índice de ficheiros do jogo
+the port: its translations and text overrides	o port: as suas traduções e textos substituídos
+the port: its cursor	o port: o seu cursor
+written by the installer for reading; the game does not read it	escrito pelo instalador para consulta; o jogo não o lê
+the program opens only JukeboxM.JBC (and the demo disc's)	o programa só abre o JukeboxM.JBC (e o do disco de demonstração)
+a build file, no reference in the program	ficheiro de compilação; o programa não o refere
+a note of the disc	uma nota do disco
+the program asks for PAL.TAG, not this	o programa pede o PAL.TAG, não este
+backup: the original, kept by the mod tool	cópia: o original, conservado por esta ferramenta
+not in the game's index: the game can't see it	não está no índice do jogo: o jogo não o vê
+empty in the original	vazio no original
+used: the game asks for it by name	usado: o jogo pede-o pelo nome
+used: read in the port's test runs	usado: lido nos testes do port
+used: its numbered family is read	usado: a série numerada a que pertence é lida
+not seen in the port's test runs (may still be used: cut-scenes, regions, demos)	não visto nos testes do port (mesmo assim pode ser usado: cinemáticas, regiões, demos)
+Show	Mostrar
+all	todos
+used	usados
+unused or not seen	não usados ou não vistos
+port files and backups	ficheiros do port e cópias
+empty	vazios
+TYPE	TIPO
+PAGE	PÁGINA
+STATUS	ESTADO
+Used: the game asks for the file by name, or the port read it in its test runs (the five recorded demos), or a file of the same numbered family was read. Unused: no name the game builds matches it. Files outside the index belong to the port.	Usado: o jogo pede o ficheiro pelo nome, o port leu-o nos testes (as cinco demos gravadas) ou foi lido um ficheiro da mesma série numerada. Não usado: nenhum nome formado pelo jogo corresponde a ele. Os ficheiros fora do índice são do port.
+%d files: %d used, %d unused or not seen	Ficheiros: %d; usados: %d; não usados ou não vistos: %d
+s	s
+mph	mph
+bhp	cv
+Model	Modelo
+ENGINE TORQUE	BINÁRIO DO MOTOR
+Play	Reproduzir
+Stop	Parar
+SOUND	SOM
+SECONDS	SEGUNDOS
+Normal	Normal
+HP version	Versão HP
+idle %g · red line %g · max %g rpm	ralenti %g · linha vermelha %g · máx. %g rpm
+no body	sem carroçaria
+no windscreen	sem para-brisas
+no hood (foot %.2f m up, roof %.2f m)	sem capô (base a %.2f m, tejadilho a %.2f m)
+foot %.2f m ahead, %.2f m up	base %.2f m à frente, a %.2f m de altura
+the menus: platform, car cover, the track select's tracks	os menus: plataforma, capa do carro, pistas do ecrã de seleção
+the race: spikes, smoke bomb, rocket, barrel, bushes, ticket book, markers, drivers	a corrida: espigões, bomba de fumo, foguete, barril, arbustos, livro de multas, marcadores, condutores
+the cut-scenes' drivers and cops	os condutores e polícias das cinemáticas
+the %s's dashboard in the cockpit view	o painel de instrumentos do %s na vista do cockpit
+texture file	ficheiro de texturas
+menu file	ficheiro de menu
+command	comando
+page	página
+car	carro
+track	pista
+texture	textura
+sound	som
+Open a disc image…	Abrir uma imagem de disco…
+.iso of any region, or the A0.98 prototype	.iso de qualquer região ou o protótipo A0.98
+Select a disc image of the game	Seleciona uma imagem de disco do jogo
+PS2 disc image	Imagem de disco de PS2
+Not the game's disc	Não é o disco do jogo
+%s is not a disc image of Hot Pursuit 2 (no NFSHP2\\ZZDATA.BIN, nor DATA.BIN at its root).	%s não é uma imagem de disco do Hot Pursuit 2 (não tem NFSHP2\\ZZDATA.BIN nem DATA.BIN na raiz).
+Open the disc image	Abrir a imagem de disco
+The pages read the game's files from a folder: the image is unpacked once (about %.1f GB) into\n\n%s\n\nYour changes are saved there. Yes: unpack there. No: choose another folder.	As páginas leem os ficheiros do jogo de uma pasta, por isso a imagem é extraída uma única vez (cerca de %.1f GB) para\n\n%s\n\nAs tuas alterações também são guardadas aí. Sim: extrair para aí. Não: escolher outra pasta.
+Select an empty folder for the disc's files (about %.1f GB)	Seleciona uma pasta vazia para os ficheiros do disco (cerca de %.1f GB)
+Folder not empty	A pasta não está vazia
+%s already has a data folder: choose an empty one.	%s já tem uma pasta data: escolhe uma vazia.
+%s cannot be made: %s	Não é possível criar %s: %s
+Unpacking %s	A extrair %s
+Settings…	Definições…
+Show log	Mostrar registo
+↑ ↓ select    Enter open    Esc close	↑ ↓ escolher    Enter abrir    Esc fechar
+changed	alterado
+original	original
+Wheels	Rodas
+Body	Carroçaria
+Tyres	Pneus
+Suspension	Suspensão
+Gearbox	Caixa de velocidades
+Engine	Motor
+Aero	Aerodinâmica
+Control	Controlo
+General	Geral
+forward, m	à frente, m
+left, m	à esquerda, m
+up, m	em cima, m
+the drawn wheel moved sideways, m	desvio lateral da roda desenhada, m
+m, the box the physics uses	m, a caixa que a física usa
+grip when sliding	aderência ao derrapar
+m, the wheel drawn	m, a roda desenhada
+part of the red line	fração da linha vermelha
+rear's share: 1 rear drive, 0 front, between: four wheel	parte traseira: 1 tração traseira, 0 dianteira, entre os dois: integral
+the limiter starts 100 below	o limitador atua 100 antes
+torque curve, idle to max RPM evenly	curva de binário, a intervalos iguais do ralenti às RPM máximas
+hand brake	travão de mão
+front's share	parte dianteira
+top speed, mph	velocidade máxima, mph
+1 on the HP versions	1 nas versões HP
+class 0..9	classe 0..9
+ port	 port
+Text %d	Texto %d
+Text	Texto
+SCREENS	ECRÃS
+OBJECT	OBJETO
+Layer (0–28)	Camada (0–28)
+Show hidden objects	Mostrar objetos ocultos
+ [port: %s]	 [port: %s]
+text	texto
+picture	imagem
+ (hidden)	 (oculto)
+The port's menus	Os menus do port
+The game will start for a few seconds to load its menus, then close by itself. Continue?	O jogo vai abrir durante alguns segundos para carregar os menus e fecha-se sozinho. Continuar?
+Play original	Reproduzir original
+TRACKS	FAIXAS
+Move up	Subir
+Move down	Descer
+SOUND OF A TRACK	SOM DE UMA FAIXA
+ALL GAME SOUND	TODO O SOM DO JOGO
+TRACK	FAIXA
+genre	género
+kind	tipo
+size	tamanho
+stereo	estéreo
+mono	mono
+, loops	, em ciclo
+bank %d  %s	banco %d  %s
+%d clips	clips: %d
+clip %d	clip %d
+Artist	Artista
+Title	Título
+Album	Álbum
+Genre	Género
+Plays	Toca
+Track %d	Faixa %d
+New track: %s	Nova faixa: %s
+ (%d of %d)	 (%d de %d)
+reading %s…	a ler %s…
+a track of its own: not in the original	faixa própria: não está no original
+replaced: click a waveform to play it from there, or use Play / Play original	substituído: clica numa onda para a ouvires a partir desse ponto ou usa «Reproduzir» / «Reproduzir original»
+can't read it: %s	não é possível ler: %s
+Select a movie	Seleciona um vídeo
+MOVIE	VÍDEO
+Video for %s	Vídeo para %s
+Sound	Som
+Quality	Qualidade
+end (%d frames)	fim (%d fotogramas)
+frame %d of %d, %.1f s	fotograma %d de %d, %.1f s
+Select a sound to see its waveform	Seleciona um som para veres a sua onda
+Current	Atual
+Original	Original
+Side by side	Lado a lado
+Space: switch	Espaço: alternar
+Show transparency (A)	Mostrar transparência (A)
+Wheel: zoom   Drag: pan	Roda: zoom   Arrastar: mover
+ · original %d x %d	 · original %d x %d
+%s — viewer	%s — visualizador
+Detail	Detalhe
+Skin	Pintura
+Wireframe	Malha
+Hood camera	Câmara do capô
+Behind the windscreen (m)	Atrás do para-brisas (m)
+Higher (m)	Mais acima (m)
+Looking down (deg)	Inclinação para baixo (°)
+Lens across 16:9 (deg)	Objetiva em 16:9 (°)
+The port's	Os do port
+Left drag: rotate   Right drag or wheel: zoom   Middle drag: pan	Arrastar com o esquerdo: rodar   Com o direito ou roda: zoom   Com o do meio: mover
+No hood view for this car (%s)	Este carro não tem vista do capô (%s)
+eye %.2f m %s the middle, %.2f m up; lens %d (%s)	olho a %.2f m %s do centro e a %.2f m de altura; objetiva %d (%s)
+ahead of	à frente
+behind	atrás
+%s: %d triangles (body %d)	%s: %d triângulos (carroçaria: %d)
+%d triangles	%d triângulos
+%s: %d triangles	%s: %d triângulos
+Racing routes	Rotas de corrida
+Road edges	Bordas da estrada
+AI lines	Linhas da IA
+Traffic lanes	Vias do trânsito
+Top	Superior
+Free	Livre
+Driver	Condutor
+Scene	Cena
+Collision	Colisão
+Lanes	Rotas
+Marks	Marcas
+Starting grids	Grelhas de partida
+Start lines and split points	Linhas de partida e parciais
+Replay cameras	Câmaras de repetição
+Camera trigger zones (map views)	Zonas de ativação das câmaras (no mapa)
+%s  —  %s triangles  ·  %s collision polygons  ·  %d routes, %d of them traffic	%s  —  %s triângulos  ·  %s polígonos de colisão  ·  %d rotas, das quais %d de trânsito
+1 view	1 vista
+4 views	4 vistas
+Direction	Sentido
+Forward	Normal
+Backward	Inverso
+Grid position	Lugar na grelha
+Go there	Ir para lá
+Drive on collision	Conduzir na colisão
+Lanes layer	Camada de rotas
+Marks layer	Camada de marcas
+Overview	Vista geral
+Measure	Medir
+LANES	ROTAS
+COLLISION	COLISÃO
+Map: drag to pan   Wheel: zoom   W A S D: move   Right-click: place the driver	Mapa: arrastar para mover   Roda: zoom   W A S D: deslocar   Clique direito: colocar o condutor
+Left drag: rotate   Wheel or right drag: zoom   Middle drag: pan   W A S D Q E: fly (Shift: faster)	Arrastar com o esquerdo: rodar   Roda ou arrastar com o direito: zoom   Com o do meio: mover   W A S D Q E: voar (Shift: mais depressa)
+Driver: W accelerate   S brake/reverse   A D steer   Shift: more power   Left drag: look around	Condutor: W acelerar   S travar/marcha-atrás   A D virar   Shift: mais potência   Arrastar com o esquerdo: olhar em volta
+Driver: W A S D move   Q E down/up   Shift: faster   Left drag: look around	Condutor: W A S D mover   Q E descer/subir   Shift: mais depressa   Arrastar com o esquerdo: olhar em volta
+Measuring: click to add a point   Backspace: remove the last point   Esc: clear	Medir: clica para acrescentar um ponto   Backspace: retirar o último   Esc: limpar
+   ·   Click: inspect	   ·   Clique: inspecionar
+   ·   Double-click: one view / four views	   ·   Duplo clique: uma vista / quatro vistas
+no collision surface there	não há superfície de colisão aí
+x %.1f  y %.1f: no collision polygon there	x %.1f  y %.1f: não há nenhum polígono de colisão aí
+wall	muro
+underside	face inferior
+infinitely high	altura infinita
+tall (heights x4)	alto (alturas x4)
+polygon %d · %s (terrain %d) · flags 0x%02x%s · %d corners · slope %.0f° · x %.1f  y %.1f  z %.2f	polígono %d · %s (terreno %d) · indicadores 0x%02x%s · vértices: %d · inclinação %.0f° · x %.1f  y %.1f  z %.2f
+ruler: x %.1f  y %.1f  z %.2f — click the next point	régua: x %.1f  y %.1f  z %.2f — clica no ponto seguinte
+ruler: %d points · last %.1f m · total %.1f m (%.1f m on the map) · height %+.1f m	régua: pontos: %d · último %.1f m · total %.1f m (%.1f m no mapa) · altura %+.1f m
+Collision and lanes of %s	Colisão e rotas de %s
+can't save %s: %s	não é possível guardar %s: %s
+saved %s (and %s.mtl), in the same space as the track's _world.obj	guardado %s (e %s.mtl), no mesmo espaço que o _world.obj da pista
+this track has no %s starting grid	esta pista não tem grelha de partida no %s
+no road under the driver: collision driving is off	não há estrada por baixo do condutor: a condução na colisão foi desligada
+the end of the road surface	o fim da superfície da estrada
+%d km/h   x %.0f  y %.0f  z %.1f   %s	%d km/h   x %.0f  y %.0f  z %.1f   %s
+none	nenhum
+road	estrada
+dirt	terra
+dirt road	estrada de terra
+puddle	poça
+deep water	água funda
+grass	relva
+sand	areia
+snow	neve
+dirt shoulder	berma de terra
+sand shoulder	berma de areia
+snow shoulder	berma de neve
+sidewalk	passeio
+snow sidewalk	passeio com neve
+rock	rocha
+wood wall	muro de madeira
+cactus wall	muro de catos
+solid wall	muro maciço
+boardwalk	passadiço de madeira
+cobblestone	empedrado
+mud puddle	poça de lama
+rough road	estrada irregular
+grass shoulder	berma de relva
+autumn leaves	folhas de outono
+autumn leaves shoulder	berma com folhas de outono
+mulch	casca de árvore
+mulch shoulder	berma com casca de árvore
+road (autumn)	estrada (outono)
+plant	planta
+post	poste
+metal grate	grelha metálica
+pothole	buraco
+How to use the modding suite	Como usar esta ferramenta
+OK	OK
+About - %s	Acerca de - %s
+Version %s\nMade by %s, %s	Versão %s\nCriado por %s, %s
+Home	Início
+What would you like to change?	O que queres alterar?
+The game: %s	Jogo: %s
+Repaint a car	Pintar um carro
+Its skins, as pictures for any image editor	As pinturas dele, como imagens para qualquer editor
+Replace a model	Substituir um modelo
+A car's shape from Blender or any 3D program	A forma de um carro, a partir do Blender ou de outro programa 3D
+Speed and handling	Velocidade e condução
+Power, grip, brakes, gears, top speed	Potência, aderência, travões, mudanças, velocidade máxima
+Add music	Adicionar música
+Your own tracks in the jukebox	As tuas próprias faixas na jukebox
+Install a mod	Instalar um mod
+A .hp2mod file; it can be taken out again	Um ficheiro .hp2mod; depois podes removê-lo
+Make your own mod	Criar o teu próprio mod
+Your changes as one file to share	As tuas alterações num só ficheiro para partilhar
+Changes wait at the bottom of the window until you press Save to game. The original files are always kept, so anything can be put back.	As alterações esperam no fundo da janela até clicares em «Guardar no jogo». Os ficheiros originais são sempre conservados, por isso podes repor tudo.
+Which game do you want to change?	Que jogo queres alterar?
+Choose the game's folder…	Escolher a pasta do jogo…
+Open a disc image (.iso)…	Abrir uma imagem de disco (.iso)…
+The folder is the PC port's, the one with speed.exe. A disc image of the PS2 game of any region is unpacked once into a folder beside it.	A pasta é a do port para PC, a que tem o speed.exe. Uma imagem de disco do jogo da PS2, de qualquer região, é extraída uma única vez para uma pasta ao lado dela.
+There is no game in %s any more.	Já não há nenhum jogo em %s.
+No game is open yet.	Ainda não há nenhum jogo aberto.
+People & things	Pessoas e objetos
+My changes	As minhas alterações
+Mods	Mods
+From Underground	Do Underground
+Racing	Corridas
+Police	Polícia
+Traffic	Trânsito
++ From Underground…	+ Do Underground…
+Skins	Pinturas
+In menus	Nos menus
+%s mph	%s mph
+folder %s	pasta %s
+%s BHP	%s cv
+0-60 in %s s	0-60 em %s s
+Restore the whole car	Repor o carro inteiro
+Put the original %s back: its model, skins, physics, engine and names in the menus?\n\nThe other cars stay as they are.	Repor o %s original: o modelo, as pinturas, a física, o motor e os nomes nos menus?\n\nOs outros carros ficam como estão.
+It is the original already.	Já é o original.
+it is the original already	já é o original
+the original %s	o %s original
+Edit in an image editor	Abrir no editor de imagens
+Take from a file…	Carregar de um ficheiro…
+Save as PNG…	Guardar como PNG…
+Every save in the image editor comes here by itself. A picture of another size is scaled to the skin's.	Sempre que guardas no editor de imagens, a alteração chega aqui sozinha. Uma imagem de outro tamanho é ajustada ao da pintura.
+All pictures of this car…	Todas as imagens do carro…
+← Back to the skins	← Voltar às pinturas
+(no picture)	(sem imagem)
+Skin %d of %d	Pintura %d de %d
+This skin has no picture of its own.	Esta pintura não tem imagem própria.
+A picture for skin %d of %s	Uma imagem para a pintura %d de %s
+skin %d of %s	pintura %d de %s
+Save the skin as	Guardar a pintura como
+save %s	guardar %s
+saved %s	guardado %s
+Replace the model…	Substituir o modelo…
+Save as OBJ…	Guardar como OBJ…
+Original model	Modelo original
+Open in a window	Abrir numa janela
+Save the car as OBJ, change it in Blender or another 3D program, and take the same OBJ back: parts go to the parts of their names.	Guarda o carro como OBJ, altera-o no Blender ou noutro programa 3D e volta a carregar o mesmo OBJ: cada peça ocupa o lugar da que tem o seu nome.
+Details: the car's parts ▾	Detalhes: as peças do carro ▾
+Details: the car's parts ▴	Detalhes: as peças do carro ▴
+Save selected parts…	Guardar as selecionadas…
+Changed parts: %d	Peças alteradas: %d
+read %s	ler %s
+Select parts first.	Seleciona primeiro alguma peça.
+Folder for the model	Pasta para o modelo
+save the model of %s	guardar o modelo de %s
+saved in %s	guardado em %s
+Put the original model of %s back? Its skins and physics stay.	Repor o modelo original de %s? As pinturas e a física não mudam.
+the original model of %s	o modelo original de %s
+Weight	Peso
+kg	kg
+Engine power	Potência do motor
+× original	× original
+Tyre grip	Aderência dos pneus
+Speed limiter	Limitador de velocidade
+Gears	Mudanças
+Air drag	Resistência do ar
+NOW	AGORA
+COMPARE WITH	COMPARAR COM
+Its original	O seu original
+ALL NUMBERS	TODOS OS VALORES
+Show every number	Mostrar todos os valores
+Hide them	Ocultá-los
+Original numbers	Valores originais
+Save to a file…	Guardar num ficheiro…
+Enter, or leaving the field, takes the number.	O número é aceite com Enter ou ao sair do campo.
+The game has no physics of this car.	O jogo não tem física para este carro.
+%s: a number is needed, not %s	%s: é preciso um número, não %s
+%s: from %g to %g	%s: de %g a %g
+%s: a whole number	%s: um número inteiro
+%s (HP version)	%s (versão HP)
+Save the numbers as	Guardar os valores como
+A file of car numbers	Um ficheiro com valores de um carro
+%s is not a file of car numbers	%s não é um ficheiro com valores de um carro
+%s: no such car type, skipped	%s: o jogo não tem esse carro, ignorado
+%s: no field %s, skipped	%s: não existe o campo %s, ignorado
+take %s	carregar %s
+ENGINE SOUND	SOM DO MOTOR
+Replace with a file…	Substituir por um ficheiro…
+Save selected as WAV…	Guardar seleção em WAV…
+Save all as WAV…	Guardar tudo em WAV…
+Take a folder of WAVs…	Carregar uma pasta de WAV…
+Original sound	Som original
+Double-click a sound to hear it.	Faz duplo clique num som para o ouvires.
+This car has no engine sound of its own.	Este carro não tem som de motor próprio.
+The same sound is in: %s. A change is heard in all of them.	O mesmo som é usado por: %s. A alteração ouve-se em todos eles.
+Only this car has this sound.	Só este carro tem este som.
+Put the original sounds back: %s?	Repor os sons originais de %s?
+What the car select screen shows, in every language of the game. These are only words: the car itself is on the Physics tab.	O que o ecrã de seleção de carro mostra, em todos os idiomas do jogo. São só textos: o carro em si altera-se no separador «Física».
+The menus have no line for this car: the player never chooses it.	Os menus não têm nenhuma linha para este carro: o jogador nunca o escolhe.
+Sedan	Berlina
+Sedan 2	Berlina 2
+Ambulance	Ambulância
+Bus	Autocarro
+Coupe	Coupé
+Fire engine	Carro dos bombeiros
+Hatchback	Compacto
+Hatchback 2	Compacto 2
+Minivan	Monovolume
+Panel van	Furgão
+Parcel van	Carrinha de entregas
+Pickup	Pickup
+Taxi	Táxi
+Taxi 2	Táxi 2
+%s (overcast)	%s (nublado)
+%s (sunset)	%s (pôr do sol)
+%s (dawn)	%s (aurora)
+%s (sunrise)	%s (nascer do sol)
+Track %s	Pista %s
+pictures	imagens
+Not saved:	Por guardar:
+ and %d more	 e mais %d
+%d changes	%d alterações
+Another job is still running:\n%s\n\nTry again when it is done.	Ainda há outra tarefa em curso:\n%s\n\nTenta de novo quando terminar.
+One moment	Um momento
+%s cannot be written: the game is running. Close it and try again.	Não é possível escrever %s: o jogo está aberto. Fecha-o e tenta de novo.
+%s cannot be written: Windows does not let this program write into the game's folder. Start the program as administrator, or move the game out of Program Files.	Não é possível escrever %s: o Windows não deixa este programa escrever na pasta do jogo. Abre o programa como administrador ou tira o jogo de Program Files.
+%s cannot be written: it is read-only, or another program has it open.	Não é possível escrever %s: é só de leitura ou está aberto noutro programa.
+The disk is full.	O disco está cheio.
+Not done	Não foi feito
+Nothing changed	Nada mudou
+\n\nKeep the change?	\n\nManter a alteração?
+Look at this first	Vê isto primeiro
+The game has it so already.	No jogo já está assim.
+Not as typed	Diferente do que escreveste
+Discard everything that is not saved?\n\n%s	Descartar tudo o que não está guardado?\n\n%s
+saved to the game: %d files	guardado no jogo, ficheiros: %d
+Saved	Guardado
+The game is running: it shows the changes after you start it again.	O jogo está aberto: mostrará as alterações depois de o fechares e voltares a abrir.
+save to the game	guardar no jogo
+Not saved	Por guardar
+Save the changes to the game before closing?	Guardar as alterações no jogo antes de fechar?
+Save the changes to the game open now, before the other one is opened?	Guardar as alterações no jogo aberto agora, antes de abrir o outro?
+open the game in %s	abrir o jogo de %s
+%s: opened as unpacked before, %s	%s: aberto a partir da extração anterior, %s
+game: %s (%d cars)	jogo: %s (carros: %d)
+choose the game's folder first	escolhe primeiro a pasta do jogo
+the game has no car type %s	o jogo não tem o carro %s
+physics of %s	física de %s
+%s %d: no such text id, skipped (new ids are not possible)	%s %d: não existe um texto com esse ID, ignorado (não é possível adicionar IDs novos)
+%d texts	textos: %d
+1 text	1 texto
+menu texts of %s	textos de menu de %s
+%d skins of %s	pinturas (%d) de %s
+picture %s	imagem %s
+%d pictures of %s	imagens (%d) de %s
+no PNG files there	não há ficheiros PNG aí
+%s: cannot be read (%s)	%s: não é possível ler (%s)
+%s has no skin %d	%s não tem a pintura %d
+the layer is a number from %d to %d	a camada é um número de %d a %d
+menu screens in %s	ecrãs de menu de %s
+models of %s	modelos de %s
+%s as the original	%s como o original
+The program to edit pictures with	Programa para editar as imagens
+Programs	Programas
+%s is open in the image editor: every save there comes here by itself	%s está aberta no editor de imagens: sempre que a guardares lá, chega aqui sozinha
+Select a picture	Seleciona uma imagem
+Take from PNG files…	Carregar ficheiros PNG…
+Save selected as PNG…	Guardar seleção em PNG…
+Save all as PNG…	Guardar tudo em PNG…
+A PNG goes to the picture of its own name. One of another size gives the picture that size.	Cada PNG vai para a imagem com o mesmo nome. Se o tamanho for outro, a imagem passa a ter esse tamanho.
+PICTURE	IMAGEM
+shares another picture's pixels	partilha os píxeis de outra imagem
+changed (original: %d x %d); click it to see both	alterada (original: %d x %d); clica para veres as duas
+Select one picture first.	Seleciona primeiro uma imagem.
+%s shows another picture's pixels: edit that one.	%s mostra os píxeis de outra imagem: edita essa.
+take %d pictures	carregar imagens: %d
+PNGs to take (each goes to the picture of its name)	PNG a carregar (cada um vai para a imagem com o seu nome)
+Not taken	Não carregado
+There are no pictures of these names here:\n%s\n\nA PNG must have the picture's name, as Save as PNG gives it.	Não há aqui imagens com estes nomes:\n%s\n\nO PNG tem de ter o nome da imagem, tal como «Guardar como PNG» o dá.
+Another size	Outro tamanho
+These PNGs are not the size of their pictures:\n\n%s%s\n\nYes: the pictures take the new size (sharper, and the file grows; the game has about 5 MB of memory free for all the cars of a race).\nNo: leave these out.	Estes PNG não têm o tamanho das suas imagens:\n\n%s%s\n\nSim: as imagens ficam com o tamanho novo (mais nítidas, mas o ficheiro cresce; o jogo tem cerca de 5 MB de memória livres para todos os carros de uma corrida).\nNão: deixar estes de fora.
+%d of them have 16 colours in the game. Give them 256? They keep more detail and take twice the memory.	No jogo, %d delas têm 16 cores. Passá-las para 256? Conservam mais detalhe e ocupam o dobro da memória.
+Save as PNG	Guardar como PNG
+Select pictures first.	Seleciona primeiro as imagens.
+Folder for the PNG files	Pasta para os ficheiros PNG
+save %d pictures	guardar imagens: %d
+%d pictures saved in %s	imagens guardadas: %d, em %s
+Put the original %s back?\n\nIt holds: %s. Everything changed in it goes back, on other pages too.	Repor o ficheiro original %s?\n\nContém: %s. Volta atrás tudo o que foi alterado nele, também noutras páginas.
+The PC port shows its own text instead in: %s.	O port para PC mostra o seu próprio texto em vez deste em: %s.
+Edit…	Editar…
+Double-click a line does the same.	O duplo clique numa linha faz o mesmo.
+AS A TABLE	COMO TABELA
+Save as a table…	Guardar como tabela…
+Take a table…	Carregar uma tabela…
+For Excel, LibreOffice or any text editor (tab-separated, UTF-8). Only the letters the game has can be shown.	Para o Excel, o LibreOffice ou qualquer editor de texto (separado por tabulações, UTF-8). Só podem ser mostradas as letras que o jogo tem.
+PC PORT	PORT PARA PC
+Show the port's texts	Mostrar os textos do port
+The PC port has texts of its own in data\\lang. They are only shown here, and they win over the game's.	O port para PC tem textos próprios em data\\lang. Aqui são apenas mostrados, e têm prioridade sobre os do jogo.
+ID	ID
+port	port
+Select a line first.	Seleciona primeiro uma linha.
+This text is the PC port's own: it is in data\\lang, one file for each language.	Este texto é do próprio port para PC: está em data\\lang, um ficheiro por idioma.
+Save the table as	Guardar a tabela como
+Table	Tabela
+%d texts saved in %s	textos guardados: %d, em %s
+A table of texts	Uma tabela de textos
+%s is not a table of texts	%s não é uma tabela de textos
+Put the original texts back in every language? The cars' names and figures in the menus are texts too.	Repor os textos originais em todos os idiomas? Os nomes e os números dos carros nos menus também são textos.
+the original texts	os textos originais
+ON THE SCREEN	NO ECRÃ
+Height ×	Altura ×
+Width ×	Largura ×
+Colour (RGBA)	Cor (RGBA)
+Number of its text (0: the text above)	Número do texto (0: o texto de cima)
+Picture	Imagem
+Visible	Visível
+Save the picture of it…	Guardar uma captura…
+THE PORT'S MENUS	OS MENUS DO PORT
+As the port draws them	Como o port os desenha
+The game's files	Os ficheiros do jogo
+Take them from the port…	Carregar do port…
+The PC port moves some of these in its own code. This starts the game for a few seconds to see where; that view is only to look at.	O port para PC move alguns destes objetos com o seu próprio código. Este botão abre o jogo durante alguns segundos para saber para onde os leva; essa vista serve só para consulta.
+Drag an object to move it. The game's own code still moves some of them (slides, the scrolling text, the car list) and fills in the texts it prints.	Arrasta um objeto para o moveres. O próprio código do jogo continua a mover alguns (deslizamentos, texto em movimento, lista de carros) e preenche os textos que ele mesmo escreve.
+The port's menus are not taken yet: press Take them from the port first.	Os menus do port ainda não foram carregados: clica primeiro em «Carregar do port».
+(no name)	(sem nome)
+The number does not fit.	O número não cabe.
+The game's letters have no %s here.	O tipo de letra do jogo não tem %s.
+A colour is eight signs, RRGGBBAA: FF000080 is a full red.	Uma cor são oito sinais, RRGGBBAA: FF000080 é um vermelho puro.
+There is no picture %s.	Não existe a imagem %s.
+A number is needed, not %s.	É preciso um número, não %s.
+There is no speed.exe in this game's folder.	Não há nenhum speed.exe na pasta deste jogo.
+the game gave nothing: this needs the port 0.11 or newer	o jogo não devolveu nada: é preciso o port 0.11 ou mais recente
+the port's menus: %d screens	menus do port, ecrãs: %d
+take the port's menus	carregar os menus do port
+Save the picture as	Guardar a imagem como
+New video for %s	Novo vídeo para %s
+Small file	Ficheiro pequeno
+Good	Boa
+Best	Ótima
+Choose a WAV…	Escolher um WAV…
+None: the movie is silent.	Nenhum: o vídeo não terá som.
+Sound for the movie	Som para o vídeo
+MOVIES	VÍDEOS
+Replace with a video…	Substituir por um vídeo…
+Save as AVI…	Guardar como AVI…
+Save all…	Guardar todos…
+Any video will do (MP4, AVI, MKV…): it is made the movie's size at 30 frames a second. A movie saved as AVI plays in any player.	Serve qualquer vídeo (MP4, AVI, MKV…): é adaptado ao tamanho do original, a 30 fotogramas por segundo. Um vídeo guardado como AVI abre em qualquer leitor.
+yes	sim
+Select one movie first.	Seleciona primeiro um vídeo.
+Select movies first.	Seleciona primeiro os vídeos.
+Folder for the movies	Pasta para os vídeos
+%d movies saved in %s	vídeos guardados: %d, em %s
+save %d movies	guardar vídeos: %d
+Video	Vídeo
+movie %s	vídeo %s
+new video for %s	novo vídeo para %s
+Put the original %s back?	Repor o original de %s?
+sound: %s	som: %s
+Look in 3D	Ver em 3D
+The chosen models, or all of them when none is chosen. A changed file shows the original beside it.	Os modelos escolhidos, ou todos se nenhum estiver escolhido. Se o ficheiro estiver alterado, vê-se o original ao lado.
+Replace from an OBJ…	Substituir com um OBJ…
+POINTS	VÉRTICES
+PICTURES	IMAGENS
+Only the models that are in the OBJ change, in any shape. Their pictures are on the Pictures page.	Só mudam os modelos que estão no OBJ, com qualquer forma. As imagens deles estão na página «Imagens».
+Folder for the models	Pasta para os modelos
+save the models of %s	guardar os modelos de %s
+backup	cópia
+look through the files	examinar os ficheiros
+track viewer: double-click a view to enlarge it, right-click the map to place the driver	visualizador de pistas: faz duplo clique numa vista para a ampliares e clica com o botão direito no mapa para colocares o condutor
+build the view of %s	preparar a vista de %s
+Track	Pista
+Open in 3D	Abrir em 3D
+Four views with the collision, the computer cars' lanes, the starting grids and the replay cameras. It takes some seconds.	Quatro vistas com a colisão, as rotas dos carros do computador, as grelhas de partida e as câmaras de repetição. Demora alguns segundos.
+Replace parts…	Substituir peças…
+Save as OBJ, no pictures…	OBJ sem imagens…
+Only the parts that are in the OBJ change. The ground the cars drive on, the computer cars' lanes and the cameras stay, so move the road only a little.	Só mudam as peças que estão no OBJ. O chão por onde os carros andam, as rotas dos carros do computador e as câmaras ficam iguais, por isso move a estrada só um pouco.
+TRACKS/%s · %.1f MB	TRACKS/%s · %.1f MB
+Put the original %s back, its model and its pictures?	Repor o %s original, com o modelo e as imagens?
+IMAGE EDITOR	EDITOR DE IMAGENS
+Choose…	Escolher…
+As in Windows	O do Windows
+All files of the game…	Todos os ficheiros do jogo…
+advanced	avançados
+Edit in an image editor opens %s.	«Abrir no editor de imagens» usa %s.
+Edit in an image editor opens the program Windows edits PNGs with.	«Abrir no editor de imagens» usa o programa com que o Windows edita os PNG.
+%s: physics	%s: física
+Read the game again	Ler o jogo de novo
+Another game folder…	Outra pasta de jogo…
+Light or dark window	Janela clara ou escura
+Fold the menu	Recolher o menu
+Install a mod…	Instalar um mod…
+Open the car, the track or the model the OBJ is for, and drop it there.	Abre o carro, a pista ou o modelo a que o OBJ se destina e larga-o lá.
+%s has no place here. What can be dropped: a model (OBJ), pictures (PNG), sounds, music, a video, a car's numbers (JSON), a table of texts (TSV), a mod (.hp2mod), a disc image (.iso) or a game's folder.	%s não tem lugar aqui. Podes largar: um modelo (OBJ), imagens (PNG), sons, música, um vídeo, os valores de um carro (JSON), uma tabela de textos (TSV), um mod (.hp2mod), uma imagem de disco (.iso) ou a pasta de um jogo.
+Another folder…	Outra pasta…
+Choose the folder…	Escolher a pasta…
+INSTEAD OF	EM VEZ DE
+WHAT COMES WITH IT	O QUE VEM COM ELE
+Name and badge in the menus	Nome e emblema nos menus
+Figures in the menus:	Números nos menus:
+figures in the menus	números nos menus
+Put it into the game	Pôr no jogo
+Put it in again	Pôr outra vez
+In Underground	No Underground
+In your game now	Agora no teu jogo
+The car it replaces	O carro que substitui
+%s instead of %s	%s em vez de %s
+The folder of Need for Speed Underground (the one with speed.exe)	A pasta do Need for Speed Underground (a que tem o speed.exe)
+Cars come from the first Need for Speed Underground for PC.\nChoose its folder, the one with speed.exe.	Os carros vêm do primeiro Need for Speed Underground para PC.\nEscolhe a pasta dele, a que tem o speed.exe.
+There is no Need for Speed Underground in %s	O Need for Speed Underground não está em %s
+That folder holds %s: only the first Underground can be read.	Nessa pasta está %s: só é possível ler o primeiro Underground.
+%s in %s · %d cars	%s em %s · carros: %d
+%s: a number from %g to %g	%s: um número de %g a %g
+%s, paint %d	%s, pintura %d
+as the original has it	como no original
+instead of %s, not saved yet	em vez de %s, ainda por guardar
+One moment…	Um momento…
+The horn, the wipers and the marks of blows stay %s's.	A buzina, os limpa-para-brisas e as marcas de pancadas continuam a ser os de %s.
+The engine sound, the wipers and the marks of blows stay %s's.	O som do motor, os limpa-para-brisas e as marcas de pancadas continuam a ser os de %s.
+The safest place: nothing in the game asks for this car by name.	O lugar mais seguro: nada no jogo pede este carro pelo nome.
+Its HP version has the same model and changes too.	A versão HP dele usa o mesmo modelo e também muda.
+Its own (the wheels move)	O seu (as rodas mudam de sítio)
+On the wheels of %s	Sobre as rodas de %s
+Physics (only in its own size)	Física (só com o seu tamanho próprio)
+put %s in place of %s	pôr %s em vez de %s
+Put the original %s back?\n\nIts model, its skins and lights, its wheels, physics and sound, and its name and figures in the menus go back. The other cars stay.	Repor o %s original?\n\nSão repostos o modelo, as pinturas e as luzes, as rodas, a física e o som, e o nome e os números nos menus. Os outros carros não mudam.
+before a mod was removed	antes de remover um mod
+skins of all the cars	pinturas de todos os carros
+physics of all the cars, shared pictures	física de todos os carros, imagens partilhadas
+the race's screens and models	os ecrãs e os modelos da corrida
+NOT SAVED	POR GUARDAR
+Open	Abrir
+open	abrir
+Put this version back	Repor esta versão
+Show in the folder	Mostrar na pasta
+EARLIER VERSIONS	VERSÕES ANTERIORES
+Every save keeps the file it replaces, the newest %d of each, and the original apart, so any save can be undone.	Sempre que guardas, o ficheiro substituído é conservado (os %d mais recentes de cada um) e, à parte, o original; assim podes voltar atrás em qualquer altura.
+Delete the earlier versions…	Eliminar as versões anteriores…
+Delete the earlier versions	Eliminar as versões anteriores
+FILE IN THE GAME	FICHEIRO DO JOGO
+the original	o original
+earlier: %s	anterior: %s
+CHANGED IN THE GAME: %d	ALTERADOS NO JOGO: %d
+NOTHING IS CHANGED IN THE GAME	NÃO HÁ NADA ALTERADO NO JOGO
+They take %s now.	Agora ocupam %s.
+Choose a file, or open its row to see its earlier versions.	Escolhe um ficheiro ou abre a linha dele para veres as versões anteriores.
+The disc never had this file: it goes with the car or the mod that brought it.	Este ficheiro nunca esteve no disco: sai com o carro ou o mod que o trouxe.
+Earlier versions: %d	Versões anteriores: %d
+an earlier %s	uma versão anterior de %s
+Nothing is changed in the game.	Não há nada alterado no jogo.
+Put the originals of all %d changed files back, and drop what is not saved?\n\nThe installed mods go too. The files as they are now stay among the earlier versions.	Repor os originais de todos os ficheiros alterados (%d) e descartar o que não está guardado?\n\nOs mods instalados também saem. Os ficheiros, tal como estão agora, ficam entre as versões anteriores.
+all the originals	todos os originais
+There are no earlier versions.	Não há versões anteriores.
+Delete %s of earlier versions in %s?\n\nThis cannot be undone. The originals stay.	Eliminar %s de versões anteriores em %s?\n\nNão é possível anular. Os originais ficam.
+history	versões anteriores
+Remove the mod…	Remover o mod…
+Remove a mod	Remover um mod
+MAKE A MOD OF YOUR CHANGES	CRIAR UM MOD COM AS TUAS ALTERAÇÕES
+Save as a mod…	Guardar como mod…
+The files that go in: click one to leave it out or take it back.	Os ficheiros que entram: clica num para o deixares de fora ou voltares a incluir.
+WHAT IT IS	O QUE É
+A removed mod gives back what was in the game before it.	Ao remover um mod, volta o que havia no jogo antes dele.
+Give the mod a name first.	Dá primeiro um nome ao mod.
+Make a mod	Criar um mod
+A mod is made of what is saved in the game. Save the changes now?	O mod é criado com o que está guardado no jogo. Guardar as alterações agora?
+Nothing is changed in the game, or every file is left out.	Não há nada alterado no jogo ou todos os ficheiros foram deixados de fora.
+Save the mod as	Guardar o mod como
+Modding suite package	Mod (.hp2mod)
+make the mod %s	criar o mod %s
+mod saved: %s (%d files, %s)	mod guardado: %s (ficheiros: %d, %s)
+Mod to install	Mod a instalar
+another version of the game	outra versão do jogo
+\n\nChanged by you or by another mod already: %d. The mod replaces them; removing it brings them back as they are now.	\n\nJá alterados por ti ou por outro mod: %d. O mod substitui-os; ao removê-lo, voltam a ficar como estão agora.
+\n\nMade for another version of the game: %d. They may not work here.	\n\nFeitos para outra versão do jogo: %d. Podem não funcionar aqui.
+\n\nWhat is not saved stays, over the mod.	\n\nO que não está guardado mantém-se, por cima do mod.
+install %s	instalar %s
+Remove %s? Its %d files go back to what they were before it.	Remover %s? Os seus ficheiros (%d) voltam a ficar como estavam antes dele.
+\n\nChanged after it was installed, and those changes go too: %s. They stay among the earlier versions.	\n\nAlterados depois da instalação; essas alterações também se perdem: %s. Ficam entre as versões anteriores.
+remove %s	remover %s
+%s can't be written: close the game and other programs that use it, or allow writing to its folder. Nothing was changed.	Não é possível escrever %s: fecha o jogo e os outros programas que o usam, ou autoriza a escrita na pasta. Nada foi alterado.
+Not enough room on the disk for %s. Nothing was changed.	Não há espaço suficiente no disco para %s. Nada foi alterado.
+a file outside the game	um ficheiro fora do jogo
+not a file a mod may change	não é um ficheiro que um mod possa alterar
+%s is not a mod package, or it is damaged.	%s não é um mod ou está danificado.
+%s is of a newer format (%s): update the modding suite	%s tem um formato mais recente (%s): atualiza esta ferramenta
+%s is damaged (%s).	%s está danificado (%s).
+%s: the package's copy is damaged	%s: a cópia incluída no mod está danificada
+%s is damaged: nothing was installed.	%s está danificado: nada foi instalado.
+installed %s	instalado %s
+no installed package %s	o mod %s não está instalado
+%s: stays as %s has it	%s: fica como %s o deixou
+%s: its original is back already	%s: o original já foi reposto
+restored %s	reposto %s
+INSTALLED MODS	MODS INSTALADOS
+RATE (HZ)	FREQ. (HZ)
+Choose the original disc image first.	Escolhe primeiro a imagem de disco original.
+Choose where to save the new image.	Escolhe onde guardar a nova imagem.
+The new image must be another file than the original.	A nova imagem tem de ser um ficheiro diferente do original.
+The image is made of the game's saved files. Save your changes to the game first?\n\nNo: the image without them.	A imagem é criada com os ficheiros guardados do jogo. Guardar primeiro as tuas alterações no jogo?\n\nNão: a imagem é criada sem elas.
+%d files of the new image do not read back as they are in the game: do not use it. The log names them.	Na nova imagem há ficheiros (%d) que não se leem como no jogo: não a uses. Os nomes estão no registo.
+The image is built and checked:\n%s	A imagem foi criada e verificada:\n%s
+\n\nIt is larger than a single-layer DVD (4.38 GB): fine for PCSX2 and OPL, but burning it needs a dual-layer disc.	\n\nOcupa mais do que um DVD de uma camada (4,38 GB): serve para o PCSX2 e o OPL, mas para a gravar é preciso um disco de camada dupla.
+\n\nMay not work on a PS2:\n%s	\n\nPode não funcionar numa PS2:\n%s
+disc image built: %s	imagem de disco criada: %s
+build the disc image	criar a imagem de disco
+Every race	Cada corrida
+Effects of a race	Efeitos de uma corrida
+The menus	Os menus
+Alpine tracks	Pistas alpinas
+Desert tracks	Pistas do deserto
+Mediterranean tracks	Pistas mediterrânicas
+Parkland tracks	Pistas da floresta
+Tropical tracks	Pistas tropicais
+Speech: %s	Vozes: %s
+Engine: %s	Motor: %s
+the music	a música
+Select one sound first.	Seleciona primeiro um som.
+Select one track first.	Seleciona primeiro uma faixa.
+Select sounds first.	Seleciona primeiro os sons.
+Select tracks first.	Seleciona primeiro as faixas.
+Folder for the WAV files	Pasta para os ficheiros WAV
+save sounds as WAV	guardar sons como WAV
+%d WAV files saved in %s	ficheiros WAV guardados: %d, em %s
+Sound file for %s	Ficheiro de som para %s
+replace with %s	substituir por %s
+Folder with the WAV files	Pasta com os ficheiros WAV
+%s: there is no sound of that name here	%s: não há aqui nenhum som com esse nome
+%d replaced, %d are the same as they were.	Substituídos: %d; iguais ao que eram: %d.
+Not taken:	Não carregado:
+WAV files	Ficheiros WAV
+take the WAV files of a folder	carregar os ficheiros WAV de uma pasta
+LISTEN	OUVIR
+WHOLE LIST	LISTA INTEIRA
+CHANNELS	CANAIS
+GENRE	GÉNERO
+PLAYS	TOCA
+A WAV goes to the sound of its own name, as saving them names the files.	Cada WAV vai para o som com o mesmo nome, o que os ficheiros recebem ao serem guardados.
+Save every sound…	Guardar todos os sons…
+Take every sound…	Carregar todos os sons…
+BAN & DAT Rewrite…	Reescrever BAN e DAT…
+Sounds of	Sons de
+Folder for all the game's sounds	Pasta para todos os sons do jogo
+save every sound of the game	guardar todos os sons do jogo
+Folder with Effects, Music and Speech	Pasta com Effects, Music e Speech
+sounds from %s	sons de %s
+Folder with speech WAVs, or with Speech\\<LANGUAGE> in it	Pasta com WAV de vozes ou com Speech\\<IDIOMA> dentro
+BAN & DAT Rewrite	Reescrever BAN e DAT
+There are no speech WAVs in %s.\n\nThey need the names saving them gives (bank0003_19AddPrime_clip00.wav), right in the folder with a speech chosen on this page, or in Speech\\<LANGUAGE> folders.	Não há WAV de vozes em %s.\n\nTêm de ter os nomes que recebem ao serem guardados (bank0003_19AddPrime_clip00.wav) e estar diretamente na pasta, com umas vozes escolhidas nesta página, ou em pastas Speech\\<IDIOMA>.
+%s\n\nThe original speech is made again with these WAVs, each at its own length. What was replaced in it before goes: a clip that is not in the folder is the original one.	%s\n\nAs vozes originais são refeitas com estes WAV, cada um com a sua própria duração. O que já tinha sido substituído perde-se: os clips que não estiverem na pasta serão os originais.
+speech from %s	vozes de %s
+%d sounds taken	sons carregados: %d
+the original sounds: %s	os sons originais: %s
+Add music…	Adicionar música…
+Name and where it plays…	Nome e onde toca…
+Remove from the jukebox	Retirar da jukebox
+This game has no JUKEBOXM.JBC.	Este jogo não tem JUKEBOXM.JBC.
+This game's jukebox is of another form: its tracks can be heard and saved, not changed.	A jukebox deste jogo tem outro formato: as faixas podem ser ouvidas e guardadas, mas não alteradas.
+Put the original music back? Your tracks leave the jukebox.	Repor a música original? As tuas faixas saem da jukebox.
+Plays: %s (each player can change it on the Jukebox screen).\nThe game has room for %d letters of all the fields together, these take %d.	Toca: %s (cada jogador pode mudá-lo no ecrã Jukebox).\nNo jogo cabem %d letras em todos os campos juntos; estes ocupam %d.
+The jukebox is full: the game has room for %d tracks.	A jukebox está cheia: no jogo cabem %d faixas.
+Music files for new tracks	Ficheiros de música para as novas faixas
+The game has room for %d more tracks: the first %d files are taken.	Faixas que ainda cabem no jogo: %d. São carregados os primeiros ficheiros (%d).
+track %d: %s (%s)	faixa %d: %s (%s)
+Not added:\n\n%s	Não adicionado:\n\n%s
+add %s	adicionar %s
+add %d tracks	adicionar faixas: %d
+The jukebox needs at least one track.	A jukebox precisa de pelo menos uma faixa.
+%s: not an installed game (no data\\index.txt with CARS\\ beside it)	%s: não é um jogo instalado (falta data\\index.txt com CARS\\ ao lado)
+Only the near body (%s) took the new shape: from further away the game draws %s, still the old ones. Name copies of your body so in the OBJ, simpler ones if you like	Só a carroçaria próxima (%s) ficou com a nova forma: a maior distância o jogo desenha %s, que continuam a ser as antigas. Junta ao OBJ cópias da tua carroçaria com esses nomes, mais simples se quiseres
+%s is the whole track put together (export only); import %s.obj, the parts	%s é a pista inteira montada (só para exportar); importa %s.obj, que tem as peças
+the car is %.1f MB larger; a race keeps about 5 MB of the game's memory free for everything	o carro ocupa mais %.1f MB; numa corrida o jogo deixa livres cerca de 5 MB de memória para tudo
+the collision, the AI's routes and the cameras stay as they were: cars drive on the old ground	a colisão, as rotas da IA e as câmaras ficaram como estavam: os carros andam no chão antigo
+the shape the car is hit by went with its body: %.2f x %.2f x %.2f m	a forma com que o carro choca mudou com a carroçaria: %.2f x %.2f x %.2f m
+%s: %d faces have no picture coordinates (UV); the picture cannot lie on them right	%s: %d faces não têm coordenadas de imagem (UV); a imagem não pode ficar bem nelas
+%s lies on its side: export it with Z up and Y forward, as the tool's own OBJ is	%s está deitado de lado: exporta-o com Z para cima e Y para a frente, como os OBJ desta ferramenta
+%s: %d faces have no material; they take the part's main picture	%s: %d faces não têm material; ficam com a imagem principal da peça
+%s: the material %s is no picture of the game; its %d faces take the part's main picture	%s: o material %s não é uma imagem do jogo; as suas faces (%d) ficam com a imagem principal da peça
+the model is in %s: brought back to the game's metres	o modelo está em %s: convertido para os metros do jogo
+the model is %.3g times the size of what it replaces	o modelo é %.3g vezes maior do que aquilo que substitui
+%s went into %s with the object before it	%s foi para %s juntamente com o objeto anterior
+%s: the game has no part of that name here, left out	%s: o jogo não tem aqui nenhuma peça com esse nome, ignorado
+%s: %d strips, more than a solid holds	%s: %d tiras, mais do que cabem numa peça
+%s: %d vertices, more than a solid's count holds	%s: %d vértices, mais do que uma peça aceita
+no field %s	não existe o campo %s
+Mass: from %g to %g tonnes (1.35 is a car of 1350 kg)	Mass: de %g a %g toneladas (1.35 é um carro de 1350 kg)
+Gear%d: from %g to %g (the car has %d gears)	Gear%d: de %g a %g (o carro tem %d mudanças)
+IdleRPM, RedLineRPM and MaxRPM: each larger than the one before	IdleRPM, RedLineRPM e MaxRPM: cada valor maior do que o anterior
+%s: left as it was: %s	%s: ficou como estava: %s
+%s %d: the game's letters have no %s; left as it was	%s %d: o tipo de letra do jogo não tem %s; ficou como estava
+%s %d: the game puts %s in there, in that order; left as it was	%s %d: o jogo insere aí %s, por essa ordem; ficou como estava
+nothing	nada
+%s %d: %d letters, the game has room for %d; left as it was	%s %d: %d letras e no jogo cabem %d; ficou como estava
+%s %d: %s is left out: the game will not show it	%s %d: %s é omitido: o jogo não o mostraria
+%s: no such language file, skipped	%s: não existe esse ficheiro de idioma, ignorado
+%s: %s is not the number of a text	%s: %s não é o número de nenhum texto
+%s holds %d characters	em %s cabem %d caracteres
+%s: can't read it (%s)	%s: não é possível ler (%s)
+%s: no sound in it	%s: não contém som
+%s: this video cannot be opened	%s: não é possível abrir este vídeo
+%s: no frames	%s: não tem fotogramas
+%s: no '-' in it (the game splits the name on '-')	%s: não contém «-» (o jogo divide o nome pelo «-»)
+%s: Latin letters only (the game's font has no others)	%s: só letras latinas (o tipo de letra do jogo não tem outras)
+A title is needed	É preciso um título
+A genre is needed: a tune without one is not on the Jukebox screen	É preciso um género: uma faixa sem género não aparece no ecrã Jukebox
+The whole name is %d letters; the game has room for %d	O nome completo tem %d letras; no jogo cabem %d
+Track %d has this name already (the game takes two tracks of one name for one)	A faixa %d já tem este nome (para o jogo, duas faixas com o mesmo nome são uma só)
+The game has room for %d tracks	No jogo cabem %d faixas
+%s borrows its pixels from another texture (hash %08x): change that one	%s usa os píxeis de outra textura (hash %08x): altera essa
+%dx%d: a side from 8 to %d, the width even	%dx%d: cada lado de 8 a %d e a largura par
+%s at %dx%d, %d-bit takes %d blocks of the GS's memory; the game copes with %d at most (the disc's largest texture). Make the picture smaller.	%s, com %dx%d e %d bits, ocupa %d blocos da memória do GS; o jogo aguenta no máximo %d (a maior textura do disco). Reduz a imagem.
+%s at %dx%d, %d-bit takes %d blocks of the GS's memory; the game copes with %d at most (the disc's largest texture). Make the picture smaller or keep 16 colours.	%s, com %dx%d e %d bits, ocupa %d blocos da memória do GS; o jogo aguenta no máximo %d (a maior textura do disco). Reduz a imagem ou mantém as 16 cores.
+%s is not a disc image	%s não é uma imagem de disco
+%s: not the game's disc (no NFSHP2\\ZZDATA.BIN, nor DATA.BIN at its root)	%s: não é o disco do jogo (não tem NFSHP2\\ZZDATA.BIN nem DATA.BIN na raiz)
+%s already holds a game (data\\index.txt): choose an empty folder	%s já contém um jogo (data\\index.txt): escolhe uma pasta vazia
+the game would be %.1f GB, more than its disc can hold (4 GB)	o jogo ocuparia %.1f GB, mais do que cabe no seu disco (4 GB)
+%s has no skin of its own to paint	%s não tem nenhuma pintura própria para alterar
+; the window
+Yes	Sim
+No	Não
+System	Sistema
+Light	Claro
+Dark	Escuro
+error	erro
+skin %d	pintura %d
+forward	sentido normal
+backward	sentido inverso
+The window cannot be opened: this program needs OpenGL 3.3.	Não é possível abrir a janela: este programa precisa do OpenGL 3.3.
+An error in the program: it has to close. The game's files are as they were last saved.	Erro no programa: tem de fechar. Os ficheiros do jogo estão como foram guardados da última vez.
+cars: what is changed was not found (%s)	carros: não foi possível saber o que está alterado (%s)
+; the files
+%s: no such file	%s: o ficheiro não existe
+no car %s (looked for %s)	não existe o carro %s (procurado: %s)
+no track %s	não existe a pista %s
+not a picture	não é uma imagem
+%s is not there.	%s não está aí.
+Stopped.	Interrompido.
+The file is damaged, or not what it should be (%s).	O ficheiro está danificado ou não é o que devia ser (%s).
+damaged file	ficheiro danificado
+no texts in this game	este jogo não tem textos
+the file is not a table of cars	o ficheiro não é uma tabela de carros
+not a language file (chunk %08x)	não é um ficheiro de idioma (bloco %08x)
+chunk %08x at 0x%x runs past its parent	o bloco %08x em 0x%x ultrapassa o que o contém
+chunk %08x in a solid list	bloco %08x numa lista de modelos
+line %d of the OBJ cannot be read: %s	não é possível ler a linha %d do OBJ: %s
+; a car out and in
+note: %s has no car type record in GLOBALB; the whole car has no wheels	nota: %s não tem ficha de carro no GLOBALB; o carro montado fica sem rodas
+no pictures	sem imagens
+%d textures, skin %s	%d texturas, pintura %s
+%d textures	%d texturas
+%s: %d parts, whole car of %d pieces, %s -> %s	%s: %d peças, carro montado com %d partes, %s -> %s
+%s: %d solids, %d placed, %d materials -> %s	%s: %d modelos, %d colocados, %d materiais -> %s
+made just now	acabado de criar
+%s grows by %d KB (the game keeps the PS2's memory: a race has about 5 MB free for all the cars)	%s cresce %d KB (o jogo mantém a memória da PS2: numa corrida ficam livres cerca de 5 MB para todos os carros)
+  %s: light material %d past its table of %d, none used	  %s: o material de luz %d não está na sua tabela de %d; não é usado nenhum
+  %s: texture %08x added to its table	  %s: textura %08x acrescentada à sua tabela
+%s: %d pictures, more than a solid holds	%s: %d imagens, mais do que cabem numa peça
+%s: %d triangles in %d strips, %d strip vertices (was %d)	%s: %d triângulos em %d tiras, %d vértices nas tiras (antes %d)
+object %s: a placed copy from the whole car (edit the part itself), skipped	objeto %s: cópia colocada do carro montado (edita a própria peça), ignorado
+object %s: no faces, skipped	objeto %s: não tem faces, ignorado
+  %s: its damage info does not match its old vertices, left as it was (dents off)	  %s: os dados de danos não correspondem aos vértices antigos; ficaram como estavam (sem amolgadelas)
+  %s: damage keys moved over to %d vertices	  %s: dados de danos passados para %d vértices
+nothing imported	nada foi importado
+section %d: %d instance boxes grown	secção %d: caixas de visibilidade aumentadas: %d
+light material %d does not fit a strip	o material de luz %d não cabe numa tira
+; pictures
+%s: no texture of that name in %s	%s: não há nenhuma textura com esse nome em %s
+%s: %s is %dx%d, the picture %dx%d (without --keep-size the texture takes the picture's size)	%s: %s tem %dx%d e a imagem %dx%d (sem --keep-size a textura fica com o tamanho da imagem)
+%s: the game draws it at its size in pixels, so it stays %dx%d (yours is %dx%d)	%s: o jogo desenha-a no seu tamanho em píxeis, por isso continua com %dx%d (a tua tem %dx%d)
+%s: the file has no transparency; the texture's own was kept	%s: o ficheiro não tem transparência; foi mantida a da textura
+%s: 256 colours at %dx%d would pass what the game's texture memory takes; kept at 16	%s: 256 cores a %dx%d não cabem na memória de texturas do jogo; continua com 16
+%s is %dx%d, the picture %dx%d	%s tem %dx%d e a imagem %dx%d
+%s is in no texture pack	%s não está em nenhum pacote de texturas
+%s: %d bits a texel	%s: %d bits por píxel
+%s: %d bits a texel cannot become %d	%s: %d bits por píxel não podem passar a %d
+textures of more than one pack	texturas de mais de um pacote
+unchanged	sem alterações
+palette kept	mesma paleta
+new palette	paleta nova
+new pixels	píxeis novos
+now %dx%d, %d-bit: %s	agora %dx%d, %d bits: %s
+%s; %d textures sharing its pixels keep their colours (%d with colours of their own)	%s; as texturas que partilham os seus píxeis (%d) mantêm as cores (com cores próprias: %d)
+%s; %d textures sharing its pixels keep their colours	%s; as texturas que partilham os seus píxeis (%d) mantêm as cores
+new palette, %d colours kept for the textures that share it	paleta nova; mantidas %d cores para as texturas que a partilham
+; the original back
+%s: number plate back to the game's own	%s: matrícula original do jogo reposta
+put back as the game has them: %s	reposto como no jogo: %s
+menus: %s put back	menus: %s reposto
+%s: an earlier version of this tool gave it %s's wheels, physics and sound; it is a converted car itself: convert it again	%s: uma versão anterior desta ferramenta deu-lhe as rodas, a física e o som de %s; ele próprio é um carro convertido: converte-o de novo
+%s: an earlier version of this tool changed it with %s; it goes back to the game's own	%s: uma versão anterior desta ferramenta alterou-o juntamente com %s; é reposto o do jogo
+%s: the game's font has no %s	%s: o tipo de letra do jogo não tem %s
+%s: the table is empty	%s: a tabela está vazia
+; texts and menus
+@ is a line break, \\x80.. are pad buttons, %s and %d are filled in by the game.	@ é uma mudança de linha, \\x80.. são botões do comando; %s e %d são preenchidos pelo jogo.
+added	acrescentado
+moved	movido
+; people and things
+%s: %d models changed, %d -> %d bytes	%s: %d modelos alterados, %d -> %d bytes
+%s: %d models, %d pictures -> %s	%s: %d modelos, %d imagens -> %s
+; sounds
+Music files	Ficheiros de música
+There is no sound bank %s.	Não existe o banco de sons %s.
+current	atual
+%s · %.2f s	%s · %.2f s
+World Racing	World Racing
+Hot Pursuit	Hot Pursuit
+Menu	Menu
+Menu/Racing	Menu/Corridas
+Always	Sempre
+never	nunca
+races without cops	corridas sem polícia
+races with cops	corridas com polícia
+the menus	os menus
+menus and races without cops	menus e corridas sem polícia
+menus and every race	menus e todas as corridas
+cut short	incompleto
+%s: %d-byte samples are not supported	%s: não são aceites amostras de %d bytes
+it is not an effects bank	não é um banco de efeitos
+it is not the jukebox's file	não é o ficheiro da jukebox
+This music file has more than one category: only its sounds can be changed	Este ficheiro de música tem mais de uma categoria: só é possível alterar os seus sons
+The mode is one of the six	O modo é um dos seis
+it is not a speech file	não é um ficheiro de vozes
+the speech's two files do not go together	os dois ficheiros de vozes não correspondem um ao outro
+bank at %d: a clip of it stands for another one (not supported)	banco em %d: um dos seus clips está em vez de outro (não suportado)
+bank at %d would be too long	o banco em %d ficaria demasiado longo
+%s: %d WAVs	%s: %d WAV
+%d WAVs -> %s	%d WAV -> %s
+no speech WAVs in %s (bankNNNN_..._clipNN.wav, or Speech\\<LANGUAGE> folders)	não há WAV de vozes em %s (bankNNNN_..._clipNN.wav ou pastas Speech\\<IDIOMA>)
+%s: %s is no clip of it	%s: %s não é um dos seus clips
+%s: %d clips put in, %d as on the disc; from the disc's %s; %s	%s: clips introduzidos: %d; como no disco: %d; do disco: %s; %s
+copy (.orig)	cópia (.orig)
+files	ficheiros
+the files were that already	os ficheiros já estavam assim
+written %s	escrito %s
+%s: %s is no sound of it	%s: %s não é um dos seus sons
+%s: nothing changed (%d as they were)	%s: nada mudou (iguais ao que eram: %d)
+; the bank %s by %d KB (the sound chip has 2 MB for every bank loaded at once, and a race leaves about 270 KB of it free)	; o banco %s %d KB (o chip de som tem 2 MB para todos os bancos carregados ao mesmo tempo, e uma corrida deixa livres cerca de 270 KB)
+grows	cresce
+shrinks	diminui
+%s: %d changed, %d as they were%s	%s: alterados: %d; iguais ao que eram: %d%s
+%d sounds changed	sons alterados: %d
+; movies
+%s: not an AVI	%s: não é um AVI
+%s: frame %d does not decode	%s: não é possível descodificar o fotograma %d
+%dx%d is not in macroblocks	%dx%d não é múltiplo de 16
+%s: %dx%d is not in macroblocks	%s: %dx%d não é múltiplo de 16
+a frame does not fit (%d bytes)	um fotograma não cabe (%d bytes)
+, sound %.1f s	, som %.1f s
+%s: %d frames %dx%d at %.3f fps%s -> %s	%s: %d fotogramas %dx%d a %.3f fps%s -> %s
+%s has no %s	%s não tem %s
+%s: %d frames at %.2f fps -> %d frames at %g fps, %dx%d	%s: %d fotogramas a %.2f fps -> %d fotogramas a %g fps, %dx%d
+no WAV given: the movie's sound is silence	não foi indicado nenhum WAV: o vídeo não terá som
+%s: %d key frames, %.1f MB of picture%s	%s: %d fotogramas-chave, %.1f MB de imagem%s
+%s is damaged in the program	%s está danificado dentro do programa
+%s does not load: %s	%s não carrega: %s
+Whole, with black bars	Inteiro, com barras pretas
+Fill, edges cut	Preencher, cortar as bordas
+Stretch	Esticar
+FRAMES	FOTOGRAMAS
+; cars from Underground
+position markers the target has not, added: %s	marcadores de posição que o carro substituído não tinha, acrescentados: %s
+%d position markers moved (%d light sprites onto the donor's lamps)	marcadores de posição movidos: %d (%d deles, luzes levadas para os faróis e farolins do novo carro)
+middle brake light: its light sprite on %s's high centre brake lamp (%.2f, %.2f, %.2f)	terceira luz de travagem: a sua luz está na luz de travagem central alta do %s (%.2f, %.2f, %.2f)
+middle brake light: %s has no centre brake lamp, its light sprite left out	terceira luz de travagem: o %s não tem luz de travagem central, por isso fica de fora
+menus: no %s, the name pictures stay	menus: não há %s, as imagens com o nome ficam
+%s show it too	também mostrado por %s
+%s shows it too	também mostrado por %s
+menus: %s has no name picture in its game, %s stays	menus: o %s não tem imagem com o nome no seu jogo, fica a do %s
+menus: %s's maker (%s) has no badge in its game, %s stays	menus: a marca do %s (%s) não tem emblema no seu jogo, fica o do %s
+menus: the badge %s stays: %s	menus: o emblema %s fica: %s
+menus: the strip icon %s stays: %s	menus: o ícone da fila %s fica: %s
+menus: %s from %s's	menus: %s, vindo de %s
+it shows another car's	mostra os de outro carro
+menus: %s has no texts of its own (%s), they stay	menus: %s não tem textos próprios (%s), ficam os que lá estão
+menus: %s now: %s, in %d languages	menus: %s agora: %s, em %d idiomas
+%s has no car type record	%s não tem ficha de tipo de carro
+%s has no car record	%s não tem ficha de carro
+%s has no skin of its own	%s não tem pintura própria
+donor %s: wheels from its car record: x %.3f and %.3f, half track %.3f, z %.3f, radius %.3f	carro de origem %s: rodas segundo a sua ficha: x %.3f e %.3f, meia via %.3f, z %.3f, raio %.3f
+skins: the donor's first %d paints	pinturas: as primeiras %d do carro de origem
+fit: the donor scaled %.3f to the target's wheelbase %.2f m	ajuste: o carro de origem fica à escala %.3f para a distância entre eixos de %.2f m
+; the paint slot as U1 composes it (door lines, trim, grilles) at %dx%d	; a zona de pintura como o Underground a compõe (juntas das portas, frisos, grelhas) a %dx%d
+skin atlas %dx%d: %d pictures, %d swatches%s	folha da pintura %dx%d: %d imagens, %d amostras de cor%s
+lamps: brake lights at the vertex level %d of 31, as %s's own	luzes: luzes de travagem com brilho de vértice %d de 31, como as de %s
+brake: the donor's stock disc and calliper where U1 puts them (its wheel's brake marker, %.1f cm in from the outer face), the disc a solid circle	travões: o disco e a pinça de série do carro de origem onde o Underground os põe (na marca de travão da roda, %.1f cm para dentro da face exterior), com o disco maciço
+ (%s has one tyre model: the rear ones drawn %.0f mm wide too)	 (%s só tem um modelo de pneu: os traseiros também são desenhados com %.0f mm de largura)
+tyres: as U1 draws them: %.3f m radius, %.0f / %.0f mm wide, the outer faces at %.3f / %.3f m%s	pneus: como o Underground os desenha: raio %.3f m, largura %.0f / %.0f mm, faces exteriores a %.3f / %.3f m%s
+collision: %s from %.2f x %.2f x %.2f m to %.2f x %.2f x %.2f m, with the body's box	colisão: %s passa de %.2f x %.2f x %.2f m para %.2f x %.2f x %.2f m, segundo a caixa da carroçaria
+collision: %s has no collision volume, nothing to fit	colisão: %s não tem volume de colisão, não há nada para ajustar
+wheels: the donor's stock wheel in the skin; its see-through inner disc drawn as a solid circle	rodas: a roda de série do carro de origem, dentro da pintura; o seu disco interior transparente é desenhado como um círculo maciço
+pictures changed: %s	imagens alteradas: %s
+plate: %s's own plate (%.2f x %.2f m) on the marker, tilted %.0f degrees back	matrícula: a do próprio %s (%.2f x %.2f m) no seu marcador, inclinada %.0f graus para trás
+headlights	faróis
+brake lights	luzes de travagem
+lamps: %s's %s are part of its body's picture, they do not change	luzes: em %s, os elementos «%s» fazem parte da imagem da carroçaria e não mudam
+lamps: %s's brake lights OFF and broken at %.2f, so they are as much darker than ON as %s's own	luzes: as luzes de travagem de %s, apagadas e partidas, a %.2f, para se distinguirem das acesas tanto como as de %s
+lamps: no picture of broken %s for %s, its OFF one at %.2f	luzes: não há imagem de «%s» partidas para %s; é usada a de apagadas a %.2f
+%s: the wheels back to the game's own (%d values)	%s: rodas originais do jogo repostas (valores: %d)
+physics: only with the original size, not taken	física: só com o tamanho próprio do carro de origem, não incluída
+physics: %s has no car record, %s's stays	física: %s não tem ficha de carro, fica a de %s
+physics: %s's own, as U1 has it: tyres, mass, size, centre of gravity, suspension, gearbox (%s, %d gears), engine (%d-%d rpm, peak torque %.3f), drag and downforce, steering %.2f, brakes %.2f, %s	física: a do próprio %s, como no Underground: pneus, massa, tamanho, centro de gravidade, suspensão, caixa de velocidades (%s, %d mudanças), motor (%d-%d rpm, binário máximo %.3f), resistência e carga aerodinâmica, direção %.2f, travões %.2f, %s
+rear drive	tração traseira
+front drive	tração dianteira
+four-wheel drive	tração integral
+no speed limiter	sem limitador de velocidade
+speed limiter %.0f mph	limitador de velocidade a %.0f mph
+%s: %d values changed (the wheels moved to the donor's%s)	%s: %d valores alterados (rodas no lugar das do carro de origem%s)
+plate: %s has no plate picture of its own, it stays	matrícula: %s não tem imagem de matrícula própria, fica a que lá está
+plate: %s's number plate on %s (%s)	matrícula: a de %s em %s (%s)
+swatches: no SkinInfo for %s, the car select's colours stay	amostras de cor: não há SkinInfo para %s, ficam as cores da seleção de carro
+swatches: %s	amostras de cor: %s
+engine sound: no %s record, not taken	som do motor: não há registo %s, não incluído
+engine sound: not taken (%s)	som do motor: não incluído (%s)
+engine sound: %s has no Underground engine bank, %s's stays	som do motor: %s não tem banco de motor no Underground, fica o de %s
+engine sound: %s's bank has fewer than four loops, not taken	som do motor: o banco de %s tem menos de quatro ciclos, não incluído
+engine sound: the middle bands play %s	som do motor: nas rotações médias tocam %s
+%s: vertices of %d bytes	%s: vértices de %d bytes
+%s: not an engine table	%s: não é uma tabela de motor
+%s: no voice plays sample %d	%s: nenhuma voz reproduz a amostra %d
+no bank %s	não existe o banco %s
+%s has no %s%s	%s não tem %s%s
+%s: no pitch for %s	%s: não há altura de som para %s
+names %s / %s	nomes %s / %s
+specs %g bhp, 0-60 %s s, %g mph	dados %g cv, 0-60 em %s s, %g mph
+%s has no body	%s não tem carroçaria
+at their own rate (%s Hz)	na sua própria frequência (%s Hz)
+resampled to %d..%d Hz to fit the sound memory	reamostrado para %d..%d Hz para caber na memória de som
+%s the low loop	%s o ciclo baixo
+%s the high loop	%s o ciclo alto
+engine sound: %s's (C%dU%d, %s and %s), %d loops, %d bytes of %d room, %s	som do motor: o de %s (C%dU%d, %s e %s), %d ciclos, %d bytes dos %d que cabem, %s
+engine sound: the port plays Underground's own pitch (SOUND\\%s.PIT); the PS2's line in cents is off it by %.0f cents on average (worst voice %s %.0f): scale %d, detunes %s; gains %s	som do motor: o port reproduz a altura de som do próprio Underground (SOUND\\%s.PIT); a linha em cents da PS2 afasta-se dela %.0f cents em média (a pior voz, %s, %.0f): escala %d, desafinação %s; ganhos %s
+engine sound: %s -> SOUND\\%s for %s	som do motor: %s -> SOUND\\%s para %s
+%s: the file %08x lies past the archive's end	%s: o ficheiro %08x está para lá do fim do ficheiro de dados
+car records not read (%s): names from the program only	as fichas dos carros não foram lidas (%s): os nomes vêm só do programa
+%s: %d files, %d named, %d by what they hold	%s: %d ficheiros, %d com nome, %d pelo que contêm
+it cannot be unpacked, it is damaged	não é possível extraí-lo, está danificado
+unpacked to %s	extraído para %s
+unused: %s	não usado: %s
+%s is cut short	%s está incompleto
+%s: its list of files is damaged	%s: a lista de ficheiros está danificada
+the image's archive names other files than data\\index.txt: it is not the disc the game was installed from (%d entries against %d)	o ficheiro de dados da imagem contém ficheiros diferentes dos de data\\index.txt: não é o disco de onde o jogo foi instalado (%d entradas contra %d)
+%s is missing from data	falta %s em data
+… and %d more	… e mais %d
+the disc's list of files would be of another size (%d instead of %d)	a lista de ficheiros do disco teria outro tamanho (%d em vez de %d)
+; more than a single-layer DVD holds (%d)	; mais do que cabe num DVD de uma camada (%d)
+archive: %d files, %d sectors (was %d); the image %d sectors (was %d)%s	ficheiro de dados: %d ficheiros, %d setores (antes %d); a imagem, %d setores (antes %d)%s
+differs: %08x %s	diferente: %08x %s
+read back: %d archive entries, %d differ; boot files %s	verificação: %d entradas do ficheiro de dados, %d diferentes; ficheiros de arranque %s
+%s: %s is %dx%d; a PS2 draws at most %d a side	%s: %s tem %dx%d; uma PS2 desenha no máximo %d por lado
+%s +%d KB	%s +%d KB
+%d of %s's pictures showed another's: they have pixels of their own now	%d imagens de %s mostravam as de outro carro: agora têm píxeis próprios
+%d pictures of other cars showed %s's: they have pixels of their own now and look as they did	%d imagens de outros carros mostravam as de %s: agora têm píxeis próprios e veem-se como antes
+warning: %s	aviso: %s
+Files: %d of %d	Ficheiros: %d de %d
+Search	Procurar
+Nothing of that name	Não há nada com esse nome
+; the PS2 and the PC port
+MODE	MODO
+PC port	Port para PC
+Port	Port
+The game has 128 MB of memory (port 0.20 and later), pictures go up to 2048 a side, the jukebox takes any number of tracks. Larger pictures of the menus and the HUD go into data\\replace: the port draws them sharper.	O jogo tem 128 MB de memória (port 0.20 e posteriores), as imagens vão até 2048 por lado e na jukebox cabe qualquer número de faixas. As imagens maiores dos menus e do HUD vão para data\\replace: o port desenha-as mais nítidas.
+check the limits	verificar os limites
+Limits of the port	Limites do port
+Everything fits the PC port.	No port para PC cabe tudo.
+limits: %s	limites: %s
+limits: not checked (%s)	limites: não verificados (%s)
+memory bar: not counted (%s)	barra de memória: não calculada (%s)
+%s over the limits of the PC port:\n\n%s%s	%s ultrapassa os limites do port para PC:\n\n%s%s
+%s over the PS2's limits:\n\n%s%s\n\nFor the PC port choose its mode in Settings: it has more room.	%s ultrapassa os limites da PS2:\n\n%s%s\n\nSe o mod é para o port, escolhe o modo «Port para PC» nas Definições: aí cabe mais.
+%s is %dx%d; the port draws at most %d a side	%s tem %dx%d; o port desenha no máximo %d por lado
+the car files grew by %.1f MB, the game has %d MB of memory in the port and takes about %d MB itself (most: %s)	os ficheiros dos carros cresceram %.1f MB; no port o jogo tem %d MB de memória e ele próprio ocupa cerca de %d MB (o que mais cresceu: %s)
+the game itself, about	o próprio jogo, aprox.
+Game memory	Memória do jogo
+the game itself and what the car files grew by	o próprio jogo e o que os ficheiros dos carros cresceram
+the car is %.1f MB larger; in the port the game has %d MB of memory	o carro ocupa mais %.1f MB; no port o jogo tem %d MB de memória
+%s grows by %d KB (in the port the game has %d MB of memory)	%s cresce %d KB (no port o jogo tem %d MB de memória)
+; the bodies drawn from further away
+%s: made of the near body, %d triangles	%s: criada a partir da carroçaria próxima, %d triângulos
+Far bodies	Carroçarias distantes
+Your body is in the near view only. From further away the game still draws the old one: %s.\n\nMake the far bodies of yours? They get about as many triangles as the old ones had.	A tua carroçaria só se vê de perto. A maior distância o jogo continua a desenhar a antiga: %s.\n\nCriar as carroçarias distantes a partir da tua? Ficam com mais ou menos tantos triângulos como as antigas.
+; mods put together with what is there
+%s: put together with what was changed there already	%s: combinado com o que já estava alterado
+%s: changed by both, the mod's is taken: %s	%s: alterado por ambos, fica o do mod: %s
+%s: this mod's changes are out, the later ones stay	%s: as alterações deste mod saem, as posteriores ficam
+together with a change	junto com uma alteração
+\n\nChanged already, and put together with the mod: %d. What the mod changed goes in, the rest of your changes and of the other mods stays.	\n\nJá alterados, são combinados com o mod: %d. Entra o que o mod altera; o resto das tuas alterações e das dos outros mods mantém-se.
+; sharper pictures for the port
+sharper picture %s	imagem mais nítida %s
+%s: %dx%d in the port, the game's picture stays %dx%d (%s)	%s: %dx%d no port; a imagem do jogo continua com %dx%d (%s)
+the port draws a sharper one: %d x %d (data\\%s); click it to see both	o port desenha uma mais nítida: %d x %d (data\\%s); clica para veres as duas
+These PNGs are not the size of their pictures:\n\n%s%s\n\nYes: the pictures take the new size (sharper, and the file grows; the game has %d MB of memory in the port).\nNo: leave these out.	Estes PNG não têm o tamanho das suas imagens:\n\n%s%s\n\nSim: as imagens ficam com o tamanho novo (mais nítidas, mas o ficheiro cresce; no port o jogo tem %d MB de memória).\nNão: deixar estes de fora.
+take %d sharper pictures for the port	carregar imagens mais nítidas para o port: %d
+The port draws these pictures sharper; they lie in data\\replace. The PS2 does not see them.	O port desenha estas imagens mais nítidas; estão em data\\replace. A PS2 não as vê.
+Take out the sharper pictures of %s, %d of them? The port draws the game's own again. This is done at once, without Save to game.	Retirar as imagens mais nítidas de %s (%d)? O port volta a desenhar as do jogo. Isto é feito de imediato, sem «Guardar no jogo».
+; a car's colours
+Black	Preto
+White	Branco
+Silver	Prateado
+Orange	Laranja
+Yellow	Amarelo
+Gold	Dourado
+Brown	Castanho
+Light Green	Verde-claro
+Light Blue	Azul-claro
+%d of %d	%d de %d
+Not in the game	Não está no jogo
+NFS Edition (PC)	NFS Edition (PC)
+Extra (PC)	Extra (PC)
+Minimap:	Minimapa:
+3D	3D
+2D	2D
+Fixed	Pista inteira
+On	Ligado
+At the bottom (PC port)	Em baixo (port para PC)
+The game's own code draws the minimap: it cannot be moved, its colours are on the right. The marks on it are an example. In the PC port it goes to the bottom by Options > HUD > Minimap Position.	O minimapa é desenhado pelo próprio código do jogo: não pode ser movido; as cores estão à direita. As marcas que se veem nele são um exemplo. No port para PC passa para baixo com Options > HUD > Minimap Position.
+MINIMAP COLOURS	CORES DO MINIMAPA
+Choose the colour	Escolher a cor
+Road	Estrada
+Ground	Fundo
+You	Tu
+Rivals	Rivais
+Roadblocks	Barreiras
+Start	Partida
+Ghost	Fantasma
+Player 2	Jogador 2
+You (cop)	Tu (polícia)
+Chased car	Perseguido
+Original colours	Cores originais
+The road and the ground change on all tracks at once, on the PS2 too. The marks change in the PC port only, from version 0.21.	A estrada e o fundo mudam em todas as pistas, também na PS2. As marcas só mudam no port para PC, a partir da versão 0.21.
+They change on all tracks at once. The colours of the cars and the other marks are in the game's code: only the PC port can have others, and they are here when the mods are for the port.	Mudam em todas as pistas. As cores dos carros e das outras marcas estão no código do jogo: só o port para PC pode ter outras, e aparecem aqui quando os mods são para o port.
+colour of the minimap	cor do minimapa
+the minimap in the game's own colours	o minimapa com as cores do jogo
+colour of the minimap's road	cor da estrada do minimapa
+colour of the minimap's ground	cor do fundo do minimapa
+colours of the minimap's marks	cores das marcas do minimapa
+This game has no pictures of the minimap.	Este jogo não tem imagens do minimapa.
+ (PC)	 (PC)
+The PC port adds this colour: turn on Options > Extras > Extra Cars & Liveries in the game. A picture you change goes into data/replace.	Esta cor é acrescentada pelo port para PC: liga Options > Extras > Extra Cars & Liveries no jogo. Se alterares uma imagem, ela é guardada em data/replace.
+This skin is in the game's files, but no car shows it.	Esta pintura está nos ficheiros do jogo, mas nenhum carro a mostra.
+This car has %d colours already, the most the game takes.	Este carro já tem %d cores, o máximo que o jogo aceita.
+Copy to the car's colours	Copiar para as cores do carro
+Copy to the normal colours	Copiar para as cores normais
+Copy to the HP version	Copiar para a versão HP
+You choose a copy in the car select, on the PS2 too, and the rivals drive in it.	A cópia escolhe-se na seleção de carro, também na PS2, e os rivais usam-na nas corridas.
+This is the NFS Edition that the PC port adds: turn on Options > Extras > Extra Cars & Liveries in the game. A picture you change goes into data/replace.	Esta é a NFS Edition que o port para PC acrescenta: liga Options > Extras > Extra Cars & Liveries no jogo. Se alterares uma imagem, ela é guardada em data/replace.
+The NFS Edition that the PC port adds drives by these numbers too, with a little more power at high revs.	A NFS Edition que o port para PC acrescenta também usa estes valores, com um pouco mais de potência a altas rotações.
+Add a colour	Adicionar uma cor
+Add a colour: %d more fit	Adicionar uma cor (restam: %d)
+Auto	Auto
+Gloss	Brilhante
+Metallic	Metalizado
+Pearl	Perolado
+Colour	Cor
+Colour %d	Cor %d
+The colours of this skin cannot be told apart.	Não é possível distinguir as cores desta pintura.
+No paint was found on this skin.	Não foi encontrada a cor da carroçaria nesta pintura.
+Colours the police radio names:	Cores que o rádio da polícia diz:
+Shine	Acabamento
+Police radio: %s	Rádio da polícia: %s
+The police will not name this colour	A polícia não vai dizer esta cor
+shine: %s	acabamento: %s
+The port shows its own sharper picture of this skin instead: data/%s	Em vez desta pintura, o port mostra a sua própria imagem, mais nítida: data/%s
+Delete this colour	Eliminar esta cor
+Original colour	Cor original
+New colour	Nova cor
+Copy of the skin in view	Cópia da pintura à vista
+It is made from the skin in view and can be changed afterwards. You choose it in the car select, and the rivals drive in it too.	É criada a partir da pintura à vista e depois pode ser alterada. Escolhe-se na seleção de carro, e os rivais também a usam nas corridas.
+On the PS2 a game for two shows the first 8 colours of a car.	Na PS2, os jogos a dois mostram as primeiras 8 cores de um carro.
+colour %d of %s	cor %d de %s
+new colour %d of %s	nova cor %d de %s
+one more colour of %s	mais uma cor para %s
+colour %d of %s taken away	cor %d de %s eliminada
+colour %d of %s as the original	cor %d de %s como no original
+%s: %d added colours taken away	%s: cores acrescentadas que foram eliminadas: %d
+%s has %d colours, the most the game takes	%s tem %d cores, o máximo que o jogo aceita
+%s takes no more colours	%s não aceita mais cores
+%s has a colour %d	%s já tem uma cor %d
+%s: colour %d is the game's own	%s: a cor %d é do próprio jogo
+%s: no free number for one more colour	%s: não há nenhum número livre para mais uma cor
+%s: no colours of cars in it	%s: não contém cores de carros
+%s: no such picture	%s: a imagem não existe

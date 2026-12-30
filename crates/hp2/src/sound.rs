@@ -261,7 +261,7 @@ pub struct BankFiles {
     pub msb: PathBuf,
 }
 /// The banks of SOUND. A bank the install keeps by its hash (unnamed_<hash of the .MSB>, as no name was known to the
-/// installer) takes the name the game asks for, found among the cars' engine banks: unnamed_38aae9f9 is NEWETESTAROSA, the
+/// installer up to 0.20) takes the name the game asks for, found among the cars' engine banks: unnamed_38aae9f9 is NEWETESTAROSA, the
 /// F50's engine.
 pub fn banks(data: &Path) -> Vec<BankFiles> {
     let d = data.join("SOUND");

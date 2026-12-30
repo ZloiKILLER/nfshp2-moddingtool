@@ -44,8 +44,7 @@ pub fn made(data: &Path, t: &Texture, buf: &[u8], file: &Path) -> Res<(PathBuf, 
     let k = times(t, pic.w, pic.h);
     let mut p = pic.scaled(t.width * k, t.height * k);
     if let Some(was) = (!own_alpha).then(|| tex::decode(t, buf)).flatten().filter(|w| w.min_alpha() < 250) {
-        let alpha = was.map(|c| [c[3]; 4]).scaled(p.w, p.h);
-        p.px.iter_mut().skip(3).step_by(4).zip(alpha.px.iter().skip(3).step_by(4)).for_each(|(a, b)| *a = *b);
+        p.alpha_of(&was);
     }
     let to = under(data, &rel_of(&t.name));
     let said = line!("%s: %dx%d in the port, the game's picture stays %dx%d (%s)", &t.name, p.w, p.h, t.width, t.height, rel_to(&to, data));

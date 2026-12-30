@@ -119,7 +119,7 @@ fn spaced(n: u64) -> String {
     let mut out = String::new();
     for (i, c) in s.chars().enumerate() {
         if i > 0 && (s.len() - i).is_multiple_of(3) {
-            out.push(if crate::lang::russian() { ' ' } else { ',' });
+            out.push(if crate::lang::now().code == "en" { ',' } else { ' ' });
         }
         out.push(c);
     }

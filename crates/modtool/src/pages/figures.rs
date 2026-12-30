@@ -162,6 +162,9 @@ impl Physics {
                 }
             });
         }
+        if hp2::extra::of(&core.data).of_model(&info.folder).any(|c| c.edition) {
+            ui::note(ui, "The NFS Edition that the PC port adds drives by these numbers too, with a little more power at high revs.");
+        }
         ui::head(ui, "COMPARE WITH");
         let cars: Vec<Car> = core.cars().iter().filter(|c| !c.types.is_empty() && c.folder != info.folder).cloned().collect();
         let mut at = self.against.as_ref().and_then(|a| cars.iter().position(|c| c.folder == *a)).map_or(0, |i| i + 1);

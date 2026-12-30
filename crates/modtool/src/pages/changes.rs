@@ -12,9 +12,9 @@ use crate::win;
 use eframe::egui::{Align, Frame, Label, Layout, Margin, RichText, ScrollArea, Stroke, Ui};
 use hp2::edits::{self, Place, TextId};
 use hp2::history::{self as hist, Version, base_name};
-use hp2::screens::Val;
-use hp2::stage::Edit;
-use hp2::line;
+use hp2::screens::{self, Val};
+use hp2::stage::{self, Edit};
+use hp2::{hudmap, line, mapcolour};
 use std::collections::{BTreeMap, BTreeSet};
 use std::sync::Arc;
 
@@ -76,7 +76,7 @@ impl ChangesPage {
             }).collect();
             (self.turn, self.shown) = (core.turn, 0);
         }
-        let key = number((&words, &self.open, crate::lang::russian()));
+        let key = number((&words, &self.open, crate::lang::now().code));
         if self.shown != key {
             let kept = self.picked().map(|(f, v)| (f.rel.clone(), v.map(|v| v.path.clone())));
             let words = words.trim().to_uppercase();
@@ -258,6 +258,11 @@ pub fn place(core: &mut Core, e: &Edit) -> Option<Go> {
         (Page::Pictures, "pictures") => Some(Go::Pictures(rel, (!third.is_empty()).then_some(third))),
         (Page::Pictures, _) => Some(Go::Pictures(rel, None)),
         (Page::Texts, _) => core.stage.value_of::<BTreeMap<TextId, String>>(&e.key).and_then(|v| v.keys().next().map(|k| Go::Text(k.1))),
+        // (the minimap: the screen it is drawn on)
+        (Page::Screens, "mapcolour") => {
+            let all = stage::read(&core.path(mapcolour::HUD)).and_then(|b| screens::read_screens(&b)).unwrap_or_default();
+            all.iter().position(|s| hudmap::goes_low(s.hash)).map(|k| Go::Screen(mapcolour::HUD.into(), k, None))
+        }
         (Page::Screens, _) => core.stage.value_of::<BTreeMap<Place, Val>>(&e.key).and_then(|v| v.keys().next().map(|k| Go::Screen(of.clone(), k.0, Some(k.1))))
             .or(Some(Go::Screen(of, 0, None))),
         (Page::Models, _) => Some(Go::Things(rel)),

@@ -1,0 +1,69 @@
+Das NFSHP2 Mod Tool ändert Autos, Strecken, Modelle, Bilder, Texte, Menüs, Sounds und Filme von Need for Speed: Hot Pursuit 2. Es arbeitet mit den Dateien eines installierten Spiels: mit dem Ordner data\ des PC-Ports oder mit einem Disc-Image, das es selbst entpackt.
+
+SO FUNKTIONIERT ES
+Was geändert wird, wartet in der Leiste unten im Fenster: „Nicht gespeichert: Lackierung 2 von BMW M5, Physik von Lotus Elise“. Ins Spiel kommt nichts, bevor „Im Spiel speichern“ gedrückt wird; dann wird alles geschrieben oder, wenn etwas im Weg ist, gar nichts. „Änderungen verwerfen“ lässt fallen, was wartet. Vor dem Speichern lässt sich beliebig zwischen den Seiten wechseln und mehreres ändern. Nur das Installieren und Entfernen einer Mod und „Alle Originale wiederherstellen…“ wirken nach einer Rückfrage sofort.
+Wird eine Datei zum ersten Mal geändert, bleibt das Original als <Datei>.orig daneben liegen, und „Original wiederherstellen“ holt es zurück. Jedes spätere Speichern bewahrt außerdem die ersetzte Version auf (die neuesten 5 jeder Datei); sie stehen auf der Seite „Meine Änderungen“.
+In den Listen kennzeichnet ●, was vom Original abweicht.
+
+DAS SPIEL
+Das Programm findet das Spiel dort, wo das Setup des Ports es installiert hat. Wenn nicht: unten im Seitenmenü auf „Ändern…“ drücken und den Ordner mit speed.exe wählen. „Neu laden“ liest das Spiel neu ein. „Disc-Image öffnen“ (Ctrl+K, oder auf der ersten Seite, wenn kein Spiel geöffnet ist) entpackt eine .iso jeder Region einmal in einen Ordner daneben.
+
+DAS FENSTER
+Im Seitenmenü stehen die Bereiche; die Tabs unter dem Titel sind die Seiten eines Bereichs. Ctrl+PgUp und Ctrl+PgDn gehen alle durch, Ctrl+B klappt das Menü ein.
+    Suche (Ctrl+K) findet ein Auto, eine Strecke, ein Bild, einen Sound, ein Modell, eine Menüdatei, einen Film oder einen Befehl über einen Teil des Namens. Filter (Ctrl+F) grenzt die Liste der Seite ein.
+    Dateien lassen sich ins Fenster ziehen: ein Modell (OBJ), Bilder (PNG), Sounds, Musik, ein Video, Werte eines Autos (JSON), eine Texttabelle (TSV), eine Mod (.hp2mod), ein Disc-Image (.iso) oder ein Spielordner. Sie gehen an das Auto, die Strecke oder die Datei, die gerade zu sehen ist.
+    Einstellungen (das Zahnrad): Sprache, Design, Akzentfarbe, Textgröße, Darstellung der Vorschau, Bildeditor, Modus (PS2 oder PC-Port) und alle Dateien des Spiels.
+    Log zeigt alles, was das Programm getan hat.
+
+AUTOS
+Rennwagen, Polizei und Verkehr sind die drei Listen. Die Tabs eines Autos:
+    Lackierungen: Ein Klick auf eine Nummer unter dem Auto zeigt diese Lackierung daran. „Im Bildeditor bearbeiten“ öffnet sie im eigenen Programm, und jedes Speichern dort kommt von selbst zurück. „Aus einer Datei holen…“ nimmt ein beliebiges Bild und skaliert es auf die Größe der Lackierung; „Als PNG speichern…“ gibt die Datei aus. „Alle Bilder dieses Autos…“ enthält seine Lichter, Embleme und den Rest.
+    Farbe: der Lack der gezeigten Lackierung. Zur Wahl stehen die Farben, die der Polizeifunk nennen kann, oder mit einem Klick auf das große Quadrat jede andere. Eine eigene Farbe nennt die Polizei nicht, nur das Auto. Embleme, Lichter und Scheiben bleiben, wie sie sind. „Glanz“ bestimmt, wie der Lack glitzert; „Standard“ nimmt, was das Spiel für eine solche Farbe hat. Das + hinter den Lackierungen gibt einem Rennwagen oder seiner NFS Edition eine weitere Farbe, bis zu 10: Sie ist in der Autoauswahl wählbar, und auch die Gegner fahren mit ihr. Die letzten Lackierungen fügt der PC-Port hinzu: weitere Farben für zehn Autos und die NFS Editions von BMW M5 und Z8; auch sie lassen sich umlackieren und bearbeiten. Eine solche Lackierung und eine, die nicht im Spiel ist, lassen sich mit dem Knopf darunter zu den eigenen Farben des Autos kopieren.
+    Modell: „Als OBJ speichern…“, in Blender oder einem anderen 3D-Programm ändern, dann „Modell ersetzen…“ mit derselben Datei. Jede Form ist erlaubt; die Teile finden ihren Platz über ihre Namen, also die Namen der Objekte und Materialien beibehalten. In Blender mit Up Z, Forward Y importieren und exportieren. „Jetzt“ und „Original“ vergleichen beide. Von weiter weg zeichnet das Spiel einfachere Karosserien (Detailstufe B, C, D): einfachere Kopien unter diesen Namen in die OBJ legen oder sie vom Programm aus der neuen Karosserie machen lassen, wenn es danach fragt. „Details: Teile des Autos“ öffnet die Liste der Teile.
+    Physik: Gewicht, Leistung, Haftung, Bremsen, Gänge und so weiter; ein Wert gilt, sobald Enter gedrückt oder das Feld verlassen wird. Leistung und Haftung sind Vielfache des Originals. „Alle Werte zeigen“ öffnet die ganze Liste. Die HP-Version ist der schnellere Zwilling des Autos. „Vergleichen mit“ stellt die Werte eines anderen Autos daneben. Die Werte lassen sich in einer Datei speichern und aus einer holen.
+    Sound: die Sounds des Motors zum Anhören, Speichern und Ersetzen. Manche Autos teilen sich einen Satz: Die Seite weist darauf hin.
+    In Menüs: Name und Werte in der Autoauswahl, in jeder Sprache. Das sind nur Worte.
+„Ganzes Auto wiederherstellen“ setzt all das für dieses eine Auto zurück.
+
+AUS UNDERGROUND
+Setzt ein Auto aus dem ersten Need for Speed Underground (PC) an die Stelle eines Autos im Spiel. Einmal den Ordner von Underground wählen, dann ein Auto in der Leiste, das Auto, das es ersetzt, und was mitkommt: Räder, Lichter, Motorsound, Name und Emblem, Physik, Werte in den Menüs. „Ins Spiel einsetzen“ dauert einen Moment, und das Ergebnis wartet wie jede Änderung in der Leiste. Der BMW M5 ist der sicherste Platz. Hupe, Scheibenwischer und Schadensspuren bleiben die des alten Autos.
+
+STRECKEN
+In der Liste steht jede Strecke mit ihrem Namen; die Karte zeigt ihre Routen.
+    „In 3D öffnen“ zeigt die ganze Strecke in vier Ansichten zugleich; ein Doppelklick vergrößert eine davon. „Oben“ ist eine Karte: Ziehen verschiebt, das Mausrad zoomt, ein Rechtsklick platziert den Fahrer. „Frei“ fliegt über die Strecke: links ziehen dreht, W A S D Q E fliegen, Shift ist schneller. „Fahrer“ blickt vom Fahrersitz; mit „Auf Kollision fahren“ geht die Fahrt über den eigenen Boden der Strecke (W Gas, S Bremse, A D lenken).
+    Szene, Kollision, Routen und Markierungen bestimmen, was eine Ansicht zeigt: die Kollision nach Art des Bodens, die Routen und Fahrlinien der Computerautos, Startaufstellungen, Startlinien, Zwischenzeiten und Wiederholungskameras. Ein Klick sagt, was dort ist; „Messen“ ist ein Lineal. „OBJ exportieren“ speichert dort die Kollision, die Routen und die Kamerawege.
+    „Teile ersetzen…“ übernimmt die Teile, die in einer OBJ sind. Die Autos fahren weiter auf dem alten Boden, die Straße also nur wenig verschieben.
+    „Bilder“ sind die Bilder der Strecke.
+
+PERSONEN & DINGE
+Die übrigen Modelle: Podest, Abdeckplane und kleine Strecken der Menüs, Nagelband, Fass, Rakete und Markierungen der Rennen, Fahrer und Polizisten sowie die Armaturenbretter der Cockpit-Ansicht. Sie lassen sich in 3D ansehen, als OBJ speichern und aus einer OBJ zurückholen.
+
+TEXTE & MENÜS
+    Texte: jede Zeile in den sechs Sprachen des Spiels; ein Doppelklick bearbeitet sie. „Tabelle speichern…“ und „Tabelle übernehmen…“ sind für viele Zeilen auf einmal. Angezeigt werden nur die Buchstaben der Spielschrift. Auch die eigenen Texte des Ports sind zu sehen, aber hier nicht zu ändern.
+    Menüseiten: jede Seite, wie das Spiel sie zeichnet. Ein Objekt ziehen oder rechts Position, Größe, Farbe, Text oder Bild ändern. Das HUD eines Rennens liegt in INGAMEB.BUN; seine Minikarte zeichnet der Code des Spiels, deshalb ist sie dort zu sehen, aber nicht zu verschieben. Ihre Farben sind rechts: Straße und Untergrund ändern sich auf allen Strecken zugleich, auch auf der PS2, die Markierungen nur im PC-Port, ab Version 0.21. Das Quadrat neben einer Farbe öffnet eine Palette.
+    Bilder: alle Bilder der Menüs und der anderen gemeinsamen Dateien.
+
+BILDER
+Kacheln oder Liste. Ein Klick auf die Vorschau öffnet das Bild groß: Das Mausrad zoomt, A zeigt die Transparenz, und ein geändertes Bild lässt sich mit dem Original vergleichen.
+    Eine PNG ersetzt das Bild mit ihrem Namen. Hat sie eine andere Größe, fragt das Programm: Das Bild kann die neue Größe bekommen und eines mit 16 Farben auch 256. Im PS2-Modus hat das Spiel wenig Speicher (etwa 5 MB frei für alle Autos eines Rennens), Bilder also nur so groß wie nötig machen. Am größten sind 1024 x 1024 mit 16 Farben oder 1024 x 512 mit 256.
+    Im PC-Port-Modus kommt ein größeres Bild der Menüs oder des HUD nach data\replace: Das des Spiels bleibt, und der Port zeichnet das neue an seiner Stelle, schärfer und gleich groß. „Original wiederherstellen“ nimmt es wieder heraus.
+
+SOUND & FILME
+    Musik: die Jukebox. „Musik hinzufügen…“ nimmt WAV, MP3, OGG, FLAC oder AIFF, auch mehrere auf einmal; die Namen kommen aus den Tags der Dateien. „Name und Einsatz…“ legt Interpret, Titel, Album, Genre und Modus fest: Rennen, Verfolgungen, Menüs oder immer. Das Spiel hat Platz für 6 Genres, 20 Songs pro Genre und 32 insgesamt; der PC-Port hat keine solche Grenze.
+    Sounds: Effekte und Sprache. „Abspielen“ und „Original abspielen“ vergleichen sie; ein Klick in eine Wellenform spielt ab dieser Stelle. „Alle Sounds speichern…“ und „Alle Sounds holen…“ arbeiten mit dem ganzen Spiel auf einmal. „BAN & DAT neu schreiben…“ setzt die Sprache aus einem Ordner mit WAVs neu zusammen, jede in ihrer eigenen Länge. Ein Sound, der seit dem Speichern unverändert ist, wird übersprungen.
+    Filme: einen abspielen, als AVI speichern oder durch ein beliebiges Video samt Ton ersetzen.
+
+ÄNDERUNGEN & MODS
+    Meine Änderungen: was auf das Speichern wartet, und jede im Spiel geänderte Datei mit ihren früheren Versionen. Jede Version lässt sich wiederherstellen.
+    Mods: „Mod installieren…“ setzt eine .hp2mod-Datei ins Spiel ein und sagt vorher, was sie ändert. „Mod entfernen…“ gibt zurück, was vorher da war. Zwei Mods dürfen dieselbe Datei ändern: Die Änderungen beider kommen hinein (Lackierungen verschiedener Autos, Werte, Texte), und wo beide dasselbe geändert haben, gilt die spätere. Rechts entsteht eine Mod aus den eigenen Änderungen: einen Namen geben und Dateien weglassen, die nicht hineinsollen.
+    Disc-Image: ein PS2-Disc-Image mit allen gespeicherten Änderungen, für PCSX2, OPL oder eine gebrannte Disc. Dafür ist das Original-Image nötig, das nur gelesen wird.
+
+PS2 ODER PC-PORT
+Der Modus in den Einstellungen sagt, wofür die Mod gedacht ist. Das Programm warnt, wenn die Dateien des Spiels den vorhandenen Platz überschreiten, und ein Streifen über der Statuszeile zeigt, wie voll es ist.
+    PS2: der Speicher der Konsole, Bilder bis 1024 Pixel Kantenlänge, 32 Songs in der Jukebox.
+    PC-Port: 128 MB für das ganze Spiel (Port 0.20 und neuer), Bilder bis 2048 Pixel Kantenlänge, beliebig viele Songs. Eine so erstellte Mod funktioniert auf einer PS2 vielleicht nicht.
+Was das Spiel selbst nicht verträgt, wird in beiden Fällen abgelehnt.
+
+AUF DER BEFEHLSZEILE
+    ModTool.exe [Spielordner]     das Fenster
+    ModTool.exe --help            dieselbe Arbeit ohne Fenster: Autos, Bilder, Sounds, Disc-Images

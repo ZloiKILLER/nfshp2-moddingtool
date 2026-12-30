@@ -8,7 +8,7 @@
 //! the PS2's 28.7 MB heap and 100 MB past it, pcplatform.cpp, memory_128 in hp2.ini). It keeps the PS2's 2 MB of sound memory
 //! and the game's own texture memory manager: an issue's `port` says that the port has that limit too.
 
-use crate::assets::{CAR_TEXTURE_FILES, CAR_TEXTURES};
+use crate::assets::{CAR_TEXTURE_FILES, CAR_TEXTURES, GLOBALB};
 use crate::history::{orig, rel_to, under};
 use crate::sound::{self, MUSIC};
 use crate::stage::{self, Stamp};
@@ -216,12 +216,13 @@ fn music_issues(data: &Path, names: Option<&[String]>) -> Res<Vec<Issue>> {
 
 // ---- the cars ------------------------------------------------------------------------------------------------------------------
 
-/// What the cars' files grew by, the most first: every car's GEOMETRY.geo and the shared CARS/TEXTURES.tex.
+/// What the cars' files grew by, the most first: every car's GEOMETRY.geo, the shared CARS/TEXTURES.tex, and GLOBALB, where the
+/// colours added to cars are (the game has it in memory whole).
 fn cars_grown(data: &Path) -> Vec<(String, u64)> {
     let top = data.join("CARS");
     let mut folders = stage::listdir(&top).unwrap_or_default();
     folders.sort_by_key(|n| n.to_uppercase());
-    let files = folders.iter().map(|c| top.join(c).join("GEOMETRY.geo")).chain([under(data, CAR_TEXTURES)]);
+    let files = folders.iter().map(|c| top.join(c).join("GEOMETRY.geo")).chain([CAR_TEXTURES, GLOBALB].map(|f| under(data, f)));
     let mut out: Vec<(String, u64)> = files.filter(|p| stage::exists(p) && stage::changed(p)).map(|p| (rel_to(&p, data), grown(&p)))
         .filter(|g| g.1 > 0).collect();
     out.sort_by_key(|g| std::cmp::Reverse(g.1));

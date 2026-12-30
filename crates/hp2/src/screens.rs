@@ -21,6 +21,7 @@ use rustc_hash::FxHashMap;
 use crate::assets::Pictures;
 use crate::chunk::*;
 use crate::history::under;
+use crate::hudmap::Map;
 use crate::pic::{Filter, Pic};
 use crate::text::{self, LANGUAGES};
 use crate::{Fault, Res, bail, fault, stage};
@@ -36,7 +37,9 @@ pub const FILES: [&str; 3] = ["FRONTEND/FRONTB.BUN", "GLOBAL/GLOBALB.BUN", "GLOB
 pub const PICTURE_FILES: [&str; 6] =
     ["FRONTEND/FRONTB.BUN", "GLOBAL/GLOBALB.BUN", "GLOBAL/INGAMEB.BUN", "FRONTEND/TSELECT.tex", "GLOBAL/DYNTEX.tex", "GLOBAL/HUDTEX.tex"];
 
-const NAMES: [(u32, &str); 50] = [
+const NAMES: [(u32, &str); 53] = [
+    // (the HUD of a race: for one player, and of each of two)
+    (0xf1f1f8e5, "HUD"), (0xa8eb7af0, "HUD_PLAYER_1"), (0x6283be92, "HUD_PLAYER_2"),
     (0xae0f8aa1, "NEW_MAIN_MENU"), (0x5b35f533, "COPS_ON_MODE_SELECT"), (0x033e7771, "COPS_OFF_MODE_SELECT"), (0xb5074ab4, "SELECT_CAR"),
     (0x15417b53, "SELECT_TRACK"), (0x2d62cfe2, "CHALLENGE"), (0xb5761d00, "TITLE_SCREEN"), (0x95ad096b, "OPTIONS"), (0x8bc68340, "DISPLAY_OPTIONS"),
     (0xe116761c, "AUDIO_OPTIONS"), (0x617a4e0a, "USERNAME_OPTIONS"), (0x632b068e, "LANGUAGE_OPTIONS"), (0x8bd5060b, "JOYSTICK_PRECONFIG"),
@@ -373,6 +376,10 @@ fn drawn(screen: &Screen, hidden: bool) -> Vec<usize> {
     all.sort_by_key(|k| order.iter().position(|l| *l == screen.objects[*k].layer).unwrap_or(99));
     all
 }
+/// The map on the HUD lies over it.
+fn under_map(o: &Object) -> bool {
+    matches!(o.layer, 15 | 20..=24)
+}
 /// A colour word as factors: 0x80 is 1.
 fn factors(c: u32) -> [f32; 4] {
     c.to_le_bytes().map(|b| (b as f64 / 128.0) as f32)
@@ -397,12 +404,22 @@ fn cut(p: &Pic, x: (f64, f64), y: (f64, f64), k: [f32; 4]) -> Option<Pic> {
 /// The screen at 640 x 480 times scale: the pictures with their places in the texture and their first corner's colour, the
 /// texts with the game's fonts. Rotation and what the game's code moves are not drawn.
 pub fn render(screen: &Screen, lib: &Library, scale: f64, hidden: bool) -> Pic {
+    render_with(screen, lib, scale, hidden, None)
+}
+/// The same with the map the game's code draws on the HUD: over the layers 24..20 and 15, under the rest.
+pub fn render_with(screen: &Screen, lib: &Library, scale: f64, hidden: bool, mut map: Option<&Map>) -> Pic {
     let mut canvas = Pic::plain((640.0 * scale) as usize, (480.0 * scale) as usize, [0, 0, 0, 255]);
     for o in drawn(screen, hidden).into_iter().map(|k| &screen.objects[k]) {
+        if !under_map(o) && let Some(m) = map.take() {
+            m.draw(&mut canvas, lib, scale);
+        }
         match &o.shown {
             Shown::Picture { texture, colours, uvs } => _ = draw_picture(&mut canvas, o, lib, scale, *texture, colours[0], uvs),
             Shown::Text { font, format, colour, .. } => _ = draw_text(&mut canvas, o, lib, scale, *font, *format, *colour),
         }
+    }
+    if let Some(m) = map {
+        m.draw(&mut canvas, lib, scale);
     }
     canvas
 }

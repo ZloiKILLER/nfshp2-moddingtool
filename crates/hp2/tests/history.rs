@@ -217,6 +217,46 @@ fn a_package_made_here_brings_the_changes_into_another_game() {
     assert_eq!(hist::changed_since(&h.data, &rec).unwrap(), [TEX]);
 }
 
+/// 32 files of the disc lie elsewhere in the games installed before their names were known: a mod finds them either way.
+#[test]
+fn a_mod_finds_the_files_whose_names_were_not_known() {
+    let places = [("38aae9f9", "SOUND/unnamed_38aae9f9.MSB", "SOUND/NEWETESTAROSA.MSB"), ("38aae9ff", "SOUND/unnamed_38aae9f9.MSH", "SOUND/NEWETESTAROSA.MSH"),
+                  ("cea9f930", "SOUND/SPEECH/unnamed_cea9f930.table", "SOUND/SPEECH/HOTPURSUIT2PS2.NAM"),
+                  ("5d50ec33", "MOVIES/unnamed/5d50ec33.avi", "MOVIES/LARGEWORLDDEMOEVENT256.AVI"),
+                  ("74bf07b7", "REPLAY/DEMO/william_74bf07b7.replay", "REPLAY/DEMODISC/BLACKSPIDER.replay")];
+    let of = |new: bool| {
+        let g = Game::new();
+        let rel = |p: &(&str, &'static str, &'static str)| if new { p.2 } else { p.1 };
+        places.iter().for_each(|p| g.put(rel(p), format!("disc {}", p.0).as_bytes()));
+        let index: String = places.iter().map(|p| format!("{} {}\n", p.0, rel(p))).collect();
+        g.put("index.txt", format!("00000001 {TEX}\n{index}").as_bytes());
+        (g, places.map(|p| rel(&p)))
+    };
+    for new in [false, true] {
+        let ((made, theirs), (g, ours)) = (of(new), of(!new));
+        // the mod: each of the files changed, and one the disc never had, which the index names
+        theirs.iter().for_each(|rel| made.save(rel, format!("mod {rel}").as_bytes()).unwrap());
+        made.save("SOUND/NEW.MSH", b"bank").unwrap();
+        made.save("index.txt", format!("{}0000abcd SOUND/NEW.MSH\n", made.text("index.txt")).as_bytes()).unwrap();
+        let out = g.root().join("mod.hp2mod");
+        hist::make_package(&made.data, &out, &changed(&made), &hist::About { name: "mod".into(), ..Default::default() }, &mut |_, _| true).unwrap();
+        let index = g.text("index.txt");
+        let look = hist::look_package(&g.data, &out).unwrap().1;
+        assert!(ours.iter().all(|rel| look.contains(&(rel.to_string(), State::OverOriginal))), "{look:?}");
+        let id = hist::install(&g.data, &out, &mut |_| {}).unwrap().id;
+        for (a, b) in ours.iter().zip(&theirs) {
+            assert_eq!((g.text(a), g.text(b)), (format!("mod {b}"), "-".into()));
+        }
+        // the index stays this game's, with the mod's own line
+        assert_eq!(g.text("index.txt"), format!("{index}0000abcd SOUND/NEW.MSH\n"));
+        assert!(hist::changed_since(&g.data, &hist::installed(&g.data)[0]).unwrap().is_empty());
+        remove(&g, &id);
+        assert!(changed(&g).is_empty() && g.text("index.txt") == index);
+        assert!(places.iter().zip(&ours).all(|(p, rel)| g.text(rel) == format!("disc {}", p.0)));
+        assert_eq!(g.text("SOUND/NEW.MSH"), "-");
+    }
+}
+
 #[test]
 fn a_damaged_list_of_mods_is_kept_aside() {
     let g = Game::new();

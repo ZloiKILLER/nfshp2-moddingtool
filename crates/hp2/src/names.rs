@@ -14,7 +14,7 @@ use crate::history::{rel_to, under};
 use crate::stage::{self, Bytes};
 use crate::stats::{self, Spec, Stats};
 use crate::text::{self, LANGUAGES, LangFile};
-use crate::{Line, Res, line, tex, track};
+use crate::{colour, Line, Res, extra, line, tex, track};
 
 #[derive(Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Debug)]
 pub enum Group {
@@ -145,11 +145,22 @@ pub fn changed(data: &Path, all: &[Car]) -> Res<BTreeMap<String, BTreeSet<What>>
         let (now, was) = (signs(&now, &ups), signs(&was, &ups));
         all.iter().zip(&ups).filter(|(_, u)| now.get(u) != was.get(u)).for_each(|(c, _)| say(&c.folder, What::Pictures));
     }
+    let port = extra::of(data);
+    for c in &port.colours {
+        if !port.back(data, c)?.is_empty() {
+            all.iter().filter(|a| a.folder.eq_ignore_ascii_case(&c.model)).for_each(|a| say(&a.folder, What::Pictures));
+        }
+    }
     let globalb = under(data, GLOBALB);
     if let Some((now, was)) = both(&globalb)? {
-        let by_name = |b: &[u8]| -> Res<FxHashMap<String, Vec<u8>>> { Ok(car::records(b)?.into_iter().map(|r| (r.name(), r.raw)).collect()) };
-        let (now, was) = (by_name(&now)?, by_name(&was)?);
-        all.iter().filter(|c| c.types.iter().any(|t| now.get(t) != was.get(t))).for_each(|c| say(&c.folder, What::Physics));
+        // (the numbers of its colours in a car type's record are no physics)
+        let by_name = |b: &[u8]| -> Res<FxHashMap<String, Vec<u8>>> {
+            Ok(car::records(b)?.into_iter().map(|r| (r.name(), [&r.raw[..229], &r.raw[230..1348], &r.raw[1358..]].concat())).collect())
+        };
+        let (rec_now, rec_was) = (by_name(&now)?, by_name(&was)?);
+        all.iter().filter(|c| c.types.iter().any(|t| rec_now.get(t) != rec_was.get(t))).for_each(|c| say(&c.folder, What::Physics));
+        let (now, was) = (colour::signs(&now)?, colour::signs(&was)?);
+        all.iter().filter(|c| c.types.iter().any(|t| now.get(t) != was.get(t))).for_each(|c| say(&c.folder, What::Pictures));
     }
     let rows = stats::spec_rows(data)?;
     let mut diff = BTreeSet::new();

@@ -18,6 +18,7 @@ The side menu has the sections; the tabs under the title are a section's pages. 
 CARS
 Racing, Police and Traffic are the three lists. A car's tabs:
     Skins: click a number under the car to see that skin on it. Edit in an image editor opens it in your program, and every save there comes back by itself. Take from a file… takes any picture and scales it to the skin's size; Save as PNG… gives you the file. All pictures of this car… has its lights, badges and the rest.
+    Colour: the paint of the skin in view. Take one of the colours the police radio can name, or any other by a click on the large square. The police do not name a colour of your own, only the car. Badges, lamps and glass stay as they are. Shine is how it glitters; Auto takes what the game has for such a colour. The + after the skins adds one more colour to a racing car or its NFS Edition, up to 10: you choose it in the car select, and the rivals drive in it too. The last skins are what the PC port adds: more colours for ten cars, and the NFS Editions of the BMW M5 and Z8; they can be repainted and edited too. Such a skin, and one that is not in the game, can be copied to the car's own colours by the button under it.
     Model: Save as OBJ…, change it in Blender or another 3D program, then Replace the model… with the same file. Any shape is taken; parts go to the parts of their names, so keep the names of objects and materials. In Blender import and export with Up Z, Forward Y. Now and Original compare the two. The game draws simpler bodies from further away (detail B, C, D): put simpler copies into the OBJ under those names, or let the program make them of your body when it asks. Details: the car's parts opens their list.
     Physics: weight, power, grip, brakes, gears and so on; a number is taken when you press Enter or leave the field. Power and grip are times the original. Show every number opens the whole list. HP version is the car's faster twin. Compare with puts another car's numbers beside. The numbers can be saved to a file and taken from one.
     Sound: the engine's sounds, to hear, save and replace. Some cars share one set: the page says so.
@@ -39,7 +40,7 @@ The other models: the menus' platform, car cover and small tracks, the race's sp
 
 TEXTS & MENUS
     Texts: every line in the game's six languages; double-click to edit. Save as a table… and Take a table… are for many lines at once. Only the letters in the game's font can be shown. The port's own texts are shown too, but not changed here.
-    Menu screens: each screen as the game draws it. Drag an object, or change its place, size, colour, text or picture on the right.
+    Menu screens: each screen as the game draws it. Drag an object, or change its place, size, colour, text or picture on the right. The HUD of a race is in INGAMEB.BUN; the game's own code draws its minimap, so it is shown there but cannot be moved. Its colours are on the right: the road and the ground change on every track at once, on the PS2 too, and the marks in the PC port only, from version 0.21. The square beside a colour opens a palette.
     Pictures: every picture of the menus and the other shared files.
 
 PICTURES

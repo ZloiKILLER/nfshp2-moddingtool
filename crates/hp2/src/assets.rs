@@ -20,6 +20,7 @@ use crate::stage::{self, Bytes};
 use crate::tex::{self, Texture};
 use crate::track::{self, Track};
 use crate::vec3::{V3, bounds};
+use crate::extra::{self, Extra};
 use crate::{Line, Res, bail, collide, fault, limits, line, screens};
 
 pub const CAR_TEXTURES: &str = "CARS/TEXTURES.tex";
@@ -71,6 +72,9 @@ pub fn car_folders(data: &Path) -> Vec<String> {
 
 // ---- the pictures things draw with ---------------------------------------------------------------------------------------
 
+/// The place of the port's own pictures among the packs.
+const PORT: usize = usize::MAX;
+
 /// The textures of some packs, found by hash and by name.
 #[derive(Clone, Default)]
 pub struct Pictures {
@@ -79,6 +83,8 @@ pub struct Pictures {
     pub names: Names,
     /// By the names in capitals.
     pub hashes: Hashes,
+    /// The cars of the PC port that is beside the game's files, whose pictures no file has (extra.rs); and that data folder.
+    port: (PathBuf, Arc<Extra>),
     /// Those decoded already.
     seen: Arc<Mutex<FxHashMap<u32, Option<Arc<Pic>>>>>,
 }
@@ -113,6 +119,12 @@ impl Pictures {
     }
     pub fn of_cars_with(data: &Path, other: &FxHashMap<String, Bytes>) -> Res<Pictures> {
         let mut out = Pictures::read(data, &CAR_TEXTURE_FILES.map(String::from), other)?;
+        out.port = (data.into(), extra::of(data));
+        for (k, t) in out.port.1.textures.iter().enumerate() {
+            out.by_hash.entry(t.hash).or_insert((PORT, k));
+            out.names.entry(t.hash).or_insert_with(|| t.name.clone());
+            out.hashes.entry(t.name.to_uppercase()).or_insert(t.hash);
+        }
         for (h, n) in slot_names(&car_folders(data)) {
             // (also the whole name of a pack entry cut at 23 characters)
             if out.names.get(&h).is_none_or(|was| n.starts_with(was) && n.len() > was.len()) {
@@ -141,15 +153,19 @@ impl Pictures {
     }
     pub fn get(&self, hash: u32) -> Option<(&Texture, &Bytes)> {
         let (i, k) = *self.by_hash.get(&hash)?;
-        Some((&self.packs[i].2[k], &self.packs[i].1))
+        let (textures, buf) = if i == PORT { (&self.port.1.textures, &self.port.1.pack) } else { (&self.packs[i].2, &self.packs[i].1) };
+        Some((&textures[k], buf))
     }
-    /// A texture's picture; one that borrows its pixels shows its parent's.
+    /// A texture's picture; one that borrows its pixels shows its parent's, in its own palette when it has one.
     pub fn picture(&self, hash: u32) -> Option<Pic> {
         let (mut t, mut buf) = self.get(hash)?;
-        if let Some(p) = Some(t.parent).filter(|p| *p != 0).and_then(|p| self.get(p)) {
+        if self.by_hash[&hash].0 == PORT {
+            return self.port.1.picture(&self.port.0, &t.name);
+        }
+        if let Some(p) = Some(t.parent).filter(|p| *p != 0 && t.palette_size == 0).and_then(|p| self.get(p)) {
             (t, buf) = p;
         }
-        tex::decode(t, buf)
+        tex::shown(t, buf, 0)
     }
     /// The same, decoded once and kept.
     pub fn shared(&self, hash: u32) -> Option<Arc<Pic>> {
@@ -163,8 +179,16 @@ impl Pictures {
     pub fn slot(&self, label: &str, car: &str) -> Option<&Texture> {
         slot_pictures(label, &car.to_uppercase()).iter().find_map(|n| self.get(bhash(n))).map(|t| t.0)
     }
+    /// The skins the game has of a car.
     pub fn skins(&self, car: &str) -> Vec<i32> {
-        car::skins(car, self.names.values())
+        let port = self.port_skins(car);
+        car::skins(car, self.names.values()).into_iter().filter(|k| !port.contains(k)).collect()
+    }
+    /// Those the port adds on that model.
+    pub fn port_skins(&self, car: &str) -> Vec<i32> {
+        let port = &self.port.1;
+        let own = |c: &&extra::Colour| self.hashes.get(&c.pictures()[0]).and_then(|h| self.by_hash.get(h)).is_some_and(|at| at.0 == PORT);
+        port.of_model(car).filter(own).map(|c| c.number).collect()
     }
     fn name_of(&self, t: &Texture) -> String {
         self.names.get(&t.hash).unwrap_or(&t.name).clone()
@@ -224,6 +248,7 @@ pub enum Skins {
     /// The car's own first one.
     #[default]
     Default,
+    /// Of the game's own files.
     All,
     These(Vec<i32>),
 }
@@ -252,10 +277,14 @@ pub fn export_car(data: &Path, car: &str, out: &Path, how: &CarExport, log: &mut
     let pics = Pictures::of_cars(data)?;
     let ctype = car_type_of(data, &car)?;
     let out = out.join(&car);
-    let have = pics.skins(&car);
+    let mut have = pics.skins(&car);
     let own = ctype.as_ref().map_or(1, CarType::default_skin);
     let mut skins = match &how.skins {
         Skins::All => have.clone(),
+        Skins::These(s) if s.iter().any(|k| pics.port_skins(&car).contains(k)) => {
+            have.extend(pics.port_skins(&car));
+            s.clone()
+        }
         Skins::These(s) if !s.is_empty() => s.clone(),
         _ if have.contains(&own) => vec![own],
         _ => have.iter().take(1).copied().collect(),
@@ -298,10 +327,10 @@ pub fn export_car(data: &Path, car: &str, out: &Path, how: &CarExport, log: &mut
         fs::create_dir_all(&dir)?;
         // the textures the parts draw with, and the car's others (skins, the damaged lights and windows)
         let (shown, mine) = (shown.into_inner(), [format!("{car}_"), format!("{car}HP_")]);
-        for &(i, k) in pics.by_hash.values() {
-            let t = &pics.packs[i].2[k];
+        for (h, &(i, _)) in &pics.by_hash {
+            let t = pics.get(*h).unwrap().0;
             let up = t.name.to_uppercase();
-            if shown.contains(&t.hash) || mine.iter().any(|m| up.starts_with(m)) {
+            if shown.contains(&t.hash) || i != PORT && mine.iter().any(|m| up.starts_with(m)) {
                 if let Some(p) = pics.picture(t.hash) {
                     p.write_png(&dir.join(format!("{}.png", pics.name_of(t))))?;
                     n += 1;

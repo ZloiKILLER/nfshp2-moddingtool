@@ -45,6 +45,41 @@ fn every_file_is_known_for_what_it_is() {
     assert_eq!(sha(&[every.iter().map(|(h, n)| format!("{h:08x} {n}\n")).collect::<String>().as_bytes()]), want.sum);
 }
 
+/// A game installed before 32 of the names were known and one installed since: the same files, said the same of.
+#[test]
+fn a_files_place_says_nothing_new_of_it() {
+    let iso = images().join("Need for Speed - Hot Pursuit 2 (USA).iso");
+    let Some(from) = data().filter(|_| iso.is_file()) else { return };
+    let want: Files = golden("files");
+    let plan = disc::Plan::read(&iso).unwrap();
+    let new: BTreeMap<u32, &str> = plan.entries.iter().map(|e| (e.hash, &e.rel[..])).collect();
+    let sizes: BTreeMap<&str, usize> = want.there.iter().map(|(rel, n)| (&rel[..], *n)).collect();
+    let look = |moved: bool| {
+        let g = Game::new();
+        std::fs::remove_dir_all(&g.data).unwrap();
+        let (mut index, mut by) = (String::new(), BTreeMap::new());
+        for l in want.index.lines() {
+            let (h, rel) = l.split_once(' ').unwrap();
+            let h = u32::from_str_radix(h, 16).unwrap();
+            let to = if moved { new[&h] } else { rel };
+            g.put(to, &vec![b'.'; sizes.get(rel).copied().unwrap_or(1)]);
+            index += &format!("{h:08x} {to}\n");
+            by.insert(to.to_string(), h);
+        }
+        for rel in ["SLUS_203.62", "GLOBAL/GLOBALB.BUN"] {
+            g.put(rel, &original(&from, rel));
+        }
+        g.put("index.txt", index.as_bytes());
+        files::survey(&g.data).unwrap().into_iter()
+            .filter_map(|e| Some((*by.get(&e.rel)?, (e.status().to_string(), e.kind.to_string(), e.page.to_string(), e.real.unwrap_or(e.rel).to_uppercase()))))
+            .map(|(h, (status, kind, page, name))| (h, (status, kind, page, name.rsplit_once('.').unwrap().0.to_string())))
+            .collect::<BTreeMap<u32, _>>()
+    };
+    let (old, now) = (look(false), look(true));
+    assert!(old.len() == now.len() && old.len() > 340, "{} {}", old.len(), now.len());
+    none_differ("files", old.len(), old.iter().filter(|(h, e)| now[h] != **e).map(|(h, e)| format!("{h:08x} {e:?}\n   is now {:?}", now[h])).collect());
+}
+
 #[derive(Deserialize)]
 struct Unpacked {
     index: String,

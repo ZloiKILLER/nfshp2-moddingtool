@@ -1,0 +1,1357 @@
+Cars	Көліктер
+Textures	Текстуралар
+Physics	Физика
+Tracks	Трассалар
+Models	Модельдер
+Texts & menus	Мәтін мен мәзір
+Texts	Мәтіндер
+Menu screens	Мәзір экрандары
+Sound & movies	Дыбыс пен бейне
+Music	Музыка
+Sounds	Дыбыстар
+Movies	Роликтер
+Underground car	Underground көлігі
+Disc image	Диск кескіні
+All files	Барлық файлдар
+Changes & mods	Өзгеріс пен мод
+Changes	Өзгерістер
+Mod packages	Мод пакеттері
+Collapse menu (Ctrl+B)	Мәзірді жию (Ctrl+B)
+Expand menu (Ctrl+B)	Мәзірді жаю (Ctrl+B)
+Game	Ойын
+(none)	(жоқ)
+Change…	Өзгерту…
+Reload	Жаңарту
+Settings	Баптаулар
+Help	Анықтама
+About	Бағдарлама туралы
+Filter	Сүзгі
+Log ▴	Журнал ▴
+Log ▾	Журнал ▾
+ · %d of %d	 · %d / %d
+%s%s · %d s	%s%s · %d с
+● changed	● өзгертілген
+Save to game	Ойынға сақтау
+Discard changes	Өзгерістерді тастау
+Restore original	Түпнұсқаны қайтару
+ · PS2 only, the port takes more	 · тек PS2, портқа көбірек сыяды
+   … and %d more	   … және тағы %d
+PS2 only: the PC port lifts this limit.	Тек PS2: ДК портында бұл шектеу жоқ.
+THEME	ТАҚЫРЫП
+ACCENT COLOUR	ЕКПІН ТҮСІ
+Amber	Сары
+Blue	Көк
+Green	Жасыл
+Red	Қызыл
+Purple	Күлгін
+Teal	Көкжасыл
+UI SCALE	МАСШТАБ
+LANGUAGE	ТІЛ
+GRAPHICS	ГРАФИКА
+Basic	Қарапайым
+Advanced	Ойындағыдай
+Previews draw as the game does: its lighting, materials and reflections.	Алдын ала қарау ойындағыдай салынады: сол жарық, сол материалдар мен шағылыстар.
+Previews use simple lighting.	Алдын ала қарауда қарапайым жарық қолданылады.
+Off	Өшірулі
+Check now	Тексеру
+Warns when the game's files pass the PS2's memory: picture sizes, sound memory, the jukebox, the cars' memory in a race.	Ойын файлдары PS2 жадына сыймай қалса, ескертеді: суреттердің өлшемі, дыбыс жады, музыкалық автомат, жарыстағы көліктердің жады.
+Close	Жабу
+Limits PS2	PS2 шектеулері
+Nothing is over the PS2's limits.	Барлығы PS2 шектеулеріне сыяды.
+\n• … and %d more (in the log)	\n• … және тағы %d (журналда)
+These are	Мыналар
+Now	Қазір
+ (PS2 only; the port takes it)	 (тек PS2; портқа сыяды)
+%s is %dx%d; the PS2's GS draws at most %d a side	%s өлшемі %dx%d; PS2 приставкасының GS чипі суреттің бір жағын ең көбі %d етіп салады
+%s (%dx%d, %d-bit) is over the game's texture memory for one picture (%d blocks)	%s (%dx%d, %d бит) ойынның бір суретке бөлген текстура жадына сыймайды (%d блок)
+engine bank of %d KB, a race's sound memory has room for %d KB (two players on the largest track)	қозғалтқыш банкі %d КБ, ал жарыстың дыбыс жадында %d КБ орын бар (ең үлкен трассада екі ойыншы)
+grew by %d KB; the 2 MB of sound memory holds the disc's banks with little to spare	%d КБ өсті; 2 МБ дыбыс жадына дискідегі банктер зорға сыяды
+%d genres; the game has room for %d	%d жанр; ойында %d жанрға орын бар
+%d tracks in %s; the game has room for %d a genre	%2$s жанрында %1$d трек; ойында бір жанрға %3$d трек сыяды
+%d tracks; the game has room for %d in all	%d трек; ойында барлығы %d трекке орын бар
+the car files grew by %.1f MB, a race has about %d MB free for all the cars (most: %s)	көлік файлдары %.1f МБ өсті, ал жарыста барлық көлікке шамамен %d МБ ғана бос (ең көбі: %s)
+not checked (%s)	тексерілмеді (%s)
+%.2f MB	%.2f МБ
+%d KB	%d КБ
+%s of %s%s	%s / %s%s
+system	жүйе
+track %s	%s трассасы
+engine %s	%s қозғалтқышы
+Sound memory	Дыбыс жады
+largest track, two players on the two largest engines	ең үлкен трасса және екі ойыншыдағы ең үлкен екі қозғалтқыш
+Jukebox	Музыкалық автомат
+tracks	трек
+blocks	блок
+%d of %d genres, at most %d of %d in a genre	жанр: %d / %d, бір жанрда ең көбі %d / %d
+Car files grown	Көлік файлдарының өсуі
+a race's free memory, about	жарыстағы бос жад, шамамен
+PS2 only: over the GS's %d a side	тек PS2: GS үшін бір жағы %d шегінен асады
+sides up to %d	жақтары ең көбі %d
+largest %s %dx%d, %s	ең үлкені %s %dx%d, %s
+Pictures of %s	%s суреттері
+Pictures	Суреттер
+Menu pictures	Мәзір суреттері
+Select the game folder (the one with speed.exe)	Ойын қалтасын таңдаңыз (speed.exe тұрған қалта)
+SKIN	СКИН
+MODEL	МОДЕЛЬ
+Export OBJ…	OBJ экспорты…
+Engine sound	Қозғалтқыш дыбысы
+PART	БӨЛШЕК
+TRIANGLES	ҮШБҰРЫШТАР
+in the game	ойында
+OBJ for %s	%s үшін OBJ
+Cancel	Бас тарту
+Export %s	Экспорт: %s
+Each part is saved to %s.obj (the file to edit and import back),\nand the assembled car to %s_whole.obj.	Әр бөлшек %s.obj файлына сақталады (өңдеп, қайта импорттайтын файл — осы),\nал жиналған көлік — %s_whole.obj файлына.
+Mesh only (UVs, normals, material names; no textures)	Тек тор (UV, нормальдар, материал атаулары; текстурасыз)
+With textures	Текстуралармен
+Default skin (%d)	Әдепкі скин (%d)
+Selected skins:	Таңдалған скиндер:
+All skins (%d), one folder each	Барлық скиндер (%d), әрқайсысы өз қалтасында
+ (not in game)	 (ойында жоқ)
+Level of detail for the whole car	Бүкіл көліктің детальдау деңгейі
+Export…	Экспорттау…
+File	Файл
+List	Тізім
+Tiles	Плиткалар
+SIZE	ӨЛШЕМІ
+BITS	БИТ
+(no pixels of its own)	(өз пиксельдері жоқ)
+%s · %d x %d · %d bits	%s · %d x %d · %d бит
+same as original	түпнұсқадағыдай
+  (too big for the game: skipped)	  (ойын үшін тым үлкен: өткізіп жіберілді)
+  (over the PS2's 1024 a side)	  (PS2 үшін бір жағы 1024-тен асады)
+Colours	Түстер
+model of %s	%s моделі
+texts: %s	мәтіндер: %s
+menus	мәзір
+bytes	байт
+KB	КБ
+MB	МБ
+GB	ГБ
+Restore all originals…	Барлық түпнұсқаны қайтару…
+CHANGED	ӨЗГЕРТІЛГЕН
+ORIGINAL	ТҮПНҰСҚА
+MOD	МОД
+FILE	ФАЙЛ
+before a save	сақтау алдында
+before a restore	қайтару алдында
+before a mod	мод алдында
+Restore all originals	Барлық түпнұсқаны қайтару
+Name	Атауы
+Author	Авторы
+Version	Нұсқасы
+Description	Сипаттамасы
+NAME	АТАУЫ
+VERSION	НҰСҚАСЫ
+AUTHOR	АВТОРЫ
+INSTALLED	ОРНАТЫЛҒАН
+  by 	  авторы: 
+\n… and %d more	\n… және тағы %d
+\n\nInstall it?	\n\nОрнатылсын ба?
+over a change	өзгеріс үстіне
+over the original	түпнұсқа үстіне
+Power, bhp	Қуаты, а.к.
+0-60 mph, s	0-60 миля/сағ, с
+Top speed, mph	Ең жоғары жылдамдық, миля/сағ
+Wheels and tyres	Дөңгелектер мен шиналар
+Lights	Фаралар
+Discard	Тастау
+%s in %s: reading its cars…	%s (%s): көліктері оқылуда…
+in the menus: 	мәзірде: 
+model	модель
+physics	физика
+ and 	 және 
+collision	соқтығыс
+Brakes	Тежегіштер
+Steering	Руль
+Final drive	Басты беріліс
+Drag	Кедергі
+Builds a PS2 disc image with all your changes, for PCSX2, OPL or a burned disc. The boot files, the PS2 logo and the system modules come from the original image; the game's archive is rebuilt from the installed game.	PCSX2, OPL немесе дискіге жазу үшін барлық өзгерісіңіз бар PS2 диск кескінін жинайды. Жүктеу файлдары, PS2 логотипі мен жүйелік модульдер түпнұсқа кескіннен алынады; ойын архиві орнатылған ойыннан қайта жиналады.
+Original image (.iso)	Түпнұсқа кескін (.iso)
+New image	Жаңа кескін
+Browse…	Шолу…
+Build disc image	Диск кескінін жинау
+The original must be the disc the game was installed from; it is only read. Only the game's own files go in: the port's translations, menu pages and settings stay in the port. Resized textures are not recommended on a disc yet (they are listed before the image is built); models much denser than the originals may lose parts of a frame on a PS2. The image is read back and checked after it is built. Try it in PCSX2 before you burn a disc.	Түпнұсқа — ойын орнатылған дискінің кескіні болуы керек; ол тек оқылады. Кескінге тек ойынның өз файлдары кіреді: порттың аудармалары, мәзір беттері мен баптаулары портта қалады. Өлшемі өзгерген текстураларды дискіге салу әзірге ұсынылмайды (жинау алдында олардың тізімі көрсетіледі); түпнұсқадан әлдеқайда тығыз модельдер PS2-де кадрдың бөліктерін жоғалтуы мүмкін. Жиналғаннан кейін кескін оқылып, тексеріледі. Дискіге жазбас бұрын оны PCSX2-де байқап көріңіз.
+The original disc image	Түпнұсқа диск кескіні
+The new disc image	Жаңа диск кескіні
+%s already exists. Replace it?	%s бұрыннан бар. Ауыстырылсын ба?
+0-60 mph (s)	0-60 миля/сағ (с)
+Top speed (mph)	Ең жоғары жылдамдық (миля/сағ)
+Top speed (km/h)	Ең жоғары жылдамдық (км/сағ)
+Power (BHP)	Қуаты (а.к.)
+Full name	Толық атауы
+Short name	Қысқа атауы
+car geometry	көлік геометриясы
+texture pack	текстуралар жинағы
+bundle	пакет
+texts	мәтіндер
+movie	ролик
+sound bank index	дыбыс банкінің индексі
+sound bank	дыбыс банкі
+music	музыка
+speech	сөйлеу
+sound (unused build file)	дыбыс (пайдаланылмайтын құрастыру файлы)
+demo replay	демо қайталауы
+markers	белгілер
+cut-scene camera	бейнекөрініс камерасы
+cut-scene	бейнекөрініс
+engine sound curves	қозғалтқыш дыбысының қисықтары
+speech events	сөйлеу оқиғалары
+PS2 module	PS2 модулі
+the game's program	ойын бағдарламасы
+disc tag	диск белгісі
+PS2 icon	PS2 белгішесі
+speech table	сөйлеу кестесі
+the port: the game's file index	порт: ойын файлдарының индексі
+the port: its translations and text overrides	порт: оның аудармалары мен мәтін ауыстырулары
+the port: its cursor	порт: оның меңзері
+written by the installer for reading; the game does not read it	орнатқыш оқу үшін жазған; ойын оны оқымайды
+the program opens only JukeboxM.JBC (and the demo disc's)	бағдарлама тек JukeboxM.JBC файлын (және демо дискідегісін) ашады
+a build file, no reference in the program	құрастыру файлы, бағдарламада оған сілтеме жоқ
+a note of the disc	дискідегі жазба
+the program asks for PAL.TAG, not this	бағдарлама мұны емес, PAL.TAG файлын сұрайды
+backup: the original, kept by the mod tool	сақтық көшірме: осы бағдарлама сақтаған түпнұсқа
+not in the game's index: the game can't see it	ойын индексінде жоқ: ойын оны көрмейді
+empty in the original	түпнұсқада бос
+used: the game asks for it by name	пайдаланылады: ойын оны атауы бойынша сұрайды
+used: read in the port's test runs	пайдаланылады: порттың сынақ іске қосуларында оқылған
+used: its numbered family is read	пайдаланылады: нөмірленген тобы оқылады
+not seen in the port's test runs (may still be used: cut-scenes, regions, demos)	порттың сынақ іске қосуларында кездеспеген (бәрібір пайдаланылуы мүмкін: бейнекөріністер, аймақтар, демолар)
+Show	Көрсету
+all	бәрі
+used	пайдаланылатын
+unused or not seen	пайдаланылмайтын не кездеспеген
+port files and backups	порт файлдары мен көшірмелер
+empty	бос
+TYPE	ТҮРІ
+PAGE	БЕТ
+STATUS	КҮЙІ
+Used: the game asks for the file by name, or the port read it in its test runs (the five recorded demos), or a file of the same numbered family was read. Unused: no name the game builds matches it. Files outside the index belong to the port.	Пайдаланылады: ойын файлды атауы бойынша сұрайды, немесе порт оны сынақ іске қосуларында (бес жазылған демо) оқыған, немесе сол нөмірленген топтың файлы оқылған. Пайдаланылмайды: ойын құрастыратын ешбір атау оған сәйкес келмейді. Индекстен тыс файлдар портқа тиесілі.
+%d files: %d used, %d unused or not seen	%d файл: пайдаланылатыны %d, пайдаланылмайтыны не кездеспегені %d
+s	с
+mph	миля/сағ
+bhp	а.к.
+Model	Модель
+ENGINE TORQUE	АЙНАЛДЫРУ МОМЕНТІ
+Play	Ойнату
+Stop	Тоқтату
+SOUND	ДЫБЫС
+SECONDS	СЕКУНД
+Normal	Қалыпты
+HP version	HP нұсқасы
+idle %g · red line %g · max %g rpm	бос жүріс %g · қызыл сызық %g · ең көбі %g айн/мин
+no body	шанақ жоқ
+no windscreen	алдыңғы әйнек жоқ
+no hood (foot %.2f m up, roof %.2f m)	капот жоқ (төменгі жиегі %.2f м, төбесі %.2f м биіктікте)
+foot %.2f m ahead, %.2f m up	төменгі жиегі %.2f м алда, %.2f м биіктікте
+the menus: platform, car cover, the track select's tracks	мәзір: тұғыр, көлік жамылғысы, трасса таңдау экранының трассалары
+the race: spikes, smoke bomb, rocket, barrel, bushes, ticket book, markers, drivers	жарыс: тікенектер, түтін бомбасы, ракета, бөшке, бұталар, айыппұл кітапшасы, белгілер, жүргізушілер
+the cut-scenes' drivers and cops	бейнекөріністердегі жүргізушілер мен полицейлер
+the %s's dashboard in the cockpit view	кабина көрінісіндегі %s аспаптар панелі
+texture file	текстура файлы
+menu file	мәзір файлы
+command	пәрмен
+page	бет
+car	көлік
+track	трасса
+texture	текстура
+sound	дыбыс
+Open a disc image…	Диск кескінін ашу…
+.iso of any region, or the A0.98 prototype	кез келген аймақтың .iso файлы немесе A0.98 прототипі
+Select a disc image of the game	Ойынның диск кескінін таңдаңыз
+PS2 disc image	PS2 диск кескіні
+Not the game's disc	Ойын дискі емес
+%s is not a disc image of Hot Pursuit 2 (no NFSHP2\\ZZDATA.BIN, nor DATA.BIN at its root).	%s — Hot Pursuit 2 диск кескіні емес (түбірінде NFSHP2\\ZZDATA.BIN те, DATA.BIN де жоқ).
+Open the disc image	Диск кескінін ашу
+The pages read the game's files from a folder: the image is unpacked once (about %.1f GB) into\n\n%s\n\nYour changes are saved there. Yes: unpack there. No: choose another folder.	Беттер ойын файлдарын қалтадан оқиды: кескін мына жерге бір рет ашылады (шамамен %.1f ГБ):\n\n%s\n\nӨзгерістеріңіз де сонда сақталады. Иә — сонда ашу. Жоқ — басқа қалта таңдау.
+Select an empty folder for the disc's files (about %.1f GB)	Диск файлдарына бос қалта таңдаңыз (шамамен %.1f ГБ)
+Folder not empty	Қалта бос емес
+%s already has a data folder: choose an empty one.	%s ішінде data қалтасы бар: бос қалта таңдаңыз.
+%s cannot be made: %s	%s жасалмады: %s
+Unpacking %s	%s ашылуда
+Settings…	Баптаулар…
+Show log	Журналды көрсету
+↑ ↓ select    Enter open    Esc close	↑ ↓ таңдау    Enter ашу    Esc жабу
+changed	өзгертілген
+original	түпнұсқа
+Wheels	Дөңгелектер
+Body	Шанақ
+Tyres	Шиналар
+Suspension	Аспа
+Gearbox	Беріліс қорабы
+Engine	Қозғалтқыш
+Aero	Аэродинамика
+Control	Басқару
+General	Жалпы
+forward, m	алға, м
+left, m	солға, м
+up, m	жоғары, м
+the drawn wheel moved sideways, m	салынған дөңгелектің бүйірге ығысуы, м
+m, the box the physics uses	м, физика қолданатын габарит
+grip when sliding	сырғанау кезіндегі ілінісу
+m, the wheel drawn	м, салынған дөңгелек
+part of the red line	қызыл сызықтың үлесі
+rear's share: 1 rear drive, 0 front, between: four wheel	артқы үлесі: 1 — артқы жетек, 0 — алдыңғы, арасы — толық жетек
+the limiter starts 100 below	шектегіш 100 төменнен басталады
+torque curve, idle to max RPM evenly	момент қисығы, бос жүрістен ең жоғары айналымға дейін біркелкі
+hand brake	қол тежегіші
+front's share	алдыңғы үлесі
+top speed, mph	ең жоғары жылдамдық, миля/сағ
+1 on the HP versions	HP нұсқаларында 1
+class 0..9	класс 0..9
+ port	 порт
+Text %d	%d мәтіні
+Text	Мәтін
+SCREENS	ЭКРАНДАР
+OBJECT	НЫСАН
+Layer (0–28)	Қабат (0–28)
+Show hidden objects	Жасырын нысандарды көрсету
+ [port: %s]	 [порт: %s]
+text	мәтін
+picture	сурет
+ (hidden)	 (жасырын)
+The port's menus	Порт мәзірі
+The game will start for a few seconds to load its menus, then close by itself. Continue?	Мәзірлерін жүктеу үшін ойын бірнеше секундқа іске қосылып, өзі жабылады. Жалғастыру керек пе?
+Play original	Түпнұсқаны ойнату
+TRACKS	ТРЕКТЕР
+Move up	Жоғары
+Move down	Төмен
+SOUND OF A TRACK	ТРЕК ДЫБЫСЫ
+ALL GAME SOUND	ОЙЫННЫҢ БАРЛЫҚ ДЫБЫСЫ
+TRACK	ТРЕК
+genre	жанр
+kind	түрі
+size	өлшемі
+stereo	стерео
+mono	моно
+, loops	, циклмен
+bank %d  %s	%d-банк  %s
+%d clips	%d клип
+clip %d	%d-клип
+Artist	Орындаушы
+Title	Атауы
+Album	Альбом
+Genre	Жанр
+Plays	Ойнатылады
+Track %d	%d-трек
+New track: %s	Жаңа трек: %s
+ (%d of %d)	 (%d / %d)
+reading %s…	%s оқылуда…
+a track of its own: not in the original	өз трегіңіз: түпнұсқада жоқ
+replaced: click a waveform to play it from there, or use Play / Play original	ауыстырылған: сол жерден тыңдау үшін толқынды шертіңіз немесе «Ойнату» / «Түпнұсқаны ойнату» түймесін басыңыз
+can't read it: %s	оқылмайды: %s
+Select a movie	Ролик таңдаңыз
+MOVIE	РОЛИК
+Video for %s	%s үшін бейне
+Sound	Дыбыс
+Quality	Сапа
+end (%d frames)	соңы (%d кадр)
+frame %d of %d, %.1f s	кадр %d / %d, %.1f с
+Select a sound to see its waveform	Толқынын көру үшін дыбыс таңдаңыз
+Current	Ағымдағы
+Original	Түпнұсқа
+Side by side	Қатар
+Space: switch	Бос орын: ауыстыру
+Show transparency (A)	Мөлдірлікті көрсету (A)
+Wheel: zoom   Drag: pan	Дөңгелек: масштаб   Сүйреу: жылжыту
+ · original %d x %d	 · түпнұсқа %d x %d
+%s — viewer	%s — қарау
+Detail	Детальдау
+Skin	Скин
+Wireframe	Қаңқа
+Hood camera	Капот камерасы
+Behind the windscreen (m)	Алдыңғы әйнектің артында (м)
+Higher (m)	Жоғарырақ (м)
+Looking down (deg)	Төмен қарау (°)
+Lens across 16:9 (deg)	16:9 көру бұрышы (°)
+The port's	Порттағыдай
+Left drag: rotate   Right drag or wheel: zoom   Middle drag: pan	Сол түйме: бұру   Оң түйме немесе дөңгелек: масштаб   Ортаңғы түйме: жылжыту
+No hood view for this car (%s)	Бұл көліктің капоттан көрінісі жоқ (%s)
+eye %.2f m %s the middle, %.2f m up; lens %d (%s)	көз ортасынан %.2f м %s, %.2f м биіктікте; объектив %d (%s)
+ahead of	алда
+behind	артта
+%s: %d triangles (body %d)	%s: %d үшбұрыш (шанақта %d)
+%d triangles	%d үшбұрыш
+%s: %d triangles	%s: %d үшбұрыш
+Racing routes	Жарыс маршруттары
+Road edges	Жол жиектері
+AI lines	ЖИ сызықтары
+Traffic lanes	Трафик жолақтары
+Top	Үстінен
+Free	Еркін
+Driver	Жүргізуші
+Scene	Сахна
+Collision	Соқтығыс
+Lanes	Маршруттар
+Marks	Белгілер
+Starting grids	Сөре торлары
+Start lines and split points	Сөре сызықтары мен аралық нүктелер
+Replay cameras	Қайталау камералары
+Camera trigger zones (map views)	Камера ауысатын аймақтар (картада)
+%s  —  %s triangles  ·  %s collision polygons  ·  %d routes, %d of them traffic	%s  —  %s үшбұрыш  ·  %s соқтығыс көпбұрышы  ·  %d маршрут, оның %d трафик
+1 view	1 көрініс
+4 views	4 көрініс
+Direction	Бағыт
+Forward	Тура
+Backward	Кері
+Grid position	Сөредегі орын
+Go there	Өту
+Drive on collision	Соқтығыс бетімен жүру
+Lanes layer	Маршруттар қабаты
+Marks layer	Белгілер қабаты
+Overview	Жалпы көрініс
+Measure	Өлшеу
+LANES	МАРШРУТТАР
+COLLISION	СОҚТЫҒЫС
+Map: drag to pan   Wheel: zoom   W A S D: move   Right-click: place the driver	Карта: сүйреу — жылжыту   Дөңгелек: масштаб   W A S D: қозғалу   Оң түйме: жүргізушіні қою
+Left drag: rotate   Wheel or right drag: zoom   Middle drag: pan   W A S D Q E: fly (Shift: faster)	Сол түйме: бұру   Дөңгелек немесе оң түйме: масштаб   Ортаңғы түйме: жылжыту   W A S D Q E: ұшу (Shift: жылдамырақ)
+Driver: W accelerate   S brake/reverse   A D steer   Shift: more power   Left drag: look around	Жүргізуші: W газ   S тежегіш/артқа   A D руль   Shift: қуат көбірек   Сол түйме: айналаға қарау
+Driver: W A S D move   Q E down/up   Shift: faster   Left drag: look around	Жүргізуші: W A S D қозғалу   Q E төмен/жоғары   Shift: жылдамырақ   Сол түйме: айналаға қарау
+Measuring: click to add a point   Backspace: remove the last point   Esc: clear	Өлшеу: шерту нүкте қосады   Backspace: соңғысын алып тастау   Esc: тазалау
+   ·   Click: inspect	   ·   Шерту: тексеру
+   ·   Double-click: one view / four views	   ·   Қос шерту: бір көрініс / төрт көрініс
+no collision surface there	онда соқтығыс беті жоқ
+x %.1f  y %.1f: no collision polygon there	x %.1f  y %.1f: онда соқтығыс көпбұрышы жоқ
+wall	қабырға
+underside	астыңғы беті
+infinitely high	шексіз биік
+tall (heights x4)	биік (биіктік x4)
+polygon %d · %s (terrain %d) · flags 0x%02x%s · %d corners · slope %.0f° · x %.1f  y %.1f  z %.2f	көпбұрыш %d · %s (жамылғы %d) · жалаушалар 0x%02x%s · %d бұрыш · еңіс %.0f° · x %.1f  y %.1f  z %.2f
+ruler: x %.1f  y %.1f  z %.2f — click the next point	сызғыш: x %.1f  y %.1f  z %.2f — келесі нүктені шертіңіз
+ruler: %d points · last %.1f m · total %.1f m (%.1f m on the map) · height %+.1f m	сызғыш: %d нүкте · соңғысы %.1f м · барлығы %.1f м (картада %.1f м) · биіктік %+.1f м
+Collision and lanes of %s	%s соқтығысы мен маршруттары
+can't save %s: %s	%s сақталмады: %s
+saved %s (and %s.mtl), in the same space as the track's _world.obj	%s (және %s.mtl) сақталды, координаталар жүйесі трассаның _world.obj файлындағыдай
+this track has no %s starting grid	бұл трассада сөре торы жоқ (%s)
+no road under the driver: collision driving is off	жүргізушінің астында жол жоқ: соқтығыс бетімен жүру өшірілді
+the end of the road surface	жол бетінің соңы
+%d km/h   x %.0f  y %.0f  z %.1f   %s	%d км/сағ   x %.0f  y %.0f  z %.1f   %s
+none	жоқ
+road	жол
+dirt	топырақ
+dirt road	топырақ жол
+puddle	шалшық
+deep water	терең су
+grass	шөп
+sand	құм
+snow	қар
+dirt shoulder	топырақ жол жиегі
+sand shoulder	құмды жол жиегі
+snow shoulder	қарлы жол жиегі
+sidewalk	тротуар
+snow sidewalk	қарлы тротуар
+rock	жартас
+wood wall	ағаш қабырға
+cactus wall	кактус қабырға
+solid wall	тұтас қабырға
+boardwalk	тақтай төсем
+cobblestone	тас төсем
+mud puddle	балшықты шалшық
+rough road	кедір-бұдыр жол
+grass shoulder	шөпті жол жиегі
+autumn leaves	күзгі жапырақтар
+autumn leaves shoulder	жапырақты жол жиегі
+mulch	мульча
+mulch shoulder	мульчалы жол жиегі
+road (autumn)	жол (күз)
+plant	өсімдік
+post	бағана
+metal grate	металл тор
+pothole	шұңқыр
+How to use the modding suite	Бағдарламаны қалай пайдалану керек
+OK	OK
+About - %s	Бағдарлама туралы — %s
+Version %s\nMade by %s, %s	Нұсқасы: %s\nАвторы: %s, %s
+Home	Басты бет
+What would you like to change?	Нені өзгерткіңіз келеді?
+The game: %s	Ойын: %s
+Repaint a car	Көлікті қайта бояу
+Its skins, as pictures for any image editor	Скиндері — кез келген сурет редакторына арналған суреттер
+Replace a model	Модельді ауыстыру
+A car's shape from Blender or any 3D program	Blender немесе басқа 3D бағдарламадағы көлік пішіні
+Speed and handling	Жылдамдық пен басқару
+Power, grip, brakes, gears, top speed	Қуат, ілінісу, тежегіштер, берілістер
+Add music	Музыка қосу
+Your own tracks in the jukebox	Музыкалық автоматта өз тректеріңіз
+Install a mod	Мод орнату
+A .hp2mod file; it can be taken out again	.hp2mod файлы; оны кейін алып тастауға болады
+Make your own mod	Өз модыңызды жасау
+Your changes as one file to share	Өзгерістеріңіз бір файлда, бөлісуге дайын
+Changes wait at the bottom of the window until you press Save to game. The original files are always kept, so anything can be put back.	Сіз «Ойынға сақтау» түймесін басқанша, өзгерістер терезенің төменгі жағында күтеді. Түпнұсқа файлдар әрдайым сақталады, сондықтан бәрін қайтаруға болады.
+Which game do you want to change?	Қай ойынды өзгерткіңіз келеді?
+Choose the game's folder…	Ойын қалтасын таңдау…
+Open a disc image (.iso)…	Диск кескінін ашу (.iso)…
+The folder is the PC port's, the one with speed.exe. A disc image of the PS2 game of any region is unpacked once into a folder beside it.	ДК портының speed.exe тұрған қалтасы керек. Кез келген аймақтың PS2 диск кескіні жанындағы қалтаға бір рет ашылады.
+There is no game in %s any more.	%s ішінде ойын енді жоқ.
+No game is open yet.	Ойын әлі ашылмаған.
+People & things	Адамдар мен заттар
+My changes	Өзгерістерім
+Mods	Модтар
+From Underground	Underground-тан
+Racing	Жарыс
+Police	Полиция
+Traffic	Трафик
++ From Underground…	+ Underground-тан…
+Skins	Скиндер
+In menus	Мәзірде
+%s mph	%s миля/сағ
+folder %s	%s қалтасы
+%s BHP	%s а.к.
+0-60 in %s s	0-60: %s с
+Restore the whole car	Бүкіл көлікті қайтару
+Put the original %s back: its model, skins, physics, engine and names in the menus?\n\nThe other cars stay as they are.	%s түпнұсқасын қайтару керек пе: моделі, скиндері, физикасы, қозғалтқыш дыбысы мен мәзірдегі атаулары?\n\nБасқа көліктер өзгермейді.
+It is the original already.	Бұл онсыз да түпнұсқа.
+it is the original already	бұл онсыз да түпнұсқа
+the original %s	түпнұсқа: %s
+Edit in an image editor	Редакторда ашу
+Take from a file…	Файлдан алу…
+Save as PNG…	PNG етіп сақтау…
+Every save in the image editor comes here by itself. A picture of another size is scaled to the skin's.	Редактордағы әр сақтау осында өзі келеді. Өлшемі басқа сурет скин өлшеміне келтіріледі.
+All pictures of this car…	Көліктің барлық суреттері…
+← Back to the skins	← Скиндерге оралу
+(no picture)	(сурет жоқ)
+Skin %d of %d	Скин %d / %d
+This skin has no picture of its own.	Бұл скиннің өз суреті жоқ.
+A picture for skin %d of %s	%d-скинге сурет: %s
+skin %d of %s	%d-скин: %s
+Save the skin as	Скинді сақтау
+save %s	сақтау: %s
+saved %s	сақталды: %s
+Replace the model…	Модельді ауыстыру…
+Save as OBJ…	OBJ етіп сақтау…
+Original model	Түпнұсқа модель
+Open in a window	Терезеде ашу
+Save the car as OBJ, change it in Blender or another 3D program, and take the same OBJ back: parts go to the parts of their names.	Көлікті OBJ файлына сақтап, Blender не басқа 3D бағдарламада өзгертіңіз де, сол OBJ файлын қайта алыңыз: бөлшектер атаулары бойынша орнына түседі.
+Details: the car's parts ▾	Толығырақ: көлік бөлшектері ▾
+Details: the car's parts ▴	Толығырақ: көлік бөлшектері ▴
+Save selected parts…	Таңдалғанын сақтау…
+Changed parts: %d	Өзгерген бөлшектер: %d
+read %s	оқу: %s
+Select parts first.	Алдымен бөлшектерді таңдаңыз.
+Folder for the model	Модель қалтасы
+save the model of %s	модельді сақтау: %s
+saved in %s	сақталды: %s
+Put the original model of %s back? Its skins and physics stay.	%s түпнұсқа моделін қайтару керек пе? Скиндері мен физикасы қалады.
+the original model of %s	түпнұсқа модель: %s
+Weight	Салмағы
+kg	кг
+Engine power	Қозғалтқыш қуаты
+× original	× түпнұсқа
+Tyre grip	Шиналардың ілінісуі
+Speed limiter	Жылдамдық шектегіші
+Gears	Берілістер
+Air drag	Ауа кедергісі
+NOW	ҚАЗІР
+COMPARE WITH	САЛЫСТЫРУ
+Its original	Түпнұсқасы
+ALL NUMBERS	БАРЛЫҚ САНДАР
+Show every number	Барлық сандарды көрсету
+Hide them	Жасыру
+Original numbers	Түпнұсқа сандар
+Save to a file…	Файлға сақтау…
+Enter, or leaving the field, takes the number.	Сан Enter басылғанда немесе өрістен шыққанда қабылданады.
+The game has no physics of this car.	Ойында бұл көліктің физикасы жоқ.
+%s: a number is needed, not %s	%s: сан керек, %s жарамайды
+%s: from %g to %g	%s: %g және %g аралығында
+%s: a whole number	%s: бүтін сан керек
+%s (HP version)	%s (HP нұсқасы)
+Save the numbers as	Сандарды сақтау
+A file of car numbers	Көлік сандарының файлы
+%s is not a file of car numbers	%s — көлік сандарының файлы емес
+%s: no such car type, skipped	%s: ойында мұндай көлік жоқ, өткізіп жіберілді
+%s: no field %s, skipped	%s: %s деген сан жоқ, өткізіп жіберілді
+take %s	алу: %s
+ENGINE SOUND	ҚОЗҒАЛТҚЫШ ДЫБЫСЫ
+Replace with a file…	Файлмен ауыстыру…
+Save selected as WAV…	Таңдалғанын WAV етіп сақтау…
+Save all as WAV…	Бәрін WAV етіп сақтау…
+Take a folder of WAVs…	WAV қалтасын алу…
+Original sound	Түпнұсқа дыбыс
+Double-click a sound to hear it.	Тыңдау үшін дыбысты екі рет шертіңіз.
+This car has no engine sound of its own.	Бұл көліктің өз қозғалтқыш дыбысы жоқ.
+The same sound is in: %s. A change is heard in all of them.	Дәл осы дыбыс мыналарда да бар: %s. Өзгеріс бәрінде естіледі.
+Only this car has this sound.	Бұл дыбыс тек осы көлікте бар.
+Put the original sounds back: %s?	Түпнұсқа дыбыстарды қайтару керек пе: %s?
+What the car select screen shows, in every language of the game. These are only words: the car itself is on the Physics tab.	Көлік таңдау экранында ойынның барлық тілінде көрсетілетін мәлімет. Бұл тек жазулар: көліктің өзі «Физика» қойындысында өзгереді.
+The menus have no line for this car: the player never chooses it.	Мәзірде бұл көлікке арналған жол жоқ: ойыншы оны таңдамайды.
+Sedan	Седан
+Sedan 2	Седан 2
+Ambulance	Жедел жәрдем
+Bus	Автобус
+Coupe	Купе
+Fire engine	Өрт сөндіру көлігі
+Hatchback	Хэтчбек
+Hatchback 2	Хэтчбек 2
+Minivan	Минивэн
+Panel van	Фургон
+Parcel van	Пошта фургоны
+Pickup	Пикап
+Taxi	Такси
+Taxi 2	Такси 2
+%s (overcast)	%s (бұлтты)
+%s (sunset)	%s (күн батуы)
+%s (dawn)	%s (таң)
+%s (sunrise)	%s (күн шығуы)
+Track %s	%s трассасы
+pictures	суреттер
+Not saved:	Сақталмаған:
+ and %d more	 және тағы %d
+%d changes	%d өзгеріс
+Another job is still running:\n%s\n\nTry again when it is done.	Әлі басқа жұмыс жүріп жатыр:\n%s\n\nОл аяқталғанда қайталап көріңіз.
+One moment	Бір сәт
+%s cannot be written: the game is running. Close it and try again.	%s жазылмады: ойын іске қосулы. Оны жауып, қайталап көріңіз.
+%s cannot be written: Windows does not let this program write into the game's folder. Start the program as administrator, or move the game out of Program Files.	%s жазылмады: Windows бұл бағдарламаға ойын қалтасына жазуға рұқсат бермейді. Бағдарламаны әкімші ретінде іске қосыңыз немесе ойынды Program Files қалтасынан көшіріңіз.
+%s cannot be written: it is read-only, or another program has it open.	%s жазылмады: файл тек оқуға арналған немесе басқа бағдарламада ашық.
+The disk is full.	Дискіде орын жоқ.
+Not done	Орындалмады
+Nothing changed	Ештеңе өзгерген жоқ
+\n\nKeep the change?	\n\nӨзгеріс қалсын ба?
+Look at this first	Алдымен мынаны қараңыз
+The game has it so already.	Ойында онсыз да солай.
+Not as typed	Енгізілгендей емес
+Discard everything that is not saved?\n\n%s	Сақталмағанның бәрін тастау керек пе?\n\n%s
+saved to the game: %d files	ойынға %d файл сақталды
+Saved	Сақталды
+The game is running: it shows the changes after you start it again.	Ойын іске қосулы: өзгерістер оны қайта іске қосқанда көрінеді.
+save to the game	ойынға сақтау
+Not saved	Сақталмаған
+Save the changes to the game before closing?	Жабу алдында өзгерістерді ойынға сақтау керек пе?
+Save the changes to the game open now, before the other one is opened?	Басқасын ашпас бұрын өзгерістерді қазір ашық тұрған ойынға сақтау керек пе?
+open the game in %s	ойынды ашу: %s
+%s: opened as unpacked before, %s	%s: бұрын ашылған қалтадан алынды, %s
+game: %s (%d cars)	ойын: %s (%d көлік)
+choose the game's folder first	алдымен ойын қалтасын таңдаңыз
+the game has no car type %s	ойында %s деген көлік жоқ
+physics of %s	%s физикасы
+%s %d: no such text id, skipped (new ids are not possible)	%s %d: мұндай мәтін нөмірі жоқ, өткізіп жіберілді (жаңа нөмір қосуға болмайды)
+%d texts	%d мәтін
+1 text	1 мәтін
+menu texts of %s	%s мәзір мәтіндері
+%d skins of %s	%2$s: %1$d скин
+picture %s	%s суреті
+%d pictures of %s	%2$s: %1$d сурет
+no PNG files there	онда PNG файлдары жоқ
+%s: cannot be read (%s)	%s: оқылмайды (%s)
+%s has no skin %d	%s: %d-скин жоқ
+the layer is a number from %d to %d	қабат — %d және %d аралығындағы сан
+menu screens in %s	%s мәзір экрандары
+models of %s	%s модельдері
+%s as the original	%s түпнұсқадағыдай
+The program to edit pictures with	Суреттерді өңдейтін бағдарлама
+Programs	Бағдарламалар
+%s is open in the image editor: every save there comes here by itself	%s редакторда ашық: ондағы әр сақтау осында өзі келеді
+Select a picture	Сурет таңдаңыз
+Take from PNG files…	PNG файлдарынан алу…
+Save selected as PNG…	Таңдалғанын PNG етіп сақтау…
+Save all as PNG…	Бәрін PNG етіп сақтау…
+A PNG goes to the picture of its own name. One of another size gives the picture that size.	PNG аты бірдей суреттің орнына түседі. Өлшемі басқа болса, сурет сол өлшемге ауысады.
+PICTURE	СУРЕТ
+shares another picture's pixels	пиксельдері басқа суретпен ортақ
+changed (original: %d x %d); click it to see both	өзгертілген (түпнұсқа: %d x %d); салыстыру үшін шертіңіз
+Select one picture first.	Алдымен бір сурет таңдаңыз.
+%s shows another picture's pixels: edit that one.	%s басқа суреттің пиксельдерін көрсетеді: соны өңдеңіз.
+take %d pictures	%d сурет алу
+PNGs to take (each goes to the picture of its name)	Алынатын PNG файлдары (әрқайсысы аты бірдей суреттің орнына түседі)
+Not taken	Алынбады
+There are no pictures of these names here:\n%s\n\nA PNG must have the picture's name, as Save as PNG gives it.	Мұнда мұндай атты суреттер жоқ:\n%s\n\nPNG атауы суреттің атауымен бірдей болуы керек: «PNG етіп сақтау» дәл сондай атау береді.
+Another size	Басқа өлшем
+These PNGs are not the size of their pictures:\n\n%s%s\n\nYes: the pictures take the new size (sharper, and the file grows; the game has about 5 MB of memory free for all the cars of a race).\nNo: leave these out.	Бұл PNG файлдарының өлшемі суреттердікіндей емес:\n\n%s%s\n\nИә: суреттер жаңа өлшемге ауысады (анығырақ, бірақ файл өседі; жарыстағы барлық көлікке ойында шамамен 5 МБ бос жад бар).\nЖоқ: бұл файлдар алынбайды.
+%d of them have 16 colours in the game. Give them 256? They keep more detail and take twice the memory.	Ойында олардың %d данасы 16 түсті. 256 түс берілсін бе? Детальдары көбірек сақталады, бірақ жадты екі есе көп алады.
+Save as PNG	PNG етіп сақтау
+Select pictures first.	Алдымен суреттерді таңдаңыз.
+Folder for the PNG files	PNG файлдарының қалтасы
+save %d pictures	%d сурет сақтау
+%d pictures saved in %s	%d сурет сақталды: %s
+Put the original %s back?\n\nIt holds: %s. Everything changed in it goes back, on other pages too.	%s түпнұсқасын қайтару керек пе?\n\nОнда: %s. Ондағы барлық өзгеріс, басқа беттердегісі де, кері қайтады.
+The PC port shows its own text instead in: %s.	ДК порты оның орнына өз мәтінін көрсетеді: %s.
+Edit…	Өзгерту…
+Double-click a line does the same.	Жолды екі рет шерту де соны істейді.
+AS A TABLE	КЕСТЕ ТҮРІНДЕ
+Save as a table…	Кестені сақтау…
+Take a table…	Кестені алу…
+For Excel, LibreOffice or any text editor (tab-separated, UTF-8). Only the letters the game has can be shown.	Excel, LibreOffice немесе кез келген мәтін редакторы үшін (табуляциямен бөлінген, UTF-8). Ойын тек өз қарпінде бар әріптерді көрсетеді.
+PC PORT	ДК ПОРТЫ
+Show the port's texts	Порт мәтіндерін көрсету
+The PC port has texts of its own in data\\lang. They are only shown here, and they win over the game's.	ДК портының data\\lang ішінде өз мәтіндері бар. Мұнда олар тек көрсетіледі, порт ойын мәтіндерінің орнына соларды алады.
+ID	НӨМІРІ
+port	порт
+Select a line first.	Алдымен жол таңдаңыз.
+This text is the PC port's own: it is in data\\lang, one file for each language.	Бұл — ДК портының өз мәтіні: ол data\\lang ішінде, әр тілге бір файлдан.
+Save the table as	Кестені сақтау
+Table	Кесте
+%d texts saved in %s	%d мәтін сақталды: %s
+A table of texts	Мәтіндер кестесі
+%s is not a table of texts	%s — мәтіндер кестесі емес
+Put the original texts back in every language? The cars' names and figures in the menus are texts too.	Түпнұсқа мәтіндерді барлық тілде қайтару керек пе? Көліктердің мәзірдегі атаулары мен көрсеткіштері де — мәтін.
+the original texts	түпнұсқа мәтіндер
+ON THE SCREEN	ЭКРАНДА
+Height ×	Биіктігі ×
+Width ×	Ені ×
+Colour (RGBA)	Түсі (RGBA)
+Number of its text (0: the text above)	Мәтін нөмірі (0: жоғарыдағы мәтін)
+Picture	Сурет
+Visible	Көрінеді
+Save the picture of it…	Экран суретін сақтау…
+THE PORT'S MENUS	ПОРТ МӘЗІРІ
+As the port draws them	Порт салғандай
+The game's files	Ойын файлдары
+Take them from the port…	Порттан алу…
+The PC port moves some of these in its own code. This starts the game for a few seconds to see where; that view is only to look at.	Олардың бір бөлігін ДК порты өз кодымен жылжытады. Қайда екенін білу үшін ойын бірнеше секундқа іске қосылады; бұл көрініс тек қарауға арналған.
+Drag an object to move it. The game's own code still moves some of them (slides, the scrolling text, the car list) and fills in the texts it prints.	Нысанды жылжыту үшін сүйреңіз. Олардың кейбірін бәрібір ойынның өз коды қозғайды (шығып келулер, жүгірме жол, көліктер тізімі), кейбір мәтіндерді де сол толтырады.
+The port's menus are not taken yet: press Take them from the port first.	Порт мәзірі әлі алынбаған: алдымен «Порттан алу» түймесін басыңыз.
+(no name)	(атаусыз)
+The number does not fit.	Сан сыймайды.
+The game's letters have no %s here.	Ойын қарпінде %s таңбасы жоқ.
+A colour is eight signs, RRGGBBAA: FF000080 is a full red.	Түс — сегіз таңба, RRGGBBAA: FF000080 — таза қызыл.
+There is no picture %s.	%s суреті жоқ.
+A number is needed, not %s.	Сан керек, %s жарамайды.
+There is no speed.exe in this game's folder.	Бұл ойынның қалтасында speed.exe жоқ.
+the game gave nothing: this needs the port 0.11 or newer	ойын ештеңе бермеді: порттың 0.11 не одан жаңа нұсқасы керек
+the port's menus: %d screens	порт мәзірі: %d экран
+take the port's menus	порт мәзірін алу
+Save the picture as	Суретті сақтау
+New video for %s	%s үшін жаңа бейне
+Small file	Шағын файл
+Good	Жақсы
+Best	Үздік
+Choose a WAV…	WAV таңдау…
+None: the movie is silent.	Жоқ: ролик дыбыссыз болады.
+Sound for the movie	Ролик дыбысы
+MOVIES	РОЛИКТЕР
+Replace with a video…	Бейнемен ауыстыру…
+Save as AVI…	AVI етіп сақтау…
+Save all…	Бәрін сақтау…
+Any video will do (MP4, AVI, MKV…): it is made the movie's size at 30 frames a second. A movie saved as AVI plays in any player.	Кез келген бейне жарайды (MP4, AVI, MKV…): ол ролик өлшеміне, секундына 30 кадрға келтіріледі. AVI етіп сақталған ролик кез келген ойнатқышта ашылады.
+yes	иә
+Select one movie first.	Алдымен бір ролик таңдаңыз.
+Select movies first.	Алдымен роликтерді таңдаңыз.
+Folder for the movies	Роликтер қалтасы
+%d movies saved in %s	%d ролик сақталды: %s
+save %d movies	%d ролик сақтау
+Video	Бейне
+movie %s	%s ролигі
+new video for %s	%s үшін жаңа бейне
+Put the original %s back?	%s түпнұсқасын қайтару керек пе?
+sound: %s	дыбыс: %s
+Look in 3D	3D түрінде қарау
+The chosen models, or all of them when none is chosen. A changed file shows the original beside it.	Таңдалған модельдер, ешқайсысы таңдалмаса — барлығы. Өзгертілген файлдың қасында түпнұсқасы көрінеді.
+Replace from an OBJ…	OBJ файлымен ауыстыру…
+POINTS	НҮКТЕЛЕР
+PICTURES	СУРЕТТЕР
+Only the models that are in the OBJ change, in any shape. Their pictures are on the Pictures page.	Тек OBJ ішіндегі модельдер өзгереді, пішіні кез келген болады. Олардың суреттері «Суреттер» бетінде.
+Folder for the models	Модельдер қалтасы
+save the models of %s	%s модельдерін сақтау
+backup	көшірме
+look through the files	файлдарды қарап шығу
+track viewer: double-click a view to enlarge it, right-click the map to place the driver	трассаны қарау: екі рет шерту көріністі үлкейтеді, картада оң түйме жүргізушіні қояды
+build the view of %s	көріністі дайындау: %s
+Track	Трасса
+Open in 3D	3D түрінде ашу
+Four views with the collision, the computer cars' lanes, the starting grids and the replay cameras. It takes some seconds.	Соқтығыс беті, компьютер көліктерінің маршруттары, сөре торлары мен қайталау камералары бар төрт көрініс. Ашылуына бірнеше секунд кетеді.
+Replace parts…	Бөліктерді ауыстыру…
+Save as OBJ, no pictures…	OBJ, суреттерсіз…
+Only the parts that are in the OBJ change. The ground the cars drive on, the computer cars' lanes and the cameras stay, so move the road only a little.	Тек OBJ ішіндегі бөліктер өзгереді. Көліктер жүретін бет, компьютер көліктерінің маршруттары мен камералар сол қалпында қалады, сондықтан жолды аз ғана жылжытыңыз.
+TRACKS/%s · %.1f MB	TRACKS/%s · %.1f МБ
+Put the original %s back, its model and its pictures?	%s түпнұсқасын, моделі мен суреттерін қайтару керек пе?
+IMAGE EDITOR	СУРЕТ РЕДАКТОРЫ
+Choose…	Таңдау…
+As in Windows	Windows-тағыдай
+All files of the game…	Ойынның барлық файлы…
+advanced	ойындағыдай
+Edit in an image editor opens %s.	«Редакторда ашу» мына бағдарламаны іске қосады: %s.
+Edit in an image editor opens the program Windows edits PNGs with.	«Редакторда ашу» Windows PNG файлдарын өңдейтін бағдарламаны іске қосады.
+%s: physics	%s: физика
+Read the game again	Ойынды қайта оқу
+Another game folder…	Басқа ойын қалтасы…
+Light or dark window	Ашық немесе қараңғы терезе
+Fold the menu	Мәзірді жию
+Install a mod…	Мод орнату…
+Open the car, the track or the model the OBJ is for, and drop it there.	Осы OBJ арналған көлікті, трассаны немесе модельді ашып, файлды сонда тастаңыз.
+%s has no place here. What can be dropped: a model (OBJ), pictures (PNG), sounds, music, a video, a car's numbers (JSON), a table of texts (TSV), a mod (.hp2mod), a disc image (.iso) or a game's folder.	%s үшін мұнда орын жоқ. Мыналарды тастауға болады: модель (OBJ), суреттер (PNG), дыбыстар, музыка, бейне, көлік сандары (JSON), мәтіндер кестесі (TSV), мод (.hp2mod), диск кескіні (.iso) немесе ойын қалтасы.
+Another folder…	Басқа қалта…
+Choose the folder…	Қалтаны таңдау…
+INSTEAD OF	ОРНЫНА
+WHAT COMES WITH IT	БІРГЕ КӨШЕТІНІ
+Name and badge in the menus	Мәзірдегі атауы мен эмблемасы
+Figures in the menus:	Мәзірдегі көрсеткіштер:
+figures in the menus	мәзірдегі көрсеткіштер
+Put it into the game	Ойынға қою
+Put it in again	Қайта қою
+In Underground	Underground ойынында
+In your game now	Қазір ойыныңызда
+The car it replaces	Қай көліктің орнына
+%s instead of %s	%2$s орнына %1$s
+The folder of Need for Speed Underground (the one with speed.exe)	Need for Speed Underground қалтасы (speed.exe тұрған қалта)
+Cars come from the first Need for Speed Underground for PC.\nChoose its folder, the one with speed.exe.	Көліктер ДК-ге арналған бірінші Need for Speed Underground ойынынан алынады.\nОның speed.exe тұрған қалтасын таңдаңыз.
+There is no Need for Speed Underground in %s	%s ішінде Need for Speed Underground жоқ
+That folder holds %s: only the first Underground can be read.	Бұл қалтада %s тұр: тек бірінші Underground оқылады.
+%s in %s · %d cars	%s: %s · %d көлік
+%s: a number from %g to %g	%s: %g және %g аралығындағы сан
+%s, paint %d	%s, %d-бояу
+as the original has it	түпнұсқадағыдай
+instead of %s, not saved yet	%s орнына, әлі сақталмаған
+One moment…	Бір сәт…
+The horn, the wipers and the marks of blows stay %s's.	Дабылы, шыны тазалағыштары мен соққы іздері ескі көліктікі болып қалады: %s.
+The engine sound, the wipers and the marks of blows stay %s's.	Қозғалтқыш дыбысы, шыны тазалағыштары мен соққы іздері ескі көліктікі болып қалады: %s.
+The safest place: nothing in the game asks for this car by name.	Ең қауіпсіз орын: ойын бұл көлікті еш жерде атауымен шақырмайды.
+Its HP version has the same model and changes too.	HP нұсқасының моделі де осы, ол да өзгереді.
+Its own (the wheels move)	Өз өлшемі (дөңгелектері жылжиды)
+On the wheels of %s	%s дөңгелектерінде
+Physics (only in its own size)	Физика (тек өз өлшемінде)
+put %s in place of %s	%2$s орнына %1$s қою
+Put the original %s back?\n\nIts model, its skins and lights, its wheels, physics and sound, and its name and figures in the menus go back. The other cars stay.	%s түпнұсқасын қайтару керек пе?\n\nМоделі, скиндері мен фаралары, дөңгелектері, физикасы мен дыбысы, мәзірдегі атауы мен көрсеткіштері қайтады. Басқа көліктер өзгермейді.
+before a mod was removed	модты жою алдында
+skins of all the cars	барлық көліктің скиндері
+physics of all the cars, shared pictures	барлық көліктің физикасы, ортақ суреттер
+the race's screens and models	жарыс экрандары мен модельдері
+NOT SAVED	САҚТАЛМАҒАН
+Open	Ашу
+open	ашу
+Put this version back	Осы нұсқаны қайтару
+Show in the folder	Қалтада көрсету
+EARLIER VERSIONS	БҰРЫНҒЫ НҰСҚАЛАР
+Every save keeps the file it replaces, the newest %d of each, and the original apart, so any save can be undone.	Әр сақтау өзі ауыстырған файлды қалдырады: әр файлдың ең жаңа %d нұсқасын, ал түпнұсқаны бөлек. Сондықтан кез келген сақтаудан қайтуға болады.
+Delete the earlier versions…	Бұрынғы нұсқаларды жою…
+Delete the earlier versions	Бұрынғы нұсқаларды жою
+FILE IN THE GAME	ОЙЫНДАҒЫ ФАЙЛ
+the original	түпнұсқа
+earlier: %s	бұрынғы: %s
+CHANGED IN THE GAME: %d	ОЙЫНДА ӨЗГЕРТІЛГЕНІ: %d
+NOTHING IS CHANGED IN THE GAME	ОЙЫНДА ЕШТЕҢЕ ӨЗГЕРТІЛМЕГЕН
+They take %s now.	Қазір олар %s орын алады.
+Choose a file, or open its row to see its earlier versions.	Бұрынғы нұсқаларын көру үшін файлды таңдаңыз немесе оның жолын жайыңыз.
+The disc never had this file: it goes with the car or the mod that brought it.	Дискіде бұл файл болмаған: ол өзін әкелген көлікпен не модпен бірге кетеді.
+Earlier versions: %d	Бұрынғы нұсқалар: %d
+an earlier %s	бұрынғы нұсқа: %s
+Nothing is changed in the game.	Ойында ештеңе өзгертілмеген.
+Put the originals of all %d changed files back, and drop what is not saved?\n\nThe installed mods go too. The files as they are now stay among the earlier versions.	Барлық өзгертілген %d файлдың түпнұсқасын қайтарып, сақталмағанды тастау керек пе?\n\nОрнатылған модтар да кетеді. Файлдардың қазіргі күйі бұрынғы нұсқалардың арасында қалады.
+all the originals	барлық түпнұсқа
+There are no earlier versions.	Бұрынғы нұсқалар жоқ.
+Delete %s of earlier versions in %s?\n\nThis cannot be undone. The originals stay.	%2$s ішіндегі бұрынғы нұсқаларды (%1$s) жою керек пе?\n\nМұны кері қайтаруға болмайды. Түпнұсқалар қалады.
+history	бұрынғы нұсқалар
+Remove the mod…	Модты жою…
+Remove a mod	Модты жою
+MAKE A MOD OF YOUR CHANGES	ӨЗГЕРІСТЕРІҢІЗДЕН МОД ЖАСАУ
+Save as a mod…	Мод етіп сақтау…
+The files that go in: click one to leave it out or take it back.	Модқа кіретін файлдар: алып тастау не қайтару үшін файлды шертіңіз.
+WHAT IT IS	БҰЛ НЕ
+A removed mod gives back what was in the game before it.	Жойылған мод ойында өзіне дейін болғанды қайтарады.
+Give the mod a name first.	Алдымен модқа атау беріңіз.
+Make a mod	Мод жасау
+A mod is made of what is saved in the game. Save the changes now?	Мод ойында сақталғаннан жасалады. Өзгерістерді қазір сақтау керек пе?
+Nothing is changed in the game, or every file is left out.	Ойында ештеңе өзгертілмеген немесе барлық файл алып тасталған.
+Save the mod as	Модты сақтау
+Modding suite package	Мод пакеті (.hp2mod)
+make the mod %s	%s модын жасау
+mod saved: %s (%d files, %s)	мод сақталды: %s (%d файл, %s)
+Mod to install	Орнатылатын мод
+another version of the game	ойынның басқа нұсқасы
+\n\nChanged by you or by another mod already: %d. The mod replaces them; removing it brings them back as they are now.	\n\nСіз не басқа мод бұрын өзгерткені: %d. Мод оларды ауыстырады; оны жойғанда олар қазіргі күйіне қайтады.
+\n\nMade for another version of the game: %d. They may not work here.	\n\nОйынның басқа нұсқасына арналғаны: %d. Олар мұнда жұмыс істемеуі мүмкін.
+\n\nWhat is not saved stays, over the mod.	\n\nСақталмаған өзгерістер модтың үстінде қалады.
+install %s	орнату: %s
+Remove %s? Its %d files go back to what they were before it.	%s жойылсын ба? Оның %d файлы мод орнатылғанға дейінгі күйіне қайтады.
+\n\nChanged after it was installed, and those changes go too: %s. They stay among the earlier versions.	\n\nОрнатылғаннан кейін өзгергендері, ол өзгерістер де кетеді: %s. Олар бұрынғы нұсқалардың арасында қалады.
+remove %s	жою: %s
+%s can't be written: close the game and other programs that use it, or allow writing to its folder. Nothing was changed.	%s жазылмады: ойынды және осы файлды пайдаланып тұрған басқа бағдарламаларды жабыңыз немесе қалтасына жазуға рұқсат беріңіз. Ештеңе өзгерген жоқ.
+Not enough room on the disk for %s. Nothing was changed.	Дискіде %s үшін орын жетпейді. Ештеңе өзгерген жоқ.
+a file outside the game	ойыннан тыс файл
+not a file a mod may change	мод бұл файлды өзгерте алмайды
+%s is not a mod package, or it is damaged.	%s — мод пакеті емес немесе бүлінген.
+%s is of a newer format (%s): update the modding suite	%s жаңарақ пішімде (%s): бағдарламаны жаңартыңыз
+%s is damaged (%s).	%s бүлінген (%s).
+%s: the package's copy is damaged	%s: пакеттегі көшірмесі бүлінген
+%s is damaged: nothing was installed.	%s бүлінген: ештеңе орнатылмады.
+installed %s	%s орнатылды
+no installed package %s	%s моды орнатылмаған
+%s: stays as %s has it	%s: %s ішіндегідей қалады
+%s: its original is back already	%s: түпнұсқасы онсыз да орнында
+restored %s	%s қайтарылды
+INSTALLED MODS	ОРНАТЫЛҒАН МОДТАР
+RATE (HZ)	ЖИІЛІК (ГЦ)
+Choose the original disc image first.	Алдымен түпнұсқа диск кескінін таңдаңыз.
+Choose where to save the new image.	Жаңа кескін қайда сақталатынын таңдаңыз.
+The new image must be another file than the original.	Жаңа кескін түпнұсқадан бөлек файл болуы керек.
+The image is made of the game's saved files. Save your changes to the game first?\n\nNo: the image without them.	Кескін ойынның сақталған файлдарынан жиналады. Алдымен өзгерістерді ойынға сақтау керек пе?\n\nЖоқ: кескін оларсыз болады.
+%d files of the new image do not read back as they are in the game: do not use it. The log names them.	Жаңа кескіннің %d файлы ойындағыдай оқылмайды: оны пайдаланбаңыз. Файл атаулары журналда.
+The image is built and checked:\n%s	Кескін жиналып, тексерілді:\n%s
+\n\nIt is larger than a single-layer DVD (4.38 GB): fine for PCSX2 and OPL, but burning it needs a dual-layer disc.	\n\nОл бір қабатты DVD-ден үлкен (4,38 ГБ): PCSX2 мен OPL үшін бәрібір, ал дискіге жазу үшін екі қабатты диск керек.
+\n\nMay not work on a PS2:\n%s	\n\nPS2-де жұмыс істемеуі мүмкін:\n%s
+disc image built: %s	диск кескіні жиналды: %s
+build the disc image	диск кескінін жинау
+Every race	Барлық жарыстар
+Effects of a race	Жарыс әсерлері
+The menus	Мәзір
+Alpine tracks	Альпі трассалары
+Desert tracks	Шөл трассалары
+Mediterranean tracks	Жерорта теңізі трассалары
+Parkland tracks	Саябақ трассалары
+Tropical tracks	Тропик трассалары
+Speech: %s	Сөйлеу: %s
+Engine: %s	Қозғалтқыш: %s
+the music	музыка
+Select one sound first.	Алдымен бір дыбыс таңдаңыз.
+Select one track first.	Алдымен бір трек таңдаңыз.
+Select sounds first.	Алдымен дыбыстарды таңдаңыз.
+Select tracks first.	Алдымен тректерді таңдаңыз.
+Folder for the WAV files	WAV файлдарының қалтасы
+save sounds as WAV	дыбыстарды WAV етіп сақтау
+%d WAV files saved in %s	%d WAV файлы сақталды: %s
+Sound file for %s	%s үшін дыбыс файлы
+replace with %s	%s файлымен ауыстыру
+Folder with the WAV files	WAV файлдары бар қалта
+%s: there is no sound of that name here	%s: мұнда ондай атты дыбыс жоқ
+%d replaced, %d are the same as they were.	Ауыстырылғаны: %d, өзгермегені: %d.
+Not taken:	Алынбады:
+WAV files	WAV файлдары
+take the WAV files of a folder	қалтадағы WAV файлдарын алу
+LISTEN	ТЫҢДАУ
+WHOLE LIST	БҮКІЛ ТІЗІМ
+CHANNELS	АРНАЛАР
+GENRE	ЖАНР
+PLAYS	ОЙНАТЫЛАДЫ
+A WAV goes to the sound of its own name, as saving them names the files.	WAV аты бірдей дыбыстың орнына түседі: сақтау кезінде файлдар дәл осылай аталады.
+Save every sound…	Барлық дыбысты сақтау…
+Take every sound…	Барлық дыбысты алу…
+BAN & DAT Rewrite…	BAN мен DAT қайта жазу…
+Sounds of	Дыбыстар:
+Folder for all the game's sounds	Ойынның барлық дыбысына арналған қалта
+save every sound of the game	ойынның барлық дыбысын сақтау
+Folder with Effects, Music and Speech	Effects, Music және Speech тұрған қалта
+sounds from %s	%s дыбыстары
+Folder with speech WAVs, or with Speech\\<LANGUAGE> in it	Сөйлеу WAV файлдары немесе Speech\\<ТІЛ> қалталары бар қалта
+BAN & DAT Rewrite	BAN мен DAT қайта жазу
+There are no speech WAVs in %s.\n\nThey need the names saving them gives (bank0003_19AddPrime_clip00.wav), right in the folder with a speech chosen on this page, or in Speech\\<LANGUAGE> folders.	%s ішінде сөйлеу WAV файлдары жоқ.\n\nОларға сақтау беретін атаулар керек (bank0003_19AddPrime_clip00.wav): осы бетте сөйлеу таңдалса — тікелей қалтада, әйтпесе Speech\\<ТІЛ> қалталарында.
+%s\n\nThe original speech is made again with these WAVs, each at its own length. What was replaced in it before goes: a clip that is not in the folder is the original one.	%s\n\nТүпнұсқа сөйлеу осы WAV файлдарымен қайта жиналады, әрқайсысы өз ұзындығында. Ондағы бұрынғы ауыстырулар жоғалады: қалтада жоқ клип түпнұсқа күйінде болады.
+speech from %s	сөйлеу: %s
+%d sounds taken	%d дыбыс алынды
+the original sounds: %s	түпнұсқа дыбыстар: %s
+Add music…	Музыка қосу…
+Name and where it plays…	Атауы және қайда ойнатылады…
+Remove from the jukebox	Автоматтан шығару
+This game has no JUKEBOXM.JBC.	Бұл ойында JUKEBOXM.JBC жоқ.
+This game's jukebox is of another form: its tracks can be heard and saved, not changed.	Бұл ойынның музыкасы басқаша жазылған: тректерді тыңдап, сақтауға болады, бірақ өзгертуге болмайды.
+Put the original music back? Your tracks leave the jukebox.	Түпнұсқа музыканы қайтару керек пе? Сіздің тректеріңіз музыкалық автоматтан кетеді.
+Plays: %s (each player can change it on the Jukebox screen).\nThe game has room for %d letters of all the fields together, these take %d.	Ойнатылады: %s (әр ойыншы мұны музыкалық автомат экранында өзгерте алады).\nОйында барлық өріске бірге %d әріпке орын бар, мұнда %d.
+The jukebox is full: the game has room for %d tracks.	Музыкалық автомат толы: ойында %d трекке орын бар.
+Music files for new tracks	Жаңа тректерге арналған музыка файлдары
+The game has room for %d more tracks: the first %d files are taken.	Ойында тағы %d трекке орын бар: алғашқы %d файл алынады.
+track %d: %s (%s)	%d-трек: %s (%s)
+Not added:\n\n%s	Қосылмады:\n\n%s
+add %s	%s қосу
+add %d tracks	%d трек қосу
+The jukebox needs at least one track.	Музыкалық автоматта кемінде бір трек қалуы керек.
+%s: not an installed game (no data\\index.txt with CARS\\ beside it)	%s: орнатылған ойын емес (data\\index.txt пен оның жанындағы CARS\\ қалтасы жоқ)
+Only the near body (%s) took the new shape: from further away the game draws %s, still the old ones. Name copies of your body so in the OBJ, simpler ones if you like	Жаңа пішінді тек жақын шанақ (%s) алды: алыстан ойын %s салады, олар ескі күйінде қалды. OBJ ішіне шанағыңыздың осы атаулы көшірмелерін қосыңыз, қарапайымдауы да жарайды
+%s is the whole track put together (export only); import %s.obj, the parts	%s — біріктірілген бүкіл трасса (тек экспортқа арналған); трасса бөліктерге бөлінген %s.obj файлын алыңыз
+the car is %.1f MB larger; a race keeps about 5 MB of the game's memory free for everything	көлік %.1f МБ үлкейді; жарыста ойында бәріне шамамен 5 МБ бос жад бар
+the collision, the AI's routes and the cameras stay as they were: cars drive on the old ground	соқтығыс беті, ЖИ маршруттары мен камералар бұрынғыдай қалды: көліктер ескі бетпен жүреді
+the shape the car is hit by went with its body: %.2f x %.2f x %.2f m	көліктің соқтығыс пішіні шанағымен бірге өзгерді: %.2f x %.2f x %.2f м
+%s: %d faces have no picture coordinates (UV); the picture cannot lie on them right	%s: %d жақта сурет координаттары (UV) жоқ; сурет оларға дұрыс түспейді
+%s lies on its side: export it with Z up and Y forward, as the tool's own OBJ is	%s бүйірінде жатыр: осы бағдарламаның OBJ файлындағыдай Z жоғары, Y алға етіп экспорттаңыз
+%s: %d faces have no material; they take the part's main picture	%s: %d жақта материал жоқ; оларға бөлшектің негізгі суреті түседі
+%s: the material %s is no picture of the game; its %d faces take the part's main picture	%s: %s материалы ойын суреті емес; оның %d жағына бөлшектің негізгі суреті түседі
+the model is in %s: brought back to the game's metres	модель өлшемдері %s бірлігінде: ойын метріне келтірілді
+the model is %.3g times the size of what it replaces	модель ауыстырғанынан %.3g есе үлкен
+%s went into %s with the object before it	%s алдындағы нысанмен бірге %s ішіне кірді
+%s: the game has no part of that name here, left out	%s: ойында мұндай атты бөлшек жоқ, өткізіп жіберілді
+%s: %d strips, more than a solid holds	%s: %d жолақ, бір бөлшекке бұлай көп сыймайды
+%s: %d vertices, more than a solid's count holds	%s: %d төбе, бір бөлшекке бұлай көп сыймайды
+no field %s	%s деген сан жоқ
+Mass: from %g to %g tonnes (1.35 is a car of 1350 kg)	Mass: %g және %g тонна аралығында (1.35 — салмағы 1350 кг көлік)
+Gear%d: from %g to %g (the car has %d gears)	Gear%d: %g және %g аралығында (көлікте %d беріліс бар)
+IdleRPM, RedLineRPM and MaxRPM: each larger than the one before	IdleRPM, RedLineRPM және MaxRPM: әрқайсысы алдыңғысынан үлкен
+%s: left as it was: %s	%s: бұрынғыдай қалды: %s
+%s %d: the game's letters have no %s; left as it was	%s %d: ойын қарпінде %s таңбасы жоқ; бұрынғыдай қалды
+%s %d: the game puts %s in there, in that order; left as it was	%s %d: ойын мұнда мыналарды осы ретпен қояды: %s; бұрынғыдай қалды
+nothing	ештеңе
+%s %d: %d letters, the game has room for %d; left as it was	%s %d: %d әріп, ал ойында %d әріпке орын бар; бұрынғыдай қалды
+%s %d: %s is left out: the game will not show it	%s %d: %s алып тасталды: ойын оны көрсетпейді
+%s: no such language file, skipped	%s: мұндай тіл файлы жоқ, өткізіп жіберілді
+%s: %s is not the number of a text	%s: %s — мәтін нөмірі емес
+%s holds %d characters	%s: %d таңба сыяды
+%s: can't read it (%s)	%s: оқылмайды (%s)
+%s: no sound in it	%s: ішінде дыбыс жоқ
+%s: this video cannot be opened	%s: бұл бейне ашылмайды
+%s: no frames	%s: кадрлары жоқ
+%s: no '-' in it (the game splits the name on '-')	%s: ішінде «-» жоқ (ойын атауды сол таңбадан бөледі)
+%s: Latin letters only (the game's font has no others)	%s: тек латын әріптері (ойын қарпінде басқасы жоқ)
+A title is needed	Атауы керек
+A genre is needed: a tune without one is not on the Jukebox screen	Жанры керек: жанрсыз трек музыкалық автомат экранында көрінбейді
+The whole name is %d letters; the game has room for %d	Барлық өріс бірге %d әріп; ойында %d әріпке орын бар
+Track %d has this name already (the game takes two tracks of one name for one)	%d-тректің атауы дәл осындай (атауы бірдей екі тректі ойын біреу деп санайды)
+The game has room for %d tracks	Ойында %d трекке орын бар
+%s borrows its pixels from another texture (hash %08x): change that one	%s пиксельдерді басқа текстурадан алады (нөмірі %08x): соны өзгертіңіз
+%dx%d: a side from 8 to %d, the width even	%dx%d: жағы 8 және %d аралығында, ені жұп сан
+%s at %dx%d, %d-bit takes %d blocks of the GS's memory; the game copes with %d at most (the disc's largest texture). Make the picture smaller.	%s (%dx%d, %d бит) GS жадының %d блогын алады; ойынның шамасы ең көбі %d блокқа жетеді (дискідегі ең үлкен текстура). Суретті кішірейтіңіз.
+%s at %dx%d, %d-bit takes %d blocks of the GS's memory; the game copes with %d at most (the disc's largest texture). Make the picture smaller or keep 16 colours.	%s (%dx%d, %d бит) GS жадының %d блогын алады; ойынның шамасы ең көбі %d блокқа жетеді (дискідегі ең үлкен текстура). Суретті кішірейтіңіз немесе 16 түс қалдырыңыз.
+%s is not a disc image	%s — диск кескіні емес
+%s: not the game's disc (no NFSHP2\\ZZDATA.BIN, nor DATA.BIN at its root)	%s: ойын дискі емес (түбірінде NFSHP2\\ZZDATA.BIN те, DATA.BIN де жоқ)
+%s already holds a game (data\\index.txt): choose an empty folder	%s ішінде ойын бар (data\\index.txt): бос қалта таңдаңыз
+the game would be %.1f GB, more than its disc can hold (4 GB)	ойын %.1f ГБ болар еді, бұл дискіге сыятыннан көп (4 ГБ)
+%s has no skin of its own to paint	%s: бояуға болатын өз скині жоқ
+; the window
+Yes	Иә
+No	Жоқ
+System	Жүйедегідей
+Light	Ашық
+Dark	Қараңғы
+error	қате
+skin %d	%d-скин
+forward	тура бағыт
+backward	кері бағыт
+The window cannot be opened: this program needs OpenGL 3.3.	Терезе ашылмайды: бұл бағдарламаға OpenGL 3.3 керек.
+An error in the program: it has to close. The game's files are as they were last saved.	Бағдарламада қате кетті: ол жабылады. Ойын файлдары соңғы сақталған күйінде.
+cars: what is changed was not found (%s)	көліктер: не өзгергені анықталмады (%s)
+; the files
+%s: no such file	%s: мұндай файл жоқ
+no car %s (looked for %s)	%s деген көлік жоқ (ізделгені: %s)
+no track %s	%s трассасы жоқ
+not a picture	бұл сурет емес
+%s is not there.	%s: мұндай файл жоқ.
+Stopped.	Тоқтатылды.
+The file is damaged, or not what it should be (%s).	Файл бүлінген немесе керек файл емес (%s).
+damaged file	бүлінген файл
+no texts in this game	бұл ойында мәтін жоқ
+the file is not a table of cars	бұл файл — көліктер кестесі емес
+not a language file (chunk %08x)	тіл файлы емес (блок %08x)
+chunk %08x at 0x%x runs past its parent	%08x блогы (0x%x мекенжайында) өз бөлімінен асып кетеді
+chunk %08x in a solid list	модельдер тізіміндегі %08x блогы
+line %d of the OBJ cannot be read: %s	OBJ файлының %d-жолы оқылмайды: %s
+; a car out and in
+note: %s has no car type record in GLOBALB; the whole car has no wheels	ескерту: %s көлігінің GLOBALB ішінде жазбасы жоқ; жиналған көлік дөңгелексіз болады
+no pictures	суреттерсіз
+%d textures, skin %s	%d текстура, скин %s
+%d textures	%d текстура
+%s: %d parts, whole car of %d pieces, %s -> %s	%s: %d бөлшек, жиналған көлікте %d бөлік, %s -> %s
+%s: %d solids, %d placed, %d materials -> %s	%s: %d модель, %d орналастырылды, %d материал -> %s
+made just now	жаңа ғана жасалды
+%s grows by %d KB (the game keeps the PS2's memory: a race has about 5 MB free for all the cars)	%s %d КБ өседі (ойынның жады PS2-дегідей: жарыста барлық көлікке шамамен 5 МБ бос)
+  %s: light material %d past its table of %d, none used	  %s: жарық материалы %d өз кестесінен тыс (онда %d), бос материал алынды
+  %s: texture %08x added to its table	  %s: %08x текстурасы кестесіне қосылды
+%s: %d pictures, more than a solid holds	%s: %d сурет, бір бөлшекке бұлай көп сыймайды
+%s: %d triangles in %d strips, %d strip vertices (was %d)	%s: %d үшбұрыш, %d жолақ, жолақтарда %d төбе (бұрын %d)
+object %s: a placed copy from the whole car (edit the part itself), skipped	%s нысаны: жиналған көліктегі көшірме (бөлшектің өзін өңдеңіз), өткізіп жіберілді
+object %s: no faces, skipped	%s нысаны: жақтары жоқ, өткізіп жіберілді
+  %s: its damage info does not match its old vertices, left as it was (dents off)	  %s: майысу деректері ескі төбелерге сәйкес емес, бұрынғыдай қалды (майысу болмайды)
+  %s: damage keys moved over to %d vertices	  %s: майысу деректері %d төбеге көшірілді
+nothing imported	ештеңе импортталмады
+section %d: %d instance boxes grown	%d-бөлік: %d көріну жақтауы ұлғайтылды
+light material %d does not fit a strip	жарық материалы %d жолаққа сыймайды
+; pictures
+%s: no texture of that name in %s	%s: %s ішінде мұндай атты текстура жоқ
+%s: %s is %dx%d, the picture %dx%d (without --keep-size the texture takes the picture's size)	%s: %s өлшемі %dx%d, суреттікі %dx%d (--keep-size болмаса, текстура суреттің өлшемін алады)
+%s: the game draws it at its size in pixels, so it stays %dx%d (yours is %dx%d)	%s: ойын оны пиксельге пиксель салады, сондықтан ол %dx%d болып қалады (сіздікі %dx%d)
+%s: the file has no transparency; the texture's own was kept	%s: файлда мөлдірлік жоқ; текстураның өз мөлдірлігі қалдырылды
+%s: 256 colours at %dx%d would pass what the game's texture memory takes; kept at 16	%s: %dx%d өлшемінде 256 түс ойынның текстура жадына сыймайды; 16 түс қалдырылды
+%s is %dx%d, the picture %dx%d	%s өлшемі %dx%d, суреттікі %dx%d
+%s is in no texture pack	%s ешбір текстуралар жинағында жоқ
+%s: %d bits a texel	%s: бір пиксельге %d бит
+%s: %d bits a texel cannot become %d	%s: бір пиксельге %d битті %d битке айналдыруға болмайды
+textures of more than one pack	бірнеше жинақтың текстуралары
+unchanged	өзгеріссіз
+palette kept	палитрасы сақталды
+new palette	жаңа палитра
+new pixels	жаңа пиксельдер
+now %dx%d, %d-bit: %s	енді %dx%d, %d бит: %s
+%s; %d textures sharing its pixels keep their colours (%d with colours of their own)	%s; пиксельдері ортақ %d текстура өз түстерін сақтайды (өз түсі барлары: %d)
+%s; %d textures sharing its pixels keep their colours	%s; пиксельдері ортақ %d текстура өз түстерін сақтайды
+new palette, %d colours kept for the textures that share it	жаңа палитра, оны бірге пайдаланатын текстуралар үшін %d түс қалдырылды
+; the original back
+%s: number plate back to the game's own	%s: нөмірлік белгі қайтадан ойынның өзінікі
+put back as the game has them: %s	ойындағы күйіне қайтарылды: %s
+menus: %s put back	мәзір: %s қайтарылды
+%s: an earlier version of this tool gave it %s's wheels, physics and sound; it is a converted car itself: convert it again	%s: осы бағдарламаның бұрынғы нұсқасы оған %s дөңгелектерін, физикасы мен дыбысын берген; ол өзі де көшірілген көлік: оны қайта көшіріңіз
+%s: an earlier version of this tool changed it with %s; it goes back to the game's own	%s: осы бағдарламаның бұрынғы нұсқасы оны %s көлігімен бірге өзгерткен; ойынның өз күйі қайтарылады
+%s: the game's font has no %s	%s: ойын қарпінде %s жоқ
+%s: the table is empty	%s: кесте бос
+; texts and menus
+@ is a line break, \\x80.. are pad buttons, %s and %d are filled in by the game.	@ — жаңа жол, \\x80.. — геймпад түймелері, %s пен %d орнын ойын өзі толтырады.
+added	қосылған
+moved	жылжытылған
+; people and things
+%s: %d models changed, %d -> %d bytes	%s: %d модель өзгерді, %d -> %d байт
+%s: %d models, %d pictures -> %s	%s: %d модель, %d сурет -> %s
+; sounds
+Music files	Музыка файлдары
+There is no sound bank %s.	%s деген дыбыс банкі жоқ.
+current	қазіргі
+%s · %.2f s	%s · %.2f с
+World Racing	Жарыстар
+Hot Pursuit	Қуғын
+Menu	Мәзір
+Menu/Racing	Мәзір мен жарыс
+Always	Әрқашан
+never	ешқайда
+races without cops	полициясыз жарыстар
+races with cops	полициясы бар жарыстар
+the menus	мәзір
+menus and races without cops	мәзір мен полициясыз жарыстар
+menus and every race	мәзір мен барлық жарыс
+cut short	файл үзіліп қалған
+%s: %d-byte samples are not supported	%s: %d байттық сэмплдерге қолдау жоқ
+it is not an effects bank	бұл әсерлер банкі емес
+it is not the jukebox's file	бұл музыкалық автомат файлы емес
+This music file has more than one category: only its sounds can be changed	Бұл музыка файлында бірнеше санат бар: тек дыбыстарын өзгертуге болады
+The mode is one of the six	Режим — алтаудың бірі
+it is not a speech file	бұл сөйлеу файлы емес
+the speech's two files do not go together	сөйлеудің екі файлы бір-біріне сәйкес емес
+bank at %d: a clip of it stands for another one (not supported)	%d орнындағы банк: оның бір клипі басқасының орнына жүреді (қолдау жоқ)
+bank at %d would be too long	%d орнындағы банк тым ұзын болар еді
+%s: %d WAVs	%s: %d WAV файлы
+%d WAVs -> %s	%d WAV файлы -> %s
+no speech WAVs in %s (bankNNNN_..._clipNN.wav, or Speech\\<LANGUAGE> folders)	%s ішінде сөйлеу WAV файлдары жоқ (bankNNNN_..._clipNN.wav немесе Speech\\<LANGUAGE> қалталары)
+%s: %s is no clip of it	%s: мұнда %s деген клип жоқ
+%s: %d clips put in, %d as on the disc; from the disc's %s; %s	%s: %d клип салынды, %d клип дискідегідей; дискіден алынғаны: %s; %s
+copy (.orig)	көшірме (.orig)
+files	файлдар
+the files were that already	файлдар онсыз да сондай еді
+written %s	жазылды: %s
+%s: %s is no sound of it	%s: мұнда %s деген дыбыс жоқ
+%s: nothing changed (%d as they were)	%s: ештеңе өзгермеді (бұрынғыдай: %d)
+; the bank %s by %d KB (the sound chip has 2 MB for every bank loaded at once, and a race leaves about 270 KB of it free)	; банк %2$d КБ %1$s (дыбыс чипінде бір мезгілде жүктелген барлық банкке 2 МБ бар, жарыста оның шамамен 270 КБ бос қалады)
+grows	өседі
+shrinks	кішірейеді
+%s: %d changed, %d as they were%s	%s: %d өзгерді, %d бұрынғыдай%s
+%d sounds changed	%d дыбыс өзгерді
+; movies
+%s: not an AVI	%s: AVI емес
+%s: frame %d does not decode	%s: %d-кадр ашылмайды
+%dx%d is not in macroblocks	%dx%d 16-ға еселік емес
+%s: %dx%d is not in macroblocks	%s: %dx%d 16-ға еселік емес
+a frame does not fit (%d bytes)	кадр сыймайды (%d байт)
+, sound %.1f s	, дыбысы %.1f с
+%s: %d frames %dx%d at %.3f fps%s -> %s	%s: %d кадр, %dx%d, %.3f кадр/с%s -> %s
+%s has no %s	%s: %s жоқ
+%s: %d frames at %.2f fps -> %d frames at %g fps, %dx%d	%s: %d кадр, %.2f кадр/с -> %d кадр, %g кадр/с, %dx%d
+no WAV given: the movie's sound is silence	WAV берілмеді: ролик дыбыссыз болады
+%s: %d key frames, %.1f MB of picture%s	%s: %d негізгі кадр, сурет %.1f МБ%s
+%s is damaged in the program	%s бағдарламаның өзінде бүлінген
+%s does not load: %s	%s жүктелмейді: %s
+Whole, with black bars	Толық, қара жолақтармен
+Fill, edges cut	Толтыру, шеттері қиылады
+Stretch	Созу
+FRAMES	КАДРЛАР
+; cars from Underground
+position markers the target has not, added: %s	көлікте болмаған белгілер қосылды: %s
+%d position markers moved (%d light sprites onto the donor's lamps)	%d белгі жылжытылды (оның %d данасы донордың шамдарына)
+middle brake light: its light sprite on %s's high centre brake lamp (%.2f, %.2f, %.2f)	ортаңғы тежеу шамы: жарығы %s көлігінің жоғарғы шамында (%.2f, %.2f, %.2f)
+middle brake light: %s has no centre brake lamp, its light sprite left out	ортаңғы тежеу шамы: %s көлігінде ол жоқ, жарығы алып тасталды
+menus: no %s, the name pictures stay	мәзір: %s жоқ, атау суреттері қалады
+%s show it too	оны мыналар да көрсетеді: %s
+%s shows it too	оны мына көлік те көрсетеді: %s
+menus: %s has no name picture in its game, %s stays	мәзір: %s көлігінің өз ойынында атау суреті жоқ, %s қалады
+menus: %s's maker (%s) has no badge in its game, %s stays	мәзір: %s маркасының (%s) өз ойынында эмблемасы жоқ, %s қалады
+menus: the badge %s stays: %s	мәзір: %s эмблемасы қалады: %s
+menus: the strip icon %s stays: %s	мәзір: таспадағы %s белгішесі қалады: %s
+menus: %s from %s's	мәзір: %2$s көлігінен алынғаны: %1$s
+it shows another car's	ол басқа көліктің мәтінін көрсетеді
+menus: %s has no texts of its own (%s), they stay	мәзір: %s көлігінің өз мәтіні жоқ (%s), бұрынғысы қалады
+menus: %s now: %s, in %d languages	мәзір: енді %s: %s, %d тілде
+%s has no car type record	%s: көлік түрінің жазбасы жоқ
+%s has no car record	%s: көлік жазбасы жоқ
+%s has no skin of its own	%s: өз скині жоқ
+donor %s: wheels from its car record: x %.3f and %.3f, half track %.3f, z %.3f, radius %.3f	донор %s: дөңгелектері оның көлік жазбасынан: x %.3f және %.3f, жарты табан %.3f, z %.3f, радиусы %.3f
+skins: the donor's first %d paints	скиндер: донордың алғашқы %d бояуы
+fit: the donor scaled %.3f to the target's wheelbase %.2f m	өлшемі: донор доңғалақ базасына (%2$.2f м) сай %1$.3f есе үлкейтілді
+; the paint slot as U1 composes it (door lines, trim, grilles) at %dx%d	; шанақ Underground ойынындағыдай боялды (есік саңылаулары, жапсырмалар, торлар), %dx%d
+skin atlas %dx%d: %d pictures, %d swatches%s	скин парағы %dx%d: %d сурет, %d түс үлгісі%s
+lamps: brake lights at the vertex level %d of 31, as %s's own	шамдар: тежеу шамдарының жарықтығы 31 деңгейден %d, %s көлігіндегідей
+brake: the donor's stock disc and calliper where U1 puts them (its wheel's brake marker, %.1f cm in from the outer face), the disc a solid circle	тежегіштер: донордың зауыттық дискісі мен суппорты Underground қоятын жерде (дөңгелек шетінен %.1f см ішке), диск тұтас шеңбер
+ (%s has one tyre model: the rear ones drawn %.0f mm wide too)	 (%s көлігінде бір ғана шина моделі бар: артқылары да %.0f мм енімен салынады)
+tyres: as U1 draws them: %.3f m radius, %.0f / %.0f mm wide, the outer faces at %.3f / %.3f m%s	шиналар Underground ойынындағыдай: радиусы %.3f м, ені %.0f / %.0f мм, сыртқы шеті %.3f / %.3f м%s
+collision: %s from %.2f x %.2f x %.2f m to %.2f x %.2f x %.2f m, with the body's box	соқтығыс: %s өлшемі %.2f x %.2f x %.2f м болған, енді %.2f x %.2f x %.2f м, шанақ бойынша
+collision: %s has no collision volume, nothing to fit	соқтығыс: %s көлігінде соқтығыс пішіні жоқ, келтіретін ештеңе жоқ
+wheels: the donor's stock wheel in the skin; its see-through inner disc drawn as a solid circle	дөңгелектер: скин парағында донордың зауыттық дөңгелегі; оның мөлдір ішкі дискісі тұтас шеңбер болып салынды
+pictures changed: %s	өзгерген суреттер: %s
+plate: %s's own plate (%.2f x %.2f m) on the marker, tilted %.0f degrees back	нөмір: %s өз тақтайшасы (%.2f x %.2f м) белгіленген орнында, артқа %.0f градус еңкейген
+headlights	фаралар
+brake lights	тежеу шамдары
+lamps: %s's %s are part of its body's picture, they do not change	шамдар: %s көлігінің %s шанақ суретінің өзінде салынған, олар өзгермейді
+lamps: %s's brake lights OFF and broken at %.2f, so they are as much darker than ON as %s's own	шамдар: %s көлігінің өшірулі және сынған тежеу шамдары %.2f дейін күңгірттелді, қосулысынан айырмасы %s көлігіндегідей
+lamps: no picture of broken %s for %s, its OFF one at %.2f	шамдар: сынған %s суреті %s көлігінде жоқ, өшірулісі %.2f жарықтықпен алынды
+%s: the wheels back to the game's own (%d values)	%s: дөңгелектер қайтадан ойындағыдай (%d мән)
+physics: only with the original size, not taken	физика: тек өз өлшемімен бірге, алынбады
+physics: %s has no car record, %s's stays	физика: %s көлігінің жазбасы жоқ, %s физикасы қалады
+physics: %s's own, as U1 has it: tyres, mass, size, centre of gravity, suspension, gearbox (%s, %d gears), engine (%d-%d rpm, peak torque %.3f), drag and downforce, steering %.2f, brakes %.2f, %s	физика: %s өзінікі, Underground ойынындағыдай: шиналар, масса, өлшемдер, ауырлық центрі, аспа, беріліс қорабы (%s, %d беріліс), қозғалтқыш (%d-%d айн/мин, ең үлкен момент %.3f), ауа кедергісі мен қысу күші, руль %.2f, тежегіштер %.2f, %s
+rear drive	артқы жетек
+front drive	алдыңғы жетек
+four-wheel drive	толық жетек
+no speed limiter	жылдамдық шектегішсіз
+speed limiter %.0f mph	жылдамдық шектегіші %.0f миля/сағ
+%s: %d values changed (the wheels moved to the donor's%s)	%s: %d мән өзгерді (дөңгелектер донордікіне жылжытылды%s)
+plate: %s has no plate picture of its own, it stays	нөмір: %s көлігінде нөмірдің өз суреті жоқ, бұрынғысы қалады
+plate: %s's number plate on %s (%s)	нөмір: %s нөмірлік белгісі %s суретінде (%s)
+swatches: no SkinInfo for %s, the car select's colours stay	түс үлгілері: %s үшін SkinInfo жоқ, көлік таңдаудағы түстер қалады
+swatches: %s	түс үлгілері: %s
+engine sound: no %s record, not taken	қозғалтқыш дыбысы: %s жазбасы жоқ, алынбады
+engine sound: not taken (%s)	қозғалтқыш дыбысы: алынбады (%s)
+engine sound: %s has no Underground engine bank, %s's stays	қозғалтқыш дыбысы: %s көлігінің Underground ойынында қозғалтқыш банкі жоқ, %s дыбысы қалады
+engine sound: %s's bank has fewer than four loops, not taken	қозғалтқыш дыбысы: %s банкінде төрттен аз дыбыс бар, алынбады
+engine sound: the middle bands play %s	қозғалтқыш дыбысы: орта айналымда ойнайтыны: %s
+%s: vertices of %d bytes	%s: төбелері %d байттан
+%s: not an engine table	%s: қозғалтқыш кестесі емес
+%s: no voice plays sample %d	%s: %d-сэмплді ешбір дауыс ойнатпайды
+no bank %s	%s деген банк жоқ
+%s has no %s%s	%s: %s%s жоқ
+%s: no pitch for %s	%s: %s үшін дыбыс биіктігі жоқ
+names %s / %s	атаулары %s / %s
+specs %g bhp, 0-60 %s s, %g mph	көрсеткіштері %g а.к., 0-60: %s с, %g миля/сағ
+%s has no body	%s: шанағы жоқ
+at their own rate (%s Hz)	өз жиілігінде (%s Гц)
+resampled to %d..%d Hz to fit the sound memory	дыбыс жадына сыюы үшін жиілігі %d..%d Гц дейін төмендетілді
+%s the low loop	%s төменгісі
+%s the high loop	%s жоғарғысы
+engine sound: %s's (C%dU%d, %s and %s), %d loops, %d bytes of %d room, %s	қозғалтқыш дыбысы: %s (C%dU%d, %s және %s), %d дыбыс, %d байт, орын %d байт, %s
+engine sound: the port plays Underground's own pitch (SOUND\\%s.PIT); the PS2's line in cents is off it by %.0f cents on average (worst voice %s %.0f): scale %d, detunes %s; gains %s	қозғалтқыш дыбысы: порт Underground ойынының өз дыбыс биіктігін ойнатады (SOUND\\%s.PIT); PS2-де ол орта есеппен %.0f центке ауытқиды (ең нашары %s, %.0f): шкала %d, ығысулар %s; дыбыс деңгейі %s
+engine sound: %s -> SOUND\\%s for %s	қозғалтқыш дыбысы: %s -> SOUND\\%s, арналғаны: %s
+%s: the file %08x lies past the archive's end	%s: %08x файлы архивтің соңынан тыс жатыр
+car records not read (%s): names from the program only	көлік жазбалары оқылмады (%s): атаулар тек бағдарламадан алынды
+%s: %d files, %d named, %d by what they hold	%s: %d файл, %d аталған, %d мазмұны бойынша аталған
+it cannot be unpacked, it is damaged	оны ашу мүмкін емес, ол бүлінген
+unpacked to %s	ашылған жері: %s
+unused: %s	пайдаланылмайды: %s
+%s is cut short	%s үзіліп қалған
+%s: its list of files is damaged	%s: файлдар тізімі бүлінген
+the image's archive names other files than data\\index.txt: it is not the disc the game was installed from (%d entries against %d)	кескін архивінде data\\index.txt ішіндегіден басқа файлдар бар: ойын бұл дискіден орнатылмаған (%d жазба, ал мұнда %d)
+%s is missing from data	%s: data ішінде жоқ
+… and %d more	… және тағы %d
+the disc's list of files would be of another size (%d instead of %d)	дискінің файлдар тізімінің өлшемі басқа болар еді (%2$d орнына %1$d)
+; more than a single-layer DVD holds (%d)	; бұл бір қабатты DVD сыйымдылығынан көп (%d)
+archive: %d files, %d sectors (was %d); the image %d sectors (was %d)%s	архив: %d файл, %d сектор (бұрын %d); кескін %d сектор (бұрын %d)%s
+differs: %08x %s	айырмасы бар: %08x %s
+read back: %d archive entries, %d differ; boot files %s	қайта оқылды: %d архив жазбасы, %d өзгеше; жүктеу файлдары: %s
+%s: %s is %dx%d; a PS2 draws at most %d a side	%s: %s өлшемі %dx%d; PS2 суреттің бір жағын ең көбі %d етіп салады
+%s +%d KB	%s +%d КБ
+%d of %s's pictures showed another's: they have pixels of their own now	%2$s көлігінің %1$d суреті басқанікін көрсеткен: енді олардың өз пиксельдері бар
+%d pictures of other cars showed %s's: they have pixels of their own now and look as they did	басқа көліктердің %d суреті %s пиксельдерін көрсеткен: енді олардың өз пиксельдері бар, көрінісі бұрынғыдай
+warning: %s	ескерту: %s
+Files: %d of %d	Файлдар: %d / %d
+Search	Іздеу
+Nothing of that name	Мұндай атты ештеңе жоқ
+; the PS2 and the PC port
+MODE	РЕЖИМ
+PC port	ДК порты
+Port	Порт
+The game has 128 MB of memory (port 0.20 and later), pictures go up to 2048 a side, the jukebox takes any number of tracks. Larger pictures of the menus and the HUD go into data\\replace: the port draws them sharper.	Ойында 128 МБ жад бар (порт 0.20 және одан жаңасы), суреттердің бір жағы 2048 дейін, музыкалық автоматқа кез келген трек саны сыяды. Мәзір мен HUD-тың үлкейтілген суреттері data\\replace ішіне түседі: порт оларды анығырақ салады.
+check the limits	шектеулерді тексеру
+Limits of the port	Порт шектеулері
+Everything fits the PC port.	Барлығы ДК портына сыяды.
+limits: %s	шектеулер: %s
+limits: not checked (%s)	шектеулер: тексерілмеді (%s)
+memory bar: not counted (%s)	жад жолағы: есептелмеді (%s)
+%s over the limits of the PC port:\n\n%s%s	%s ДК портының шектеулерінен асып тұр:\n\n%s%s
+%s over the PS2's limits:\n\n%s%s\n\nFor the PC port choose its mode in Settings: it has more room.	%s PS2 шектеулерінен асып тұр:\n\n%s%s\n\nДК порты үшін баптауларда оның режимін таңдаңыз: онда орын көбірек.
+%s is %dx%d; the port draws at most %d a side	%s өлшемі %dx%d; порт суреттің бір жағын ең көбі %d етіп салады
+the car files grew by %.1f MB, the game has %d MB of memory in the port and takes about %d MB itself (most: %s)	көлік файлдары %.1f МБ өсті, портта ойынның %d МБ жады бар, оның шамамен %d МБ көлемін өзі алады (ең көбі: %s)
+the game itself, about	ойынның өзі, шамамен
+Game memory	Ойын жады
+the game itself and what the car files grew by	ойынның өзі және көлік файлдарының өсімі
+the car is %.1f MB larger; in the port the game has %d MB of memory	көлік %.1f МБ үлкейді; портта ойынның %d МБ жады бар
+%s grows by %d KB (in the port the game has %d MB of memory)	%s %d КБ өседі (портта ойынның %d МБ жады бар)
+; the bodies drawn from further away
+%s: made of the near body, %d triangles	%s: жақын шанақтан жасалды, %d үшбұрыш
+Far bodies	Алыс шанақтар
+Your body is in the near view only. From further away the game still draws the old one: %s.\n\nMake the far bodies of yours? They get about as many triangles as the old ones had.	Сіздің шанағыңыз тек жақыннан көрінеді. Алыстан ойын әлі ескісін салады: %s.\n\nАлыс шанақтарды сіздікінен жасау керек пе? Олардағы үшбұрыш саны шамамен ескілердікіндей болады.
+; mods put together with what is there
+%s: put together with what was changed there already	%s: онда бұрын өзгертілгенмен біріктірілді
+%s: changed by both, the mod's is taken: %s	%s: екеуі де өзгерткен, модтікі алынды: %s
+%s: this mod's changes are out, the later ones stay	%s: бұл модтың өзгерістері алып тасталды, кейінгілері қалды
+together with a change	өзгеріспен бірге
+\n\nChanged already, and put together with the mod: %d. What the mod changed goes in, the rest of your changes and of the other mods stays.	\n\nБұрын өзгертілгені, модпен біріктіріледі: %d. Мод өзгерткені кіреді, қалған өзгерістеріңіз бен басқа модтар қалады.
+; sharper pictures for the port
+sharper picture %s	анық сурет %s
+%s: %dx%d in the port, the game's picture stays %dx%d (%s)	%s: портта %dx%d, ойын суреті %dx%d болып қалады (%s)
+the port draws a sharper one: %d x %d (data\\%s); click it to see both	порт анығырағын салады: %d x %d (data\\%s); салыстыру үшін шертіңіз
+These PNGs are not the size of their pictures:\n\n%s%s\n\nYes: the pictures take the new size (sharper, and the file grows; the game has %d MB of memory in the port).\nNo: leave these out.	Бұл PNG файлдарының өлшемі суреттердікіндей емес:\n\n%s%s\n\nИә: суреттер жаңа өлшемге ауысады (анығырақ, бірақ файл өседі; портта ойынның %d МБ жады бар).\nЖоқ: бұл файлдар алынбайды.
+take %d sharper pictures for the port	портқа %d анық сурет алу
+The port draws these pictures sharper; they lie in data\\replace. The PS2 does not see them.	Порт бұл суреттерді анығырақ салады; олар data\\replace ішінде жатыр. PS2 оларды көрмейді.
+Take out the sharper pictures of %s, %d of them? The port draws the game's own again. This is done at once, without Save to game.	%s ішіндегі анық суреттерді (%d) алып тастау керек пе? Порт қайтадан ойынның өз суреттерін салады. Бұл «Ойынға сақтау» түймесінсіз бірден орындалады.
+; a car's colours
+Black	Қара
+White	Ақ
+Silver	Күміс
+Orange	Қызғылт сары
+Yellow	Сары
+Gold	Алтын
+Brown	Қоңыр
+Light Green	Ашық жасыл
+Light Blue	Ашық көк
+%d of %d	%d / %d
+Not in the game	Ойында жоқ
+NFS Edition (PC)	NFS Edition (ДК)
+Extra (PC)	Қосымша (ДК)
+Minimap:	Шағын карта:
+3D	3D
+2D	2D
+Fixed	Бүкіл трасса
+On	Қосулы
+At the bottom (PC port)	Төменде (порт)
+The game's own code draws the minimap: it cannot be moved, its colours are on the right. The marks on it are an example. In the PC port it goes to the bottom by Options > HUD > Minimap Position.	Шағын картаны ойынның өз коды салады: оны жылжытуға болмайды, түстері оң жақта. Ондағы белгілер — мысал. ДК портында ол Options > HUD > Minimap Position арқылы төменге түседі.
+MINIMAP COLOURS	ШАҒЫН КАРТА ТҮСТЕРІ
+Choose the colour	Түс таңдау
+Road	Жол
+Ground	Фоны
+You	Сіз
+Rivals	Қарсыластар
+Roadblocks	Тосқауылдар
+Start	Сөре
+Ghost	Елес
+Player 2	2-ойыншы
+You (cop)	Сіз (полицей)
+Chased car	Қуылған көлік
+Original colours	Түпнұсқа түстер
+The road and the ground change on all tracks at once, on the PS2 too. The marks change in the PC port only, from version 0.21.	Жол мен фон барлық трассада өзгереді, PS2-де де. Белгілер тек ДК портында, 0.21 нұсқасынан бастап өзгереді.
+They change on all tracks at once. The colours of the cars and the other marks are in the game's code: only the PC port can have others, and they are here when the mods are for the port.	Олар барлық трассада өзгереді. Көліктер мен басқа белгілердің түстері ойын кодында: оларды тек ДК порты өзгерте алады. Модтар портқа арналған режимде олар осында көрінеді.
+colour of the minimap	шағын карта түсі
+the minimap in the game's own colours	шағын картаның түпнұсқа түстері
+colour of the minimap's road	шағын картадағы жол түсі
+colour of the minimap's ground	шағын карта фонының түсі
+colours of the minimap's marks	шағын карта белгілерінің түстері
+This game has no pictures of the minimap.	Бұл ойында шағын картаның суреттері жоқ.
+ (PC)	 (ДК)
+The PC port adds this colour: turn on Options > Extras > Extra Cars & Liveries in the game. A picture you change goes into data/replace.	Бұл түсті ДК порты қосады: ойында Options > Extras > Extra Cars & Liveries дегенді қосыңыз. Сіз өзгерткен сурет data/replace ішіне түседі.
+This skin is in the game's files, but no car shows it.	Бұл скин ойын файлдарында бар, бірақ оны ешбір көлік көрсетпейді.
+This car has %d colours already, the most the game takes.	Бұл көліктің %d түсі бар, ойын одан көп алмайды.
+Copy to the car's colours	Көлік түстеріне көшіру
+Copy to the normal colours	Қалыпты түстерге көшіру
+Copy to the HP version	HP нұсқасына көшіру
+You choose a copy in the car select, on the PS2 too, and the rivals drive in it.	Көшірмені көлік таңдау экранында таңдайсыз, PS2-де де, қарсыластар да онымен жүреді.
+This is the NFS Edition that the PC port adds: turn on Options > Extras > Extra Cars & Liveries in the game. A picture you change goes into data/replace.	Бұл — ДК порты қосатын NFS Edition: ойында Options > Extras > Extra Cars & Liveries дегенді қосыңыз. Сіз өзгерткен сурет data/replace ішіне түседі.
+The NFS Edition that the PC port adds drives by these numbers too, with a little more power at high revs.	ДК порты қосатын NFS Edition да осы сандармен жүреді, тек жоғары айналымда сәл қуаттырақ.
+Add a colour	Түс қосу
+Add a colour: %d more fit	Түс қосу: тағы %d сыяды
+Auto	Авто
+Gloss	Глянец
+Metallic	Металлик
+Pearl	Перламутр
+Colour	Түс
+Colour %d	%d-түс
+The colours of this skin cannot be told apart.	Бұл скиннің түстерін ажырату мүмкін болмады.
+No paint was found on this skin.	Бұл скиннен шанақ бояуы табылмады.
+Colours the police radio names:	Полиция радиосы атайтын түстер:
+Shine	Жылтыры
+Police radio: %s	Полиция радиосы: %s
+The police will not name this colour	Полиция бұл түсті атамайды
+shine: %s	жылтыры: %s
+The port shows its own sharper picture of this skin instead: data/%s	Порт бұл скиннің орнына өзінің анық суретін көрсетеді: data/%s
+Delete this colour	Бұл түсті жою
+Original colour	Түпнұсқа түс
+New colour	Жаңа түс
+Copy of the skin in view	Экрандағы скиннің көшірмесі
+It is made from the skin in view and can be changed afterwards. You choose it in the car select, and the rivals drive in it too.	Ол экрандағы скиннен жасалады, кейін өзгертуге болады. Оны көлік таңдау экранында таңдайсыз, қарсыластар да онымен жүреді.
+On the PS2 a game for two shows the first 8 colours of a car.	PS2-де екі адамдық ойында көліктің алғашқы 8 түсі ғана көрінеді.
+colour %d of %s	%d-түс: %s
+new colour %d of %s	жаңа %d-түс: %s
+one more colour of %s	тағы бір түс: %s
+colour %d of %s taken away	%d-түс жойылды: %s
+colour %d of %s as the original	түпнұсқа %d-түс: %s
+%s: %d added colours taken away	%s: қосылған %d түс жойылды
+%s has %d colours, the most the game takes	%s: %d түсі бар, ойын одан көп алмайды
+%s takes no more colours	%s: бұдан көп түс сыймайды
+%s has a colour %d	%s: %d-түс бар
+%s: colour %d is the game's own	%s: %d-түс ойынның өзінікі
+%s: no free number for one more colour	%s: тағы бір түске бос нөмір жоқ
+%s: no colours of cars in it	%s: ішінде көлік түстері жоқ
+%s: no such picture	%s: мұндай сурет жоқ

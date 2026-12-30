@@ -1,0 +1,1357 @@
+Cars	Mașini
+Textures	Texturi
+Physics	Fizică
+Tracks	Piste
+Models	Modele
+Texts & menus	Texte și meniuri
+Texts	Texte
+Menu screens	Ecrane de meniu
+Sound & movies	Sunete și filme
+Music	Muzică
+Sounds	Sunete
+Movies	Filme
+Underground car	Mașină din Underground
+Disc image	Imagine de disc
+All files	Toate fișierele
+Changes & mods	Modificări și moduri
+Changes	Modificări
+Mod packages	Pachete de moduri
+Collapse menu (Ctrl+B)	Restrânge meniul (Ctrl+B)
+Expand menu (Ctrl+B)	Extinde meniul (Ctrl+B)
+Game	Joc
+(none)	(niciunul)
+Change…	Schimbă…
+Reload	Reîncarcă
+Settings	Setări
+Help	Ajutor
+About	Despre
+Filter	Filtrează
+Log ▴	Jurnal ▴
+Log ▾	Jurnal ▾
+ · %d of %d	 · %d din %d
+%s%s · %d s	%s%s · %d s
+● changed	● modificat
+Save to game	Salvează în joc
+Discard changes	Renunță la modificări
+Restore original	Restaurează originalul
+ · PS2 only, the port takes more	 · doar PS2, portul acceptă mai mult
+   … and %d more	   … și încă %d
+PS2 only: the PC port lifts this limit.	Doar PS2: portul pentru PC elimină această limită.
+THEME	TEMĂ
+ACCENT COLOUR	CULOARE DE ACCENT
+Amber	Chihlimbar
+Blue	Albastru
+Green	Verde
+Red	Roșu
+Purple	Violet
+Teal	Turcoaz
+UI SCALE	SCARĂ
+LANGUAGE	LIMBĂ
+GRAPHICS	GRAFICĂ
+Basic	Simplă
+Advanced	Avansată
+Previews draw as the game does: its lighting, materials and reflections.	Previzualizările sunt desenate ca în joc: cu iluminarea, materialele și reflexiile lui.
+Previews use simple lighting.	Previzualizările folosesc o iluminare simplă.
+Off	Oprit
+Check now	Verifică acum
+Warns when the game's files pass the PS2's memory: picture sizes, sound memory, the jukebox, the cars' memory in a race.	Avertizează când fișierele jocului depășesc memoria PS2: dimensiunile imaginilor, memoria de sunet, jukeboxul, memoria mașinilor în cursă.
+Close	Închide
+Limits PS2	Limite PS2
+Nothing is over the PS2's limits.	Nimic nu depășește limitele PS2.
+\n• … and %d more (in the log)	\n• … și încă %d (în jurnal)
+These are	Iată ce este
+Now	Acum
+ (PS2 only; the port takes it)	 (doar PS2; portul acceptă)
+%s is %dx%d; the PS2's GS draws at most %d a side	%s are %dx%d; GS-ul din PS2 desenează cel mult %d pe latură
+%s (%dx%d, %d-bit) is over the game's texture memory for one picture (%d blocks)	%s (%dx%d, %d biți) depășește memoria de texturi a jocului pentru o singură imagine (blocuri: %d)
+engine bank of %d KB, a race's sound memory has room for %d KB (two players on the largest track)	banca motorului are %d KB, memoria de sunet a unei curse are loc pentru %d KB (doi jucători pe cea mai mare pistă)
+grew by %d KB; the 2 MB of sound memory holds the disc's banks with little to spare	a crescut cu %d KB; băncile de pe disc abia încap în cei 2 MB de memorie de sunet
+%d genres; the game has room for %d	genuri: %d; jocul are loc pentru %d
+%d tracks in %s; the game has room for %d a genre	melodii: %d în %s; jocul are loc pentru %d pe gen
+%d tracks; the game has room for %d in all	melodii: %d; jocul are loc pentru %d în total
+the car files grew by %.1f MB, a race has about %d MB free for all the cars (most: %s)	fișierele mașinilor au crescut cu %.1f MB, iar o cursă are cam %d MB liberi pentru toate mașinile (cel mai mult: %s)
+not checked (%s)	neverificat (%s)
+%.2f MB	%.2f MB
+%d KB	%d KB
+%s of %s%s	%s din %s%s
+system	sistem
+track %s	pista %s
+engine %s	motor %s
+Sound memory	Memorie de sunet
+largest track, two players on the two largest engines	cea mai mare pistă, doi jucători cu cele mai mari două motoare
+Jukebox	Jukebox
+tracks	melodii
+blocks	blocuri
+%d of %d genres, at most %d of %d in a genre	genuri: %d din %d, cel mult %d din %d într-un gen
+Car files grown	Creștere fișiere mașini
+a race's free memory, about	memoria liberă a unei curse, aproximativ
+PS2 only: over the GS's %d a side	doar PS2: peste limita GS de %d pe latură
+sides up to %d	laturi de până la %d
+largest %s %dx%d, %s	cea mai mare: %s %dx%d, %s
+Pictures of %s	Imaginile din %s
+Pictures	Imagini
+Menu pictures	Imagini de meniu
+Select the game folder (the one with speed.exe)	Selectează folderul jocului (cel cu speed.exe)
+SKIN	SKIN
+MODEL	MODEL
+Export OBJ…	Exportă OBJ…
+Engine sound	Sunetul motorului
+PART	PIESĂ
+TRIANGLES	TRIUNGHIURI
+in the game	în joc
+OBJ for %s	OBJ pentru %s
+Cancel	Anulează
+Export %s	Exportă %s
+Each part is saved to %s.obj (the file to edit and import back),\nand the assembled car to %s_whole.obj.	Fiecare piesă se salvează în %s.obj (fișierul de modificat și de importat înapoi),\niar mașina asamblată în %s_whole.obj.
+Mesh only (UVs, normals, material names; no textures)	Doar forma (UV, normale, numele materialelor; fără texturi)
+With textures	Cu texturi
+Default skin (%d)	Skinul implicit (%d)
+Selected skins:	Skinurile alese:
+All skins (%d), one folder each	Toate skinurile (%d), fiecare în folderul lui
+ (not in game)	 (nu e în joc)
+Level of detail for the whole car	Nivel de detaliu pentru toată mașina
+Export…	Exportă…
+File	Fișier
+List	Listă
+Tiles	Miniaturi
+SIZE	DIMENSIUNE
+BITS	BIȚI
+(no pixels of its own)	(fără pixeli proprii)
+%s · %d x %d · %d bits	%s · %d x %d · %d biți
+same as original	ca originalul
+  (too big for the game: skipped)	  (prea mare pentru joc: omisă)
+  (over the PS2's 1024 a side)	  (peste cei 1024 pe latură ai PS2)
+Colours	Culori
+model of %s	modelul pentru %s
+texts: %s	texte: %s
+menus	meniuri
+bytes	octeți
+KB	KB
+MB	MB
+GB	GB
+Restore all originals…	Restaurează toate originalele…
+CHANGED	MODIFICAT
+ORIGINAL	ORIGINAL
+MOD	MOD
+FILE	FIȘIER
+before a save	înainte de salvare
+before a restore	înainte de restaurare
+before a mod	înainte de un mod
+Restore all originals	Restaurează toate originalele
+Name	Nume
+Author	Autor
+Version	Versiune
+Description	Descriere
+NAME	NUME
+VERSION	VERSIUNE
+AUTHOR	AUTOR
+INSTALLED	INSTALAT
+  by 	  de 
+\n… and %d more	\n… și încă %d
+\n\nInstall it?	\n\nÎl instalezi?
+over a change	peste o modificare
+over the original	peste original
+Power, bhp	Putere, CP
+0-60 mph, s	0-60 mph, s
+Top speed, mph	Viteză maximă, mph
+Wheels and tyres	Roți și anvelope
+Lights	Lumini
+Discard	Renunță
+%s in %s: reading its cars…	%s în %s: se citesc mașinile…
+in the menus: 	în meniuri: 
+model	model
+physics	fizică
+ and 	 și 
+collision	coliziuni
+Brakes	Frâne
+Steering	Direcție
+Final drive	Transmisie finală
+Drag	Rezistență
+Builds a PS2 disc image with all your changes, for PCSX2, OPL or a burned disc. The boot files, the PS2 logo and the system modules come from the original image; the game's archive is rebuilt from the installed game.	Creează o imagine de disc PS2 cu toate modificările tale, pentru PCSX2, OPL sau un disc inscripționat. Fișierele de pornire, logoul PS2 și modulele de sistem vin din imaginea originală; arhiva jocului se reface din jocul instalat.
+Original image (.iso)	Imaginea originală (.iso)
+New image	Imaginea nouă
+Browse…	Răsfoiește…
+Build disc image	Creează imaginea de disc
+The original must be the disc the game was installed from; it is only read. Only the game's own files go in: the port's translations, menu pages and settings stay in the port. Resized textures are not recommended on a disc yet (they are listed before the image is built); models much denser than the originals may lose parts of a frame on a PS2. The image is read back and checked after it is built. Try it in PCSX2 before you burn a disc.	Originalul trebuie să fie discul de pe care a fost instalat jocul; el este doar citit. În imagine intră doar fișierele jocului: traducerile, paginile de meniu și setările portului rămân în port. Texturile redimensionate nu sunt încă recomandate pe un disc (lista lor apare înainte de crearea imaginii); modelele mult mai dense decât originalele pot face să dispară bucăți din imagine pe un PS2. După creare, imaginea de disc este recitită și verificată. Încearc-o în PCSX2 înainte să inscripționezi un disc.
+The original disc image	Imaginea de disc originală
+The new disc image	Imaginea de disc nouă
+%s already exists. Replace it?	%s există deja. Îl înlocuiești?
+0-60 mph (s)	0-60 mph (s)
+Top speed (mph)	Viteză maximă (mph)
+Top speed (km/h)	Viteză maximă (km/h)
+Power (BHP)	Putere (CP)
+Full name	Nume complet
+Short name	Nume scurt
+car geometry	geometria mașinii
+texture pack	pachet de texturi
+bundle	pachet
+texts	texte
+movie	film
+sound bank index	indexul unei bănci de sunete
+sound bank	bancă de sunete
+music	muzică
+speech	voci
+sound (unused build file)	sunet (fișier de compilare nefolosit)
+demo replay	reluare demo
+markers	marcaje
+cut-scene camera	cameră de cinematică
+cut-scene	cinematică
+engine sound curves	curbe pentru sunetul motorului
+speech events	evenimentele vocilor
+PS2 module	modul PS2
+the game's program	programul jocului
+disc tag	eticheta discului
+PS2 icon	pictogramă PS2
+speech table	tabelul vocilor
+the port: the game's file index	portul: indexul fișierelor jocului
+the port: its translations and text overrides	portul: traducerile și textele lui înlocuitoare
+the port: its cursor	portul: cursorul lui
+written by the installer for reading; the game does not read it	scris de programul de instalare ca informație; jocul nu îl citește
+the program opens only JukeboxM.JBC (and the demo disc's)	programul deschide doar JukeboxM.JBC (și pe cel de pe discul demo)
+a build file, no reference in the program	fișier de compilare, programul nu are nicio referință la el
+a note of the disc	o notă de pe disc
+the program asks for PAL.TAG, not this	programul cere PAL.TAG, nu acesta
+backup: the original, kept by the mod tool	copie: originalul, păstrat de acest program
+not in the game's index: the game can't see it	nu este în indexul jocului: jocul nu îl vede
+empty in the original	gol în original
+used: the game asks for it by name	folosit: jocul îl cere după nume
+used: read in the port's test runs	folosit: citit în testele portului
+used: its numbered family is read	folosit: familia lui numerotată este citită
+not seen in the port's test runs (may still be used: cut-scenes, regions, demos)	nevăzut în testele portului (poate fi totuși folosit: cinematici, regiuni, demouri)
+Show	Arată
+all	toate
+used	folosite
+unused or not seen	nefolosite sau nevăzute
+port files and backups	fișierele portului și copii
+empty	goale
+TYPE	TIP
+PAGE	PAGINĂ
+STATUS	STARE
+Used: the game asks for the file by name, or the port read it in its test runs (the five recorded demos), or a file of the same numbered family was read. Unused: no name the game builds matches it. Files outside the index belong to the port.	Folosit: jocul cere fișierul după nume, sau portul l-a citit în testele lui (cele cinci demouri înregistrate), sau a fost citit un fișier din aceeași familie numerotată. Nefolosit: niciun nume construit de joc nu i se potrivește. Fișierele din afara indexului aparțin portului.
+%d files: %d used, %d unused or not seen	fișiere: %d; folosite: %d; nefolosite sau nevăzute: %d
+s	s
+mph	mph
+bhp	CP
+Model	Model
+ENGINE TORQUE	CUPLU MOTOR
+Play	Redă
+Stop	Stop
+SOUND	SUNET
+SECONDS	SECUNDE
+Normal	Normală
+HP version	Versiunea HP
+idle %g · red line %g · max %g rpm	ralanti %g · zona roșie %g · max %g rot/min
+no body	fără caroserie
+no windscreen	fără parbriz
+no hood (foot %.2f m up, roof %.2f m)	fără capotă (baza la %.2f m de sol, plafonul la %.2f m)
+foot %.2f m ahead, %.2f m up	baza la %.2f m în față, la %.2f m de sol
+the menus: platform, car cover, the track select's tracks	meniurile: platforma, husa mașinii, pistele din ecranul de selecție a pistei
+the race: spikes, smoke bomb, rocket, barrel, bushes, ticket book, markers, drivers	cursa: bandă cu țepi, grenadă fumigenă, rachetă, butoi, tufișuri, carnet de amenzi, marcaje, șoferi
+the cut-scenes' drivers and cops	șoferii și polițiștii din cinematici
+the %s's dashboard in the cockpit view	bordul mașinii %s în vederea din interior
+texture file	fișier de texturi
+menu file	fișier de meniu
+command	comandă
+page	pagină
+car	mașină
+track	pistă
+texture	textură
+sound	sunet
+Open a disc image…	Deschide o imagine de disc…
+.iso of any region, or the A0.98 prototype	.iso din orice regiune, sau prototipul A0.98
+Select a disc image of the game	Selectează o imagine de disc a jocului
+PS2 disc image	Imagine de disc PS2
+Not the game's disc	Nu e discul jocului
+%s is not a disc image of Hot Pursuit 2 (no NFSHP2\\ZZDATA.BIN, nor DATA.BIN at its root).	%s nu este o imagine de disc Hot Pursuit 2 (în rădăcină nu există nici NFSHP2\\ZZDATA.BIN, nici DATA.BIN).
+Open the disc image	Deschide imaginea de disc
+The pages read the game's files from a folder: the image is unpacked once (about %.1f GB) into\n\n%s\n\nYour changes are saved there. Yes: unpack there. No: choose another folder.	Paginile citesc fișierele jocului dintr-un folder: imaginea se extrage o singură dată (cam %.1f GB) în\n\n%s\n\nModificările tale se salvează acolo. Da: extrage acolo. Nu: alege alt folder.
+Select an empty folder for the disc's files (about %.1f GB)	Selectează un folder gol pentru fișierele discului (cam %.1f GB)
+Folder not empty	Folderul nu e gol
+%s already has a data folder: choose an empty one.	%s are deja un folder data: alege unul gol.
+%s cannot be made: %s	Nu se poate crea %s: %s
+Unpacking %s	Se extrage %s
+Settings…	Setări…
+Show log	Arată jurnalul
+↑ ↓ select    Enter open    Esc close	↑ ↓ alege    Enter deschide    Esc închide
+changed	modificat
+original	original
+Wheels	Roți
+Body	Caroserie
+Tyres	Anvelope
+Suspension	Suspensie
+Gearbox	Cutie de viteze
+Engine	Motor
+Aero	Aerodinamică
+Control	Control
+General	General
+forward, m	înainte, m
+left, m	stânga, m
+up, m	în sus, m
+the drawn wheel moved sideways, m	deplasarea laterală a roții desenate, m
+m, the box the physics uses	m, gabaritul folosit de fizică
+grip when sliding	aderență la alunecare
+m, the wheel drawn	m, roata desenată
+part of the red line	parte din zona roșie
+rear's share: 1 rear drive, 0 front, between: four wheel	partea punții spate: 1 tracțiune spate, 0 față, între ele: integrală
+the limiter starts 100 below	limitatorul intervine cu 100 mai jos
+torque curve, idle to max RPM evenly	curba cuplului, de la ralanti la turația maximă, la intervale egale
+hand brake	frână de mână
+front's share	partea din față
+top speed, mph	viteză maximă, mph
+1 on the HP versions	1 la versiunile HP
+class 0..9	clasa 0..9
+ port	 port
+Text %d	Textul %d
+Text	Text
+SCREENS	ECRANE
+OBJECT	OBIECT
+Layer (0–28)	Strat (0–28)
+Show hidden objects	Arată obiectele ascunse
+ [port: %s]	 [port: %s]
+text	text
+picture	imagine
+ (hidden)	 (ascuns)
+The port's menus	Meniurile portului
+The game will start for a few seconds to load its menus, then close by itself. Continue?	Jocul va porni pentru câteva secunde ca să-și încarce meniurile, apoi se va închide singur. Continui?
+Play original	Redă originalul
+TRACKS	MELODII
+Move up	Mută mai sus
+Move down	Mută mai jos
+SOUND OF A TRACK	SUNETUL UNEI MELODII
+ALL GAME SOUND	TOATE SUNETELE JOCULUI
+TRACK	MELODIE
+genre	gen
+kind	tip
+size	dimensiune
+stereo	stereo
+mono	mono
+, loops	, în buclă
+bank %d  %s	banca %d  %s
+%d clips	clipuri: %d
+clip %d	clipul %d
+Artist	Artist
+Title	Titlu
+Album	Album
+Genre	Gen
+Plays	Se aude
+Track %d	Melodia %d
+New track: %s	Melodie nouă: %s
+ (%d of %d)	 (%d din %d)
+reading %s…	se citește %s…
+a track of its own: not in the original	o melodie adăugată: în original nu există
+replaced: click a waveform to play it from there, or use Play / Play original	înlocuit: dă clic pe o formă de undă ca să asculți din acel loc, sau folosește „Redă” / „Redă originalul”
+can't read it: %s	nu se poate citi: %s
+Select a movie	Selectează un film
+MOVIE	FILM
+Video for %s	Videoclip pentru %s
+Sound	Sunet
+Quality	Calitate
+end (%d frames)	sfârșit (cadre: %d)
+frame %d of %d, %.1f s	cadrul %d din %d, %.1f s
+Select a sound to see its waveform	Selectează un sunet ca să-i vezi forma de undă
+Current	Actuală
+Original	Original
+Side by side	Alăturate
+Space: switch	Spațiu: comută
+Show transparency (A)	Arată transparența (A)
+Wheel: zoom   Drag: pan	Rotiță: zoom   Trage: mută
+ · original %d x %d	 · original %d x %d
+%s — viewer	%s — vizualizare
+Detail	Detaliu
+Skin	Skin
+Wireframe	Contur de sârmă
+Hood camera	Camera de pe capotă
+Behind the windscreen (m)	În spatele parbrizului (m)
+Higher (m)	Mai sus (m)
+Looking down (deg)	Privire în jos (°)
+Lens across 16:9 (deg)	Obiectiv pe lățime, 16:9 (°)
+The port's	Ca în port
+Left drag: rotate   Right drag or wheel: zoom   Middle drag: pan	Buton stânga: rotește   Buton dreapta sau rotiță: zoom   Buton mijloc: mută
+No hood view for this car (%s)	Nu există vedere de pe capotă pentru această mașină (%s)
+eye %.2f m %s the middle, %.2f m up; lens %d (%s)	ochiul la %.2f m %s mijlocului, la %.2f m de sol; obiectiv %d (%s)
+ahead of	în fața
+behind	în spatele
+%s: %d triangles (body %d)	%s: triunghiuri: %d (caroserie: %d)
+%d triangles	triunghiuri: %d
+%s: %d triangles	%s: triunghiuri: %d
+Racing routes	Rute de cursă
+Road edges	Marginile drumului
+AI lines	Liniile IA
+Traffic lanes	Benzile traficului
+Top	De sus
+Free	Liberă
+Driver	Șofer
+Scene	Scenă
+Collision	Coliziuni
+Lanes	Benzi
+Marks	Repere
+Starting grids	Grile de start
+Start lines and split points	Linii de start și intermediare
+Replay cameras	Camere de reluare
+Camera trigger zones (map views)	Zone de comutare a camerelor (vederi pe hartă)
+%s  —  %s triangles  ·  %s collision polygons  ·  %d routes, %d of them traffic	%s  —  triunghiuri: %s  ·  poligoane de coliziune: %s  ·  rute: %d, din care pentru trafic: %d
+1 view	1 vedere
+4 views	4 vederi
+Direction	Sens
+Forward	Normal
+Backward	Invers
+Grid position	Loc pe grilă
+Go there	Mergi acolo
+Drive on collision	Condu pe coliziuni
+Lanes layer	Stratul benzilor
+Marks layer	Stratul reperelor
+Overview	Ansamblu
+Measure	Măsoară
+LANES	BENZI
+COLLISION	COLIZIUNI
+Map: drag to pan   Wheel: zoom   W A S D: move   Right-click: place the driver	Hartă: trage ca să o muți   Rotiță: zoom   W A S D: deplasare   Clic dreapta: așază șoferul
+Left drag: rotate   Wheel or right drag: zoom   Middle drag: pan   W A S D Q E: fly (Shift: faster)	Buton stânga: rotește   Rotiță sau buton dreapta: zoom   Buton mijloc: mută   W A S D Q E: zbor (Shift: mai repede)
+Driver: W accelerate   S brake/reverse   A D steer   Shift: more power   Left drag: look around	Șofer: W accelerează   S frânează/înapoi   A D virează   Shift: mai multă putere   Buton stânga: privește în jur
+Driver: W A S D move   Q E down/up   Shift: faster   Left drag: look around	Șofer: W A S D deplasare   Q E jos/sus   Shift: mai repede   Buton stânga: privește în jur
+Measuring: click to add a point   Backspace: remove the last point   Esc: clear	Măsurare: clic ca să adaugi un punct   Backspace: șterge ultimul punct   Esc: golește
+   ·   Click: inspect	   ·   Clic: examinează
+   ·   Double-click: one view / four views	   ·   Dublu clic: o vedere / patru vederi
+no collision surface there	acolo nu există o suprafață de coliziune
+x %.1f  y %.1f: no collision polygon there	x %.1f  y %.1f: acolo nu există un poligon de coliziune
+wall	perete
+underside	dedesubt
+infinitely high	înălțime infinită
+tall (heights x4)	înalt (înălțimi x4)
+polygon %d · %s (terrain %d) · flags 0x%02x%s · %d corners · slope %.0f° · x %.1f  y %.1f  z %.2f	poligonul %d · %s (teren %d) · indicatori 0x%02x%s · colțuri: %d · pantă %.0f° · x %.1f  y %.1f  z %.2f
+ruler: x %.1f  y %.1f  z %.2f — click the next point	riglă: x %.1f  y %.1f  z %.2f — dă clic pe punctul următor
+ruler: %d points · last %.1f m · total %.1f m (%.1f m on the map) · height %+.1f m	riglă: puncte: %d · ultimul %.1f m · total %.1f m (%.1f m pe hartă) · înălțime %+.1f m
+Collision and lanes of %s	Coliziunile și benzile pistei %s
+can't save %s: %s	nu se poate salva %s: %s
+saved %s (and %s.mtl), in the same space as the track's _world.obj	s-a salvat %s (și %s.mtl), în același sistem de coordonate ca _world.obj al pistei
+this track has no %s starting grid	această pistă nu are grilă de start (%s)
+no road under the driver: collision driving is off	sub șofer nu e drum: condusul pe coliziuni este oprit
+the end of the road surface	sfârșitul suprafeței drumului
+%d km/h   x %.0f  y %.0f  z %.1f   %s	%d km/h   x %.0f  y %.0f  z %.1f   %s
+none	niciunul
+road	drum
+dirt	pământ
+dirt road	drum de pământ
+puddle	baltă
+deep water	apă adâncă
+grass	iarbă
+sand	nisip
+snow	zăpadă
+dirt shoulder	acostament de pământ
+sand shoulder	acostament cu nisip
+snow shoulder	acostament cu zăpadă
+sidewalk	trotuar
+snow sidewalk	trotuar cu zăpadă
+rock	stâncă
+wood wall	perete de lemn
+cactus wall	perete de cactuși
+solid wall	perete plin
+boardwalk	pasarelă de lemn
+cobblestone	pavaj de piatră
+mud puddle	baltă cu noroi
+rough road	drum accidentat
+grass shoulder	acostament cu iarbă
+autumn leaves	frunze de toamnă
+autumn leaves shoulder	acostament cu frunze de toamnă
+mulch	mulci
+mulch shoulder	acostament cu mulci
+road (autumn)	drum (toamna)
+plant	plantă
+post	stâlp
+metal grate	grătar metalic
+pothole	groapă
+How to use the modding suite	Cum se folosește programul
+OK	OK
+About - %s	Despre - %s
+Version %s\nMade by %s, %s	Versiunea %s\nCreat de %s, %s
+Home	Acasă
+What would you like to change?	Ce vrei să modifici?
+The game: %s	Jocul: %s
+Repaint a car	Revopsește o mașină
+Its skins, as pictures for any image editor	Skinurile ei, ca imagini pentru orice editor de imagini
+Replace a model	Înlocuiește un model
+A car's shape from Blender or any 3D program	Forma unei mașini, din Blender sau orice program 3D
+Speed and handling	Viteză și manevrabilitate
+Power, grip, brakes, gears, top speed	Putere, aderență, frâne, trepte, viteză maximă
+Add music	Adaugă muzică
+Your own tracks in the jukebox	Melodiile tale în jukebox
+Install a mod	Instalează un mod
+A .hp2mod file; it can be taken out again	Un fișier .hp2mod; poate fi scos oricând
+Make your own mod	Fă-ți propriul mod
+Your changes as one file to share	Modificările tale într-un singur fișier de distribuit
+Changes wait at the bottom of the window until you press Save to game. The original files are always kept, so anything can be put back.	Modificările așteaptă în partea de jos a ferestrei până apeși „Salvează în joc”. Fișierele originale se păstrează întotdeauna, așa că orice poate fi restaurat.
+Which game do you want to change?	Ce joc vrei să modifici?
+Choose the game's folder…	Alege folderul jocului…
+Open a disc image (.iso)…	Deschide o imagine de disc (.iso)…
+The folder is the PC port's, the one with speed.exe. A disc image of the PS2 game of any region is unpacked once into a folder beside it.	Folderul este cel al portului pentru PC, cu speed.exe. O imagine de disc a jocului de PS2, din orice regiune, se extrage o singură dată într-un folder de lângă ea.
+There is no game in %s any more.	În %s nu mai există niciun joc.
+No game is open yet.	Încă nu este deschis niciun joc.
+People & things	Oameni și obiecte
+My changes	Modificările mele
+Mods	Moduri
+From Underground	Din Underground
+Racing	De curse
+Police	Poliție
+Traffic	Trafic
++ From Underground…	+ Din Underground…
+Skins	Skinuri
+In menus	În meniuri
+%s mph	%s mph
+folder %s	folderul %s
+%s BHP	%s CP
+0-60 in %s s	0-60 în %s s
+Restore the whole car	Restaurează toată mașina
+Put the original %s back: its model, skins, physics, engine and names in the menus?\n\nThe other cars stay as they are.	Restaurezi originalul: %s?\n\nModelul, skinurile, fizica, sunetul motorului și numele din meniuri revin la cele originale. Celelalte mașini rămân cum sunt.
+It is the original already.	Este deja originalul.
+it is the original already	este deja originalul
+the original %s	originalul: %s
+Edit in an image editor	Modifică într-un editor
+Take from a file…	Importă din fișier…
+Save as PNG…	Salvează ca PNG…
+Every save in the image editor comes here by itself. A picture of another size is scaled to the skin's.	Fiecare salvare din editorul de imagini ajunge aici de la sine. O imagine de altă dimensiune este adusă la dimensiunea skinului.
+All pictures of this car…	Toate imaginile mașinii…
+← Back to the skins	← Înapoi la skinuri
+(no picture)	(fără imagine)
+Skin %d of %d	Skinul %d din %d
+This skin has no picture of its own.	Acest skin nu are o imagine proprie.
+A picture for skin %d of %s	O imagine pentru skinul %d (%s)
+skin %d of %s	skinul %d (%s)
+Save the skin as	Salvează skinul ca
+save %s	salvare: %s
+saved %s	salvat: %s
+Replace the model…	Înlocuiește modelul…
+Save as OBJ…	Salvează ca OBJ…
+Original model	Modelul original
+Open in a window	Deschide în fereastră
+Save the car as OBJ, change it in Blender or another 3D program, and take the same OBJ back: parts go to the parts of their names.	Salvează mașina ca OBJ, modific-o în Blender sau în alt program 3D și importă înapoi același OBJ: piesele ajung la locul lor după nume.
+Details: the car's parts ▾	Detalii: piesele mașinii ▾
+Details: the car's parts ▴	Detalii: piesele mașinii ▴
+Save selected parts…	Salvează piesele alese…
+Changed parts: %d	Piese modificate: %d
+read %s	citire: %s
+Select parts first.	Selectează mai întâi piese.
+Folder for the model	Folder pentru model
+save the model of %s	salvarea modelului (%s)
+saved in %s	salvat în %s
+Put the original model of %s back? Its skins and physics stay.	Restaurezi modelul original: %s? Skinurile și fizica rămân.
+the original model of %s	modelul original (%s)
+Weight	Greutate
+kg	kg
+Engine power	Puterea motorului
+× original	× original
+Tyre grip	Aderență anvelope
+Speed limiter	Limitator de viteză
+Gears	Trepte
+Air drag	Rezistența aerului
+NOW	ACUM
+COMPARE WITH	COMPARĂ CU
+Its original	Originalul ei
+ALL NUMBERS	TOATE VALORILE
+Show every number	Arată toate valorile
+Hide them	Ascunde-le
+Original numbers	Valorile originale
+Save to a file…	Salvează în fișier…
+Enter, or leaving the field, takes the number.	Valoarea se aplică la Enter sau la ieșirea din câmp.
+The game has no physics of this car.	Jocul nu are fizică pentru această mașină.
+%s: a number is needed, not %s	%s: trebuie un număr, nu %s
+%s: from %g to %g	%s: de la %g la %g
+%s: a whole number	%s: un număr întreg
+%s (HP version)	%s (versiunea HP)
+Save the numbers as	Salvează valorile ca
+A file of car numbers	Un fișier cu valorile mașinii
+%s is not a file of car numbers	%s nu este un fișier cu valorile unei mașini
+%s: no such car type, skipped	%s: această mașină nu există în joc, omisă
+%s: no field %s, skipped	%s: nu există câmpul %s, omis
+take %s	import: %s
+ENGINE SOUND	SUNETUL MOTORULUI
+Replace with a file…	Înlocuiește cu un fișier…
+Save selected as WAV…	Salvează cele alese ca WAV…
+Save all as WAV…	Salvează toate ca WAV…
+Take a folder of WAVs…	Importă un folder cu WAV…
+Original sound	Sunetul original
+Double-click a sound to hear it.	Dă dublu clic pe un sunet ca să-l asculți.
+This car has no engine sound of its own.	Această mașină nu are un sunet propriu al motorului.
+The same sound is in: %s. A change is heard in all of them.	Același sunet este și la: %s. O modificare se aude la toate.
+Only this car has this sound.	Doar această mașină are acest sunet.
+Put the original sounds back: %s?	Restaurezi sunetele originale: %s?
+What the car select screen shows, in every language of the game. These are only words: the car itself is on the Physics tab.	Ce arată ecranul de selecție a mașinii, în toate limbile jocului. Sunt doar cuvinte: mașina în sine se modifică în fila Fizică.
+The menus have no line for this car: the player never chooses it.	Meniurile nu au un rând pentru această mașină: jucătorul nu o alege niciodată.
+Sedan	Sedan
+Sedan 2	Sedan 2
+Ambulance	Ambulanță
+Bus	Autobuz
+Coupe	Coupe
+Fire engine	Mașină de pompieri
+Hatchback	Hatchback
+Hatchback 2	Hatchback 2
+Minivan	Monovolum
+Panel van	Furgonetă
+Parcel van	Furgonetă de curierat
+Pickup	Pickup
+Taxi	Taxi
+Taxi 2	Taxi 2
+%s (overcast)	%s (înnorat)
+%s (sunset)	%s (apus)
+%s (dawn)	%s (zori)
+%s (sunrise)	%s (răsărit)
+Track %s	Pista %s
+pictures	imagini
+Not saved:	Nesalvat:
+ and %d more	 și încă %d
+%d changes	modificări: %d
+Another job is still running:\n%s\n\nTry again when it is done.	O altă operație este încă în curs:\n%s\n\nÎncearcă din nou după ce se termină.
+One moment	O clipă
+%s cannot be written: the game is running. Close it and try again.	%s nu poate fi scris: jocul rulează. Închide-l și încearcă din nou.
+%s cannot be written: Windows does not let this program write into the game's folder. Start the program as administrator, or move the game out of Program Files.	%s nu poate fi scris: Windows nu lasă acest program să scrie în folderul jocului. Pornește programul ca administrator sau mută jocul în afara folderului Program Files.
+%s cannot be written: it is read-only, or another program has it open.	%s nu poate fi scris: este doar pentru citire sau este deschis în alt program.
+The disk is full.	Discul este plin.
+Not done	Nu s-a făcut
+Nothing changed	Nimic modificat
+\n\nKeep the change?	\n\nPăstrezi modificarea?
+Look at this first	Verifică întâi
+The game has it so already.	În joc este deja așa.
+Not as typed	Altfel decât ai scris
+Discard everything that is not saved?\n\n%s	Renunți la tot ce nu este salvat?\n\n%s
+saved to the game: %d files	salvat în joc, fișiere: %d
+Saved	Salvat
+The game is running: it shows the changes after you start it again.	Jocul rulează: va arăta modificările după ce îl pornești din nou.
+save to the game	salvarea în joc
+Not saved	Nesalvat
+Save the changes to the game before closing?	Salvezi modificările în joc înainte de închidere?
+Save the changes to the game open now, before the other one is opened?	Salvezi modificările în jocul deschis acum, înainte de a-l deschide pe celălalt?
+open the game in %s	deschiderea jocului din %s
+%s: opened as unpacked before, %s	%s: deschis din folderul extras anterior, %s
+game: %s (%d cars)	jocul: %s (mașini: %d)
+choose the game's folder first	alege mai întâi folderul jocului
+the game has no car type %s	jocul nu are mașina %s
+physics of %s	fizica (%s)
+%s %d: no such text id, skipped (new ids are not possible)	%s %d: nu există un text cu acest număr, omis (nu se pot adăuga numere noi)
+%d texts	texte: %d
+1 text	1 text
+menu texts of %s	textele din meniuri (%s)
+%d skins of %s	skinuri (%2$s): %1$d
+picture %s	imaginea %s
+%d pictures of %s	imagini (%2$s): %1$d
+no PNG files there	acolo nu sunt fișiere PNG
+%s: cannot be read (%s)	%s: nu poate fi citit (%s)
+%s has no skin %d	%s nu are skinul %d
+the layer is a number from %d to %d	stratul este un număr de la %d la %d
+menu screens in %s	ecranele de meniu din %s
+models of %s	modelele din %s
+%s as the original	%s ca originalul
+The program to edit pictures with	Programul cu care modifici imaginile
+Programs	Programe
+%s is open in the image editor: every save there comes here by itself	%s este deschisă în editorul de imagini: fiecare salvare de acolo ajunge aici de la sine
+Select a picture	Selectează o imagine
+Take from PNG files…	Importă fișiere PNG…
+Save selected as PNG…	Salvează cele alese ca PNG…
+Save all as PNG…	Salvează toate ca PNG…
+A PNG goes to the picture of its own name. One of another size gives the picture that size.	Un PNG înlocuiește imaginea cu același nume. Dacă are altă dimensiune, imaginea ia acea dimensiune.
+PICTURE	IMAGINE
+shares another picture's pixels	folosește pixelii altei imagini
+changed (original: %d x %d); click it to see both	modificată (original: %d x %d); dă clic ca să le vezi pe amândouă
+Select one picture first.	Selectează mai întâi o imagine.
+%s shows another picture's pixels: edit that one.	%s arată pixelii altei imagini: modific-o pe aceea.
+take %d pictures	import de imagini: %d
+PNGs to take (each goes to the picture of its name)	PNG-uri de importat (fiecare înlocuiește imaginea cu același nume)
+Not taken	Neimportat
+There are no pictures of these names here:\n%s\n\nA PNG must have the picture's name, as Save as PNG gives it.	Aici nu există imagini cu aceste nume:\n%s\n\nUn PNG trebuie să aibă numele imaginii, așa cum îl dă „Salvează ca PNG”.
+Another size	Altă dimensiune
+These PNGs are not the size of their pictures:\n\n%s%s\n\nYes: the pictures take the new size (sharper, and the file grows; the game has about 5 MB of memory free for all the cars of a race).\nNo: leave these out.	Aceste PNG-uri nu au dimensiunea imaginilor lor:\n\n%s%s\n\nDa: imaginile iau noua dimensiune (mai clare, dar fișierul crește; jocul are cam 5 MB de memorie liberi pentru toate mașinile dintr-o cursă).\nNu: lasă-le deoparte.
+%d of them have 16 colours in the game. Give them 256? They keep more detail and take twice the memory.	Imagini cu 16 culori în joc: %d. Le dai 256? Păstrează mai multe detalii și ocupă de două ori mai multă memorie.
+Save as PNG	Salvează ca PNG
+Select pictures first.	Selectează mai întâi imagini.
+Folder for the PNG files	Folder pentru fișierele PNG
+save %d pictures	salvarea imaginilor: %d
+%d pictures saved in %s	imagini salvate: %d, în %s
+Put the original %s back?\n\nIt holds: %s. Everything changed in it goes back, on other pages too.	Restaurezi originalul pentru %s?\n\nConține: %s. Tot ce a fost modificat în el revine la loc, și pe celelalte pagini.
+The PC port shows its own text instead in: %s.	Portul pentru PC arată în schimb textul lui propriu în: %s.
+Edit…	Modifică…
+Double-click a line does the same.	Un dublu clic pe un rând face același lucru.
+AS A TABLE	CA TABEL
+Save as a table…	Salvează ca tabel…
+Take a table…	Importă un tabel…
+For Excel, LibreOffice or any text editor (tab-separated, UTF-8). Only the letters the game has can be shown.	Pentru Excel, LibreOffice sau orice editor de text (separat prin tabulatoare, UTF-8). Se pot afișa doar literele pe care le are jocul.
+PC PORT	PORT PENTRU PC
+Show the port's texts	Arată textele portului
+The PC port has texts of its own in data\\lang. They are only shown here, and they win over the game's.	Portul pentru PC are texte proprii în data\\lang. Aici sunt doar afișate și au prioritate față de cele ale jocului.
+ID	ID
+port	port
+Select a line first.	Selectează mai întâi un rând.
+This text is the PC port's own: it is in data\\lang, one file for each language.	Acest text este al portului pentru PC: se află în data\\lang, câte un fișier pentru fiecare limbă.
+Save the table as	Salvează tabelul ca
+Table	Tabel
+%d texts saved in %s	texte salvate: %d, în %s
+A table of texts	Un tabel de texte
+%s is not a table of texts	%s nu este un tabel de texte
+Put the original texts back in every language? The cars' names and figures in the menus are texts too.	Restaurezi textele originale în toate limbile? Numele și cifrele mașinilor din meniuri sunt și ele texte.
+the original texts	textele originale
+ON THE SCREEN	PE ECRAN
+Height ×	Înălțime ×
+Width ×	Lățime ×
+Colour (RGBA)	Culoare (RGBA)
+Number of its text (0: the text above)	Numărul textului său (0: textul de mai sus)
+Picture	Imagine
+Visible	Vizibil
+Save the picture of it…	Salvează imaginea ecranului…
+THE PORT'S MENUS	MENIURILE PORTULUI
+As the port draws them	Așa cum le desenează portul
+The game's files	Fișierele jocului
+Take them from the port…	Importă-le din port…
+The PC port moves some of these in its own code. This starts the game for a few seconds to see where; that view is only to look at.	Portul pentru PC mută unele dintre ele din propriul cod. Ca să se vadă unde, jocul pornește pentru câteva secunde; acea vedere este doar de privit.
+Drag an object to move it. The game's own code still moves some of them (slides, the scrolling text, the car list) and fills in the texts it prints.	Trage un obiect ca să-l muți. Pe unele le mișcă tot codul jocului (tranziții, textul derulant, lista mașinilor), iar textele pe care le afișează le completează tot el.
+The port's menus are not taken yet: press Take them from the port first.	Meniurile portului nu sunt încă importate: apasă mai întâi „Importă-le din port”.
+(no name)	(fără nume)
+The number does not fit.	Numărul este prea mare.
+The game's letters have no %s here.	Literele jocului nu au aici %s.
+A colour is eight signs, RRGGBBAA: FF000080 is a full red.	O culoare se scrie cu opt semne, RRGGBBAA: FF000080 este un roșu plin.
+There is no picture %s.	Nu există nicio imagine %s.
+A number is needed, not %s.	Trebuie un număr, nu %s.
+There is no speed.exe in this game's folder.	În folderul acestui joc nu există speed.exe.
+the game gave nothing: this needs the port 0.11 or newer	jocul nu a returnat nimic: este nevoie de portul 0.11 sau mai nou
+the port's menus: %d screens	meniurile portului, ecrane: %d
+take the port's menus	importul meniurilor portului
+Save the picture as	Salvează imaginea ca
+New video for %s	Videoclip nou pentru %s
+Small file	Fișier mic
+Good	Bună
+Best	Maximă
+Choose a WAV…	Alege un WAV…
+None: the movie is silent.	Niciunul: filmul este fără sunet.
+Sound for the movie	Sunetul filmului
+MOVIES	FILME
+Replace with a video…	Înlocuiește cu un videoclip…
+Save as AVI…	Salvează ca AVI…
+Save all…	Salvează toate…
+Any video will do (MP4, AVI, MKV…): it is made the movie's size at 30 frames a second. A movie saved as AVI plays in any player.	Merge orice videoclip (MP4, AVI, MKV…): este adus la dimensiunea filmului, la 30 de cadre pe secundă. Un film salvat ca AVI se poate reda în orice player.
+yes	da
+Select one movie first.	Selectează mai întâi un film.
+Select movies first.	Selectează mai întâi filme.
+Folder for the movies	Folder pentru filme
+%d movies saved in %s	filme salvate: %d, în %s
+save %d movies	salvarea filmelor: %d
+Video	Videoclip
+movie %s	filmul %s
+new video for %s	videoclip nou pentru %s
+Put the original %s back?	Restaurezi originalul: %s?
+sound: %s	sunet: %s
+Look in 3D	Privește în 3D
+The chosen models, or all of them when none is chosen. A changed file shows the original beside it.	Modelele alese, sau toate, dacă nu este ales niciunul. La un fișier modificat, originalul se vede alături.
+Replace from an OBJ…	Înlocuiește dintr-un OBJ…
+POINTS	PUNCTE
+PICTURES	IMAGINI
+Only the models that are in the OBJ change, in any shape. Their pictures are on the Pictures page.	Se schimbă doar modelele care sunt în OBJ, cu orice formă. Imaginile lor sunt pe pagina Imagini.
+Folder for the models	Folder pentru modele
+save the models of %s	salvarea modelelor din %s
+backup	copie
+look through the files	examinarea fișierelor
+track viewer: double-click a view to enlarge it, right-click the map to place the driver	vizualizarea pistei: dublu clic pe o vedere ca s-o mărești, clic dreapta pe hartă ca să așezi șoferul
+build the view of %s	pregătirea vederii pentru %s
+Track	Pistă
+Open in 3D	Deschide în 3D
+Four views with the collision, the computer cars' lanes, the starting grids and the replay cameras. It takes some seconds.	Patru vederi cu coliziunile, benzile mașinilor conduse de calculator, grilele de start și camerele de reluare. Durează câteva secunde.
+Replace parts…	Înlocuiește părți…
+Save as OBJ, no pictures…	Salvează ca OBJ, fără imagini…
+Only the parts that are in the OBJ change. The ground the cars drive on, the computer cars' lanes and the cameras stay, so move the road only a little.	Se schimbă doar părțile care sunt în OBJ. Solul pe care merg mașinile, benzile mașinilor conduse de calculator și camerele rămân, așa că mută drumul doar puțin.
+TRACKS/%s · %.1f MB	TRACKS/%s · %.1f MB
+Put the original %s back, its model and its pictures?	Restaurezi originalul pentru %s, cu modelul și imaginile lui?
+IMAGE EDITOR	EDITOR DE IMAGINI
+Choose…	Alege…
+As in Windows	Ca în Windows
+All files of the game…	Toate fișierele jocului…
+advanced	avansată
+Edit in an image editor opens %s.	„Modifică într-un editor” deschide %s.
+Edit in an image editor opens the program Windows edits PNGs with.	„Modifică într-un editor” deschide programul cu care Windows modifică fișierele PNG.
+%s: physics	%s: fizică
+Read the game again	Citește din nou jocul
+Another game folder…	Alt folder de joc…
+Light or dark window	Temă luminoasă sau întunecată
+Fold the menu	Restrânge meniul
+Install a mod…	Instalează un mod…
+Open the car, the track or the model the OBJ is for, and drop it there.	Deschide mașina, pista sau modelul pentru care este acest OBJ și lasă-l acolo.
+%s has no place here. What can be dropped: a model (OBJ), pictures (PNG), sounds, music, a video, a car's numbers (JSON), a table of texts (TSV), a mod (.hp2mod), a disc image (.iso) or a game's folder.	%s nu are loc aici. Ce se poate trage aici: un model (OBJ), imagini (PNG), sunete, muzică, un videoclip, valorile unei mașini (JSON), un tabel de texte (TSV), un mod (.hp2mod), o imagine de disc (.iso) sau folderul unui joc.
+Another folder…	Alt folder…
+Choose the folder…	Alege folderul…
+INSTEAD OF	ÎN LOCUL
+WHAT COMES WITH IT	CE VINE CU EA
+Name and badge in the menus	Numele și sigla din meniuri
+Figures in the menus:	Cifrele din meniuri:
+figures in the menus	cifrele din meniuri
+Put it into the game	Pune în joc
+Put it in again	Pune din nou
+In Underground	În Underground
+In your game now	Acum în jocul tău
+The car it replaces	Mașina înlocuită
+%s instead of %s	%s în locul %s
+The folder of Need for Speed Underground (the one with speed.exe)	Folderul Need for Speed Underground (cel cu speed.exe)
+Cars come from the first Need for Speed Underground for PC.\nChoose its folder, the one with speed.exe.	Mașinile vin din primul Need for Speed Underground pentru PC.\nAlege folderul lui, cel cu speed.exe.
+There is no Need for Speed Underground in %s	În %s nu există Need for Speed Underground
+That folder holds %s: only the first Underground can be read.	Acel folder conține %s: poate fi citit doar primul Underground.
+%s in %s · %d cars	%s în %s · mașini: %d
+%s: a number from %g to %g	%s: un număr de la %g la %g
+%s, paint %d	%s, vopseaua %d
+as the original has it	ca în original
+instead of %s, not saved yet	în locul %s, încă nesalvat
+One moment…	O clipă…
+The horn, the wipers and the marks of blows stay %s's.	Claxonul, ștergătoarele și urmele de lovituri rămân cele de la %s.
+The engine sound, the wipers and the marks of blows stay %s's.	Sunetul motorului, ștergătoarele și urmele de lovituri rămân cele de la %s.
+The safest place: nothing in the game asks for this car by name.	Cel mai sigur loc: nimic din joc nu cere această mașină după nume.
+Its HP version has the same model and changes too.	Versiunea ei HP are același model și se schimbă și ea.
+Its own (the wheels move)	Dimensiunea ei (roțile se mută)
+On the wheels of %s	Pe roțile de la %s
+Physics (only in its own size)	Fizica (doar la dimensiunea ei)
+put %s in place of %s	%s în locul %s
+Put the original %s back?\n\nIts model, its skins and lights, its wheels, physics and sound, and its name and figures in the menus go back. The other cars stay.	Restaurezi originalul: %s?\n\nModelul, skinurile și luminile, roțile, fizica și sunetul, numele și cifrele din meniuri revin la cele originale. Celelalte mașini rămân cum sunt.
+before a mod was removed	înainte de scoaterea unui mod
+skins of all the cars	skinurile tuturor mașinilor
+physics of all the cars, shared pictures	fizica tuturor mașinilor, imagini comune
+the race's screens and models	ecranele și modelele cursei
+NOT SAVED	NESALVAT
+Open	Deschide
+open	deschide
+Put this version back	Pune la loc această versiune
+Show in the folder	Arată în folder
+EARLIER VERSIONS	VERSIUNI ANTERIOARE
+Every save keeps the file it replaces, the newest %d of each, and the original apart, so any save can be undone.	Fiecare salvare păstrează fișierul pe care îl înlocuiește (cele mai noi %d din fiecare) și, separat, originalul, așa că orice salvare poate fi anulată.
+Delete the earlier versions…	Șterge versiunile anterioare…
+Delete the earlier versions	Șterge versiunile anterioare
+FILE IN THE GAME	FIȘIER ÎN JOC
+the original	originalul
+earlier: %s	anterioară: %s
+CHANGED IN THE GAME: %d	MODIFICATE ÎN JOC: %d
+NOTHING IS CHANGED IN THE GAME	ÎN JOC NU ESTE MODIFICAT NIMIC
+They take %s now.	Acum ocupă %s.
+Choose a file, or open its row to see its earlier versions.	Alege un fișier sau deschide-i rândul ca să-i vezi versiunile anterioare.
+The disc never had this file: it goes with the car or the mod that brought it.	Discul nu a avut niciodată acest fișier: dispare odată cu mașina sau modul care l-a adus.
+Earlier versions: %d	Versiuni anterioare: %d
+an earlier %s	versiune anterioară: %s
+Nothing is changed in the game.	În joc nu este modificat nimic.
+Put the originals of all %d changed files back, and drop what is not saved?\n\nThe installed mods go too. The files as they are now stay among the earlier versions.	Restaurezi originalele tuturor fișierelor modificate (%d) și renunți la ce nu este salvat?\n\nDispar și modurile instalate. Fișierele, așa cum sunt acum, rămân între versiunile anterioare.
+all the originals	toate originalele
+There are no earlier versions.	Nu există versiuni anterioare.
+Delete %s of earlier versions in %s?\n\nThis cannot be undone. The originals stay.	Ștergi %s de versiuni anterioare din %s?\n\nAcțiunea nu poate fi anulată. Originalele rămân.
+history	versiuni anterioare
+Remove the mod…	Scoate modul…
+Remove a mod	Scoate un mod
+MAKE A MOD OF YOUR CHANGES	FĂ UN MOD DIN MODIFICĂRILE TALE
+Save as a mod…	Salvează ca mod…
+The files that go in: click one to leave it out or take it back.	Fișierele care intră în mod: dă clic pe unul ca să-l lași deoparte sau să-l iei înapoi.
+WHAT IT IS	CE ESTE
+A removed mod gives back what was in the game before it.	Când scoți un mod, revine ce era în joc înaintea lui.
+Give the mod a name first.	Dă-i mai întâi un nume modului.
+Make a mod	Creează un mod
+A mod is made of what is saved in the game. Save the changes now?	Un mod se face din ce este salvat în joc. Salvezi modificările acum?
+Nothing is changed in the game, or every file is left out.	În joc nu este modificat nimic sau toate fișierele sunt lăsate deoparte.
+Save the mod as	Salvează modul ca
+Modding suite package	Mod (.hp2mod)
+make the mod %s	crearea modului %s
+mod saved: %s (%d files, %s)	mod salvat: %s (fișiere: %d, %s)
+Mod to install	Modul de instalat
+another version of the game	altă versiune a jocului
+\n\nChanged by you or by another mod already: %d. The mod replaces them; removing it brings them back as they are now.	\n\nModificate deja de tine sau de alt mod: %d. Modul le înlocuiește; dacă îl scoți, revin așa cum sunt acum.
+\n\nMade for another version of the game: %d. They may not work here.	\n\nFăcute pentru altă versiune a jocului: %d. S-ar putea să nu funcționeze aici.
+\n\nWhat is not saved stays, over the mod.	\n\nCe nu este salvat rămâne, peste mod.
+install %s	instalare: %s
+Remove %s? Its %d files go back to what they were before it.	Scoți %s? Fișierele lui (%d) revin la ce erau înaintea lui.
+\n\nChanged after it was installed, and those changes go too: %s. They stay among the earlier versions.	\n\nModificate după instalare, iar aceste modificări dispar și ele: %s. Ele rămân între versiunile anterioare.
+remove %s	scoatere: %s
+%s can't be written: close the game and other programs that use it, or allow writing to its folder. Nothing was changed.	%s nu poate fi scris: închide jocul și celelalte programe care îl folosesc sau permite scrierea în folderul lui. Nu s-a modificat nimic.
+Not enough room on the disk for %s. Nothing was changed.	Nu este destul loc pe disc pentru %s. Nu s-a modificat nimic.
+a file outside the game	un fișier din afara jocului
+not a file a mod may change	un fișier pe care un mod nu îl poate modifica
+%s is not a mod package, or it is damaged.	%s nu este un pachet de mod sau este deteriorat.
+%s is of a newer format (%s): update the modding suite	%s are un format mai nou (%s): actualizează programul
+%s is damaged (%s).	%s este deteriorat (%s).
+%s: the package's copy is damaged	%s: copia din pachet este deteriorată
+%s is damaged: nothing was installed.	%s este deteriorat: nu s-a instalat nimic.
+installed %s	instalat: %s
+no installed package %s	pachetul %s nu este instalat
+%s: stays as %s has it	%s: rămâne așa cum este în %s
+%s: its original is back already	%s: originalul este deja la locul lui
+restored %s	restaurat: %s
+INSTALLED MODS	MODURI INSTALATE
+RATE (HZ)	FRECVENȚĂ (HZ)
+Choose the original disc image first.	Alege mai întâi imaginea de disc originală.
+Choose where to save the new image.	Alege unde salvezi noua imagine.
+The new image must be another file than the original.	Noua imagine trebuie să fie alt fișier decât originalul.
+The image is made of the game's saved files. Save your changes to the game first?\n\nNo: the image without them.	Imaginea se face din fișierele salvate ale jocului. Salvezi mai întâi modificările tale în joc?\n\nNu: imaginea fără ele.
+%d files of the new image do not read back as they are in the game: do not use it. The log names them.	Unele fișiere din noua imagine (%d) nu se recitesc așa cum sunt în joc: nu o folosi. Numele lor sunt în jurnal.
+The image is built and checked:\n%s	Imaginea este creată și verificată:\n%s
+\n\nIt is larger than a single-layer DVD (4.38 GB): fine for PCSX2 and OPL, but burning it needs a dual-layer disc.	\n\nEste mai mare decât un DVD cu un singur strat (4,38 GB): e bună pentru PCSX2 și OPL, dar pentru inscripționare trebuie un disc cu două straturi.
+\n\nMay not work on a PS2:\n%s	\n\nS-ar putea să nu funcționeze pe un PS2:\n%s
+disc image built: %s	imagine de disc creată: %s
+build the disc image	crearea imaginii de disc
+Every race	Toate cursele
+Effects of a race	Efectele unei curse
+The menus	Meniurile
+Alpine tracks	Piste alpine
+Desert tracks	Piste din deșert
+Mediterranean tracks	Piste mediteraneene
+Parkland tracks	Piste de pădure
+Tropical tracks	Piste tropicale
+Speech: %s	Voci: %s
+Engine: %s	Motor: %s
+the music	muzica
+Select one sound first.	Selectează mai întâi un sunet.
+Select one track first.	Selectează mai întâi o melodie.
+Select sounds first.	Selectează mai întâi sunete.
+Select tracks first.	Selectează mai întâi melodii.
+Folder for the WAV files	Folder pentru fișierele WAV
+save sounds as WAV	salvarea sunetelor ca WAV
+%d WAV files saved in %s	fișiere WAV salvate: %d, în %s
+Sound file for %s	Fișier de sunet pentru %s
+replace with %s	înlocuire cu %s
+Folder with the WAV files	Folderul cu fișierele WAV
+%s: there is no sound of that name here	%s: aici nu există un sunet cu acest nume
+%d replaced, %d are the same as they were.	Înlocuite: %d, neschimbate: %d.
+Not taken:	Neimportate:
+WAV files	Fișiere WAV
+take the WAV files of a folder	importul fișierelor WAV dintr-un folder
+LISTEN	ASCULTĂ
+WHOLE LIST	TOATĂ LISTA
+CHANNELS	CANALE
+GENRE	GEN
+PLAYS	SE AUDE
+A WAV goes to the sound of its own name, as saving them names the files.	Un WAV înlocuiește sunetul cu același nume: este numele pe care fișierele îl primesc la salvare.
+Save every sound…	Salvează toate sunetele…
+Take every sound…	Importă toate sunetele…
+BAN & DAT Rewrite…	Rescrie BAN și DAT…
+Sounds of	Sunete:
+Folder for all the game's sounds	Folder pentru toate sunetele jocului
+save every sound of the game	salvarea tuturor sunetelor jocului
+Folder with Effects, Music and Speech	Folderul cu Effects, Music și Speech
+sounds from %s	sunete din %s
+Folder with speech WAVs, or with Speech\\<LANGUAGE> in it	Folderul cu WAV-uri de voci sau cu Speech\\<LIMBA> în el
+BAN & DAT Rewrite	Rescrie BAN și DAT
+There are no speech WAVs in %s.\n\nThey need the names saving them gives (bank0003_19AddPrime_clip00.wav), right in the folder with a speech chosen on this page, or in Speech\\<LANGUAGE> folders.	În %s nu există WAV-uri de voci.\n\nEle trebuie să aibă numele primite la salvare (bank0003_19AddPrime_clip00.wav), direct în folder, dacă pe această pagină sunt alese niște voci, sau în foldere Speech\\<LIMBA>.
+%s\n\nThe original speech is made again with these WAVs, each at its own length. What was replaced in it before goes: a clip that is not in the folder is the original one.	%s\n\nVocile originale se refac cu aceste WAV-uri, fiecare cu durata lui. Ce a fost înlocuit acolo înainte se pierde: un clip care nu este în folder va fi cel original.
+speech from %s	voci din %s
+%d sounds taken	sunete importate: %d
+the original sounds: %s	sunetele originale: %s
+Add music…	Adaugă muzică…
+Name and where it plays…	Numele și unde se aude…
+Remove from the jukebox	Scoate din jukebox
+This game has no JUKEBOXM.JBC.	Acest joc nu are JUKEBOXM.JBC.
+This game's jukebox is of another form: its tracks can be heard and saved, not changed.	Jukeboxul acestui joc este de alt tip: melodiile lui pot fi ascultate și salvate, nu și modificate.
+Put the original music back? Your tracks leave the jukebox.	Restaurezi muzica originală? Melodiile tale ies din jukebox.
+Plays: %s (each player can change it on the Jukebox screen).\nThe game has room for %d letters of all the fields together, these take %d.	Se aude: %s (fiecare jucător poate schimba asta în ecranul Jukebox).\nLitere în toate câmpurile la un loc: jocul are loc pentru %d, acestea ocupă %d.
+The jukebox is full: the game has room for %d tracks.	Jukeboxul este plin: limita de melodii a jocului este %d.
+Music files for new tracks	Fișiere de muzică pentru melodii noi
+The game has room for %d more tracks: the first %d files are taken.	Câte melodii mai încap în joc: %d. Se iau doar primele fișiere (%d).
+track %d: %s (%s)	melodia %d: %s (%s)
+Not added:\n\n%s	Neadăugate:\n\n%s
+add %s	adăugare: %s
+add %d tracks	adăugarea melodiilor: %d
+The jukebox needs at least one track.	În jukebox trebuie să fie cel puțin o melodie.
+%s: not an installed game (no data\\index.txt with CARS\\ beside it)	%s: nu este un joc instalat (lipsește data\\index.txt cu CARS\\ alături)
+Only the near body (%s) took the new shape: from further away the game draws %s, still the old ones. Name copies of your body so in the OBJ, simpler ones if you like	Doar caroseria de aproape (%s) a luat noua formă: de mai departe jocul desenează %s, care au rămas cele vechi. Dă aceste nume unor copii ale caroseriei tale în OBJ, mai simple dacă vrei
+%s is the whole track put together (export only); import %s.obj, the parts	%s este toată pista asamblată (doar pentru export); importă %s.obj, cel cu părțile
+the car is %.1f MB larger; a race keeps about 5 MB of the game's memory free for everything	mașina este mai mare cu %.1f MB; într-o cursă jocul are cam 5 MB de memorie liberi pentru toate
+the collision, the AI's routes and the cameras stay as they were: cars drive on the old ground	coliziunile, rutele IA și camerele au rămas cum erau: mașinile merg pe solul vechi
+the shape the car is hit by went with its body: %.2f x %.2f x %.2f m	forma folosită la lovituri a urmat caroseria: %.2f x %.2f x %.2f m
+%s: %d faces have no picture coordinates (UV); the picture cannot lie on them right	%s: fețe fără coordonate de imagine (UV): %d; imaginea nu se poate așeza corect pe ele
+%s lies on its side: export it with Z up and Y forward, as the tool's own OBJ is	%s stă pe o parte: exportă-l cu Z în sus și Y înainte, ca OBJ-ul acestui program
+%s: %d faces have no material; they take the part's main picture	%s: fețe fără material: %d; ele iau imaginea principală a piesei
+%s: the material %s is no picture of the game; its %d faces take the part's main picture	%s: materialul %s nu este o imagine a jocului; fețele lui (%d) iau imaginea principală a piesei
+the model is in %s: brought back to the game's metres	modelul este în %s: a fost adus la metrii jocului
+the model is %.3g times the size of what it replaces	modelul este de %.3g ori cât ceea ce înlocuiește
+%s went into %s with the object before it	%s a intrat în %s împreună cu obiectul dinaintea lui
+%s: the game has no part of that name here, left out	%s: jocul nu are aici o piesă cu acest nume, omisă
+%s: %d strips, more than a solid holds	%s: benzi de triunghiuri: %d, mai multe decât încap într-o piesă
+%s: %d vertices, more than a solid's count holds	%s: vârfuri: %d, mai multe decât încap într-o piesă
+no field %s	nu există câmpul %s
+Mass: from %g to %g tonnes (1.35 is a car of 1350 kg)	Mass: de la %g la %g tone (1.35 este o mașină de 1350 kg)
+Gear%d: from %g to %g (the car has %d gears)	Gear%d: de la %g la %g (treptele mașinii: %d)
+IdleRPM, RedLineRPM and MaxRPM: each larger than the one before	IdleRPM, RedLineRPM și MaxRPM: fiecare mai mare decât precedentul
+%s: left as it was: %s	%s: lăsat cum era: %s
+%s %d: the game's letters have no %s; left as it was	%s %d: literele jocului nu au %s; lăsat cum era
+%s %d: the game puts %s in there, in that order; left as it was	%s %d: jocul pune aici %s, în această ordine; lăsat cum era
+nothing	nimic
+%s %d: %d letters, the game has room for %d; left as it was	%s %d: litere: %d, jocul are loc pentru %d; lăsat cum era
+%s %d: %s is left out: the game will not show it	%s %d: %s este scos: jocul nu îl va afișa
+%s: no such language file, skipped	%s: nu există un astfel de fișier de limbă, omis
+%s: %s is not the number of a text	%s: %s nu este numărul unui text
+%s holds %d characters	%s: numărul maxim de caractere este %d
+%s: can't read it (%s)	%s: nu poate fi citit (%s)
+%s: no sound in it	%s: nu conține sunet
+%s: this video cannot be opened	%s: acest videoclip nu poate fi deschis
+%s: no frames	%s: niciun cadru
+%s: no '-' in it (the game splits the name on '-')	%s: lipsește semnul „-” (acolo împarte jocul numele)
+%s: Latin letters only (the game's font has no others)	%s: doar litere latine (fontul jocului nu are altele)
+A title is needed	Este nevoie de un titlu
+A genre is needed: a tune without one is not on the Jukebox screen	Este nevoie de un gen: fără el, melodia nu apare în ecranul Jukebox
+The whole name is %d letters; the game has room for %d	Litere în tot numele: %d; jocul are loc pentru %d
+Track %d has this name already (the game takes two tracks of one name for one)	Melodia %d are deja acest nume (jocul ia două melodii cu același nume drept una singură)
+The game has room for %d tracks	Limita de melodii a jocului este %d
+%s borrows its pixels from another texture (hash %08x): change that one	%s își ia pixelii din altă textură (cod %08x): modific-o pe aceea
+%dx%d: a side from 8 to %d, the width even	%dx%d: o latură este de la 8 la %d, iar lățimea este pară
+%s at %dx%d, %d-bit takes %d blocks of the GS's memory; the game copes with %d at most (the disc's largest texture). Make the picture smaller.	%s la %dx%d, %d biți: blocuri ocupate în memoria GS: %d; jocul suportă cel mult %d (cea mai mare textură de pe disc). Micșorează imaginea.
+%s at %dx%d, %d-bit takes %d blocks of the GS's memory; the game copes with %d at most (the disc's largest texture). Make the picture smaller or keep 16 colours.	%s la %dx%d, %d biți: blocuri ocupate în memoria GS: %d; jocul suportă cel mult %d (cea mai mare textură de pe disc). Micșorează imaginea sau păstrează 16 culori.
+%s is not a disc image	%s nu este o imagine de disc
+%s: not the game's disc (no NFSHP2\\ZZDATA.BIN, nor DATA.BIN at its root)	%s: nu este discul jocului (în rădăcină nu există nici NFSHP2\\ZZDATA.BIN, nici DATA.BIN)
+%s already holds a game (data\\index.txt): choose an empty folder	%s conține deja un joc (data\\index.txt): alege un folder gol
+the game would be %.1f GB, more than its disc can hold (4 GB)	jocul ar avea %.1f GB, mai mult decât încape pe discul lui (4 GB)
+%s has no skin of its own to paint	%s nu are un skin propriu de vopsit
+; the window
+Yes	Da
+No	Nu
+System	Sistem
+Light	Luminoasă
+Dark	Întunecată
+error	eroare
+skin %d	skinul %d
+forward	sens normal
+backward	sens invers
+The window cannot be opened: this program needs OpenGL 3.3.	Fereastra nu poate fi deschisă: acest program are nevoie de OpenGL 3.3.
+An error in the program: it has to close. The game's files are as they were last saved.	A apărut o eroare în program și acesta trebuie să se închidă. Fișierele jocului sunt așa cum au fost salvate ultima dată.
+cars: what is changed was not found (%s)	mașini: nu s-a putut afla ce este modificat (%s)
+; the files
+%s: no such file	%s: fișierul nu există
+no car %s (looked for %s)	nu există mașina %s (căutat: %s)
+no track %s	nu există pista %s
+not a picture	nu este o imagine
+%s is not there.	%s nu este acolo.
+Stopped.	Oprit.
+The file is damaged, or not what it should be (%s).	Fișierul este deteriorat sau nu este ce ar trebui să fie (%s).
+damaged file	fișier deteriorat
+no texts in this game	niciun text în acest joc
+the file is not a table of cars	fișierul nu conține un tabel al mașinilor
+not a language file (chunk %08x)	nu este un fișier de limbă (bloc %08x)
+chunk %08x at 0x%x runs past its parent	blocul %08x de la 0x%x iese din cel care îl conține
+chunk %08x in a solid list	bloc %08x într-o listă de modele
+line %d of the OBJ cannot be read: %s	linia %d din OBJ nu poate fi citită: %s
+; a car out and in
+note: %s has no car type record in GLOBALB; the whole car has no wheels	notă: %s nu are o fișă de mașină în GLOBALB; mașina întreagă este fără roți
+no pictures	fără imagini
+%d textures, skin %s	texturi: %d, skinul %s
+%d textures	texturi: %d
+%s: %d parts, whole car of %d pieces, %s -> %s	%s: piese: %d, mașina întreagă din bucăți: %d, %s -> %s
+%s: %d solids, %d placed, %d materials -> %s	%s: modele: %d, așezate: %d, materiale: %d -> %s
+made just now	făcut chiar acum
+%s grows by %d KB (the game keeps the PS2's memory: a race has about 5 MB free for all the cars)	%s crește cu %d KB (jocul păstrează memoria PS2: o cursă are cam 5 MB liberi pentru toate mașinile)
+  %s: light material %d past its table of %d, none used	  %s: materialul de lumină %d este în afara tabelului său de %d, nu se folosește niciunul
+  %s: texture %08x added to its table	  %s: textura %08x adăugată în tabelul său
+%s: %d pictures, more than a solid holds	%s: imagini: %d, mai multe decât încap într-o piesă
+%s: %d triangles in %d strips, %d strip vertices (was %d)	%s: triunghiuri: %d, benzi: %d, vârfuri în benzi: %d (înainte: %d)
+object %s: a placed copy from the whole car (edit the part itself), skipped	obiectul %s: o copie așezată din mașina întreagă (modifică piesa însăși), omis
+object %s: no faces, skipped	obiectul %s: fără fețe, omis
+  %s: its damage info does not match its old vertices, left as it was (dents off)	  %s: datele despre lovituri nu se potrivesc cu vârfurile vechi, lăsate cum erau (fără îndoituri)
+  %s: damage keys moved over to %d vertices	  %s: datele despre lovituri mutate pe vârfuri: %d
+nothing imported	nu s-a importat nimic
+section %d: %d instance boxes grown	secțiunea %d: cadre de instanță mărite: %d
+light material %d does not fit a strip	materialul de lumină %d nu încape într-o bandă
+; pictures
+%s: no texture of that name in %s	%s: nu există o textură cu acest nume în %s
+%s: %s is %dx%d, the picture %dx%d (without --keep-size the texture takes the picture's size)	%s: %s are %dx%d, imaginea %dx%d (fără --keep-size textura ia dimensiunea imaginii)
+%s: the game draws it at its size in pixels, so it stays %dx%d (yours is %dx%d)	%s: jocul o desenează la dimensiunea ei în pixeli, așa că rămâne %dx%d (a ta are %dx%d)
+%s: the file has no transparency; the texture's own was kept	%s: fișierul nu are transparență; s-a păstrat cea a texturii
+%s: 256 colours at %dx%d would pass what the game's texture memory takes; kept at 16	%s: 256 de culori la %dx%d ar depăși memoria de texturi a jocului; a rămas la 16
+%s is %dx%d, the picture %dx%d	%s are %dx%d, imaginea %dx%d
+%s is in no texture pack	%s nu este în niciun pachet de texturi
+%s: %d bits a texel	%s: %d biți pe punct
+%s: %d bits a texel cannot become %d	%s: %d biți pe punct nu pot deveni %d
+textures of more than one pack	texturi din mai multe pachete
+unchanged	neschimbat
+palette kept	paletă păstrată
+new palette	paletă nouă
+new pixels	pixeli noi
+now %dx%d, %d-bit: %s	acum %dx%d, %d biți: %s
+%s; %d textures sharing its pixels keep their colours (%d with colours of their own)	%s; texturi cu aceiași pixeli: %d, culorile lor rămân (cu propriile culori: %d)
+%s; %d textures sharing its pixels keep their colours	%s; texturi cu aceiași pixeli: %d, culorile lor rămân
+new palette, %d colours kept for the textures that share it	paletă nouă, culori păstrate pentru texturile care o folosesc și ele: %d
+; the original back
+%s: number plate back to the game's own	%s: plăcuța de înmatriculare este din nou cea a jocului
+put back as the game has them: %s	puse la loc ca în joc: %s
+menus: %s put back	meniuri: puse la loc: %s
+%s: an earlier version of this tool gave it %s's wheels, physics and sound; it is a converted car itself: convert it again	%s: o versiune anterioară a acestui program i-a dat roțile, fizica și sunetul de la %s; este ea însăși o mașină convertită: convertește-o din nou
+%s: an earlier version of this tool changed it with %s; it goes back to the game's own	%s: o versiune anterioară a acestui program a modificat-o împreună cu %s; revine la cea a jocului
+%s: the game's font has no %s	%s: fontul jocului nu are %s
+%s: the table is empty	%s: tabelul este gol
+; texts and menus
+@ is a line break, \\x80.. are pad buttons, %s and %d are filled in by the game.	@ trece la rând nou, \\x80.. sunt butoanele gamepadului, iar %s și %d sunt completate de joc.
+added	adăugat
+moved	mutat
+; people and things
+%s: %d models changed, %d -> %d bytes	%s: modele modificate: %d, octeți: %d -> %d
+%s: %d models, %d pictures -> %s	%s: modele: %d, imagini: %d -> %s
+; sounds
+Music files	Fișiere de muzică
+There is no sound bank %s.	Nu există banca de sunete %s.
+current	actual
+%s · %.2f s	%s · %.2f s
+World Racing	Cursă
+Hot Pursuit	Urmărire
+Menu	Meniu
+Menu/Racing	Meniu/Cursă
+Always	Mereu
+never	niciodată
+races without cops	în curse fără poliție
+races with cops	în curse cu poliție
+the menus	în meniuri
+menus and races without cops	în meniuri și curse fără poliție
+menus and every race	în meniuri și în toate cursele
+cut short	fișier trunchiat
+%s: %d-byte samples are not supported	%s: eșantioanele de %d octeți nu sunt acceptate
+it is not an effects bank	nu este o bancă de efecte
+it is not the jukebox's file	nu este fișierul jukeboxului
+This music file has more than one category: only its sounds can be changed	Acest fișier de muzică are mai multe categorii: se pot modifica doar sunetele lui
+The mode is one of the six	Modul este unul dintre cele șase
+it is not a speech file	nu este un fișier de voci
+the speech's two files do not go together	cele două fișiere de voci nu se potrivesc
+bank at %d: a clip of it stands for another one (not supported)	banca de la %d: un clip al ei ține locul altuia (neacceptat)
+bank at %d would be too long	banca de la %d ar fi prea lungă
+%s: %d WAVs	%s: WAV-uri: %d
+%d WAVs -> %s	WAV-uri: %d -> %s
+no speech WAVs in %s (bankNNNN_..._clipNN.wav, or Speech\\<LANGUAGE> folders)	niciun WAV de voci în %s (bankNNNN_..._clipNN.wav sau foldere Speech\\<LIMBA>)
+%s: %s is no clip of it	%s: %s nu este un clip al ei
+%s: %d clips put in, %d as on the disc; from the disc's %s; %s	%s: clipuri puse: %d, ca pe disc: %d; de pe disc: %s; %s
+copy (.orig)	copie (.orig)
+files	fișiere
+the files were that already	fișierele erau deja așa
+written %s	scris %s
+%s: %s is no sound of it	%s: %s nu este un sunet al ei
+%s: nothing changed (%d as they were)	%s: nu s-a schimbat nimic (neschimbate: %d)
+; the bank %s by %d KB (the sound chip has 2 MB for every bank loaded at once, and a race leaves about 270 KB of it free)	; banca %s cu %d KB (cipul de sunet are 2 MB pentru toate băncile încărcate deodată, iar o cursă lasă liberi cam 270 KB)
+grows	crește
+shrinks	scade
+%s: %d changed, %d as they were%s	%s: modificate: %d, neschimbate: %d%s
+%d sounds changed	sunete modificate: %d
+; movies
+%s: not an AVI	%s: nu este un AVI
+%s: frame %d does not decode	%s: cadrul %d nu poate fi decodat
+%dx%d is not in macroblocks	%dx%d nu este multiplu de 16
+%s: %dx%d is not in macroblocks	%s: %dx%d nu este multiplu de 16
+a frame does not fit (%d bytes)	un cadru nu încape (octeți: %d)
+, sound %.1f s	, sunet %.1f s
+%s: %d frames %dx%d at %.3f fps%s -> %s	%s: cadre: %d, %dx%d la %.3f cadre/s%s -> %s
+%s has no %s	%s nu are %s
+%s: %d frames at %.2f fps -> %d frames at %g fps, %dx%d	%s: cadre: %d la %.2f cadre/s -> cadre: %d la %g cadre/s, %dx%d
+no WAV given: the movie's sound is silence	niciun WAV dat: filmul este fără sunet
+%s: %d key frames, %.1f MB of picture%s	%s: cadre-cheie: %d, imagine: %.1f MB%s
+%s is damaged in the program	%s este deteriorat în program
+%s does not load: %s	%s nu se încarcă: %s
+Whole, with black bars	Întreg, cu benzi negre
+Fill, edges cut	Umple, margini tăiate
+Stretch	Întinde
+FRAMES	CADRE
+; cars from Underground
+position markers the target has not, added: %s	marcaje de poziție care îi lipseau mașinii, adăugate: %s
+%d position markers moved (%d light sprites onto the donor's lamps)	marcaje de poziție mutate: %d (halouri puse pe luminile mașinii noi: %d)
+middle brake light: its light sprite on %s's high centre brake lamp (%.2f, %.2f, %.2f)	a treia lumină de frână: haloul ei este pe lampa de frână centrală de sus de la %s (%.2f, %.2f, %.2f)
+middle brake light: %s has no centre brake lamp, its light sprite left out	a treia lumină de frână: %s nu o are, haloul ei este scos
+menus: no %s, the name pictures stay	meniuri: lipsește %s, imaginile cu nume rămân
+%s show it too	o arată și %s
+%s shows it too	o arată și %s
+menus: %s has no name picture in its game, %s stays	meniuri: %s nu are în jocul ei o imagine cu numele, %s rămâne
+menus: %s's maker (%s) has no badge in its game, %s stays	meniuri: marca de la %s (%s) nu are siglă în jocul ei, %s rămâne
+menus: the badge %s stays: %s	meniuri: sigla %s rămâne: %s
+menus: the strip icon %s stays: %s	meniuri: pictograma din bandă %s rămâne: %s
+menus: %s from %s's	meniuri: %s luate de la %s
+it shows another car's	le arată pe ale altei mașini
+menus: %s has no texts of its own (%s), they stay	meniuri: %s nu are texte proprii (%s), ele rămân
+menus: %s now: %s, in %d languages	meniuri: %s are acum: %s, limbi: %d
+%s has no car type record	%s nu are o fișă a tipului de mașină
+%s has no car record	%s nu are o fișă de mașină
+%s has no skin of its own	%s nu are un skin propriu
+donor %s: wheels from its car record: x %.3f and %.3f, half track %.3f, z %.3f, radius %.3f	mașina %s: roțile după fișa ei: x %.3f și %.3f, jumătate de ecartament %.3f, z %.3f, rază %.3f
+skins: the donor's first %d paints	skinuri: primele vopsele ale mașinii noi: %d
+fit: the donor scaled %.3f to the target's wheelbase %.2f m	dimensiune: mașina nouă înmulțită cu %.3f pentru ampatamentul de %.2f m
+; the paint slot as U1 composes it (door lines, trim, grilles) at %dx%d	; caroseria vopsită ca în Underground (liniile ușilor, ornamente, grile), la %dx%d
+skin atlas %dx%d: %d pictures, %d swatches%s	foaia skinului %dx%d: imagini: %d, nuanțe: %d%s
+lamps: brake lights at the vertex level %d of 31, as %s's own	lumini: frânele la nivelul de luminozitate %d din 31, ca la %s
+brake: the donor's stock disc and calliper where U1 puts them (its wheel's brake marker, %.1f cm in from the outer face), the disc a solid circle	frâne: discul și etrierul de serie ale mașinii noi acolo unde le pune Underground (la %.1f cm de fața exterioară a roții), discul este un cerc plin
+ (%s has one tyre model: the rear ones drawn %.0f mm wide too)	 (%s are un singur model de anvelopă: și cele din spate au lățimea de %.0f mm)
+tyres: as U1 draws them: %.3f m radius, %.0f / %.0f mm wide, the outer faces at %.3f / %.3f m%s	anvelope: ca în Underground: rază %.3f m, lățime %.0f / %.0f mm, fețele exterioare la %.3f / %.3f m%s
+collision: %s from %.2f x %.2f x %.2f m to %.2f x %.2f x %.2f m, with the body's box	coliziuni: %s trece de la %.2f x %.2f x %.2f m la %.2f x %.2f x %.2f m, după gabaritul caroseriei
+collision: %s has no collision volume, nothing to fit	coliziuni: %s nu are volum de coliziune, nu e nimic de potrivit
+wheels: the donor's stock wheel in the skin; its see-through inner disc drawn as a solid circle	roți: roata de serie a mașinii noi este în skin; discul ei interior cu goluri este desenat ca un cerc plin
+pictures changed: %s	imagini modificate: %s
+plate: %s's own plate (%.2f x %.2f m) on the marker, tilted %.0f degrees back	plăcuță: plăcuța de la %s (%.2f x %.2f m) la locul ei, înclinată spre spate cu %.0f grade
+headlights	faruri
+brake lights	lumini de frână
+lamps: %s's %s are part of its body's picture, they do not change	lumini: la %s, acestea sunt desenate pe caroserie și nu se schimbă: %s
+lamps: %s's brake lights OFF and broken at %.2f, so they are as much darker than ON as %s's own	lumini: frânele de la %s, stinse și sparte, la %.2f, ca să fie mai închise decât cele aprinse la fel ca la %s
+lamps: no picture of broken %s for %s, its OFF one at %.2f	lumini: nu există imagine cu cele sparte (%s) pentru %s, se ia cea stinsă la %.2f
+%s: the wheels back to the game's own (%d values)	%s: roțile sunt din nou cele ale jocului (valori: %d)
+physics: only with the original size, not taken	fizică: doar cu dimensiunea originală, neimportată
+physics: %s has no car record, %s's stays	fizică: %s nu are o fișă de mașină, rămâne cea de la %s
+physics: %s's own, as U1 has it: tyres, mass, size, centre of gravity, suspension, gearbox (%s, %d gears), engine (%d-%d rpm, peak torque %.3f), drag and downforce, steering %.2f, brakes %.2f, %s	fizică: cea de la %s, ca în Underground: anvelope, masă, dimensiuni, centru de greutate, suspensie, cutie de viteze (%s, trepte: %d), motor (%d-%d rot/min, cuplu maxim %.3f), rezistență și apăsare aerodinamică, direcție %.2f, frâne %.2f, %s
+rear drive	tracțiune spate
+front drive	tracțiune față
+four-wheel drive	tracțiune integrală
+no speed limiter	fără limitator de viteză
+speed limiter %.0f mph	limitator de viteză %.0f mph
+%s: %d values changed (the wheels moved to the donor's%s)	%s: valori modificate: %d (roțile puse ca la mașina nouă%s)
+plate: %s has no plate picture of its own, it stays	plăcuță: %s nu are o imagine proprie a plăcuței, rămâne cea veche
+plate: %s's number plate on %s (%s)	plăcuță: plăcuța de la %s pe %s (%s)
+swatches: no SkinInfo for %s, the car select's colours stay	nuanțe: nu există SkinInfo pentru %s, culorile din selecția mașinii rămân
+swatches: %s	nuanțe: %s
+engine sound: no %s record, not taken	sunetul motorului: nu există fișa %s, neimportat
+engine sound: not taken (%s)	sunetul motorului: neimportat (%s)
+engine sound: %s has no Underground engine bank, %s's stays	sunetul motorului: %s nu are o bancă de motor din Underground, rămâne cel de la %s
+engine sound: %s's bank has fewer than four loops, not taken	sunetul motorului: banca de la %s are mai puțin de patru bucle, neimportat
+engine sound: the middle bands play %s	sunetul motorului: la turații medii se aud %s
+%s: vertices of %d bytes	%s: octeți pe vârf: %d
+%s: not an engine table	%s: nu este un tabel de motor
+%s: no voice plays sample %d	%s: nicio voce nu folosește eșantionul %d
+no bank %s	nu există banca %s
+%s has no %s%s	%s nu are %s%s
+%s: no pitch for %s	%s: nu există înălțimea sunetului pentru %s
+names %s / %s	numele %s / %s
+specs %g bhp, 0-60 %s s, %g mph	cifrele %g CP, 0-60 în %s s, %g mph
+%s has no body	%s nu are caroserie
+at their own rate (%s Hz)	la frecvența lor (%s Hz)
+resampled to %d..%d Hz to fit the sound memory	reeșantionate la %d..%d Hz ca să încapă în memoria de sunet
+%s the low loop	%s bucla joasă
+%s the high loop	%s bucla înaltă
+engine sound: %s's (C%dU%d, %s and %s), %d loops, %d bytes of %d room, %s	sunetul motorului: cel de la %s (C%dU%d, %s și %s), bucle: %d, octeți: %d din %d, %s
+engine sound: the port plays Underground's own pitch (SOUND\\%s.PIT); the PS2's line in cents is off it by %.0f cents on average (worst voice %s %.0f): scale %d, detunes %s; gains %s	sunetul motorului: portul folosește înălțimea sunetului din Underground (SOUND\\%s.PIT); linia de pe PS2 se abate de la ea în medie cu %.0f cenți (cea mai slabă voce: %s, %.0f): scară %d, dezacordări %s; volume %s
+engine sound: %s -> SOUND\\%s for %s	sunetul motorului: %s -> SOUND\\%s pentru %s
+%s: the file %08x lies past the archive's end	%s: fișierul %08x se află dincolo de sfârșitul arhivei
+car records not read (%s): names from the program only	fișele mașinilor nu au fost citite (%s): nume luate doar din program
+%s: %d files, %d named, %d by what they hold	%s: fișiere: %d, cu nume: %d, recunoscute după conținut: %d
+it cannot be unpacked, it is damaged	nu poate fi extras, este deteriorat
+unpacked to %s	extras în %s
+unused: %s	nefolosit: %s
+%s is cut short	%s este trunchiat
+%s: its list of files is damaged	%s: lista lui de fișiere este deteriorată
+the image's archive names other files than data\\index.txt: it is not the disc the game was installed from (%d entries against %d)	arhiva imaginii conține alte fișiere decât data\\index.txt: nu este discul de pe care a fost instalat jocul (intrări: %d față de %d)
+%s is missing from data	%s lipsește din data
+… and %d more	… și încă %d
+the disc's list of files would be of another size (%d instead of %d)	lista de fișiere a discului ar avea altă dimensiune (%d în loc de %d)
+; more than a single-layer DVD holds (%d)	; mai mult decât încape pe un DVD cu un singur strat (%d)
+archive: %d files, %d sectors (was %d); the image %d sectors (was %d)%s	arhivă: fișiere: %d, sectoare: %d (înainte: %d); imagine: sectoare: %d (înainte: %d)%s
+differs: %08x %s	diferit: %08x %s
+read back: %d archive entries, %d differ; boot files %s	recitit: intrări în arhivă: %d, diferite: %d; fișiere de pornire: %s
+%s: %s is %dx%d; a PS2 draws at most %d a side	%s: %s are %dx%d; un PS2 desenează cel mult %d pe latură
+%s +%d KB	%s +%d KB
+%d of %s's pictures showed another's: they have pixels of their own now	imagini care le arătau pe ale altei mașini: %d (%s); acum au pixelii lor
+%d pictures of other cars showed %s's: they have pixels of their own now and look as they did	imagini ale altor mașini care le arătau pe cele de aici: %d (%s); acum au pixelii lor și arată ca înainte
+warning: %s	atenție: %s
+Files: %d of %d	Fișiere: %d din %d
+Search	Caută
+Nothing of that name	Nimic cu acest nume
+; the PS2 and the PC port
+MODE	MOD DE LUCRU
+PC port	Port pentru PC
+Port	Port
+The game has 128 MB of memory (port 0.20 and later), pictures go up to 2048 a side, the jukebox takes any number of tracks. Larger pictures of the menus and the HUD go into data\\replace: the port draws them sharper.	Jocul are 128 MB de memorie (portul 0.20 și mai nou), imaginile pot avea până la 2048 pe latură, iar jukeboxul primește oricâte melodii. Imaginile mărite din meniuri și din HUD merg în data\\replace: portul le desenează mai clar.
+check the limits	verificarea limitelor
+Limits of the port	Limitele portului
+Everything fits the PC port.	Totul încape în portul pentru PC.
+limits: %s	limite: %s
+limits: not checked (%s)	limite: neverificate (%s)
+memory bar: not counted (%s)	bara de memorie: necalculată (%s)
+%s over the limits of the PC port:\n\n%s%s	%s peste limitele portului pentru PC:\n\n%s%s
+%s over the PS2's limits:\n\n%s%s\n\nFor the PC port choose its mode in Settings: it has more room.	%s peste limitele PS2:\n\n%s%s\n\nPentru portul pentru PC alege modul lui de lucru în setări: are mai mult loc.
+%s is %dx%d; the port draws at most %d a side	%s are %dx%d; portul desenează cel mult %d pe latură
+the car files grew by %.1f MB, the game has %d MB of memory in the port and takes about %d MB itself (most: %s)	fișierele mașinilor au crescut cu %.1f MB, jocul are în port %d MB de memorie și ocupă el însuși cam %d MB (cel mai mult: %s)
+the game itself, about	jocul însuși, aproximativ
+Game memory	Memoria jocului
+the game itself and what the car files grew by	jocul însuși și cu cât au crescut fișierele mașinilor
+the car is %.1f MB larger; in the port the game has %d MB of memory	mașina este mai mare cu %.1f MB; în port jocul are %d MB de memorie
+%s grows by %d KB (in the port the game has %d MB of memory)	%s crește cu %d KB (în port jocul are %d MB de memorie)
+; the bodies drawn from further away
+%s: made of the near body, %d triangles	%s: făcută din caroseria de aproape, triunghiuri: %d
+Far bodies	Caroserii de departe
+Your body is in the near view only. From further away the game still draws the old one: %s.\n\nMake the far bodies of yours? They get about as many triangles as the old ones had.	Caroseria ta se vede doar de aproape. De mai departe jocul o desenează încă pe cea veche: %s.\n\nFaci caroseriile de departe din a ta? Vor avea cam tot atâtea triunghiuri câte aveau cele vechi.
+; mods put together with what is there
+%s: put together with what was changed there already	%s: combinat cu ce era deja modificat acolo
+%s: changed by both, the mod's is taken: %s	%s: modificat de amândouă, se ia versiunea modului: %s
+%s: this mod's changes are out, the later ones stay	%s: modificările acestui mod au fost scoase, cele ulterioare rămân
+together with a change	împreună cu o modificare
+\n\nChanged already, and put together with the mod: %d. What the mod changed goes in, the rest of your changes and of the other mods stays.	\n\nModificate deja și combinate cu modul: %d. Intră ce a modificat modul, iar restul modificărilor tale și ale celorlalte moduri rămâne.
+; sharper pictures for the port
+sharper picture %s	imagine mai clară %s
+%s: %dx%d in the port, the game's picture stays %dx%d (%s)	%s: %dx%d în port, imaginea jocului rămâne %dx%d (%s)
+the port draws a sharper one: %d x %d (data\\%s); click it to see both	portul desenează una mai clară: %d x %d (data\\%s); dă clic ca să le vezi pe amândouă
+These PNGs are not the size of their pictures:\n\n%s%s\n\nYes: the pictures take the new size (sharper, and the file grows; the game has %d MB of memory in the port).\nNo: leave these out.	Aceste PNG-uri nu au dimensiunea imaginilor lor:\n\n%s%s\n\nDa: imaginile iau noua dimensiune (mai clare, dar fișierul crește; în port jocul are %d MB de memorie).\nNu: lasă-le deoparte.
+take %d sharper pictures for the port	import de imagini mai clare pentru port: %d
+The port draws these pictures sharper; they lie in data\\replace. The PS2 does not see them.	Portul desenează aceste imagini mai clar; ele se află în data\\replace. PS2 nu le vede.
+Take out the sharper pictures of %s, %d of them? The port draws the game's own again. This is done at once, without Save to game.	Scoți imaginile mai clare din %s (%d)? Portul le va desena din nou pe cele ale jocului. Se face imediat, fără „Salvează în joc”.
+; a car's colours
+Black	Negru
+White	Alb
+Silver	Argintiu
+Orange	Portocaliu
+Yellow	Galben
+Gold	Auriu
+Brown	Maro
+Light Green	Verde deschis
+Light Blue	Albastru deschis
+%d of %d	%d din %d
+Not in the game	Nu e în joc
+NFS Edition (PC)	NFS Edition (PC)
+Extra (PC)	Extra (PC)
+Minimap:	Minihartă:
+3D	3D
+2D	2D
+Fixed	Fixă
+On	Pornit
+At the bottom (PC port)	Jos (portul pentru PC)
+The game's own code draws the minimap: it cannot be moved, its colours are on the right. The marks on it are an example. In the PC port it goes to the bottom by Options > HUD > Minimap Position.	Miniharta este desenată de codul jocului: nu poate fi mutată, iar culorile ei sunt în dreapta. Marcajele de pe ea sunt un exemplu. În portul pentru PC ea trece jos din Options > HUD > Minimap Position.
+MINIMAP COLOURS	CULORILE MINIHĂRȚII
+Choose the colour	Alege culoarea
+Road	Drum
+Ground	Fundal
+You	Tu
+Rivals	Adversari
+Roadblocks	Baraje
+Start	Start
+Ghost	Fantomă
+Player 2	Jucătorul 2
+You (cop)	Tu (poliție)
+Chased car	Mașina urmărită
+Original colours	Culorile originale
+The road and the ground change on all tracks at once, on the PS2 too. The marks change in the PC port only, from version 0.21.	Drumul și fundalul se schimbă pe toate pistele, și pe PS2. Marcajele se schimbă doar în portul pentru PC, începând cu versiunea 0.21.
+They change on all tracks at once. The colours of the cars and the other marks are in the game's code: only the PC port can have others, and they are here when the mods are for the port.	Se schimbă pe toate pistele. Culorile mașinilor și ale celorlalte marcaje sunt în codul jocului: doar portul pentru PC poate avea altele, iar ele apar aici când modul de lucru este cel al portului.
+colour of the minimap	culoarea minihărții
+the minimap in the game's own colours	miniharta în culorile jocului
+colour of the minimap's road	culoarea drumului de pe minihartă
+colour of the minimap's ground	culoarea fundalului minihărții
+colours of the minimap's marks	culorile marcajelor de pe minihartă
+This game has no pictures of the minimap.	Acest joc nu are imagini ale minihărții.
+ (PC)	 (PC)
+The PC port adds this colour: turn on Options > Extras > Extra Cars & Liveries in the game. A picture you change goes into data/replace.	Această culoare este adăugată de portul pentru PC: activează Options > Extras > Extra Cars & Liveries în joc. O imagine pe care o modifici merge în data/replace.
+This skin is in the game's files, but no car shows it.	Acest skin este în fișierele jocului, dar nicio mașină nu îl arată.
+This car has %d colours already, the most the game takes.	Această mașină are deja %d culori, maximul acceptat de joc.
+Copy to the car's colours	Copiază în culorile mașinii
+Copy to the normal colours	Copiază în culorile normale
+Copy to the HP version	Copiază în versiunea HP
+You choose a copy in the car select, on the PS2 too, and the rivals drive in it.	O copie se alege în selecția mașinii, și pe PS2, iar adversarii merg și ei cu ea.
+This is the NFS Edition that the PC port adds: turn on Options > Extras > Extra Cars & Liveries in the game. A picture you change goes into data/replace.	Aceasta este NFS Edition adăugată de portul pentru PC: activează Options > Extras > Extra Cars & Liveries în joc. O imagine pe care o modifici merge în data/replace.
+The NFS Edition that the PC port adds drives by these numbers too, with a little more power at high revs.	NFS Edition adăugată de portul pentru PC merge tot cu aceste valori, cu puțin mai multă putere la turații mari.
+Add a colour	Adaugă o culoare
+Add a colour: %d more fit	Adaugă o culoare (mai încap %d)
+Auto	Auto
+Gloss	Lucios
+Metallic	Metalizat
+Pearl	Perlat
+Colour	Culoare
+Colour %d	Culoarea %d
+The colours of this skin cannot be told apart.	Culorile acestui skin nu pot fi deosebite.
+No paint was found on this skin.	Pe acest skin nu s-a găsit vopsea.
+Colours the police radio names:	Culorile pe care le numește radioul poliției:
+Shine	Finisaj
+Police radio: %s	Radioul poliției: %s
+The police will not name this colour	Poliția nu va numi această culoare
+shine: %s	finisaj: %s
+The port shows its own sharper picture of this skin instead: data/%s	Portul arată în schimb propria imagine mai clară a acestui skin: data/%s
+Delete this colour	Șterge această culoare
+Original colour	Culoarea originală
+New colour	Culoare nouă
+Copy of the skin in view	Copie a skinului afișat
+It is made from the skin in view and can be changed afterwards. You choose it in the car select, and the rivals drive in it too.	Se face din skinul afișat și poate fi modificată după aceea. O alegi în selecția mașinii, iar adversarii merg și ei cu ea.
+On the PS2 a game for two shows the first 8 colours of a car.	Pe PS2, un joc în doi arată primele 8 culori ale unei mașini.
+colour %d of %s	culoarea %d (%s)
+new colour %d of %s	culoare nouă %d (%s)
+one more colour of %s	încă o culoare (%s)
+colour %d of %s taken away	culoarea %d scoasă (%s)
+colour %d of %s as the original	culoarea %d originală (%s)
+%s: %d added colours taken away	%s: culori adăugate scoase: %d
+%s has %d colours, the most the game takes	%s are deja %d culori, maximul acceptat de joc
+%s takes no more colours	%s nu mai primește culori
+%s has a colour %d	%s are deja culoarea %d
+%s: colour %d is the game's own	%s: culoarea %d este a jocului
+%s: no free number for one more colour	%s: niciun număr liber pentru încă o culoare
+%s: no colours of cars in it	%s: nu conține culori de mașini
+%s: no such picture	%s: imaginea nu există
