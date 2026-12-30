@@ -1,0 +1,94 @@
+[
+[
+"one",
+"grown",
+"3b2be1189a4dc7faa5a2496f764ff7d90fddc879",
+4,
+9,
+305,
+0,
+[
+"archive: 4 files, 9 sectors (was 6); the image 305 sectors (was 302)",
+"read back: 5 archive entries, 0 differ; boot files /SLUS_203.62, /SMALL.IRX, /SYSTEM.CNF"
+]
+],
+[
+"one",
+"read back",
+"",
+0,
+0,
+0,
+1,
+[
+"differs: 00000022 TWO.BIN",
+"read back: 5 archive entries, 1 differ; boot files /SLUS_203.62, /SMALL.IRX, /SYSTEM.CNF"
+]
+],
+[
+"one",
+"missing",
+"TWO.BIN is missing from data",
+0,
+0,
+0,
+0,
+[]
+],
+[
+"one",
+"another disc",
+"the image's archive names other files than data\\index.txt: it is not the disc the game was installed from (5 entries against 2)",
+0,
+0,
+0,
+0,
+[]
+],
+[
+"two",
+"grown",
+"63a3efe78c6b67c12cda27528e61560b42ed5b59",
+4,
+9,
+311,
+0,
+[
+"archive: 4 files, 9 sectors (was 6); the image 311 sectors (was 308)",
+"read back: 5 archive entries, 0 differ; boot files /LAST.IRX, /SLUS_203.62, /SMALL.IRX, /SYSTEM.CNF"
+]
+],
+[
+"two",
+"read back",
+"",
+0,
+0,
+0,
+1,
+[
+"differs: 00000022 TWO.BIN",
+"read back: 5 archive entries, 1 differ; boot files /LAST.IRX, /SLUS_203.62, /SMALL.IRX, /SYSTEM.CNF"
+]
+],
+[
+"two",
+"missing",
+"TWO.BIN is missing from data",
+0,
+0,
+0,
+0,
+[]
+],
+[
+"two",
+"another disc",
+"the image's archive names other files than data\\index.txt: it is not the disc the game was installed from (5 entries against 2)",
+0,
+0,
+0,
+0,
+[]
+]
+]

@@ -1,0 +1,32 @@
+[package]
+name = "hp2"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Need for Speed: Hot Pursuit 2 (PS2): its files read, changed and written back"
+
+[dependencies]
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+flate2 = "1.1.11"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "bmp", "tga", "gif", "tiff", "webp", "dds", "ico"] }
+jpeg-encoder = "0.7.1"
+parking_lot = "0.12"
+rayon = "1"
+realfft = "3.5.1"
+rustc-hash = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+sha1 = "0.10"
+unicode-normalization = "0.1.26"
+windows-sys = { version = "0.60", features = ["Win32_Foundation", "Win32_Storage_FileSystem", "Win32_System_LibraryLoader"] }
+zip = { version = "2", default-features = false, features = ["deflate"] }
+
+[dev-dependencies]
+# (the golden numbers read to the last bit)
+serde_json = { version = "1", features = ["preserve_order", "float_roundtrip"] }
+tempfile = "3"
+
+[build-dependencies]
+cc = "1"

@@ -1,0 +1,68 @@
+The NFSHP2 Mod Tool changes the cars, tracks, models, pictures, texts, menus, sound and movies of Need for Speed: Hot Pursuit 2. It works on the files of an installed game: the PC port's data\ folder, or a disc image it unpacks for you.
+
+HOW IT WORKS
+What you change waits in the bar at the bottom of the window: "Not saved: skin 2 of BMW M5, physics of Lotus Elise". Nothing goes into the game until you press Save to game; it then writes all of it, or none if something is in the way. Discard changes drops what waits. You can go from page to page and change several things before saving. Only installing or removing a mod and Restore all originals… act at once, after a question.
+The first time a file is changed, the original is kept beside it as <file>.orig, and Restore original brings it back. Every later save also keeps the version it replaces (the newest 5 of each file), on the My changes page.
+In the lists ● marks what differs from the original.
+
+THE GAME
+The program finds the game where the port's setup installed it. If not, press Change… at the bottom of the side menu and choose the folder with speed.exe. Reload reads the game again. Open a disc image (Ctrl+K, or the first page when no game is open) unpacks an .iso of any region once, into a folder beside it.
+
+THE WINDOW
+The side menu has the sections; the tabs under the title are a section's pages. Ctrl+PgUp and Ctrl+PgDn go through all of them, Ctrl+B folds the menu.
+    Search (Ctrl+K) finds a car, a track, a picture, a sound, a model, a menu file, a movie or a command by a part of its name. Filter (Ctrl+F) narrows the list of the page.
+    Files can be dropped on the window: a model (OBJ), pictures (PNG), sounds, music, a video, a car's numbers (JSON), a table of texts (TSV), a mod (.hp2mod), a disc image (.iso) or a game's folder. They go to the car, track or file in view.
+    Settings (the gear): language, theme, accent colour, size of the text, how the previews are drawn, the image editor, the mode (PS2 or PC port), and all the files of the game.
+    Log shows everything the program did.
+
+CARS
+Racing, Police and Traffic are the three lists. A car's tabs:
+    Skins: click a number under the car to see that skin on it. Edit in an image editor opens it in your program, and every save there comes back by itself. Take from a file… takes any picture and scales it to the skin's size; Save as PNG… gives you the file. All pictures of this car… has its lights, badges and the rest.
+    Model: Save as OBJ…, change it in Blender or another 3D program, then Replace the model… with the same file. Any shape is taken; parts go to the parts of their names, so keep the names of objects and materials. In Blender import and export with Up Z, Forward Y. Now and Original compare the two. The game draws simpler bodies from further away (detail B, C, D): put simpler copies into the OBJ under those names, or let the program make them of your body when it asks. Details: the car's parts opens their list.
+    Physics: weight, power, grip, brakes, gears and so on; a number is taken when you press Enter or leave the field. Power and grip are times the original. Show every number opens the whole list. HP version is the car's faster twin. Compare with puts another car's numbers beside. The numbers can be saved to a file and taken from one.
+    Sound: the engine's sounds, to hear, save and replace. Some cars share one set: the page says so.
+    In menus: the name and the figures of the car select screen, in every language. They are only words.
+Restore the whole car puts back all of this for the one car.
+
+FROM UNDERGROUND
+Puts a car of the first Need for Speed Underground (PC) in place of a car of the game. Choose the folder of Underground once, then a car on the strip, the car it replaces, and what comes with it: wheels, lights, engine sound, name and badge, physics, figures in the menus. Put it into the game takes a moment, and the result waits in the bar like any change. BMW M5 is the safest place. The horn, the wipers and the marks of blows stay the old car's.
+
+TRACKS
+The list has every track by its name; the map shows its routes.
+    Open in 3D shows the whole track in four views at once; double-clicking a view enlarges it. Top is a map: drag to move, wheel to zoom, right-click to place the driver. Free flies over the track: left drag turns, W A S D Q E fly, Shift is faster. Driver looks from the driver's seat; with Drive on collision you drive on the track's own ground (W gas, S brake, A D steer).
+    Scene, Collision, Lanes and Marks choose what a view shows: the collision by kind of ground, the routes and driving lines of the computer's cars, the starting grids, start lines, split points and replay cameras. A click tells what is there; Measure is a ruler. Export OBJ there saves the collision, the lanes and the camera paths.
+    Replace parts… takes the parts that are in an OBJ. Cars still drive on the old ground, so move the road only a little.
+    Pictures are the track's own.
+
+PEOPLE & THINGS
+The other models: the menus' platform, car cover and small tracks, the race's spikes, barrel, rocket and markers, drivers and cops, and the dashboards of the cockpit view. Look at them in 3D, save them as OBJ and take an OBJ back.
+
+TEXTS & MENUS
+    Texts: every line in the game's six languages; double-click to edit. Save as a table… and Take a table… are for many lines at once. Only the letters in the game's font can be shown. The port's own texts are shown too, but not changed here.
+    Menu screens: each screen as the game draws it. Drag an object, or change its place, size, colour, text or picture on the right.
+    Pictures: every picture of the menus and the other shared files.
+
+PICTURES
+Tiles or List. A click on the preview opens the picture large: the wheel zooms, A shows transparency, and a changed picture can be compared with the original.
+    A PNG goes to the picture of its own name. If its size is another, the program asks: the picture can take the new size, and one of 16 colours can get 256. In the PS2 mode the game has little memory (about 5 MB free for all the cars of a race), so make pictures only as large as needed. The largest is 1024 x 1024 in 16 colours or 1024 x 512 in 256.
+    In the PC port mode a larger picture of the menus or the HUD goes into data\replace: the game's own stays, and the port draws yours in its place, sharper and at the same size. Restore original takes it out.
+
+SOUND & MOVIES
+    Music: the Jukebox. Add music… takes WAV, MP3, OGG, FLAC or AIFF, several at once; the names come from the files' tags. Name and where it plays… sets artist, title, album, genre and the mode: races, pursuits, menus or always. The game has room for 6 genres, 20 tracks a genre and 32 in all; the PC port has no such limit.
+    Sounds: effects and speech. Play and Play original compare them; click a waveform to play from that place. Save every sound… and Take every sound… work on the whole game at once. BAN & DAT Rewrite… makes the speech anew from a folder of WAVs, each at its own length. A sound left as it was saved is skipped.
+    Movies: play one, save it as AVI, or put any video in its place, with its sound.
+
+CHANGES & MODS
+    My changes: what waits to be saved, and every file changed in the game with its earlier versions. Any version can be put back.
+    Mods: Install a mod… puts a .hp2mod file into the game and first says what it changes. Remove the mod… gives back what was there before. Two mods may change the same file: what each changed goes in (skins of different cars, numbers, texts), and where both changed the same thing the later one's is taken. On the right you make a mod of your own changes: give it a name and leave out the files that should not go in.
+    Disc image: a PS2 disc image with all your saved changes, for PCSX2, OPL or a burned disc. It needs the original image, which is only read.
+
+PS2 OR PC PORT
+The mode in Settings says what your mod is for. The program warns when the game's files pass what there is room for, and a strip over the status line shows how full it is.
+    PS2: the disc's own memory, pictures up to 1024 a side, the jukebox's 32 tracks.
+    PC port: 128 MB for the whole game (port 0.20 and later), pictures up to 2048 a side, any number of tracks. A mod made this way may not work on a PS2.
+What the game itself cannot take is refused either way.
+
+FROM THE COMMAND LINE
+    ModTool.exe [game folder]     the window
+    ModTool.exe --help            the same work without the window: cars, pictures, sounds, disc images
