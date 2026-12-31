@@ -732,19 +732,20 @@ fn beside(p: &Path, e: &Entry, theirs: &[u8]) -> Res<Option<Merged>> {
     if is_added(p) || !p.is_file() || !disc.is_file() || e.disc_sha1.as_deref() != Some(&sha1(&disc)?[..]) {
         return Ok(None);
     }
-    let (base, mine) = (fs::read(&disc)?, fs::read(p)?);
-    Ok(if mine == base || mine == theirs { None } else { merge(&base, &mine, theirs, Wins::Theirs) })
+    Ok(laid(&fs::read(&disc)?, &fs::read(p)?, theirs))
+}
+fn laid(disc: &[u8], here: &[u8], theirs: &[u8]) -> Option<Merged> {
+    if here == disc || here == theirs { None } else { merge(disc, here, theirs, Wins::Theirs) }
 }
 fn is_index(e: &Entry) -> bool {
     e.path.eq_ignore_ascii_case("index.txt")
 }
-/// data\index.txt for a package made on a game with another one (other places of the same files, another region's disc): this
-/// game's, and the package's lines of files this game had not. A line of a file that is not there would keep the game from
-/// starting. None: the package's was made over the same one.
+/// data\index.txt with a package's: this game's, which may have the lines of other mods or be of another region's disc, and the
+/// package's lines of files this game had not. A line of a file that is not there would keep the game from starting. None:
+/// this game's is still the one the package's was made over.
 fn index_over(data: &Path, man: &Manifest, e: &Entry, theirs: &[u8]) -> Res<Option<Merged>> {
     let p = under(data, &e.path);
-    let disc = orig(&p);
-    if !is_index(e) || !p.is_file() || e.disc_sha1.as_deref() == Some(&sha1(if disc.is_file() { &disc } else { &p })?[..]) {
+    if !is_index(e) || !p.is_file() || e.disc_sha1.as_deref() == Some(&sha1(&p)?[..]) {
         return Ok(None);
     }
     let hash = |l: &str| l.split_once(' ').and_then(|x| u32::from_str_radix(x.0, 16).ok());
@@ -763,6 +764,13 @@ fn index_over(data: &Path, man: &Manifest, e: &Entry, theirs: &[u8]) -> Res<Opti
         }
     }
     Ok(Some(Merged { bytes: crate::chunk::to_latin1(&text), both: Vec::new() }))
+}
+/// data\index.txt without the lines of the files a mod added, but for those that others brought too.
+fn index_less(b: &[u8], rec: &Installed, others: &[Installed]) -> Vec<u8> {
+    let has = |m: &Installed, rel: &str, new: bool| m.files.iter().any(|f| f.path.eq_ignore_ascii_case(rel) && (!new || f.before == "none"));
+    let text = crate::chunk::latin1(b);
+    let stays = |l: &&str| l.trim_end().split_once(' ').is_none_or(|(_, rel)| !has(rec, rel, true) || others.iter().any(|m| has(m, rel, false)));
+    crate::chunk::to_latin1(&text.split_inclusive('\n').filter(stays).collect::<String>())
 }
 /// A package's manifest and what each of its files would do here.
 pub fn look_package(data: &Path, path: &Path) -> Res<(Manifest, Vec<(String, State)>)> {
@@ -786,6 +794,9 @@ pub struct Placed {
     pub path: String,
     pub sha1: String,
     pub before: String,
+    /// It went in as the package has it, nothing of what stood there is in it.
+    #[serde(skip_serializing_if = "std::ops::Not::not")]
+    pub whole: bool,
 }
 
 #[derive(Serialize, Deserialize, Clone, Debug, Default, PartialEq)]
@@ -821,6 +832,10 @@ fn save_installed(data: &Path, mods: &[Installed]) -> Res<()> {
 }
 fn before(data: &Path, id: &str, rel: &str) -> PathBuf {
     under(&base_of(data).join("mods").join(id).join("before"), rel)
+}
+/// The package's own copy of a file that was put together with what stood there.
+fn own(data: &Path, id: &str, rel: &str) -> PathBuf {
+    under(&base_of(data).join("mods").join(id).join("own"), rel)
 }
 
 /// Puts a package's files into the game as one change (all of them or none): each changed file keeps the disc's (.orig) and
@@ -866,7 +881,12 @@ pub fn install(data: &Path, path: &Path, log: &mut dyn FnMut(Line)) -> Res<Insta
             }
             let mut sum = e.sha1.clone();
             let theirs = if had { fs::read(&tmp)? } else { Vec::new() };
-            if had && let Some(m) = index_over(data, &man, e, &theirs)?.or(beside(&p, e, &theirs)?) {
+            let index = if had { index_over(data, &man, e, &theirs)? } else { None };
+            let merged = if had && index.is_none() { beside(&p, e, &theirs)? } else { None };
+            if merged.is_some() {
+                write_whole(&own(data, &id, &rel), &theirs)?;
+            }
+            if let Some(m) = index.or(merged) {
                 fs::write(&tmp, &m.bytes).map_err(|x| why_not(x, &p))?;
                 sum = sha1(&tmp)?;
                 said.push(line!("%s: put together with what was changed there already", &rel));
@@ -880,7 +900,7 @@ pub fn install(data: &Path, path: &Path, log: &mut dyn FnMut(Line)) -> Res<Insta
                 make_parent(&keep).and_then(|()| copy(&p, &keep)).map_err(|x| why_not(x, &p))?;
                 was = "kept";
             }
-            rec.files.push(Placed { path: rel, sha1: sum, before: was.into() });
+            rec.files.push(Placed { path: rel, whole: sum == e.sha1, sha1: sum, before: was.into() });
         }
         // written first: a power cut in the next moment can still be undone
         let all: Vec<Installed> = mods.iter().cloned().chain([rec.clone()]).collect();
@@ -923,39 +943,57 @@ fn stood(data: &Path, id: &str, f: &Placed) -> Option<Vec<u8>> {
 /// A mod taken out from under the ones installed over it: the file now and what each of those keeps from before it, without
 /// what this mod changed. None: they cannot be told apart, or none of it is left in them.
 struct Without {
-    now: Vec<u8>,
+    /// None: it stays as it is, only what is kept differs.
+    now: Option<Vec<u8>>,
     /// The mod, its file, what it is to keep and the sum of the file as it left it.
     later: Vec<(usize, usize, Option<Vec<u8>>, String)>,
 }
-fn without(data: &Path, id: &str, f: &Placed, mods: &[Installed], from: usize) -> Option<Without> {
+/// The later mods go in again one after another, over the file as it stood before this one: what they bring too stays, and
+/// so does what was changed by hand over them.
+fn without(data: &Path, rec: &Installed, f: &Placed, mods: &[Installed], from: usize) -> Option<Without> {
     let over: Vec<(usize, usize)> = (from..mods.len())
         .filter_map(|m| Some((m, mods[m].files.iter().position(|g| g.path.eq_ignore_ascii_case(&f.path))?))).collect();
-    let was = stood(data, id, f)?;
-    let (m, g) = *over.first()?;
-    let had = stood(data, &mods[m].id, &mods[m].files[g])?;
-    let less = |b: &[u8]| merge(&had, b, &was, Wins::Mine).map(|x| x.bytes);
     let p = under(data, &f.path);
     let (old, sum) = (fs::read(&p).ok()?, sha1(&p).ok()?);
-    let now = less(&old)?;
-    if now == old {
+    let disc = fs::read(orig(&p)).ok();
+    let index = f.path.eq_ignore_ascii_case("index.txt");
+    // what the next one found there, and what it would have found
+    let mut then = stood(data, &rec.id, f)?;
+    let mut later: Vec<(usize, usize, Option<Vec<u8>>, String)> = Vec::new();
+    let mut other = false;
+    for (k, &(m, g)) in over.iter().enumerate() {
+        let of = |(m, g): (usize, usize)| stood(data, &mods[m].id, &mods[m].files[g]);
+        let had = of((m, g))?;
+        let next = over.get(k + 1).map_or_else(|| Some(old.clone()), |n| of(*n))?;
+        let after = if index {
+            // (as many of them as were in by then)
+            index_less(&next, rec, &mods[from..over.get(k + 1).map_or(mods.len(), |n| n.0)])
+        } else if mods[m].files[g].whole || had == then {
+            next
+        } else if let (Some(disc), Ok(own)) = (&disc, fs::read(own(data, &mods[m].id, &f.path))) {
+            let [was, now] = [&had, &then].map(|x| laid(disc, x, &own).map_or_else(|| own.clone(), |l| l.bytes));
+            merge(&was, &now, &next, Wins::Theirs)?.bytes
+        } else {
+            // (put in by a program that did not keep its own copy: what both mods brought goes with this one)
+            merge(&had, &next, &then, Wins::Mine)?.bytes
+        };
+        // (the first one keeps what this mod kept: that is handed over as it is)
+        other |= k > 0 && had != then;
+        later.push((m, g, (k > 0).then_some(then), mods[m].files[g].sha1.clone()));
+        then = after;
+    }
+    if then == old && !other {
         return None;
     }
-    let mut later = Vec::new();
-    for (k, &(m, g)) in over.iter().enumerate() {
-        // (the first one keeps what this mod kept: that is handed over as it is)
-        let keeps = if k == 0 { None } else { Some(less(&stood(data, &mods[m].id, &mods[m].files[g])?)?) };
-        later.push((m, g, keeps, mods[m].files[g].sha1.clone()));
-    }
     for k in 0..later.len() {
-        let next = later.get(k + 1).map(|n| n.2.clone());
-        later[k].3 = match next {
-            Some(b) => sum_of(&b?),
+        later[k].3 = match later.get(k + 1) {
+            Some(n) => sum_of(n.2.as_deref()?),
             // (changed by hand since: it stays so)
-            None if later[k].3 == sum => sum_of(&now),
-            None => later[k].3.clone(),
+            None if later[k].3 == sum => sum_of(&then),
+            None => continue,
         };
     }
-    Some(Without { now, later })
+    Some(Without { now: (then != old).then_some(then), later })
 }
 fn sum_of(b: &[u8]) -> String {
     hash(b).unwrap_or_default()
@@ -975,24 +1013,24 @@ pub fn remove(data: &Path, id: &str, log: &mut dyn FnMut(Line)) -> Res<Installed
         let heir = (at..mods.len()).find_map(|m| mods[m].files.iter().position(same).map(|g| (m, g)));
         if let Some(h) = heir {
             handed.push((h, f));
-            match without(data, id, f, &mods, at) {
-                Some(w) => {
-                    said.push(line!("%s: this mod's changes are out, the later ones stay", &f.path));
-                    ops.push(if self::same(&orig(&p), &w.now) {
-                        Op::new(What::Disc, &p, None, "unmod")
-                    } else {
-                        match lay(&p, &w.now) {
-                            Ok(tmp) => Op::new(What::Put, &p, Some(tmp), "unmod"),
-                            Err(e) => {
-                                ops.iter().filter_map(|o: &Op| o.tmp.as_deref()).for_each(forget);
-                                return Err(e);
-                            }
-                        }
-                    });
-                    apart.push((f.path.clone(), w.later));
+            let (now, later) = without(data, &rec, f, &mods, at).map_or((None, Vec::new()), |w| (w.now, w.later));
+            apart.push((f.path.clone(), later));
+            let Some(now) = now else {
+                said.push(line!("%s: stays as %s has it", &f.path, &mods[h.0].name));
+                continue;
+            };
+            said.push(line!("%s: this mod's changes are out, the later ones stay", &f.path));
+            ops.push(if self::same(&orig(&p), &now) {
+                Op::new(What::Disc, &p, None, "unmod")
+            } else {
+                match lay(&p, &now) {
+                    Ok(tmp) => Op::new(What::Put, &p, Some(tmp), "unmod"),
+                    Err(e) => {
+                        ops.iter().filter_map(|o: &Op| o.tmp.as_deref()).for_each(forget);
+                        return Err(e);
+                    }
                 }
-                None => said.push(line!("%s: stays as %s has it", &f.path, &mods[h.0].name)),
-            }
+            });
             continue;
         }
         if !orig(&p).exists() && !(p.is_file() && is_added(&p)) {

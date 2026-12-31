@@ -135,6 +135,64 @@ fn mods_over_one_another_are_taken_out_in_any_order() {
     }
 }
 
+/// The newer version of a mod brings some of the older one's files again, just as they were.
+#[test]
+fn a_file_two_mods_bring_stays_until_both_are_out() {
+    const NEW: &str = "SOUND/N.MSH";
+    let (old, new) = ([(TEX, "v"), (NEW, "bank")], [(TEX, "v"), (NEW, "bank"), (GEO, "car")]);
+    let there = |g: &Game| [TEX, NEW, GEO].map(|p| g.text(p));
+    for (mine, bank) in [("", "-"), ("mine", "older bank")] {
+        for older_first in [true, false] {
+            let g = Game::new();
+            if !mine.is_empty() {
+                g.save(TEX, mine.as_bytes()).unwrap();
+                install(&g, "Bank", &[(NEW, bank)]);
+            }
+            let was = there(&g);
+            let ids = [install(&g, "M", &old), install(&g, "M", &new)];
+            remove(&g, &ids[if older_first { 0 } else { 1 }]);
+            assert_eq!(there(&g), ["v", "bank", if older_first { "car" } else { "disc car" }], "{mine} {older_first}");
+            assert!(hist::changed_since(&g.data, hist::installed(&g.data).last().unwrap()).unwrap().is_empty());
+            remove(&g, &ids[if older_first { 1 } else { 0 }]);
+            assert_eq!(there(&g), was, "{mine} {older_first}");
+        }
+    }
+}
+
+/// index.txt says which files there are: the game does not start when it names one that is not there.
+#[test]
+fn index_txt_names_the_files_of_every_mod_and_of_no_other() {
+    const INDEX: &str = "index.txt";
+    let orders = [[0, 1, 2], [0, 2, 1], [1, 0, 2], [1, 2, 0], [2, 0, 1], [2, 1, 0]];
+    for order in orders {
+        for out in orders {
+            let g = Game::new();
+            let disc = g.text(INDEX);
+            let sum = hist::sha1(&g.path(INDEX)).unwrap();
+            // (the second and the third bring one file both)
+            let brings = [vec!["SOUND/A.MSH"], vec!["SOUND/B.MSH", "SOUND/BOTH.MSH"], vec!["SOUND/BOTH.MSH", "SOUND/C.MSH"]];
+            let named = |g: &Game| -> Vec<String> { g.text(INDEX).lines().map(|l| l.split_once(' ').unwrap().1.to_string()).collect() };
+            let mut ids = [const { String::new() }; 3];
+            for k in order {
+                let lines: String = brings[k].iter().map(|f| format!("{:08X} {f}\n", 0x1000 + f.bytes().map(u32::from).sum::<u32>())).collect();
+                let index = disc.clone() + &lines;
+                let files: Vec<(&str, &str)> = brings[k].iter().map(|f| (*f, "bank")).chain([(INDEX, &index[..])]).collect();
+                let p = package(&g, &format!("Mod {k}"), &files, &[(INDEX, sum.clone())], &[]);
+                ids[k] = hist::install(&g.data, &p, &mut |_| {}).unwrap().id;
+            }
+            assert_eq!(named(&g).len(), 2 + 4, "{order:?} in");
+            for (n, k) in out.into_iter().enumerate() {
+                remove(&g, &ids[k]);
+                let names = named(&g);
+                names.iter().for_each(|f| assert!(g.path(f).is_file(), "{order:?} in, {:?} out: index.txt names {f}", &out[..=n]));
+                let left = out[n + 1..].iter().flat_map(|k| &brings[*k]);
+                left.for_each(|f| assert!(g.path(f).is_file() && names.iter().any(|x| x == f), "{order:?} in, {:?} out: {f} is lost", &out[..=n]));
+            }
+            assert_eq!((g.text(INDEX), changed(&g).len()), (disc, 0));
+        }
+    }
+}
+
 #[test]
 fn restore_all_then_uninstall_keeps_the_original() {
     let g = Game::new();

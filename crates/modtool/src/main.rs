@@ -30,7 +30,7 @@ use std::path::PathBuf;
 use std::sync::{Arc, LazyLock};
 
 /// As it is said to people and written into mods; Cargo.toml has it with a third number.
-pub const VERSION: &str = "0.18";
+pub const VERSION: &str = "0.19";
 
 /// The windows' icon: the largest picture of the program's own.
 pub fn icon() -> Arc<IconData> {

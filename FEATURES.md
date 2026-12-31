@@ -1,6 +1,6 @@
 # Features
 
-What the NFSHP2 Mod Tool 0.18 can change, page by page. What you change goes into the game when you press **Save to
+What the NFSHP2 Mod Tool 0.19 can change, page by page. What you change goes into the game when you press **Save to
 game**, and any change can be undone. The first change of a file keeps the disc's version as `<file>.orig`, and
 **Restore original** puts it back. Later saves keep the versions they replace as well (the last 5 of each file), and
 [My changes](#my-changes) puts any of them back.
@@ -291,7 +291,9 @@ A mod as one file (`.hp2mod`) to share: a name, an author, a version, a descript
 
 - **Install a mod...** (or a drop on the window) puts its files into the game, after telling you which files it changes
   and whether any of them is changed already, by you or by another mod, or belongs to another region's disc.
-- **Remove the mod...** puts back what it replaced. Mods can be removed in any order.
+- **Remove the mod...** puts back what it replaced. Mods can be removed in any order, and what another installed mod brings
+  too stays: a newer version can go in over the older one, and the older one out after that.
+- Mods that add new files to the game go together: the game's list of files has those of each.
 - Two mods may change the same file, and a mod goes over your own changes: what each changed goes in. Skins of different
   cars in `CARS\TEXTURES.tex`, numbers of different cars, added colours and a mod's own new pictures in `GLOBALB.BUN`,
   texts and models in one file all stay. Where both changed the same thing the later one's is taken, and the log names it. A file that cannot be

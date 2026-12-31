@@ -62,8 +62,11 @@ changed already and its original is the same one, the three are put together (`m
 other files chunk by chunk when both have the same chunks, texture packs picture by picture, leaves of one size word by
 word. Texture packs that only some of the three have at their ends (a mod's own pictures) are set aside by their names first
 and laid at the end again, at the same place in a line of 128 bytes. A file that cannot be taken apart this way goes in whole,
-as before. Removing a mod takes its changes out from under
-the later ones by the same rule. The package format is that of the Python 0.17: both programs read each other's mods.
+as before. When a mod under others is removed, the later ones go in again one after another over what stood before it, so
+what two mods both bring stays until the last of them is out. For that a file that was put together keeps the package's
+own copy in `modsuite\mods\<id>\own`, and one that went in as it is has `"whole": true` in `mods.json`. `data\index.txt` is
+joined and parted by its lines: it names the files every installed mod added and no others, as the game does not start when
+a file it names is not there. The package format is that of the Python 0.17: both programs read each other's mods.
 
 ## Sharper pictures of the port
 

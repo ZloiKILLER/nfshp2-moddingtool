@@ -97,10 +97,47 @@ fn a_file_that_has_packs_at_its_end_itself() {
     assert_eq!(put(&only(1), &only(1), &only(2), Wins::Theirs), only(2));
 }
 
+/// A mod that makes GLOBALB.BUN of the disc into b.
+fn package(g: &Game, name: &str, disc: &[u8], b: &[u8]) -> PathBuf {
+    let other = Game::new();
+    other.put(GLB, disc);
+    other.save(GLB, b).unwrap();
+    let out = g.root().join(format!("{name}.hp2mod"));
+    hist::make_package(&other.data, &out, &[GLB.into()], &hist::About { name: name.into(), ..Default::default() }, &mut |_, _| true).unwrap();
+    out
+}
+
+#[test]
+fn a_change_by_hand_over_the_mods_stays_when_one_of_them_goes() {
+    let (g, disc) = (Game::new(), file(1, 1, 0));
+    g.put(GLB, &disc);
+    let mods = [with(&disc, "M5", 1), file(3, 1, 0), with(&file(1, 2, 0), "M5", 1)];
+    let ids = [0, 1, 2].map(|k| hist::install(&g.data, &package(&g, &format!("Mod {k}"), &disc, &mods[k]), &mut |_| {}).unwrap().id);
+    assert!(g.read(GLB).unwrap() == with(&file(3, 2, 0), "M5", 1));
+    g.save(GLB, &with(&file(3, 5, 0), "M5", 1)).unwrap();
+    hist::remove(&g.data, &ids[0], &mut |_| {}).unwrap();
+    assert!(g.read(GLB).unwrap() == with(&file(3, 5, 0), "M5", 1), "the older M5 is out");
+    hist::remove(&g.data, &ids[1], &mut |_| {}).unwrap();
+    assert!(g.read(GLB).unwrap() == with(&file(1, 5, 0), "M5", 1), "the numbers are out");
+    hist::remove(&g.data, &ids[2], &mut |_| {}).unwrap();
+    assert!(g.read(GLB).unwrap() == disc);
+}
+
 // ---- the real file, as mods ---------------------------------------------------------------------------------------------------
 
 #[test]
 fn a_mod_s_own_pictures_with_another_s_numbers_and_colours() {
+    in_and_out_in_any_order([&[0], &[1], &[2]]);
+}
+
+/// Two versions of one mod, or two mods that make the same change: it stays until the last that brings it is out.
+#[test]
+fn what_two_mods_bring_stays_until_both_are_out() {
+    in_and_out_in_any_order([&[0], &[0, 1], &[1, 2]]);
+}
+
+/// Three mods, each of some of these changes: pictures of its own (0), numbers of a car (1), a colour (2).
+fn in_and_out_in_any_order(brings: [&[usize]; 3]) {
     let Some(from) = real::data() else { return };
     let (disc, skins) = (real::disc(&from, GLB), real::disc(&from, TEX));
     let loose = |b: &[u8], name: &str| Loose::of(b, tex::read_textures(b).iter().find(|t| t.name == name).unwrap());
@@ -126,25 +163,17 @@ fn a_mod_s_own_pictures_with_another_s_numbers_and_colours() {
     };
     let g = Game::new();
     g.put(GLB, &disc);
-    let of = |name: &str, b: Vec<u8>| -> PathBuf {
-        let other = Game::new();
-        other.put(GLB, &disc);
-        other.save(GLB, &b).unwrap();
-        let out = g.root().join(format!("{name}.hp2mod"));
-        hist::make_package(&other.data, &out, &[GLB.into()], &hist::About { name: name.into(), ..Default::default() }, &mut |_, _| true).unwrap();
-        out
-    };
-    let mods = [of("M5", pictures(&disc)), of("Numbers", numbers(&disc)), of("Yellow", yellow(&disc))];
     // what is there once these of them are in
-    let want = |k: &[usize]| {
+    let want = |mods: &[usize]| {
         let mut b = disc.to_vec();
         for (n, make) in [(1, &numbers as &dyn Fn(&[u8]) -> Vec<u8>), (0, &pictures), (2, &yellow)] {
-            if k.contains(&n) {
+            if mods.iter().any(|k| brings[*k].contains(&n)) {
                 b = make(&b);
             }
         }
         b
     };
+    let mods = [0, 1, 2].map(|k| package(&g, &format!("Mod {k}"), &disc, &want(&[k])));
     for order in [[0, 1, 2], [0, 2, 1], [1, 0, 2], [1, 2, 0], [2, 0, 1], [2, 1, 0]] {
         for out in [[0, 1, 2], [0, 2, 1], [1, 0, 2], [1, 2, 0], [2, 0, 1], [2, 1, 0]] {
             let mut ids = [const { String::new() }; 3];
